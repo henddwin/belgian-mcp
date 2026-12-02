@@ -1,0 +1,10 @@
+{
+  "slug": "officient",
+  "name": "Officient (Exact Officient)",
+  "category": "HR",
+  "site": "https://www.officient.io",
+  "status": "guide",
+  "auth": "OAuth 2.0 authorization code, bearer token",
+  "summary": "Read employees, contracts, time off and assets of a Belgian employer.",
+  "tools": []
+}

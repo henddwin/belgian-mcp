@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <CheckOutstandingItemAdminResponse xmlns="http://www.theyukicompany.com/">
+      <CheckOutstandingItemAdminResult>
+        <OutstandingItems xmlns="">
+          <Item ID="9e150828-5565-4179-ac54-95aa13632076">
+            <Date>2021-01-22</Date>
+            <Description>Testfactuur - 1</Description>
+            <Contact>blabla 007</Contact>
+            <ContactID>1c83f176-fa49-4fb4-9c93-666489498d17</ContactID>
+            <OpenAmount>91.80</OpenAmount>
+            <OriginalAmount>91.80</OriginalAmount>
+            <Type ID="6">Sales invoice</Type>
+            <Reference>A1010</Reference>
+            <DueDate>2021-02-22</DueDate>
+            <PaymentMethod>Electronic transfer</PaymentMethod>
+            <ContactCode />
+            <CoCNumber />
+            <VATNumber />
+            <AddressLine_1>puttesteenweg 12</AddressLine_1>
+            <AddressLine_2 />
+            <Postcode />
+            <City>Aalst</City>
+            <MailAddressLine_1 />
+            <MailAddressLine_2 />
+            <MailPostcode />
+            <MailCity />
+            <Country>NL</Country>
+            <RecipientEmail />
+            <PhoneHome />
+            <PhoneWork />
+            <EmailHome />
+            <EmailWork />
+          </Item>
+        </OutstandingItems>
+      </CheckOutstandingItemAdminResult>
+    </CheckOutstandingItemAdminResponse>
+  </soap:Body>
+</soap:Envelope>

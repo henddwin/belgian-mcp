@@ -1,0 +1,10 @@
+{
+  "slug": "silverfin",
+  "name": "Silverfin",
+  "category": "Accounting firm platform",
+  "site": "https://www.silverfin.com",
+  "status": "guide",
+  "auth": "OAuth 2.0 authorization code, firm-specific endpoints",
+  "summary": "Read an accounting firm's client companies, periods, trial balances and reconciliation status.",
+  "tools": []
+}

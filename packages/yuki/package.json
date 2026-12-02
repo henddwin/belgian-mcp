@@ -1,0 +1,45 @@
+{
+  "name": "@belgian-mcp/yuki",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for Yuki bookkeeping (Belgium and the Netherlands). stdio and streamable HTTP.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/http.js",
+  "bin": {
+    "belgian-mcp-yuki": "dist/stdio.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "AGENTS.md",
+    "mcp.json",
+    "THIRD_PARTY_NOTICES.md",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": ["mcp", "model-context-protocol", "yuki", "accounting", "belgium"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/http.js",
+    "start:stdio": "node dist/stdio.js",
+    "dev": "tsx src/http.ts",
+    "dev:stdio": "tsx src/stdio.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.1.0",
+    "fast-xml-parser": "^5.3.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

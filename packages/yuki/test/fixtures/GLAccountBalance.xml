@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GLAccountBalanceResponse xmlns="http://www.theyukicompany.com/">
+      <GLAccountBalanceResult>
+        <GLAccountBalance xmlns="">
+          <GLAccount Code="100000" BalanceType="B">
+            <Description>Share capital</Description>
+            <Amount>-1222.22</Amount>
+          </GLAccount>
+          <GLAccount Code="100100" BalanceType="B">
+            <Description>Capital Example Owner</Description>
+            <Amount>555.81</Amount>
+          </GLAccount>
+        </GLAccountBalance>
+      </GLAccountBalanceResult>
+    </GLAccountBalanceResponse>
+  </soap:Body>
+</soap:Envelope>

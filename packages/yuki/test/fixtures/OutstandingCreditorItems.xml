@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <OutstandingCreditorItemsResponse xmlns="http://www.theyukicompany.com/">
+      <OutstandingCreditorItemsResult>
+        <OutstandingCreditorItems xmlns="">
+          <Item ID="eaa937e9-951a-46f1-82e4-fc4e7ad9f07f">
+            <Date>2015-03-09</Date>
+            <Description>Factuur van Belgian Shell S.A., Brandstoffen bedrijfswagens</Description>
+            <Contact>Belgian Shell S.A.</Contact>
+            <ContactID>a9fbcd16-32f2-4372-adf4-f186eb515c60</ContactID>
+            <OpenAmount>75.86</OpenAmount>
+            <OriginalAmount>75.86</OriginalAmount>
+            <Type ID="2">Aankoopfactuur</Type>
+            <Reference>S05233212</Reference>
+            <DueDate>2015-03-09</DueDate>
+            <PaymentMethod>Overschrijving</PaymentMethod>
+            <DocumentID>a76c5a71-818e-4d94-b28c-1adc71acd285</DocumentID>
+            <ContactCode />
+            <CoCNumber>0403048262</CoCNumber>
+            <VATNumber>BE0403.048.262</VATNumber>
+            <Country>BE</Country>
+          </Item>
+        </OutstandingCreditorItems>
+      </OutstandingCreditorItemsResult>
+    </OutstandingCreditorItemsResponse>
+  </soap:Body>
+</soap:Envelope>

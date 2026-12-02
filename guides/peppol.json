@@ -1,0 +1,10 @@
+{
+  "slug": "peppol",
+  "name": "Peppol (Belgian B2B e-invoicing)",
+  "category": "E-invoicing",
+  "site": "https://einvoice.belgium.be",
+  "status": "guide",
+  "auth": "Through your access point's API; Peppol Directory search is public",
+  "summary": "Check whether a Belgian company can receive e-invoices and follow invoices sent under the 2026 Peppol mandate.",
+  "tools": []
+}

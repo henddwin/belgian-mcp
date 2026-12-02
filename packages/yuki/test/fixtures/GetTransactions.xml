@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GetTransactionsResponse xmlns="http://www.theyukicompany.com/">
+      <GetTransactionsResult>
+        <Transaction>
+          <id>tx-1</id>
+          <hID>12345</hID>
+          <transactionDate>2021-10-25T00:00:00</transactionDate>
+          <description>Mastercard settlement</description>
+          <amount>-42.50</amount>
+          <glAccountCode>550002</glAccountCode>
+          <contact id="contact-1">
+            <HID>1144</HID>
+            <fullName>Apple Sales International</fullName>
+            <country>IE</country>
+            <VATNumber>IE9700053D</VATNumber>
+          </contact>
+          <document id="doc-1">
+            <HID>98765</HID>
+            <reference>MC-2021-10-25</reference>
+            <type>6</type>
+            <typeDescription>Aankoopfactuur</typeDescription>
+            <folderId>2</folderId>
+            <folder>Inkoop</folder>
+            <folderTabId>201</folderTabId>
+            <folderTab>Facturen</folderTab>
+            <created>2021-10-26T10:00:00</created>
+            <modified>2021-10-26T10:05:00</modified>
+            <uploadMethod>API</uploadMethod>
+          </document>
+          <documentProcessed>
+            <processedDate>2021-10-26T10:06:00</processedDate>
+            <processedBy>yuki</processedBy>
+          </documentProcessed>
+          <documentMatched>
+            <matchDate>2021-10-26T10:07:00</matchDate>
+            <matchedBy>yuki</matchedBy>
+          </documentMatched>
+          <foreignCurrency>
+            <amountFC>-42.50</amountFC>
+            <rate>1.000000</rate>
+            <currency>EUR</currency>
+          </foreignCurrency>
+          <vat>
+            <codeType>5</codeType>
+            <codeDescription>21%</codeDescription>
+            <codePercentage>21.00</codePercentage>
+          </vat>
+          <project>
+            <code>OPS</code>
+            <description>Operations</description>
+          </project>
+        </Transaction>
+      </GetTransactionsResult>
+    </GetTransactionsResponse>
+  </soap:Body>
+</soap:Envelope>

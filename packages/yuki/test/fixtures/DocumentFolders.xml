@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <DocumentFoldersResponse xmlns="http://www.theyukicompany.com/">
+      <DocumentFoldersResult>
+        <DocumentFolders xmlns="">
+          <DocumentFolder ID="7">
+            <Description>To be handled by Yuki</Description>
+            <Icon>DocumentFolder_yellow_label.png</Icon>
+            <ProcessedByYuki>True</ProcessedByYuki>
+          </DocumentFolder>
+          <DocumentFolder ID="1">
+            <Description>Purchase</Description>
+            <Icon>DocumentFolder_red_label.png</Icon>
+            <ProcessedByYuki>True</ProcessedByYuki>
+          </DocumentFolder>
+          <DocumentFolder ID="2">
+            <Description>Sales</Description>
+            <Icon>DocumentFolder_red_label.png</Icon>
+            <ProcessedByYuki>True</ProcessedByYuki>
+          </DocumentFolder>
+        </DocumentFolders>
+      </DocumentFoldersResult>
+    </DocumentFoldersResponse>
+  </soap:Body>
+</soap:Envelope>

@@ -1,0 +1,25 @@
+# Belgian software library
+
+> Open-source MCP servers and agent guides for Belgian business software. Start with AGENTS.md.
+
+- [AGENTS.md](https://github.com/henddwin/belgian-mcp/blob/main/AGENTS.md): start here
+- [catalogue.json](https://mcp.vandam.ai/catalogue.json): every server and guide, with tools
+- [Conventions](https://github.com/henddwin/belgian-mcp/blob/main/CONVENTIONS.md)
+
+## Servers
+- [Yuki](https://github.com/henddwin/belgian-mcp/tree/main/packages/yuki): Read a company's Yuki bookkeeping: open receivables and payables with aging, ledger balances and transactions, bank movements, contacts, archive documents and the accountant's open questions. (14 tools)
+- [Teamleader Focus](https://github.com/henddwin/belgian-mcp/tree/main/packages/teamleader): Search companies and contacts, read deals, pipeline per phase, open and overdue invoices, quotations, projects and tracked time in Teamleader Focus; optionally create contacts, companies, deals, notes and calls. (27 tools)
+- [Douano](https://github.com/henddwin/belgian-mcp/tree/main/packages/douano): Look up customers, products, stock lots, sales orders, invoices and purchase orders in Douano, the ERP for breweries, distilleries and food producers; optionally create and confirm sales orders. (18 tools)
+
+## Guides
+- [Billit](https://github.com/henddwin/belgian-mcp/blob/main/guides/billit.md): Read sales and purchase invoices, parties and Peppol status; send invoices over Peppol.
+- [Exact Online (Belgium)](https://github.com/henddwin/belgian-mcp/blob/main/guides/exact-online.md): Read open receivables and payables, journal lines, VAT and the trial balance per division.
+- [KBO / BCE (Crossroads Bank for Enterprises)](https://github.com/henddwin/belgian-mcp/blob/main/guides/kbo.md): Look up any Belgian company by enterprise or VAT number: legal name, address, legal form, status and activities.
+- [Mollie](https://github.com/henddwin/belgian-mcp/blob/main/guides/mollie.md): Read payments, refunds, subscriptions and settlements, including Bancontact.
+- [Odoo](https://github.com/henddwin/belgian-mcp/blob/main/guides/odoo.md): Read and search any Odoo model: partners, invoices, sales, stock, projects.
+- [Officient (Exact Officient)](https://github.com/henddwin/belgian-mcp/blob/main/guides/officient.md): Read employees, contracts, time off and assets of a Belgian employer.
+- [Peppol (Belgian B2B e-invoicing)](https://github.com/henddwin/belgian-mcp/blob/main/guides/peppol.md): Check whether a Belgian company can receive e-invoices and follow invoices sent under the 2026 Peppol mandate.
+- [Ponto (Isabel Group)](https://github.com/henddwin/belgian-mcp/blob/main/guides/ponto.md): Read balances and transactions of Belgian business bank accounts.
+- [Robaws](https://github.com/henddwin/belgian-mcp/blob/main/guides/robaws.md): Read clients, quotes, projects, work orders and invoices of a Belgian contractor.
+- [Sendcloud](https://github.com/henddwin/belgian-mcp/blob/main/guides/sendcloud.md): Track parcels, orders and returns across carriers such as bpost.
+- [Silverfin](https://github.com/henddwin/belgian-mcp/blob/main/guides/silverfin.md): Read an accounting firm's client companies, periods, trial balances and reconciliation status.

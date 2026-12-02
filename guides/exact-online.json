@@ -1,0 +1,10 @@
+{
+  "slug": "exact-online",
+  "name": "Exact Online (Belgium)",
+  "category": "Accounting",
+  "site": "https://www.exact.com/be",
+  "status": "guide",
+  "auth": "OAuth 2.0 authorization code (Exact App Center app)",
+  "summary": "Read open receivables and payables, journal lines, VAT and the trial balance per division.",
+  "tools": []
+}

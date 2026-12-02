@@ -1,0 +1,16 @@
+{
+  "result": {
+    "current_page": 1,
+    "per_page": 50,
+    "data": [
+      {
+        "id": 101,
+        "product": { "id": 7, "name": "Example Pale Ale 33cl" },
+        "quantity": 240,
+        "lot_number": "LOT-2026-0001",
+        "expiration_date": "2027-06-30",
+        "location": { "id": 3, "name": "Warehouse A" }
+      }
+    ]
+  }
+}

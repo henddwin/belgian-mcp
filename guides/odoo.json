@@ -1,0 +1,10 @@
+{
+  "slug": "odoo",
+  "name": "Odoo",
+  "category": "ERP",
+  "site": "https://www.odoo.com",
+  "status": "guide",
+  "auth": "API key as bearer token (JSON-2, Odoo 19+; Custom plan only on Odoo Online)",
+  "summary": "Read and search any Odoo model: partners, invoices, sales, stock, projects.",
+  "tools": []
+}

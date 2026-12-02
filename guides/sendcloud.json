@@ -1,0 +1,10 @@
+{
+  "slug": "sendcloud",
+  "name": "Sendcloud",
+  "category": "Shipping",
+  "site": "https://www.sendcloud.com",
+  "status": "guide",
+  "auth": "HTTP Basic (public + private key) or OAuth 2.0; official MCP uses OAuth",
+  "summary": "Track parcels, orders and returns across carriers such as bpost.",
+  "tools": []
+}

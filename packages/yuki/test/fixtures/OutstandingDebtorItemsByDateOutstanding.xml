@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <OutstandingDebtorItemsByDateOutstandingResponse xmlns="http://www.theyukicompany.com/">
+      <OutstandingDebtorItemsByDateOutstandingResult>
+        <OutstandingDebtorItems xmlns="">
+          <Item ID="ef1a1588-fd5d-49a2-a478-2609012ddae6">
+            <Date>2020-01-31</Date>
+            <Description>Testfactuur - 1</Description>
+            <Contact>Apple Sales International</Contact>
+            <OpenAmount>29.76</OpenAmount>
+            <OriginalAmount>29.76</OriginalAmount>
+            <Type ID="6">Verkoopfactuur</Type>
+            <Reference>XX-12534</Reference>
+            <DueDate>2012-07-22</DueDate>
+            <DocumentID>c9cc2001-2ea4-41ee-a20e-48f40cdf4e38</DocumentID>
+            <PaymentMethod>Overschrijving</PaymentMethod>
+          </Item>
+        </OutstandingDebtorItems>
+      </OutstandingDebtorItemsByDateOutstandingResult>
+    </OutstandingDebtorItemsByDateOutstandingResponse>
+  </soap:Body>
+</soap:Envelope>

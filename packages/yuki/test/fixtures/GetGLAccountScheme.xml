@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GetGLAccountSchemeResponse xmlns="http://www.theyukicompany.com/">
+      <GetGLAccountSchemeResult>
+        <GlAccount>
+          <code>100000</code>
+          <type>2</type>
+          <subtype>0</subtype>
+          <isEnabled>true</isEnabled>
+          <descripton>Geplaatst kapitaal</descripton>
+        </GlAccount>
+        <GlAccount>
+          <code>100100</code>
+          <type>2</type>
+          <subtype>16</subtype>
+          <isEnabled>true</isEnabled>
+          <descripton>Kapitaal zaakvoerder</descripton>
+        </GlAccount>
+      </GetGLAccountSchemeResult>
+    </GetGLAccountSchemeResponse>
+  </soap:Body>
+</soap:Envelope>

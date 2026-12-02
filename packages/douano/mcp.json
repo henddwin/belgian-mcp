@@ -1,0 +1,29 @@
+{
+  "slug": "douano",
+  "name": "Douano",
+  "category": "ERP (food & beverage)",
+  "site": "https://douano.com",
+  "status": "server",
+  "auth": "OAuth2 authorization code (client id + secret from Douano, per-company subdomain)",
+  "summary": "Look up customers, products, stock lots, sales orders, invoices and purchase orders in Douano, the ERP for breweries, distilleries and food producers; optionally create and confirm sales orders.",
+  "tools": [
+    { "name": "douano_search_companies", "summary": "Search customers and suppliers.", "write": false },
+    { "name": "douano_get_company", "summary": "One company with addresses and settings.", "write": false },
+    { "name": "douano_list_contacts", "summary": "CRM contact persons.", "write": false },
+    { "name": "douano_list_products", "summary": "Products: finished goods, raw materials, packaging.", "write": false },
+    { "name": "douano_get_product", "summary": "One product with its settings.", "write": false },
+    { "name": "douano_list_stock_items", "summary": "Stock per lot: quantity, location, lot number, expiry.", "write": false },
+    { "name": "douano_list_sales_orders", "summary": "Customer orders.", "write": false },
+    { "name": "douano_get_sales_order", "summary": "One sales order with lines.", "write": false },
+    { "name": "douano_list_sales_invoices", "summary": "Sales invoices.", "write": false },
+    { "name": "douano_get_sales_invoice", "summary": "One sales invoice with lines.", "write": false },
+    { "name": "douano_list_purchase_orders", "summary": "Orders placed with suppliers.", "write": false },
+    { "name": "douano_get_endpoint", "summary": "GET any other Public API endpoint (recipes, brew orders, receptions, …).", "write": false },
+    { "name": "douano_create_contact", "summary": "Create a CRM contact person.", "write": true },
+    { "name": "douano_update_contact", "summary": "Update a CRM contact person.", "write": true },
+    { "name": "douano_create_sales_order", "summary": "Create a sales order (prices from Douano).", "write": true },
+    { "name": "douano_update_sales_order", "summary": "Change a sales order; entity_version handled.", "write": true },
+    { "name": "douano_confirm_sales_order", "summary": "Confirm a sales order.", "write": true },
+    { "name": "douano_post_endpoint", "summary": "POST to any other Public API endpoint.", "write": true }
+  ]
+}

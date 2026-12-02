@@ -1,0 +1,25 @@
+{
+  "slug": "yuki",
+  "name": "Yuki",
+  "category": "Accounting",
+  "site": "https://www.yuki.be",
+  "status": "server",
+  "auth": "API key (webservice access key)",
+  "summary": "Read a company's Yuki bookkeeping: open receivables and payables with aging, ledger balances and transactions, bank movements, contacts, archive documents and the accountant's open questions.",
+  "tools": [
+    { "name": "yuki_get_administration", "summary": "The administration (company) the key reads from: name, address, VAT number, domain. Use first to test the connection.", "write": false },
+    { "name": "yuki_list_open_receivables", "summary": "Unpaid sales invoices with total, aging buckets and top customers, optionally as of a past date.", "write": false },
+    { "name": "yuki_list_open_payables", "summary": "Unpaid purchase invoices with total, aging buckets and top suppliers, optionally as of a past date.", "write": false },
+    { "name": "yuki_check_invoice_status", "summary": "Whether one invoice number or payment reference is still open, and for how much.", "write": false },
+    { "name": "yuki_get_gl_balances", "summary": "Balance per general ledger account on a date, commercial or fiscal, filterable by code prefix.", "write": false },
+    { "name": "yuki_list_gl_transactions", "summary": "Bookings on one ledger account in a period, optionally with document, VAT and contact detail.", "write": false },
+    { "name": "yuki_list_bank_transactions", "summary": "Money in and out on the bank accounts (class 55) in a period, with totals.", "write": false },
+    { "name": "yuki_list_gl_accounts", "summary": "The chart of accounts: codes and names, searchable by text or code prefix.", "write": false },
+    { "name": "yuki_get_net_revenue", "summary": "Net revenue as Yuki calculates it between two dates.", "write": false },
+    { "name": "yuki_search_contacts", "summary": "Find customers and suppliers by name, VAT number, city, email and more.", "write": false },
+    { "name": "yuki_search_documents", "summary": "Search invoices, receipts and statements in the Yuki archive.", "write": false },
+    { "name": "yuki_list_document_folders", "summary": "Archive folders with their IDs, for filtering document searches.", "write": false },
+    { "name": "yuki_get_document", "summary": "Details of one archive document plus a temporary download link.", "write": false },
+    { "name": "yuki_list_open_questions", "summary": "Questions the accountant or Yuki back office still has for the company.", "write": false }
+  ]
+}

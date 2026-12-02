@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <soap:Body>
+    <SearchContactsResponse xmlns="http://www.theyukicompany.com/">
+      <SearchContactsResult>
+        <Contacts xmlns="">
+          <Contact ID="a79d3806-xxxx-xxxx-xxxxx-469dd282c109">
+            <Type>Company</Type>
+            <HID>139</HID>
+            <Code />
+            <Name> Bol.com</Name>
+            <AddressLine_1>Papendorpseweg 100</AddressLine_1>
+            <AddressLine_2 />
+            <Postcode>3528 BJ</Postcode>
+            <City>UTRECHT</City>
+            <MailAddressLine_1>Papendorpseweg 100</MailAddressLine_1>
+            <MailAddressLine_2 />
+            <MailPostcode>3528 BJ</MailPostcode>
+            <MailCity>UTRECHT</MailCity>
+            <Country>NL</Country>
+            <PhoneHome>09002025438</PhoneHome>
+            <EMailWork>klantenservice@bol.com</EMailWork>
+            <Website>www.bol.com</Website>
+            <VATNumber>NL820471616B01</VATNumber>
+            <CoCNumber>0824.148.721</CoCNumber>
+            <IncomeTaxNumber />
+            <Created>4/10/2019 3:50:52 PM</Created>
+            <Modified>12/18/2019 10:21:40 AM</Modified>
+            <MainContactPerson>ba62b21c-xxxx-xxxxx-xxxxx-f7f3b2daab79</MainContactPerson>
+            <Tags>F281_PA, Telecom</Tags>
+            <BackofficeStatus>Inactief</BackofficeStatus>
+          </Contact>
+        </Contacts>
+      </SearchContactsResult>
+    </SearchContactsResponse>
+  </soap:Body>
+</soap:Envelope>

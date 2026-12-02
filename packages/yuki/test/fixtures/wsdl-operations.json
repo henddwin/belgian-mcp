@@ -1,0 +1,634 @@
+{
+ "_source": "https://api.yukiworks.be/ws/<Service>.asmx?WSDL, fetched 2026-11-15",
+ "Accounting.asmx/GLAccountBalance": [
+  "sessionID",
+  "administrationID",
+  "transactionDate"
+ ],
+ "Accounting.asmx/GLAccountBalanceFiscal": [
+  "sessionID",
+  "administrationID",
+  "transactionDate"
+ ],
+ "Accounting.asmx/GLAccountBalanceYearEnd": [
+  "sessionID",
+  "administrationID",
+  "transactionDate"
+ ],
+ "Accounting.asmx/GLAccountTransactions": [
+  "sessionID",
+  "administrationID",
+  "GLAccountCode",
+  "StartDate",
+  "EndDate"
+ ],
+ "Accounting.asmx/GLAccountTransactionsAndContact": [
+  "sessionID",
+  "administrationID",
+  "GLAccountCode",
+  "StartDate",
+  "EndDate"
+ ],
+ "Accounting.asmx/GLAccountTransactionsFiscal": [
+  "sessionID",
+  "administrationID",
+  "GLAccountCode",
+  "StartDate",
+  "EndDate"
+ ],
+ "Accounting.asmx/NetRevenue": [
+  "sessionID",
+  "administrationID",
+  "StartDate",
+  "EndDate"
+ ],
+ "Accounting.asmx/NetRevenueFiscal": [
+  "sessionID",
+  "administrationID",
+  "StartDate",
+  "EndDate"
+ ],
+ "Accounting.asmx/OutstandingCreditorItems": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder"
+ ],
+ "Accounting.asmx/OutstandingCreditorItemsByDateOutstanding": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder",
+  "dateOutstanding"
+ ],
+ "Accounting.asmx/OutstandingCreditorItemsByDate": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder",
+  "startDate",
+  "endDate"
+ ],
+ "Accounting.asmx/OutstandingCreditorWithPaymentReference": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder",
+  "startDate",
+  "endDate"
+ ],
+ "Accounting.asmx/OutstandingDebtorItems": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder"
+ ],
+ "Accounting.asmx/OutstandingDebtorItemsByDateOutstanding": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder",
+  "dateOutstanding"
+ ],
+ "Accounting.asmx/OutstandingDebtorItemsWithLanguage": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder"
+ ],
+ "Accounting.asmx/OutstandingDebtorItemsByDate": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder",
+  "startDate",
+  "endDate"
+ ],
+ "Accounting.asmx/OutstandingDebtorWithPaymentReference": [
+  "sessionID",
+  "administrationID",
+  "includeBankTransactions",
+  "sortOrder",
+  "startDate",
+  "endDate"
+ ],
+ "Accounting.asmx/CheckOutstandingItem": [
+  "sessionID",
+  "Reference"
+ ],
+ "Accounting.asmx/CheckOutstandingItemAdmin": [
+  "sessionID",
+  "administrationID",
+  "Reference"
+ ],
+ "Accounting.asmx/ProcessJournal": [
+  "sessionID",
+  "administrationID",
+  "xmlDoc"
+ ],
+ "Accounting.asmx/Authenticate": [
+  "accessKey"
+ ],
+ "Accounting.asmx/AuthenticateClient": [
+  "clientID",
+  "clientSecret",
+  "accessKey"
+ ],
+ "Accounting.asmx/AuthenticateByUserName": [
+  "userName",
+  "password"
+ ],
+ "Accounting.asmx/Domains": [
+  "sessionID"
+ ],
+ "Accounting.asmx/Companies": [
+  "sessionID"
+ ],
+ "Accounting.asmx/AdministrationID": [
+  "sessionID",
+  "administrationName"
+ ],
+ "Accounting.asmx/Administrations": [
+  "sessionID"
+ ],
+ "Accounting.asmx/AdministrationsWithInternalCustomerCode": [
+  "sessionID"
+ ],
+ "Accounting.asmx/GetCurrentDomain": [
+  "sessionID"
+ ],
+ "Accounting.asmx/SetCurrentDomain": [
+  "sessionID",
+  "domainID"
+ ],
+ "Accounting.asmx/Language": [
+  "sessionID"
+ ],
+ "Accounting.asmx/SupportedLanguages": [
+  "sessionID"
+ ],
+ "Accounting.asmx/SetLanguage": [
+  "sessionID",
+  "language"
+ ],
+ "AccountingInfo.asmx/GetGLAccountScheme": [
+  "sessionID",
+  "administrationID"
+ ],
+ "AccountingInfo.asmx/GetCustomPaymentMethods": [
+  "sessionID",
+  "administrationID"
+ ],
+ "AccountingInfo.asmx/GetRGSScheme": [
+  "sessionID",
+  "administrationID",
+  "rgsVersion"
+ ],
+ "AccountingInfo.asmx/GetPeriodDateTable": [
+  "sessionID",
+  "administrationID",
+  "yearID"
+ ],
+ "AccountingInfo.asmx/GetFinancialYearModifiedDate": [
+  "sessionID",
+  "administrationID",
+  "yearID"
+ ],
+ "AccountingInfo.asmx/GetStartBalanceByGlAccount": [
+  "sessionID",
+  "administrationID",
+  "bookyear",
+  "financialMode"
+ ],
+ "AccountingInfo.asmx/GetTransactionDetails": [
+  "sessionID",
+  "administrationID",
+  "GLAccountCode",
+  "StartDate",
+  "EndDate",
+  "financialMode"
+ ],
+ "AccountingInfo.asmx/GetTransactionDocument": [
+  "sessionID",
+  "administrationID",
+  "transactionID"
+ ],
+ "AccountingInfo.asmx/GetContactDefaultValues": [
+  "sessionID",
+  "administrationID",
+  "contactID"
+ ],
+ "AccountingInfo.asmx/GetTransactions": [
+  "sessionID",
+  "administrationID",
+  "glAccountCode",
+  "startDate",
+  "endDate",
+  "financialMode",
+  "dataGroups",
+  "numberOfRecords",
+  "startRecord",
+  "searchValues"
+ ],
+ "AccountingInfo.asmx/GetProjectBalance": [
+  "sessionID",
+  "administrationID",
+  "GLAccountCode",
+  "projectCode",
+  "StartDate",
+  "EndDate"
+ ],
+ "AccountingInfo.asmx/GetProjects": [
+  "sessionID",
+  "administrationID",
+  "searchOption",
+  "searchValue"
+ ],
+ "AccountingInfo.asmx/GetProjectsAndID": [
+  "sessionID",
+  "administrationID",
+  "searchOption",
+  "searchValue"
+ ],
+ "AccountingInfo.asmx/Authenticate": [
+  "accessKey"
+ ],
+ "AccountingInfo.asmx/AuthenticateClient": [
+  "clientID",
+  "clientSecret",
+  "accessKey"
+ ],
+ "AccountingInfo.asmx/AuthenticateByUserName": [
+  "userName",
+  "password"
+ ],
+ "AccountingInfo.asmx/Domains": [
+  "sessionID"
+ ],
+ "AccountingInfo.asmx/Companies": [
+  "sessionID"
+ ],
+ "AccountingInfo.asmx/AdministrationID": [
+  "sessionID",
+  "administrationName"
+ ],
+ "AccountingInfo.asmx/Administrations": [
+  "sessionID"
+ ],
+ "AccountingInfo.asmx/AdministrationsWithInternalCustomerCode": [
+  "sessionID"
+ ],
+ "AccountingInfo.asmx/GetCurrentDomain": [
+  "sessionID"
+ ],
+ "AccountingInfo.asmx/SetCurrentDomain": [
+  "sessionID",
+  "domainID"
+ ],
+ "AccountingInfo.asmx/Language": [
+  "sessionID"
+ ],
+ "AccountingInfo.asmx/SupportedLanguages": [
+  "sessionID"
+ ],
+ "AccountingInfo.asmx/SetLanguage": [
+  "sessionID",
+  "language"
+ ],
+ "Archive.asmx/DocumentFolders": [
+  "sessionID"
+ ],
+ "Archive.asmx/DocumentFolderCounts": [
+  "sessionID",
+  "year"
+ ],
+ "Archive.asmx/DocumentFolderTabs": [
+  "sessionID",
+  "folderID"
+ ],
+ "Archive.asmx/Documents": [
+  "sessionID",
+  "sortOrder",
+  "startDate",
+  "endDate",
+  "numberOfRecords",
+  "startRecord"
+ ],
+ "Archive.asmx/DocumentsInFolder": [
+  "sessionID",
+  "folderID",
+  "sortOrder",
+  "startDate",
+  "endDate",
+  "numberOfRecords",
+  "startRecord"
+ ],
+ "Archive.asmx/DocumentsInTab": [
+  "sessionID",
+  "tabID",
+  "sortOrder",
+  "startDate",
+  "endDate",
+  "numberOfRecords",
+  "startRecord"
+ ],
+ "Archive.asmx/FindDocument": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentsByType": [
+  "sessionID",
+  "documentType",
+  "sortOrder",
+  "startDate",
+  "endDate",
+  "numberOfRecords",
+  "startRecord"
+ ],
+ "Archive.asmx/ModifiedDocumentsByType": [
+  "sessionID",
+  "documentType",
+  "sortOrder",
+  "modifiedSince",
+  "numberOfRecords",
+  "startRecord"
+ ],
+ "Archive.asmx/ModifiedDocumentsInFolder": [
+  "sessionID",
+  "folderID",
+  "sortOrder",
+  "modifiedSince",
+  "numberOfRecords",
+  "startRecord"
+ ],
+ "Archive.asmx/SearchDocuments": [
+  "sessionID",
+  "searchOption",
+  "searchText",
+  "folderID",
+  "tabID",
+  "sortOrder",
+  "startDate",
+  "endDate",
+  "numberOfRecords",
+  "startRecord"
+ ],
+ "Archive.asmx/DocumentBinaryData": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentFile": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentDownloadUrl": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentXMLData": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentXMLDataAsBinary": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentXMLDataAsString": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentImage": [
+  "sessionID",
+  "documentID",
+  "maxWidth",
+  "maxHeight"
+ ],
+ "Archive.asmx/DocumentImageCount": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/DocumentBundle": [
+  "sessionID",
+  "documentID"
+ ],
+ "Archive.asmx/UploadDocument": [
+  "sessionID",
+  "fileName",
+  "data",
+  "folder",
+  "administrationID"
+ ],
+ "Archive.asmx/UploadDocumentWithData": [
+  "sessionID",
+  "fileName",
+  "data",
+  "folder",
+  "administrationID",
+  "currency",
+  "amount",
+  "costCategory",
+  "paymentMethod",
+  "project",
+  "remarks"
+ ],
+ "Archive.asmx/UploadDocumentWithAttachment": [
+  "sessionID",
+  "fileName1",
+  "data1",
+  "fileName2",
+  "data2",
+  "folder",
+  "administrationID",
+  "currency",
+  "amount",
+  "costCategory",
+  "paymentMethod",
+  "project",
+  "remarks"
+ ],
+ "Archive.asmx/PaymentMethods": [
+  "sessionID"
+ ],
+ "Archive.asmx/CostCategories": [
+  "sessionID"
+ ],
+ "Archive.asmx/Currencies": [
+  "sessionID"
+ ],
+ "Archive.asmx/Menu": [
+  "sessionID"
+ ],
+ "Archive.asmx/Projects": [
+  "sessionID",
+  "administrationID"
+ ],
+ "Archive.asmx/Authenticate": [
+  "accessKey"
+ ],
+ "Archive.asmx/AuthenticateClient": [
+  "clientID",
+  "clientSecret",
+  "accessKey"
+ ],
+ "Archive.asmx/AuthenticateByUserName": [
+  "userName",
+  "password"
+ ],
+ "Archive.asmx/Domains": [
+  "sessionID"
+ ],
+ "Archive.asmx/Companies": [
+  "sessionID"
+ ],
+ "Archive.asmx/AdministrationID": [
+  "sessionID",
+  "administrationName"
+ ],
+ "Archive.asmx/Administrations": [
+  "sessionID"
+ ],
+ "Archive.asmx/AdministrationsWithInternalCustomerCode": [
+  "sessionID"
+ ],
+ "Archive.asmx/GetCurrentDomain": [
+  "sessionID"
+ ],
+ "Archive.asmx/SetCurrentDomain": [
+  "sessionID",
+  "domainID"
+ ],
+ "Archive.asmx/Language": [
+  "sessionID"
+ ],
+ "Archive.asmx/SupportedLanguages": [
+  "sessionID"
+ ],
+ "Archive.asmx/SetLanguage": [
+  "sessionID",
+  "language"
+ ],
+ "Contact.asmx/SearchContacts": [
+  "sessionID",
+  "domainID",
+  "searchOption",
+  "searchValue",
+  "sortOrder",
+  "modifiedAfter",
+  "active",
+  "pageNumber"
+ ],
+ "Contact.asmx/GetSuppliersAndCustomers": [
+  "sessionID",
+  "domainID",
+  "searchOption",
+  "searchValue",
+  "sortOrder",
+  "modifiedAfter",
+  "active",
+  "pageNumber",
+  "contactType"
+ ],
+ "Contact.asmx/UpdateContact": [
+  "sessionID",
+  "domainID",
+  "xmlDoc"
+ ],
+ "Contact.asmx/Authenticate": [
+  "accessKey"
+ ],
+ "Contact.asmx/AuthenticateClient": [
+  "clientID",
+  "clientSecret",
+  "accessKey"
+ ],
+ "Contact.asmx/AuthenticateByUserName": [
+  "userName",
+  "password"
+ ],
+ "Contact.asmx/Domains": [
+  "sessionID"
+ ],
+ "Contact.asmx/Companies": [
+  "sessionID"
+ ],
+ "Contact.asmx/AdministrationID": [
+  "sessionID",
+  "administrationName"
+ ],
+ "Contact.asmx/Administrations": [
+  "sessionID"
+ ],
+ "Contact.asmx/AdministrationsWithInternalCustomerCode": [
+  "sessionID"
+ ],
+ "Contact.asmx/GetCurrentDomain": [
+  "sessionID"
+ ],
+ "Contact.asmx/SetCurrentDomain": [
+  "sessionID",
+  "domainID"
+ ],
+ "Contact.asmx/Language": [
+  "sessionID"
+ ],
+ "Contact.asmx/SupportedLanguages": [
+  "sessionID"
+ ],
+ "Contact.asmx/SetLanguage": [
+  "sessionID",
+  "language"
+ ],
+ "Backoffice.asmx/GetWorkflow": [
+  "sessionID",
+  "administrationID"
+ ],
+ "Backoffice.asmx/GetOutstandingQuestions": [
+  "sessionID",
+  "administrationID"
+ ],
+ "Backoffice.asmx/Authenticate": [
+  "accessKey"
+ ],
+ "Backoffice.asmx/AuthenticateClient": [
+  "clientID",
+  "clientSecret",
+  "accessKey"
+ ],
+ "Backoffice.asmx/AuthenticateByUserName": [
+  "userName",
+  "password"
+ ],
+ "Backoffice.asmx/Domains": [
+  "sessionID"
+ ],
+ "Backoffice.asmx/Companies": [
+  "sessionID"
+ ],
+ "Backoffice.asmx/AdministrationID": [
+  "sessionID",
+  "administrationName"
+ ],
+ "Backoffice.asmx/Administrations": [
+  "sessionID"
+ ],
+ "Backoffice.asmx/AdministrationsWithInternalCustomerCode": [
+  "sessionID"
+ ],
+ "Backoffice.asmx/GetCurrentDomain": [
+  "sessionID"
+ ],
+ "Backoffice.asmx/SetCurrentDomain": [
+  "sessionID",
+  "domainID"
+ ],
+ "Backoffice.asmx/Language": [
+  "sessionID"
+ ],
+ "Backoffice.asmx/SupportedLanguages": [
+  "sessionID"
+ ],
+ "Backoffice.asmx/SetLanguage": [
+  "sessionID",
+  "language"
+ ]
+}

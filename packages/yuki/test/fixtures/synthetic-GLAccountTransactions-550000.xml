@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic fixture (not recorded from Yuki). Shape copied from GLAccountTransactions.xml. -->
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GLAccountTransactionsResponse xmlns="http://www.theyukicompany.com/">
+      <GLAccountTransactionsResult>
+        <GLAccountTransactions xmlns="">
+          <GLAccountTransaction ID="tx-in-1">
+            <Date>2026-10-03</Date>
+            <Description>Betaling factuur 2026-0153</Description>
+            <Amount>1250.40</Amount>
+            <Contact>Example Retail NV</Contact>
+            <ContactID>c-1</ContactID>
+            <GLAccountCode>550000</GLAccountCode>
+          </GLAccountTransaction>
+          <GLAccountTransaction ID="tx-out-1">
+            <Date>2026-10-01</Date>
+            <Description>Transport oktober</Description>
+            <Amount>-480.00</Amount>
+            <Contact>Example Transport BV</Contact>
+            <ContactID>c-2</ContactID>
+            <GLAccountCode>550000</GLAccountCode>
+          </GLAccountTransaction>
+        </GLAccountTransactions>
+      </GLAccountTransactionsResult>
+    </GLAccountTransactionsResponse>
+  </soap:Body>
+</soap:Envelope>

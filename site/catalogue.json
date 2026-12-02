@@ -1,0 +1,456 @@
+[
+  {
+    "slug": "yuki",
+    "name": "Yuki",
+    "category": "Accounting",
+    "site": "https://www.yuki.be",
+    "status": "server",
+    "auth": "API key (webservice access key)",
+    "summary": "Read a company's Yuki bookkeeping: open receivables and payables with aging, ledger balances and transactions, bank movements, contacts, archive documents and the accountant's open questions.",
+    "tools": [
+      {
+        "name": "yuki_get_administration",
+        "summary": "The administration (company) the key reads from: name, address, VAT number, domain. Use first to test the connection.",
+        "write": false
+      },
+      {
+        "name": "yuki_list_open_receivables",
+        "summary": "Unpaid sales invoices with total, aging buckets and top customers, optionally as of a past date.",
+        "write": false
+      },
+      {
+        "name": "yuki_list_open_payables",
+        "summary": "Unpaid purchase invoices with total, aging buckets and top suppliers, optionally as of a past date.",
+        "write": false
+      },
+      {
+        "name": "yuki_check_invoice_status",
+        "summary": "Whether one invoice number or payment reference is still open, and for how much.",
+        "write": false
+      },
+      {
+        "name": "yuki_get_gl_balances",
+        "summary": "Balance per general ledger account on a date, commercial or fiscal, filterable by code prefix.",
+        "write": false
+      },
+      {
+        "name": "yuki_list_gl_transactions",
+        "summary": "Bookings on one ledger account in a period, optionally with document, VAT and contact detail.",
+        "write": false
+      },
+      {
+        "name": "yuki_list_bank_transactions",
+        "summary": "Money in and out on the bank accounts (class 55) in a period, with totals.",
+        "write": false
+      },
+      {
+        "name": "yuki_list_gl_accounts",
+        "summary": "The chart of accounts: codes and names, searchable by text or code prefix.",
+        "write": false
+      },
+      {
+        "name": "yuki_get_net_revenue",
+        "summary": "Net revenue as Yuki calculates it between two dates.",
+        "write": false
+      },
+      {
+        "name": "yuki_search_contacts",
+        "summary": "Find customers and suppliers by name, VAT number, city, email and more.",
+        "write": false
+      },
+      {
+        "name": "yuki_search_documents",
+        "summary": "Search invoices, receipts and statements in the Yuki archive.",
+        "write": false
+      },
+      {
+        "name": "yuki_list_document_folders",
+        "summary": "Archive folders with their IDs, for filtering document searches.",
+        "write": false
+      },
+      {
+        "name": "yuki_get_document",
+        "summary": "Details of one archive document plus a temporary download link.",
+        "write": false
+      },
+      {
+        "name": "yuki_list_open_questions",
+        "summary": "Questions the accountant or Yuki back office still has for the company.",
+        "write": false
+      }
+    ],
+    "path": "packages/yuki"
+  },
+  {
+    "slug": "teamleader",
+    "name": "Teamleader Focus",
+    "category": "CRM",
+    "site": "https://www.teamleader.eu",
+    "status": "server",
+    "package": "@belgian-mcp/teamleader",
+    "auth": "OAuth2 authorization code (own integration on the Teamleader Marketplace; rotating refresh tokens)",
+    "summary": "Search companies and contacts, read deals, pipeline per phase, open and overdue invoices, quotations, projects and tracked time in Teamleader Focus; optionally create contacts, companies, deals, notes and calls.",
+    "docs": "https://developer.focus.teamleader.eu/docs/api",
+    "tools": [
+      {
+        "name": "teamleader_get_current_user",
+        "summary": "Who is logged in, and in which Teamleader account. Use to check the connection.",
+        "write": false
+      },
+      {
+        "name": "teamleader_search_companies",
+        "summary": "Find companies by name, VAT number, email, phone or tag.",
+        "write": false
+      },
+      {
+        "name": "teamleader_search_contacts",
+        "summary": "Find contact people by name, email or phone, or all contacts of a company.",
+        "write": false
+      },
+      {
+        "name": "teamleader_get_contact",
+        "summary": "One contact with all details and linked companies.",
+        "write": false
+      },
+      {
+        "name": "teamleader_get_company",
+        "summary": "One company with its people, deals and invoices in one answer.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_deals",
+        "summary": "Deals filtered by status, phase, pipeline, owner, customer or closing date.",
+        "write": false
+      },
+      {
+        "name": "teamleader_get_deal",
+        "summary": "One deal with phase history, quotations and lost reason.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_pipelines",
+        "summary": "Deal pipelines and their phases (ids and names), in flow order.",
+        "write": false
+      },
+      {
+        "name": "teamleader_get_pipeline_summary",
+        "summary": "Open deals per phase: count, total value, weighted value, past their closing date.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_open_invoices",
+        "summary": "Unpaid invoices with amount due, days overdue and ageing buckets.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_invoices",
+        "summary": "Invoices by status, customer, deal, project or date range.",
+        "write": false
+      },
+      {
+        "name": "teamleader_get_invoice",
+        "summary": "One invoice with lines, VAT breakdown, payments and payment term.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_quotations",
+        "summary": "Quotations (offertes), optionally only those of one deal, with status and totals.",
+        "write": false
+      },
+      {
+        "name": "teamleader_get_quotation",
+        "summary": "One quotation with text, lines and totals.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_projects",
+        "summary": "Projects (new Projects module) with hours tracked, budget, billed and margin.",
+        "write": false
+      },
+      {
+        "name": "teamleader_get_project",
+        "summary": "One project with budget, hours, billing, margin, plus time tracked per person.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_time_tracked",
+        "summary": "Tracked time in a period, per user, per project or customer, with totals.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_users",
+        "summary": "Team members (users) with id, name, email, function, status.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_events",
+        "summary": "Calendar events (meetings, calls, tasks in the agenda) in a period.",
+        "write": false
+      },
+      {
+        "name": "teamleader_list_activity_types",
+        "summary": "Activity types (meeting, call, task, ...) with ids, needed to create events.",
+        "write": false
+      },
+      {
+        "name": "teamleader_create_company",
+        "summary": "Create a company (name, VAT, email, phone, address, tags).",
+        "write": true
+      },
+      {
+        "name": "teamleader_create_contact",
+        "summary": "Create a contact person, optionally linked to a company.",
+        "write": true
+      },
+      {
+        "name": "teamleader_add_note",
+        "summary": "Add a note to a company, contact, deal, invoice, quotation or project.",
+        "write": true
+      },
+      {
+        "name": "teamleader_schedule_call",
+        "summary": "Schedule a call with a company or contact, optionally for a deal.",
+        "write": true
+      },
+      {
+        "name": "teamleader_create_event",
+        "summary": "Create a calendar event (meeting etc.) linked to a company, contact or deal.",
+        "write": true
+      },
+      {
+        "name": "teamleader_create_deal",
+        "summary": "Create a deal for a company or contact, in a chosen phase.",
+        "write": true
+      },
+      {
+        "name": "teamleader_move_deal_phase",
+        "summary": "Move a deal to another phase of its pipeline.",
+        "write": true
+      }
+    ],
+    "path": "packages/teamleader"
+  },
+  {
+    "slug": "douano",
+    "name": "Douano",
+    "category": "ERP (food & beverage)",
+    "site": "https://douano.com",
+    "status": "server",
+    "auth": "OAuth2 authorization code (client id + secret from Douano, per-company subdomain)",
+    "summary": "Look up customers, products, stock lots, sales orders, invoices and purchase orders in Douano, the ERP for breweries, distilleries and food producers; optionally create and confirm sales orders.",
+    "tools": [
+      {
+        "name": "douano_search_companies",
+        "summary": "Search customers and suppliers.",
+        "write": false
+      },
+      {
+        "name": "douano_get_company",
+        "summary": "One company with addresses and settings.",
+        "write": false
+      },
+      {
+        "name": "douano_list_contacts",
+        "summary": "CRM contact persons.",
+        "write": false
+      },
+      {
+        "name": "douano_list_products",
+        "summary": "Products: finished goods, raw materials, packaging.",
+        "write": false
+      },
+      {
+        "name": "douano_get_product",
+        "summary": "One product with its settings.",
+        "write": false
+      },
+      {
+        "name": "douano_list_stock_items",
+        "summary": "Stock per lot: quantity, location, lot number, expiry.",
+        "write": false
+      },
+      {
+        "name": "douano_list_sales_orders",
+        "summary": "Customer orders.",
+        "write": false
+      },
+      {
+        "name": "douano_get_sales_order",
+        "summary": "One sales order with lines.",
+        "write": false
+      },
+      {
+        "name": "douano_list_sales_invoices",
+        "summary": "Sales invoices.",
+        "write": false
+      },
+      {
+        "name": "douano_get_sales_invoice",
+        "summary": "One sales invoice with lines.",
+        "write": false
+      },
+      {
+        "name": "douano_list_purchase_orders",
+        "summary": "Orders placed with suppliers.",
+        "write": false
+      },
+      {
+        "name": "douano_get_endpoint",
+        "summary": "GET any other Public API endpoint (recipes, brew orders, receptions, …).",
+        "write": false
+      },
+      {
+        "name": "douano_create_contact",
+        "summary": "Create a CRM contact person.",
+        "write": true
+      },
+      {
+        "name": "douano_update_contact",
+        "summary": "Update a CRM contact person.",
+        "write": true
+      },
+      {
+        "name": "douano_create_sales_order",
+        "summary": "Create a sales order (prices from Douano).",
+        "write": true
+      },
+      {
+        "name": "douano_update_sales_order",
+        "summary": "Change a sales order; entity_version handled.",
+        "write": true
+      },
+      {
+        "name": "douano_confirm_sales_order",
+        "summary": "Confirm a sales order.",
+        "write": true
+      },
+      {
+        "name": "douano_post_endpoint",
+        "summary": "POST to any other Public API endpoint.",
+        "write": true
+      }
+    ],
+    "path": "packages/douano"
+  },
+  {
+    "slug": "billit",
+    "name": "Billit",
+    "category": "Invoicing / Peppol access point",
+    "site": "https://www.billit.eu",
+    "status": "guide",
+    "auth": "ApiKey header (+ PartyID); official MCP uses OAuth 2.0 + PKCE",
+    "summary": "Read sales and purchase invoices, parties and Peppol status; send invoices over Peppol.",
+    "tools": [],
+    "path": "guides/billit.md"
+  },
+  {
+    "slug": "exact-online",
+    "name": "Exact Online (Belgium)",
+    "category": "Accounting",
+    "site": "https://www.exact.com/be",
+    "status": "guide",
+    "auth": "OAuth 2.0 authorization code (Exact App Center app)",
+    "summary": "Read open receivables and payables, journal lines, VAT and the trial balance per division.",
+    "tools": [],
+    "path": "guides/exact-online.md"
+  },
+  {
+    "slug": "kbo",
+    "name": "KBO / BCE (Crossroads Bank for Enterprises)",
+    "category": "Company register",
+    "site": "https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises",
+    "status": "guide",
+    "auth": "Free account for the Public Search web service; free sign-up for the Open Data CSV",
+    "summary": "Look up any Belgian company by enterprise or VAT number: legal name, address, legal form, status and activities.",
+    "tools": [],
+    "path": "guides/kbo.md"
+  },
+  {
+    "slug": "mollie",
+    "name": "Mollie",
+    "category": "Payments",
+    "site": "https://www.mollie.com",
+    "status": "guide",
+    "auth": "API key or OAuth; official MCP uses OAuth sign-in",
+    "summary": "Read payments, refunds, subscriptions and settlements, including Bancontact.",
+    "tools": [],
+    "path": "guides/mollie.md"
+  },
+  {
+    "slug": "odoo",
+    "name": "Odoo",
+    "category": "ERP",
+    "site": "https://www.odoo.com",
+    "status": "guide",
+    "auth": "API key as bearer token (JSON-2, Odoo 19+; Custom plan only on Odoo Online)",
+    "summary": "Read and search any Odoo model: partners, invoices, sales, stock, projects.",
+    "tools": [],
+    "path": "guides/odoo.md"
+  },
+  {
+    "slug": "officient",
+    "name": "Officient (Exact Officient)",
+    "category": "HR",
+    "site": "https://www.officient.io",
+    "status": "guide",
+    "auth": "OAuth 2.0 authorization code, bearer token",
+    "summary": "Read employees, contracts, time off and assets of a Belgian employer.",
+    "tools": [],
+    "path": "guides/officient.md"
+  },
+  {
+    "slug": "peppol",
+    "name": "Peppol (Belgian B2B e-invoicing)",
+    "category": "E-invoicing",
+    "site": "https://einvoice.belgium.be",
+    "status": "guide",
+    "auth": "Through your access point's API; Peppol Directory search is public",
+    "summary": "Check whether a Belgian company can receive e-invoices and follow invoices sent under the 2026 Peppol mandate.",
+    "tools": [],
+    "path": "guides/peppol.md"
+  },
+  {
+    "slug": "ponto",
+    "name": "Ponto (Isabel Group)",
+    "category": "Bank data (PSD2)",
+    "site": "https://myponto.com",
+    "status": "guide",
+    "auth": "OAuth 2.0 client credentials for custom integrations (30-minute tokens)",
+    "summary": "Read balances and transactions of Belgian business bank accounts.",
+    "tools": [],
+    "path": "guides/ponto.md"
+  },
+  {
+    "slug": "robaws",
+    "name": "Robaws",
+    "category": "Contractor ERP",
+    "site": "https://www.robaws.com",
+    "status": "guide",
+    "auth": "HTTP Basic (API user key + secret) or OAuth 2.0 for marketplace apps",
+    "summary": "Read clients, quotes, projects, work orders and invoices of a Belgian contractor.",
+    "tools": [],
+    "path": "guides/robaws.md"
+  },
+  {
+    "slug": "sendcloud",
+    "name": "Sendcloud",
+    "category": "Shipping",
+    "site": "https://www.sendcloud.com",
+    "status": "guide",
+    "auth": "HTTP Basic (public + private key) or OAuth 2.0; official MCP uses OAuth",
+    "summary": "Track parcels, orders and returns across carriers such as bpost.",
+    "tools": [],
+    "path": "guides/sendcloud.md"
+  },
+  {
+    "slug": "silverfin",
+    "name": "Silverfin",
+    "category": "Accounting firm platform",
+    "site": "https://www.silverfin.com",
+    "status": "guide",
+    "auth": "OAuth 2.0 authorization code, firm-specific endpoints",
+    "summary": "Read an accounting firm's client companies, periods, trial balances and reconciliation status.",
+    "tools": [],
+    "path": "guides/silverfin.md"
+  }
+]

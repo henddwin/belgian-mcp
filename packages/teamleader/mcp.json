@@ -1,0 +1,148 @@
+{
+  "slug": "teamleader",
+  "name": "Teamleader Focus",
+  "category": "CRM",
+  "site": "https://www.teamleader.eu",
+  "status": "server",
+  "package": "@belgian-mcp/teamleader",
+  "auth": "OAuth2 authorization code (own integration on the Teamleader Marketplace; rotating refresh tokens)",
+  "summary": "Search companies and contacts, read deals, pipeline per phase, open and overdue invoices, quotations, projects and tracked time in Teamleader Focus; optionally create contacts, companies, deals, notes and calls.",
+  "docs": "https://developer.focus.teamleader.eu/docs/api",
+  "tools": [
+    {
+      "name": "teamleader_get_current_user",
+      "summary": "Who is logged in, and in which Teamleader account. Use to check the connection.",
+      "write": false
+    },
+    {
+      "name": "teamleader_search_companies",
+      "summary": "Find companies by name, VAT number, email, phone or tag.",
+      "write": false
+    },
+    {
+      "name": "teamleader_search_contacts",
+      "summary": "Find contact people by name, email or phone, or all contacts of a company.",
+      "write": false
+    },
+    {
+      "name": "teamleader_get_contact",
+      "summary": "One contact with all details and linked companies.",
+      "write": false
+    },
+    {
+      "name": "teamleader_get_company",
+      "summary": "One company with its people, deals and invoices in one answer.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_deals",
+      "summary": "Deals filtered by status, phase, pipeline, owner, customer or closing date.",
+      "write": false
+    },
+    {
+      "name": "teamleader_get_deal",
+      "summary": "One deal with phase history, quotations and lost reason.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_pipelines",
+      "summary": "Deal pipelines and their phases (ids and names), in flow order.",
+      "write": false
+    },
+    {
+      "name": "teamleader_get_pipeline_summary",
+      "summary": "Open deals per phase: count, total value, weighted value, past their closing date.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_open_invoices",
+      "summary": "Unpaid invoices with amount due, days overdue and ageing buckets.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_invoices",
+      "summary": "Invoices by status, customer, deal, project or date range.",
+      "write": false
+    },
+    {
+      "name": "teamleader_get_invoice",
+      "summary": "One invoice with lines, VAT breakdown, payments and payment term.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_quotations",
+      "summary": "Quotations (offertes), optionally only those of one deal, with status and totals.",
+      "write": false
+    },
+    {
+      "name": "teamleader_get_quotation",
+      "summary": "One quotation with text, lines and totals.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_projects",
+      "summary": "Projects (new Projects module) with hours tracked, budget, billed and margin.",
+      "write": false
+    },
+    {
+      "name": "teamleader_get_project",
+      "summary": "One project with budget, hours, billing, margin, plus time tracked per person.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_time_tracked",
+      "summary": "Tracked time in a period, per user, per project or customer, with totals.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_users",
+      "summary": "Team members (users) with id, name, email, function, status.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_events",
+      "summary": "Calendar events (meetings, calls, tasks in the agenda) in a period.",
+      "write": false
+    },
+    {
+      "name": "teamleader_list_activity_types",
+      "summary": "Activity types (meeting, call, task, ...) with ids, needed to create events.",
+      "write": false
+    },
+    {
+      "name": "teamleader_create_company",
+      "summary": "Create a company (name, VAT, email, phone, address, tags).",
+      "write": true
+    },
+    {
+      "name": "teamleader_create_contact",
+      "summary": "Create a contact person, optionally linked to a company.",
+      "write": true
+    },
+    {
+      "name": "teamleader_add_note",
+      "summary": "Add a note to a company, contact, deal, invoice, quotation or project.",
+      "write": true
+    },
+    {
+      "name": "teamleader_schedule_call",
+      "summary": "Schedule a call with a company or contact, optionally for a deal.",
+      "write": true
+    },
+    {
+      "name": "teamleader_create_event",
+      "summary": "Create a calendar event (meeting etc.) linked to a company, contact or deal.",
+      "write": true
+    },
+    {
+      "name": "teamleader_create_deal",
+      "summary": "Create a deal for a company or contact, in a chosen phase.",
+      "write": true
+    },
+    {
+      "name": "teamleader_move_deal_phase",
+      "summary": "Move a deal to another phase of its pipeline.",
+      "write": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "kbo",
+  "name": "KBO / BCE (Crossroads Bank for Enterprises)",
+  "category": "Company register",
+  "site": "https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises",
+  "status": "guide",
+  "auth": "Free account for the Public Search web service; free sign-up for the Open Data CSV",
+  "summary": "Look up any Belgian company by enterprise or VAT number: legal name, address, legal form, status and activities.",
+  "tools": []
+}

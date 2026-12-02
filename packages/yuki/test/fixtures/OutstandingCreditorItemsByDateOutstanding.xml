@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <OutstandingCreditorItemsByDateOutstandingResponse xmlns="http://www.theyukicompany.com/">
+      <OutstandingCreditorItemsByDateOutstandingResult>
+        <OutstandingCreditorItems xmlns="">
+          <Item ID="3506683a-f5d1-4904-8957-01c3bc8f8879">
+            <Date>2020-01-03</Date>
+            <Description>Factuur van Example Supermarket, Goodwill</Description>
+            <Contact>Example Supermarket</Contact>
+            <OpenAmount>242.00</OpenAmount>
+            <OriginalAmount>242.00</OriginalAmount>
+            <Type ID="2">Aankoopfactuur</Type>
+            <Reference>test</Reference>
+            <DueDate>2020-01-03</DueDate>
+            <DocumentID>c5057bb0-652e-4f8a-ab71-7ecf0e00b82f</DocumentID>
+            <PaymentMethod>Creditcard</PaymentMethod>
+          </Item>
+        </OutstandingCreditorItems>
+      </OutstandingCreditorItemsByDateOutstandingResult>
+    </OutstandingCreditorItemsByDateOutstandingResponse>
+  </soap:Body>
+</soap:Envelope>

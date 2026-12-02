@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <AdministrationsResponse xmlns="http://www.theyukicompany.com/">
+      <AdministrationsResult>
+        <Administrations xmlns="">
+          <Administration ID="38a97d9b-xxxx-xxxxx-xxxx-b9d5793723ee">
+            <Name>Highpro BV</Name>
+            <AddressLine>Rijnkaai 37</AddressLine>
+            <Postcode>2000</Postcode>
+            <City>Antwerpen</City>
+            <Country>BE</Country>
+            <CoCNumber>0123456749</CoCNumber>
+            <VATNumber>BE0123.456.749</VATNumber>
+            <StartDate>2016-02-05</StartDate>
+            <DomainID>e9570a5f-9339-452b-b621-144dd8574468</DomainID>
+            <Active>true</Active>
+          </Administration>
+        </Administrations>
+      </AdministrationsResult>
+    </AdministrationsResponse>
+  </soap:Body>
+</soap:Envelope>

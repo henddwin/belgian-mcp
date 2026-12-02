@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GLAccountTransactionsResponse xmlns="http://www.theyukicompany.com/">
+      <GLAccountTransactionsResult>
+        <GLAccountTransactions xmlns="">
+          <GLAccountTransaction ID="43061123-4f79-4b01-9243-0729cf5a1b6d">
+            <Date>2020-01-01</Date>
+            <Description>Factuur voor Quentin test</Description>
+            <Amount>-47.45</Amount>
+            <Contact>Quentin test</Contact>
+            <ContactID>79cea46b-a989-49a3-b320-bbbfeab2ee2e</ContactID>
+            <Project Code="WELLNESS">Wellness Event</Project>
+            <GLAccountCode>700000</GLAccountCode>
+          </GLAccountTransaction>
+        </GLAccountTransactions>
+      </GLAccountTransactionsResult>
+    </GLAccountTransactionsResponse>
+  </soap:Body>
+</soap:Envelope>

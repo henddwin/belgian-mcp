@@ -1,0 +1,49 @@
+{
+  "name": "@belgian-mcp/teamleader",
+  "version": "0.1.0",
+  "description": "MCP server for Teamleader Focus: CRM, deals, invoices, quotations, projects and time tracking. Read-only by default.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "belgian-mcp-teamleader": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "AGENTS.md",
+    "mcp.json",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env dist/stdio.js",
+    "start:http": "node --env-file-if-exists=.env dist/http.js",
+    "auth": "tsx --env-file-if-exists=.env src/auth.ts",
+    "dev": "tsx --env-file-if-exists=.env src/stdio.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "teamleader",
+    "teamleader-focus",
+    "crm",
+    "belgium",
+    "model-context-protocol"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.1.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.18.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

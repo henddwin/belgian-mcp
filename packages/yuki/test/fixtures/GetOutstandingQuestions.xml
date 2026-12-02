@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <soap:Body>
+    <GetOutstandingQuestionsResponse xmlns="http://www.theyukicompany.com/">
+      <GetOutstandingQuestionsResult>
+        <OutstandingQuestions xmlns="">
+          <Question>
+            <Date>2022-03-09T16:57:47</Date>
+            <Type ID="29">Question</Type>
+            <Description>Stijn,
+
+vraag
+
+Kind regards,
+Owner of Belgian portal</Description>
+            <From>Owner</From>
+          </Question>
+          <Question>
+            <Date>2022-07-06T09:41:59</Date>
+            <Type ID="29">Incorrectly processed</Type>
+            <Description>Hey Owner,
+
+Can you please review this invoice. I think something is incorrect.</Description>
+            <From>Matthijs</From>
+          </Question>
+        </OutstandingQuestions>
+      </GetOutstandingQuestionsResult>
+    </GetOutstandingQuestionsResponse>
+  </soap:Body>
+</soap:Envelope>

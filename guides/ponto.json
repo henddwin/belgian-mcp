@@ -1,0 +1,10 @@
+{
+  "slug": "ponto",
+  "name": "Ponto (Isabel Group)",
+  "category": "Bank data (PSD2)",
+  "site": "https://myponto.com",
+  "status": "guide",
+  "auth": "OAuth 2.0 client credentials for custom integrations (30-minute tokens)",
+  "summary": "Read balances and transactions of Belgian business bank accounts.",
+  "tools": []
+}

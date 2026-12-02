@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <FindDocumentResponse xmlns="http://www.theyukicompany.com/">
+      <FindDocumentResult>
+        <Documents xmlns="">
+          <Document ID="150458c9-fe55-4658-911d-055428ccac69">
+            <Subject>Testfactuur - 1</Subject>
+            <DocumentDate>2021-09-01</DocumentDate>
+            <Amount>861.89</Amount>
+            <Folder ID="2">Verkoop</Folder>
+            <Tab ID="201">Facturen</Tab>
+            <Type>6</Type>
+            <TypeDescription>Verkoopfactuur</TypeDescription>
+            <FileName>Invoice A1040.pdf</FileName>
+            <ContentType>application/pdf</ContentType>
+            <FileSize>95084</FileSize>
+            <ContactName>James Bond</ContactName>
+            <Created>2021-09-16T16:46:15</Created>
+            <Creator>yuki</Creator>
+            <Modified>2021-09-16T16:46:15</Modified>
+            <Modifier>yuki</Modifier>
+          </Document>
+        </Documents>
+      </FindDocumentResult>
+    </FindDocumentResponse>
+  </soap:Body>
+</soap:Envelope>

@@ -1,0 +1,10 @@
+{
+  "slug": "robaws",
+  "name": "Robaws",
+  "category": "Contractor ERP",
+  "site": "https://www.robaws.com",
+  "status": "guide",
+  "auth": "HTTP Basic (API user key + secret) or OAuth 2.0 for marketplace apps",
+  "summary": "Read clients, quotes, projects, work orders and invoices of a Belgian contractor.",
+  "tools": []
+}

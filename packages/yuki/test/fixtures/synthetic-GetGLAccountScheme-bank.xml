@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic fixture (not recorded from Yuki). Shape copied from GetGLAccountScheme.xml. -->
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GetGLAccountSchemeResponse xmlns="http://www.theyukicompany.com/">
+      <GetGLAccountSchemeResult>
+        <GlAccount><code>400000</code><type>2</type><subtype>4</subtype><isEnabled>true</isEnabled><descripton>Handelsdebiteuren</descripton></GlAccount>
+        <GlAccount><code>550000</code><type>2</type><subtype>1</subtype><isEnabled>true</isEnabled><descripton>Bank zichtrekening</descripton></GlAccount>
+        <GlAccount><code>550100</code><type>2</type><subtype>1</subtype><isEnabled>true</isEnabled><descripton>Bank spaarrekening</descripton></GlAccount>
+        <GlAccount><code>551000</code><type>2</type><subtype>1</subtype><isEnabled>false</isEnabled><descripton>Oude bankrekening</descripton></GlAccount>
+        <GlAccount><code>700000</code><type>1</type><subtype>0</subtype><isEnabled>true</isEnabled><descripton>Omzet handelsgoederen</descripton></GlAccount>
+      </GetGLAccountSchemeResult>
+    </GetGLAccountSchemeResponse>
+  </soap:Body>
+</soap:Envelope>

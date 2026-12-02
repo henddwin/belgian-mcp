@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SOAP fault text reported by CodeMill yuki-mcp for a wrong-region key. -->
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <soap:Fault>
+      <faultcode>soap:Server</faultcode>
+      <faultstring>Domain has no active database</faultstring>
+    </soap:Fault>
+  </soap:Body>
+</soap:Envelope>

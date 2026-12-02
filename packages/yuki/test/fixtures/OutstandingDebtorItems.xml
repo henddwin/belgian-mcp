@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <OutstandingDebtorItemsResponse xmlns="http://www.theyukicompany.com/">
+      <OutstandingDebtorItemsResult>
+        <OutstandingDebtorItems xmlns="">
+          <Item ID="7407c636-3fd2-40d9-af28-a61b7d87ffef">
+            <Date>2018-12-30</Date>
+            <Description>test</Description>
+            <Contact />
+            <ContactID />
+            <OpenAmount>1000.00</OpenAmount>
+            <OriginalAmount>1000.00</OriginalAmount>
+            <Type ID="21">Diverse posten boeking</Type>
+            <Reference />
+            <DueDate />
+            <DocumentID>5d5a3213-34ed-4c96-bf2f-f6bb23804597</DocumentID>
+            <PaymentMethod />
+            <ContactCode />
+            <CoCNumber />
+            <VATNumber />
+            <AddressLine_1 />
+            <AddressLine_2 />
+            <Postcode />
+            <City />
+            <MailAddressLine_1 />
+            <MailAddressLine_2 />
+            <MailPostcode />
+            <MailCity />
+            <Country />
+            <RecipientEmail />
+            <PhoneHome />
+            <PhoneWork />
+            <EmailHome />
+            <EmailWork />
+          </Item>
+        </OutstandingDebtorItems>
+      </OutstandingDebtorItemsResult>
+    </OutstandingDebtorItemsResponse>
+  </soap:Body>
+</soap:Envelope>

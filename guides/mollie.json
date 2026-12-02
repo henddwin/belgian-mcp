@@ -1,0 +1,10 @@
+{
+  "slug": "mollie",
+  "name": "Mollie",
+  "category": "Payments",
+  "site": "https://www.mollie.com",
+  "status": "guide",
+  "auth": "API key or OAuth; official MCP uses OAuth sign-in",
+  "summary": "Read payments, refunds, subscriptions and settlements, including Bancontact.",
+  "tools": []
+}

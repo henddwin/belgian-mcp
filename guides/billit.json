@@ -1,0 +1,10 @@
+{
+  "slug": "billit",
+  "name": "Billit",
+  "category": "Invoicing / Peppol access point",
+  "site": "https://www.billit.eu",
+  "status": "guide",
+  "auth": "ApiKey header (+ PartyID); official MCP uses OAuth 2.0 + PKCE",
+  "summary": "Read sales and purchase invoices, parties and Peppol status; send invoices over Peppol.",
+  "tools": []
+}
