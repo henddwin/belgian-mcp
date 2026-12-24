@@ -1,0 +1,6 @@
+{
+ "error": {
+  "code": 429,
+  "message": "Request limitation : 120 reached on /v3.0/orders"
+ }
+}

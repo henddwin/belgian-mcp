@@ -1,0 +1,36 @@
+{
+ "quotas": [
+  {
+   "burst": 20,
+   "endpoints": [
+    {
+     "method": "POST",
+     "url_pattern": "/v1.0/catalogues"
+    },
+    {
+     "method": "PATCH",
+     "url_pattern": "/v1.0/catalogues"
+    },
+    {
+     "method": "DELETE",
+     "url_pattern": "/v1.0/catalogues"
+    }
+   ],
+   "max_requests": 250,
+   "name": "catalogue write requests",
+   "period_seconds": 60,
+   "remaining_requests": 17,
+   "retry_after": 0,
+   "subject": "account"
+  }
+ ],
+ "routes": [
+  {
+   "boundary": 500,
+   "method": "GET",
+   "remaining_credit": 499,
+   "remaining_time": 42,
+   "url_base": "/orders"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "transporters": [
+  {
+   "transporter_code": "007EX",
+   "transporter_label": "007EX"
+  },
+  {
+   "transporter_code": "2EBOX",
+   "transporter_label": "2ebox"
+  },
+  {
+   "transporter_code": "2GO",
+   "transporter_label": "2GO"
+  },
+  {
+   "transporter_code": "360_LION_EXPRESS",
+   "transporter_label": "360 Lion Express"
+  },
+  {
+   "transporter_code": "3JMS_Logistics",
+   "transporter_label": "3JMS Logistics"
+  },
+  {
+   "transporter_code": "POSTNL",
+   "transporter_label": "PostNL"
+  }
+ ]
+}

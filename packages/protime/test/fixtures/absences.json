@@ -1,0 +1,60 @@
+{
+ "value": [
+  {
+   "changeVersion": "0001E7C5000098FA0013",
+   "id": 186,
+   "person": {
+    "id": 7478
+   },
+   "resultingAbsenceDefinition": {
+    "id": 1959
+   },
+   "requestedAbsenceDefinition": {
+    "id": 1071
+   },
+   "shiftDefinition": {
+    "id": 265
+   },
+   "date": "2025-07-22",
+   "startTimeInMinutes": 540,
+   "durationInMinutes": 480,
+   "calculatedDurationInMinutes": 480,
+   "dayPart": "Unknown",
+   "request": {
+    "id": "6515-7478-2736"
+   },
+   "status": "Manual",
+   "approvalLevel": "Approved",
+   "isLocked": false,
+   "periodType": "Day"
+  },
+  {
+   "changeVersion": "0001E7C5000098FA0014",
+   "id": 186,
+   "person": {
+    "id": 7478
+   },
+   "resultingAbsenceDefinition": {
+    "id": 1657
+   },
+   "requestedAbsenceDefinition": {
+    "id": 1657
+   },
+   "shiftDefinition": {
+    "id": 265
+   },
+   "date": "2025-07-23",
+   "durationInMinutes": 210,
+   "calculatedDurationInMinutes": 180,
+   "dayPart": "First",
+   "request": {
+    "id": "6515-7478-2784"
+   },
+   "status": "Manual",
+   "approvalLevel": "NotApproved",
+   "isLocked": true,
+   "periodType": "Day"
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/absences?externalReferences=(people,@employee-number)(absence-definitions,@absence-code)(shift-definitions,SapShiftCode)&continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkNPVU5URVIiLCJWYWx1ZSI6Mjg0OH1d"
+}

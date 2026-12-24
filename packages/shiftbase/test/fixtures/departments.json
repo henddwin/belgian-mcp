@@ -1,0 +1,56 @@
+{
+ "data": [
+  {
+   "Department": {
+    "id": "100955",
+    "account_id": "12315",
+    "location_id": "14176",
+    "address": "Greenstreet 2A, 2718 AA Sweetlake City, Netherlands",
+    "longitude": "4.4906085",
+    "latitude": "52.0457646",
+    "name": "Restaurant",
+    "order": "10",
+    "price": "0.00",
+    "timesheet_copy_starttime": "60",
+    "timesheet_copy_endtime": "60",
+    "timesheet_break_calculation": "Automatic",
+    "break_rule_type": "based_on_length",
+    "timesheet_surcharges": true,
+    "meal_registration": false,
+    "km_registration": false,
+    "timesheet_copy_schedule": true,
+    "timesheet_interval": "15",
+    "break_interval": "5",
+    "round_clock_in": "None",
+    "round_clock_out": "None",
+    "round_clock_break": "None",
+    "round_break_shift": "None",
+    "clock_out_after": "14",
+    "approve_clock": "Never",
+    "allow_clock_in_without_roster": true,
+    "approve_schedule": false,
+    "split_clocked_shifts": "120",
+    "default_clock_shift": "275345",
+    "send_availability_reminder": false,
+    "reminder_days_before": "7",
+    "lock_availability_days_before_period": "0",
+    "required_days_per_week": "0",
+    "publish_schedules": "365",
+    "timesheet_sentiment_tracking": true,
+    "deleted": false,
+    "deleted_date": null,
+    "created": "2022-05-11 14:24:27",
+    "updated": "2022-05-12 11:22:59",
+    "created_by": "221432",
+    "modified_by": "221432"
+   }
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "5ca7872b0",
+  "user_refreshed_at": "2022-05-12 11:22:59"
+ }
+}

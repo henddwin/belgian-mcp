@@ -1,0 +1,361 @@
+{
+ "data": [
+  {
+   "OpenShift": {
+    "id": "17103967",
+    "occurrence_id": "17103967:2022-04-12",
+    "account_id": "10750",
+    "department_id": "20844",
+    "team_id": "41988",
+    "shift_id": "88736",
+    "date": "2022-04-12",
+    "instances": "1",
+    "instances_remaining": "1",
+    "first_occurrence": "2022-04-12",
+    "starttime": "09:00:00",
+    "endtime": "17:30:00",
+    "hide_end_time": false,
+    "break": "30",
+    "paid_break": "0",
+    "description": "",
+    "created": "2022-04-12 15:13:01",
+    "updated": "2022-04-12 15:13:01",
+    "recurring": false,
+    "repeat_until": null,
+    "interval": null,
+    "mo": false,
+    "tu": false,
+    "we": false,
+    "th": false,
+    "fr": false,
+    "sa": false,
+    "su": false,
+    "deleted": false,
+    "created_by": "140568",
+    "modified_by": "140568",
+    "custom_fields": {
+     "368": "12",
+     "390": "",
+     "409": 6,
+     "1681": ""
+    },
+    "approval_required": false,
+    "total": 8,
+    "start_seconds": 1649743200,
+    "end_seconds": 1649773800,
+    "Department": {
+     "id": "20844",
+     "location_id": "12225",
+     "name": "South East London",
+     "Location": {
+      "id": "12225",
+      "name": "Hotel"
+     }
+    },
+    "can_pickup_open_shift": false,
+    "hasRejected": false
+   },
+   "Shift": {
+    "id": "88736",
+    "account_id": "10750",
+    "department_id": "20844",
+    "rate_card_id": null,
+    "name": "D",
+    "long_name": "Day Shift 1",
+    "description": "",
+    "starttime": "09:00:00",
+    "endtime": "17:30:00",
+    "hide_end_time": false,
+    "break": "30",
+    "paid_break": "0",
+    "meals": "0",
+    "color": "#239933",
+    "is_task": false,
+    "created": "2020-01-23 09:49:18",
+    "updated": "2021-11-22 16:46:34",
+    "deleted": false,
+    "created_by": null,
+    "modified_by": "1",
+    "order": "1",
+    "custom_fields": {
+     "33": "12 bar",
+     "368": "12",
+     "409": 6,
+     "907": "",
+     "1088": ""
+    }
+   },
+   "Team": {
+    "id": "41988",
+    "account_id": "10750",
+    "department_id": "20844",
+    "name": "School A",
+    "created": "2020-01-23 09:49:18",
+    "updated": "2021-07-22 15:08:17",
+    "deleted": false,
+    "deleted_date": null,
+    "color": "#0099ff",
+    "order": "10",
+    "created_by": null,
+    "modified_by": "1",
+    "hidden": false,
+    "type": "default"
+   },
+   "CreatedBy": {
+    "id": "140568",
+    "name": "Jonathan van Verbeek"
+   },
+   "ModifiedBy": {
+    "id": "140568",
+    "name": "Jonathan van Verbeek"
+   },
+   "EmployeeStatus": [
+    {
+     "employee_id": "459318",
+     "invited": true,
+     "status": "pending"
+    },
+    {
+     "employee_id": "491229",
+     "invited": false,
+     "status": "assigned"
+    },
+    {
+     "employee_id": "521940",
+     "invited": true,
+     "status": "requested"
+    }
+   ],
+   "Exchange": null
+  },
+  {
+   "OpenShift": {
+    "id": "17103968",
+    "occurrence_id": "17103968:2022-04-12",
+    "account_id": "10750",
+    "department_id": "21624",
+    "team_id": "58359",
+    "shift_id": "91882",
+    "date": "2022-04-12",
+    "instances": "1",
+    "instances_remaining": "1",
+    "first_occurrence": "2022-04-12",
+    "starttime": "11:11:00",
+    "endtime": "17:30:00",
+    "hide_end_time": false,
+    "break": "30",
+    "paid_break": "0",
+    "description": "",
+    "created": "2022-04-12 15:43:03",
+    "updated": "2022-04-12 15:43:20",
+    "recurring": false,
+    "repeat_until": null,
+    "interval": null,
+    "mo": false,
+    "tu": false,
+    "we": false,
+    "th": false,
+    "fr": false,
+    "sa": false,
+    "su": false,
+    "deleted": false,
+    "created_by": "140568",
+    "modified_by": "140568",
+    "custom_fields": {
+     "368": "",
+     "390": "",
+     "409": 0,
+     "1681": ""
+    },
+    "approval_required": false,
+    "total": 5.816666666666666,
+    "start_seconds": 1649751060,
+    "end_seconds": 1649773800,
+    "Department": {
+     "id": "21624",
+     "location_id": "12225",
+     "name": "Premium Den Haag",
+     "Location": {
+      "id": "12225",
+      "name": "Hotel"
+     }
+    },
+    "can_pickup_open_shift": false,
+    "hasRejected": false
+   },
+   "Shift": {
+    "id": "91882",
+    "account_id": "10750",
+    "department_id": "21624",
+    "rate_card_id": null,
+    "name": "D",
+    "long_name": "Day Shift",
+    "description": "",
+    "starttime": "11:11:00",
+    "endtime": "17:30:00",
+    "hide_end_time": false,
+    "break": "30",
+    "paid_break": "0",
+    "meals": "0",
+    "color": "#28ab77",
+    "is_task": false,
+    "created": "2020-02-19 17:11:35",
+    "updated": "2020-06-08 16:17:19",
+    "deleted": false,
+    "created_by": "1",
+    "modified_by": "1",
+    "order": "10",
+    "custom_fields": ""
+   },
+   "Team": {
+    "id": "58359",
+    "account_id": "10750",
+    "department_id": "21624",
+    "name": "Team 2",
+    "created": "2020-11-24 15:36:36",
+    "updated": "2021-09-15 14:25:41",
+    "deleted": false,
+    "deleted_date": null,
+    "color": "#8cbb26",
+    "order": "10",
+    "created_by": "1",
+    "modified_by": "1",
+    "hidden": false,
+    "type": "default"
+   },
+   "CreatedBy": {
+    "id": "140568",
+    "name": "Jonathan van Verbeek"
+   },
+   "ModifiedBy": {
+    "id": "140568",
+    "name": "Jonathan van Verbeek"
+   },
+   "EmployeeStatus": [
+    {
+     "employee_id": "471186",
+     "invited": true,
+     "status": "pending"
+    },
+    {
+     "employee_id": "496059",
+     "invited": true,
+     "status": "pending"
+    },
+    {
+     "employee_id": "499863",
+     "invited": true,
+     "status": "pending"
+    }
+   ],
+   "Exchange": null
+  },
+  {
+   "OpenShift": {
+    "id": "11739352",
+    "occurrence_id": "11739352:2022-04-12",
+    "account_id": "10750",
+    "department_id": "20844",
+    "team_id": "41988",
+    "shift_id": "90780",
+    "date": "2022-04-12",
+    "instances": "1",
+    "instances_remaining": "1",
+    "first_occurrence": "2021-02-23",
+    "starttime": "00:00:00",
+    "endtime": "02:00:00",
+    "hide_end_time": false,
+    "break": "0",
+    "paid_break": "0",
+    "description": "",
+    "created": "2021-02-22 13:38:52",
+    "updated": "2021-02-22 13:39:01",
+    "recurring": true,
+    "repeat_until": null,
+    "interval": "1",
+    "mo": false,
+    "tu": true,
+    "we": false,
+    "th": true,
+    "fr": false,
+    "sa": false,
+    "su": false,
+    "deleted": false,
+    "created_by": "1",
+    "modified_by": "1",
+    "custom_fields": "",
+    "approval_required": false,
+    "total": 2,
+    "start_seconds": 1649797200,
+    "end_seconds": 1649804400,
+    "Department": {
+     "id": "20844",
+     "location_id": "12225",
+     "name": "South East London",
+     "Location": {
+      "id": "12225",
+      "name": "Hotel"
+     }
+    },
+    "can_pickup_open_shift": false,
+    "hasRejected": false
+   },
+   "Shift": {
+    "id": "90780",
+    "account_id": "10750",
+    "department_id": "20844",
+    "rate_card_id": null,
+    "name": "rtg",
+    "long_name": "Cleaning",
+    "description": "",
+    "starttime": "00:00:00",
+    "endtime": "02:00:00",
+    "hide_end_time": false,
+    "break": "0",
+    "paid_break": "0",
+    "meals": "0",
+    "color": "#8cbb26",
+    "is_task": false,
+    "created": "2020-02-11 10:33:34",
+    "updated": "2020-02-11 10:33:34",
+    "deleted": false,
+    "created_by": "1",
+    "modified_by": "1",
+    "order": "10",
+    "custom_fields": ""
+   },
+   "Team": {
+    "id": "41988",
+    "account_id": "10750",
+    "department_id": "20844",
+    "name": "School A",
+    "created": "2020-01-23 09:49:18",
+    "updated": "2021-07-22 15:08:17",
+    "deleted": false,
+    "deleted_date": null,
+    "color": "#0099ff",
+    "order": "10",
+    "created_by": null,
+    "modified_by": "1",
+    "hidden": false,
+    "type": "default"
+   },
+   "CreatedBy": {
+    "id": null,
+    "name": null
+   },
+   "ModifiedBy": {
+    "id": null,
+    "name": null
+   },
+   "EmployeeStatus": [],
+   "Exchange": null
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "5005fa624"
+ }
+}

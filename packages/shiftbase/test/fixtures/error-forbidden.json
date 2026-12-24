@@ -1,0 +1,14 @@
+{
+ "data": [],
+ "meta": {
+  "status": "error",
+  "status_message": "You do not have permission for this request",
+  "feedback": [
+   {
+    "message": "You do not have permission for this request",
+    "level": "error"
+   }
+  ],
+  "version": "5bfe86270"
+ }
+}

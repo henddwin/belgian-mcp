@@ -1,0 +1,41 @@
+{
+ "value": [
+  {
+   "changeVersion": "0001AC120000B045009F",
+   "id": 78524,
+   "name": {
+    "default": "Morning Shift"
+   },
+   "code": "MORN",
+   "friendlyName": {
+    "default": "Morning Shift (08:00 - 16:00)"
+   },
+   "isEnabled": true
+  },
+  {
+   "changeVersion": "0001AC120000B045009F",
+   "id": 78525,
+   "name": {
+    "default": "Evening Shift"
+   },
+   "code": "EVE",
+   "friendlyName": {
+    "default": "Evening Shift (16:00 - 00:00)"
+   },
+   "isEnabled": true
+  },
+  {
+   "changeVersion": "0001AC120000B045009F",
+   "id": 78526,
+   "name": {
+    "default": "Night Shift"
+   },
+   "code": "NIGHT",
+   "friendlyName": {
+    "default": "Night Shift (00:00 - 08:00)"
+   },
+   "isEnabled": true
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/shift-definitions?continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkNPVU5URVIiLCJWYWx1ZSI6Mjg0OH1d"
+}

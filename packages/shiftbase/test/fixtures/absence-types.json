@@ -1,0 +1,51 @@
+{
+ "data": [
+  {
+   "AbsenteeOption": {
+    "id": "147188",
+    "account_id": "9074",
+    "option": "Holiday",
+    "percentage": "100",
+    "weight": "1",
+    "has_vacation_accrual": true,
+    "costs_vacation_hours": true,
+    "is_counted": true,
+    "has_wait_hours": false,
+    "leave": true,
+    "color": "#ea621f",
+    "icon": "absentee-vacation",
+    "deleted": false,
+    "permission": "Request own Holiday",
+    "default_roster_action": "hide",
+    "allow_open_ended": true
+   }
+  },
+  {
+   "AbsenteeOption": {
+    "id": "147190",
+    "account_id": "9074",
+    "option": "National holiday",
+    "percentage": "100",
+    "weight": "7",
+    "has_vacation_accrual": true,
+    "costs_vacation_hours": false,
+    "is_counted": true,
+    "has_wait_hours": false,
+    "leave": true,
+    "color": "#AF2EFF",
+    "icon": "absentee-national_day",
+    "deleted": false,
+    "permission": "Request own National holiday",
+    "allow_open_ended": true,
+    "default_roster_action": "hide"
+   }
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "67324d7b6",
+  "user_refreshed_at": "2023-03-17 08:38:42"
+ }
+}

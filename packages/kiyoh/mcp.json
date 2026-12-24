@@ -1,0 +1,18 @@
+{
+  "slug": "kiyoh",
+  "name": "Kiyoh (and Klantenvertellen)",
+  "category": "Reviews",
+  "site": "https://www.kiyoh.com",
+  "status": "server",
+  "auth": "API token (X-Publication-Api-Token header)",
+  "summary": "Read a shop's Kiyoh or Klantenvertellen review score, per-question averages, reviews with replies and removed reviews, per location or location group; with writes on, schedule a review invite e-mail.",
+  "tools": [
+    { "name": "kiyoh_get_location_statistics", "summary": "A location's average score, review count, recommendation percentage, last-12-month figures and per-question averages. Use first to test the setup.", "write": false },
+    { "name": "kiyoh_list_reviews", "summary": "One page of a location's reviews with score, answers per question, shop reply, language, reference code and dates.", "write": false },
+    { "name": "kiyoh_list_updated_locations", "summary": "Locations with new or updated reviews since a moment, with ids, address and score figures.", "write": false },
+    { "name": "kiyoh_list_removed_reviews", "summary": "Reviews removed since a moment, with location id, review id and removal date.", "write": false },
+    { "name": "kiyoh_get_group_statistics", "summary": "Score figures and per-question averages for one or all location groups of the token.", "write": false },
+    { "name": "kiyoh_list_group_reviews", "summary": "A location group's statistics plus one page of reviews across its locations.", "write": false },
+    { "name": "kiyoh_send_review_invite", "summary": "Writes: schedules a real review invite e-mail to one customer, now or after a delay in days.", "write": true }
+  ]
+}

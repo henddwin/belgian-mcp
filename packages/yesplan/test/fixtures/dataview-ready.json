@@ -1,0 +1,17 @@
+{
+  "contents": {
+    "numberofresults": 70386,
+    "url": "https://theater.yesplan.be/api/dataviewresult/289503489-1510822734/json/335990017",
+    "cacheduntil": "2017-12-06T10:22:08.59428763389587+01:00",
+    "creationtime": "2017-12-06T09:18:32.48699498176575+01:00",
+    "description": "",
+    "finishtime": "2017-12-06T09:29:08.5048770904541+01:00",
+    "status": "success",
+    "expirationtime": "2017-12-06T10:37:08.59428763389587+01:00",
+    "id": "335990017",
+    "dataviewid": "289503489-1510822734",
+    "maxpagesize": 750,
+    "computationduration": 636017.882108688
+  },
+  "message": "Dataview result resource is ready"
+}

@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "id": 123,
+      "typeid": 3002,
+      "name": "Website",
+      "ordermailtemplateid_confirmation": 123,
+      "ordermailtemplateid_confirmation_sendalways": false,
+      "isarchived": false,
+      "createdts": "2014-09-26 15:24:36",
+      "lastupdatets": "2014-09-26 15:24:36"
+    }
+  ]
+}

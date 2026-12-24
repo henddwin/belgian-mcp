@@ -1,0 +1,34 @@
+{
+ "value": [
+  {
+   "changeVersion": "0001DC350000B079001E",
+   "id": 186,
+   "contractPercentage": 105.26,
+   "code": "CTR186",
+   "from": "2025-01-01",
+   "until": "2025-06-30",
+   "contractHoursInMinutes": 2400,
+   "fullTimeEquivalentInMinutes": 2280,
+   "numberOfWorkingDaysPerWeek": 5,
+   "numberOfDaysInContractPeriod": 14,
+   "kind": "Contract"
+  },
+  {
+   "changeVersion": "0002C7HF0000248DE192",
+   "id": 832,
+   "contractPercentage": 100.0,
+   "code": "CTR832",
+   "from": "2025-01-01",
+   "until": "2025-03-30",
+   "contractHoursInMinutes": 2280,
+   "fullTimeEquivalentInMinutes": 2280,
+   "numberOfWorkingDaysPerWeek": 5,
+   "numberOfDaysInContractPeriod": 7,
+   "kind": "Addendum",
+   "parentContract": {
+    "id": 186
+   }
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/contracts?continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkNPVU5URVIiLCJWYWx1ZSI6Mjg0OH1d"
+}

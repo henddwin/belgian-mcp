@@ -1,0 +1,4 @@
+[
+  { "event": "Voorbeeldvoorstelling", "date": "2017-03-01", "attendance": 120 },
+  { "event": "Testconcert", "date": "2017-03-02", "attendance": 340 }
+]

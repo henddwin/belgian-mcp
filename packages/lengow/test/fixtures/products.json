@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "attributes": {
+    "SKU": "ABC123",
+    "currency": "USD",
+    "in_stock": true,
+    "name": "Red T-Shirt",
+    "price": 19.99
+   },
+   "product_id_value": "ABC123"
+  },
+  {
+   "attributes": {
+    "SKU": "DEF456",
+    "currency": "USD",
+    "in_stock": false,
+    "name": "Blue Jeans",
+    "price": 49.99
+   },
+   "product_id_value": "DEF456"
+  }
+ ],
+ "limit": 20,
+ "page": 1,
+ "total": 2
+}

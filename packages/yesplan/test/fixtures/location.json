@@ -1,0 +1,10 @@
+{
+  "_type": "location",
+  "url": "https://theater.yesplan.be/api/location/803222785-1347529798",
+  "id": "803222785-1347529798",
+  "name": "Concertzaal",
+  "description": "",
+  "costmodels": [
+    { "name": "daily", "cost": "50.00 /Day", "price": "100.00 /Day" }
+  ]
+}

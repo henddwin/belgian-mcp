@@ -1,0 +1,42 @@
+{
+ "value": [
+  {
+   "changeVersion": "0001AC120000B045009F",
+   "id": 1010,
+   "person": {
+    "id": 7427
+   },
+   "date": "2025-09-19",
+   "normalTimeDurationInMinutes": 650,
+   "timePresentDurationInMinutes": 670,
+   "calculatedPresenceDurationInMinutes": 660,
+   "weeklyHours1DurationInMinutes": 350,
+   "weeklyHours2DurationInMinutes": 400,
+   "weeklyHours3DurationInMinutes": 450,
+   "payPeriodHoursDurationInMinutes": 700,
+   "flextimeDurationInMinutes": 900,
+   "flextimeBalanceInMinutes": 600,
+   "shiftDefinition": {
+    "id": 2
+   }
+  },
+  {
+   "changeVersion": "0001AC120000B045009F",
+   "id": 1012,
+   "person": {
+    "id": 7526
+   },
+   "date": "2025-08-31",
+   "normalTimeDurationInMinutes": 750,
+   "timePresentDurationInMinutes": 770,
+   "calculatedPresenceDurationInMinutes": 760,
+   "weeklyHours1DurationInMinutes": 450,
+   "weeklyHours2DurationInMinutes": 500,
+   "weeklyHours3DurationInMinutes": 550,
+   "payPeriodHoursDurationInMinutes": 800,
+   "flextimeDurationInMinutes": 1000,
+   "flextimeBalanceInMinutes": 700
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/calculated-totals?externalReferences=(people,@badge-number)&filter=date ge '2024-12-01' and date le '2024-12-31'&continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkNPVU5URVIiLCJWYWx1ZSI6Mjg0OH1d"
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "horus",
+  "name": "Horus",
+  "category": "Accounting",
+  "site": "https://www.horussoftware.be",
+  "status": "guide",
+  "auth": "OAuth 2 authorization code (client credentials issued by Horus on e-mail request), Bearer tokens on a per-license api_url",
+  "summary": "How to read folders, ledgers, balances and open items of Horus Office accounting files, and why a server waits on Horus confirming who gets credentials and which hosts the per-license API URL can have.",
+  "tools": []
+}

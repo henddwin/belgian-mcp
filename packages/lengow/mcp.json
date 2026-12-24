@@ -1,0 +1,66 @@
+{
+  "slug": "lengow",
+  "name": "Lengow",
+  "category": "Marketplace and feed management",
+  "site": "https://www.lengow.com",
+  "status": "server",
+  "auth": "API keys (access token + secret) exchanged for a one-hour session token",
+  "summary": "Read the marketplace orders Lengow imported (Amazon, bol, Zalando and others), follow the actions sent on them, look up each marketplace's order rules and read the product catalogues; with writes on, send accept, refuse, ship or cancel on an order.",
+  "tools": [
+    {
+      "name": "lengow_get_session",
+      "summary": "Account id of the API keys and when the session expires. Use first to test the setup.",
+      "write": false
+    },
+    {
+      "name": "lengow_get_rate_limits",
+      "summary": "Rate-limit quotas and what is left of them, per account, login and route.",
+      "write": false
+    },
+    {
+      "name": "lengow_list_orders",
+      "summary": "Marketplace orders by Lengow status, marketplace or date, as compact rows without personal data.",
+      "write": false
+    },
+    {
+      "name": "lengow_get_order",
+      "summary": "One order in full by marketplace order id: lines, addresses, trackings, payments, documents.",
+      "write": false
+    },
+    {
+      "name": "lengow_list_order_actions",
+      "summary": "Actions sent on orders with queued, processed and the marketplace's error.",
+      "write": false
+    },
+    {
+      "name": "lengow_list_marketplaces",
+      "summary": "Marketplaces with allowed order actions, required arguments, carriers and this account's feed ids.",
+      "write": false
+    },
+    {
+      "name": "lengow_list_catalogues",
+      "summary": "Product catalogues with id, name, status, role and product id key.",
+      "write": false
+    },
+    {
+      "name": "lengow_get_catalogue",
+      "summary": "One catalogue's source, product count and last update and index times.",
+      "write": false
+    },
+    {
+      "name": "lengow_list_catalogue_products",
+      "summary": "Products of one catalogue with all their attributes.",
+      "write": false
+    },
+    {
+      "name": "lengow_get_catalogue_product",
+      "summary": "All attributes of one product by its identifier value.",
+      "write": false
+    },
+    {
+      "name": "lengow_send_order_action",
+      "summary": "Writes: sends accept, refuse, ship or cancel on an order or order line to the marketplace.",
+      "write": true
+    }
+  ]
+}

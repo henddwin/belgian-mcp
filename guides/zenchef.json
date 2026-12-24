@@ -1,0 +1,10 @@
+{
+  "slug": "zenchef",
+  "name": "Zenchef",
+  "category": "Restaurant reservations",
+  "site": "https://www.zenchef.com",
+  "status": "guide",
+  "auth": "Not public: API documentation and credentials on request from Zenchef (Grow plan)",
+  "summary": "Read and manage reservations, availability, guests, tables and reviews of a restaurant; the API is in the Grow plan and its documentation is sent on request, so there is no server here.",
+  "tools": []
+}

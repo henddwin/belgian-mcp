@@ -1,0 +1,9 @@
+{
+ "error": {
+  "code": "BadRequest",
+  "message": "The request was invalid",
+  "reasons": [
+   "The provided date range is invalid"
+  ]
+ }
+}

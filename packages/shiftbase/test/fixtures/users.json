@@ -1,0 +1,168 @@
+{
+ "data": [
+  {
+   "User": {
+    "id": "91337",
+    "account_id": "7731",
+    "employee_nr": "10",
+    "email": "aimee@example.com",
+    "birthdate": "1977-05-28",
+    "first_name": "Aimée",
+    "prefix": "",
+    "last_name": "Schipper",
+    "street_address": "Bormanstraat 55-09",
+    "post_code": "7615RD",
+    "city": "Vledderveen",
+    "hire_date": "2010-11-28",
+    "startdate": "2019-01-01",
+    "enddate": "2020-03-01",
+    "birthplace": null,
+    "nationality": "COG",
+    "ssn": "",
+    "passport_number": null,
+    "banknr": null,
+    "phone_nr": "+3114 1623908",
+    "mobile_nr": "034 0922016",
+    "emergency_nr": null,
+    "avatar_file_name": null,
+    "nr_of_logins": "34",
+    "roster_note": null,
+    "locale": "nl-NL",
+    "last_login": "2020-01-23 16:44:00",
+    "order": "50",
+    "plus_min_hours": "-16.42",
+    "anonymized": false,
+    "invited": true,
+    "custom_fields": "",
+    "verified": true,
+    "birthday": "2023-05-28",
+    "birthday_age": "46",
+    "age": "45",
+    "has_login": true,
+    "mfa_enabled": false,
+    "name": "Aimée Schipper",
+    "display_name": "Aimée Sc",
+    "avatar_15x15": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_15x15.png",
+    "avatar_24x24": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_24x24.png",
+    "avatar_30x30": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_30x30.png",
+    "avatar_45x45": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_45x45.png",
+    "avatar_60x60": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_60x60.png",
+    "avatar_150x200": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_150x200.png"
+   },
+   "UsersGroup": [
+    {
+     "id": "571033",
+     "department_id": "13218",
+     "user_id": "91337",
+     "group_id": "27978"
+    }
+   ],
+   "Team": [
+    {
+     "id": "28805",
+     "department_id": "13218",
+     "name": "South Londen 1",
+     "color": "#e32322",
+     "type": "default",
+     "order": "10",
+     "hidden": false,
+     "UsersTeam": {
+      "id": "295659",
+      "user_id": "91337",
+      "team_id": "28805"
+     }
+    }
+   ],
+   "Skill": []
+  },
+  {
+   "User": {
+    "id": "91404",
+    "account_id": "7731",
+    "employee_nr": "14",
+    "email": "alexander@example.com",
+    "birthdate": "1993-07-05",
+    "first_name": "Alexander",
+    "prefix": "",
+    "last_name": "de Bruijn",
+    "street_address": "Aschmanstraat 41-38",
+    "post_code": "2595BK",
+    "city": "Coevorden",
+    "hire_date": "2001-02-22",
+    "startdate": "2019-01-01",
+    "enddate": "2023-03-01",
+    "birthplace": null,
+    "nationality": "SVK",
+    "ssn": "",
+    "passport_number": null,
+    "banknr": null,
+    "phone_nr": null,
+    "mobile_nr": "(039) 2483903",
+    "emergency_nr": null,
+    "avatar_file_name": null,
+    "nr_of_logins": "42",
+    "roster_note": null,
+    "locale": "nl-NL",
+    "last_login": "2021-03-31 14:10:44",
+    "order": "50",
+    "plus_min_hours": "0.00",
+    "anonymized": false,
+    "invited": true,
+    "custom_fields": "",
+    "verified": true,
+    "birthday": "2023-07-05",
+    "birthday_age": "30",
+    "age": "29",
+    "has_login": true,
+    "mfa_enabled": false,
+    "name": "Alexander de Bruijn",
+    "display_name": "Alexander de",
+    "avatar_15x15": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_15x15.png",
+    "avatar_24x24": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_24x24.png",
+    "avatar_30x30": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_30x30.png",
+    "avatar_45x45": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_45x45.png",
+    "avatar_60x60": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_60x60.png",
+    "avatar_150x200": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_150x200.png",
+    "minijob": true
+   },
+   "UsersGroup": [
+    {
+     "id": "2343290",
+     "department_id": "13359",
+     "user_id": "91404",
+     "group_id": "27978"
+    },
+    {
+     "id": "2343291",
+     "department_id": "13359",
+     "user_id": "91404",
+     "group_id": "28231"
+    }
+   ],
+   "Team": [
+    {
+     "id": "29047",
+     "department_id": "13359",
+     "name": "South Londen 2",
+     "color": "#0696bb",
+     "type": "default",
+     "order": "10",
+     "hidden": false,
+     "UsersTeam": {
+      "id": "1080269",
+      "user_id": "91404",
+      "team_id": "29047"
+     }
+    }
+   ],
+   "Skill": []
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "f9be9fcef",
+  "user_refreshed_at": "2022-07-07 14:25:03"
+ }
+}

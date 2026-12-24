@@ -1,0 +1,11 @@
+{
+  "links": [],
+  "isSubscriber": true,
+  "email": "info@voorbeeld.example",
+  "phone": "+32 2 000 00 00",
+  "companyName": "Voorbeeld BV",
+  "address": { "street": "Voorbeeldstraat 1", "city": "Gent", "state": null, "postcode": "9000", "country": "Belgium", "countryCode": "BE" },
+  "description": { "header": "Over ons", "text": "Een voorbeeldwinkel." },
+  "socialmedia": { "facebook": null, "linkedin": null, "twitter": null, "googleplus": null, "youtube": null, "instagram": null },
+  "isClaimed": true
+}

@@ -1,0 +1,16 @@
+{
+  "locationId": "JOUW_LOCATION_ID",
+  "averageRating": 8.4,
+  "numberReviews": 120,
+  "recommendation": 95,
+  "last12MonthAverageRating": 8.6,
+  "last12MonthRecommendation": 96,
+  "last12MonthNumberReviews": 40,
+  "locationName": "Voorbeeld BV",
+  "locationActive": true,
+  "viewReviewUrl": "https://www.kiyoh.com/reviews/JOUW_LOCATION_ID/voorbeeld",
+  "createReviewUrl": "https://www.kiyoh.com/add-review/JOUW_LOCATION_ID/voorbeeld",
+  "locationQuestionAverage": [
+    { "questionGroup": "DEFAULT_OVERALL", "questionType": "INT", "averageRating": 8.4, "order": 0, "questionTranslations": ["Totaalscore"], "notApplicable": false }
+  ]
+}

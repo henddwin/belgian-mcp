@@ -1,0 +1,82 @@
+{
+  "id": 9364924,
+  "addresses": [
+    {
+      "id": 28,
+      "typeid": 1,
+      "city": "Leuven",
+      "country": "Belgium",
+      "countrycode": "BE",
+      "customerid": 9364924,
+      "street1": "Main street",
+      "type": "Home",
+      "zip": "3000"
+    }
+  ],
+  "appnotifications": [
+    31001
+  ],
+  "apponboardingstatus": 32001,
+  "appoptin": {
+    "ip": "192.168.1.1",
+    "message": "I accept",
+    "method": "web",
+    "status": true,
+    "ts": "2018-03-26 15:32:17"
+  },
+  "appphone": "+32473112233",
+  "apptoken": "eyJhbGciOiJSUzI1NiIsInR5cCI6I",
+  "birthdate": "1986-09-26",
+  "company": "Mega Corp",
+  "customertitleid": 12,
+  "email": "developers@ticketmatic.com",
+  "firstname": "John",
+  "image": "https://www.ticketmatic.com/image.jpg",
+  "languagecode": "NL",
+  "lastname": "Doe",
+  "lookup": {
+    "contacts": []
+  },
+  "middlename": "K",
+  "optins": [
+    {
+      "id": 29323,
+      "info": {
+        "method": "boxoffice",
+        "remarks": "The customer accepted the terms."
+      },
+      "optinid": 827,
+      "status": 7602
+    }
+  ],
+  "organizationfunction": "Director of ticketing",
+  "phonenumbers": [
+    {
+      "id": 123,
+      "typeid": 3,
+      "customerid": 9364924,
+      "number": "+3216881940",
+      "type": "Home"
+    }
+  ],
+  "relationships": [
+    {
+      "id": 1,
+      "typeid": 47001,
+      "childcontactid": 10000,
+      "parentcontactid": 9364924
+    }
+  ],
+  "relationtypes": [
+    1,
+    2
+  ],
+  "sendmail": false,
+  "sex": "M",
+  "status": "incomplete",
+  "subscribed": false,
+  "vatnumber": "BE123456789",
+  "isdeleted": false,
+  "createdts": "2014-09-26 15:24:36",
+  "lastupdatets": "2014-09-26 15:24:36"
+}

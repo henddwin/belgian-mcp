@@ -1,0 +1,23 @@
+{
+  "count": 1,
+  "docs": [
+    {
+      "_id": "rYCTF6awtvn9DzpFGoDkcJ",
+      "name": "FirstName LastName",
+      "kind": "contact",
+      "status": "active",
+      "email": "email@domain.com",
+      "category": "cheqroom.types.customer",
+      "created": "2025-08-18T17:25:39.707553+00:00",
+      "modified": "2025-08-18T17:25:39.707553+00:00",
+      "fields": {
+        "Custom Field": "The field value"
+      },
+      "user": null,
+      "contactGroups": [],
+      "role": null,
+      "workspaceAccess": false,
+      "lastLogin": null
+    }
+  ]
+}

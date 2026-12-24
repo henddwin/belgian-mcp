@@ -1,0 +1,35 @@
+{
+  "_id": "QBw45jhfXdTfrj5cQLEw27",
+  "group": {
+    "itemFlags": [
+      {
+        "id": "a997d4b3",
+        "name": "Needs Cleaning",
+        "available": true,
+        "color": "...",
+        "description": "..."
+      },
+      {
+        "id": "cef966e2",
+        "name": "Needs Inspection",
+        "available": true,
+        "color": "...",
+        "description": "..."
+      },
+      {
+        "id": "f460e500",
+        "name": "Broken",
+        "available": false,
+        "color": "...",
+        "description": "..."
+      },
+      {
+        "id": "5b01b758",
+        "name": "Missing",
+        "available": false,
+        "color": "...",
+        "description": "..."
+      }
+    ]
+  }
+}

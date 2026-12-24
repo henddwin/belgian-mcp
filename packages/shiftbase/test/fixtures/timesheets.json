@@ -1,0 +1,88 @@
+{
+ "data": [
+  {
+   "Timesheet": {
+    "id": "123013183",
+    "account_id": "17647",
+    "user_id": "233039",
+    "team_id": "63983",
+    "shift_id": "156780",
+    "roster_id": "20657246",
+    "rate_card_id": "48957",
+    "date": "2022-05-17",
+    "starttime": "11:00:00",
+    "clocked_in": null,
+    "clocked_in_latitude": null,
+    "clocked_in_longitude": null,
+    "clocked_in_accuracy": null,
+    "clocked_in_ip": null,
+    "clocked_in_origin": null,
+    "clocked_in_verified_by": null,
+    "endtime": "18:00:00",
+    "clocked_out": null,
+    "clocked_out_latitude": null,
+    "clocked_out_longitude": null,
+    "clocked_out_accuracy": "0",
+    "clocked_out_ip": null,
+    "clocked_out_origin": null,
+    "clocked_out_verified_by": null,
+    "clocked_break": null,
+    "total": "6.500000",
+    "worked_for_vacation": "6.50",
+    "surcharge_time": "0.000",
+    "surcharge_pay": "0.000",
+    "status": "Approved",
+    "break": "30",
+    "paid_break": "0",
+    "meals": "0",
+    "kilometers": "0.00",
+    "note": "",
+    "clock": false,
+    "custom_fields": [],
+    "deleted": false,
+    "created": "2022-05-17 10:25:41",
+    "updated": "2022-05-17 10:25:41",
+    "reviewed": "2022-05-17 10:25:41",
+    "created_by": "233039",
+    "modified_by": "233039",
+    "reviewed_by": "233039",
+    "datetime": {},
+    "wage": "0.00",
+    "surcharge_total": 6.5,
+    "salary": 0,
+    "coc": 0,
+    "active_clock": false,
+    "Rates": {
+     "duration": 6.5,
+     "surcharge_pay": 0,
+     "surcharge_time": 0,
+     "worked_for_vacation": 6.5,
+     "RateBlock": [
+      {
+       "date": "2022-05-17",
+       "starttime": "11:00",
+       "endtime": "18:00",
+       "duration": 6.5,
+       "paid_percentage": "100.00",
+       "paid_percentage_id": "42492",
+       "time_percentage": "100.00",
+       "time_percentage_id": "42492",
+       "break": "30",
+       "surcharge_pay": 0,
+       "surcharge_time": 0
+      }
+     ]
+    }
+   },
+   "ClockBreak": []
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "aea4af76f",
+  "user_refreshed_at": "2022-05-17 09:23:53",
+  "self": "https://app.shiftbase.com/api/timesheets?min_date=2022-05-17&max_date=2022-05-17"
+ }
+}

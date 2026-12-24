@@ -1,0 +1,16 @@
+{
+  "candidate": {
+    "last_activity_at": "2021-08-19T10:21:09.046935Z",
+    "admin_id": 135145,
+    "name": "John Smith",
+    "followed": false,
+    "referrer": null,
+    "gdpr_status": "no_consent",
+    "notes_count": 0,
+    "gdpr_expires_at": null,
+    "updated_at": "2021-08-19T10:21:07.114867Z",
+    "duplicates": [27721862],
+    "tags": [],
+    "id": 27746490
+  }
+}

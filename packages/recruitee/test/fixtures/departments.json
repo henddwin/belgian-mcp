@@ -1,0 +1,6 @@
+{
+  "departments": [
+    { "grouped_translations": { "en": { "name": "Marketing" } }, "id": 95726, "name": "Marketing", "offers_count": 0, "status": null },
+    { "grouped_translations": { "en": { "name": "Product" } }, "id": 95727, "name": "Product", "offers_count": 2, "status": null }
+  ]
+}

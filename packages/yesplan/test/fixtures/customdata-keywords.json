@@ -1,0 +1,7 @@
+{
+  "event": { "_type": "event", "name": "Nieuw", "id": "2677668865-1351067918", "url": "https://theater.yesplan.be/api/event/2677668865-1351067918" },
+  "items": [
+    { "name": "Prognose opkomst", "keyword": "xls_prognose", "type": "Number", "value": 500 },
+    { "name": "Werkelijke opkomst", "keyword": "xls_opkomst", "type": "Number", "value": 533 }
+  ]
+}

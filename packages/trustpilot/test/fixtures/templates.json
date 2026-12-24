@@ -1,0 +1,5 @@
+{
+  "templates": [
+    { "id": "507f191e810c19729de860ea", "name": "Standard template for English", "isDefaultTemplate": true, "locale": "da-DK", "language": "da", "type": "ServiceReview" }
+  ]
+}

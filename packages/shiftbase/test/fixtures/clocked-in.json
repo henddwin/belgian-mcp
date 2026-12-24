@@ -1,0 +1,164 @@
+{
+ "data": [
+  {
+   "Timesheet": {
+    "id": "123013185",
+    "account_id": "17647",
+    "user_id": "233039",
+    "team_id": "63983",
+    "shift_id": "252292",
+    "date": "2022-05-17",
+    "starttime": "11:45:00",
+    "clocked_in": "2022-05-17 11:39:22",
+    "clocked_in_latitude": null,
+    "clocked_in_longitude": null,
+    "clocked_in_accuracy": null,
+    "clocked_in_ip": "172.18.0.1",
+    "clocked_in_origin": "web_app",
+    "clocked_in_verified_by": "permission",
+    "endtime": null,
+    "clocked_out": null,
+    "clocked_out_latitude": null,
+    "clocked_out_longitude": null,
+    "clocked_out_accuracy": "0",
+    "clocked_out_ip": null,
+    "clocked_out_origin": null,
+    "clocked_out_verified_by": null,
+    "clocked_break": null,
+    "total": 23.9,
+    "worked_for_vacation": "0.00",
+    "surcharge_time": "0.000",
+    "surcharge_pay": "0.000",
+    "status": "Pending",
+    "roster_id": "20657246",
+    "break": "0",
+    "paid_break": "0",
+    "meals": "0",
+    "kilometers": "0.00",
+    "surcharge_id": null,
+    "rate_card_id": "48957",
+    "surcharge_amount": "0.000",
+    "hourly_wage": null,
+    "vacation_calc": "0.000000000",
+    "note": "",
+    "clock": true,
+    "custom_fields": [],
+    "deleted": false,
+    "created": "2022-05-17 11:39:23",
+    "updated": "2022-05-17 11:39:23",
+    "reviewed": null,
+    "created_by": "233039",
+    "modified_by": "233039",
+    "reviewed_by": null,
+    "wage": "0.00",
+    "datetime": {},
+    "surcharge_total": 0,
+    "salary": 0,
+    "coc": 0,
+    "active_clock": true,
+    "Rates": {
+     "duration": 23.9,
+     "surcharge_pay": 0,
+     "surcharge_time": 0,
+     "worked_for_vacation": 23.9,
+     "RateBlock": [
+      {
+       "date": "2022-05-17",
+       "starttime": "11:45",
+       "endtime": "00:00",
+       "duration": 12.25,
+       "paid_percentage": "100.00",
+       "paid_percentage_id": "42492",
+       "time_percentage": "100.00",
+       "time_percentage_id": "42492",
+       "break": 0,
+       "surcharge_pay": 0,
+       "surcharge_time": 0
+      },
+      {
+       "date": "2022-05-18",
+       "starttime": "00:00",
+       "endtime": "11:39",
+       "duration": 11.65,
+       "paid_percentage": "100.00",
+       "paid_percentage_id": "42492",
+       "time_percentage": "100.00",
+       "time_percentage_id": "42492",
+       "break": 0,
+       "surcharge_pay": 0,
+       "surcharge_time": 0
+      }
+     ]
+    }
+   },
+   "User": {
+    "id": "233039",
+    "employee_nr": "",
+    "avatar_file_name": null,
+    "name": "Jay Verhoeven",
+    "avatar_15x15": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_15x15.png",
+    "avatar_24x24": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_24x24.png",
+    "avatar_30x30": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_30x30.png",
+    "avatar_45x45": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_45x45.png",
+    "avatar_60x60": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_60x60.png",
+    "avatar_150x200": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_150x200.png",
+    "contract_hours": "40.00"
+   },
+   "Shift": {
+    "id": "252292",
+    "name": "LF"
+   },
+   "Roster": {
+    "id": "20657246",
+    "starttime": "08:00:00",
+    "endtime": "16:30:00",
+    "break": "30",
+    "total": 8,
+    "start_seconds": 1652767200,
+    "end_seconds": 1652797800
+   },
+   "Team": {
+    "id": "63983",
+    "name": "South East London"
+   },
+   "Department": {
+    "id": "33209",
+    "name": "South East London"
+   },
+   "Contract": {
+    "department": "33209",
+    "contract_hours": "40.00",
+    "wage": "0.00",
+    "vacation_calc": "0.096000000",
+    "vacation_calc_type": "WORKED",
+    "time_off_accrual_source_hours": "CONTRACT",
+    "salary_calc_type": "CONTRACT",
+    "calculate_plus_min": true,
+    "is_workday": true,
+    "dow": {
+     "mo": "8.0000000",
+     "tu": "8.0000000",
+     "we": "8.0000000",
+     "th": "8.0000000",
+     "fr": "8.0000000",
+     "sa": "0.0000000",
+     "su": "0.0000000"
+    },
+    "contract_type_id": "32575",
+    "rate_card_id": "48957",
+    "contract_type": "Fixed hours",
+    "wage_tax": "No"
+   },
+   "Location": {
+    "id": "20691",
+    "name": "South East London"
+   }
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "aea4af76f"
+ }
+}

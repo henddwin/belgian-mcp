@@ -1,0 +1,10 @@
+{
+  "slug": "pointerpro",
+  "name": "Pointerpro",
+  "category": "Surveys and assessments",
+  "site": "https://pointerpro.com",
+  "status": "guide",
+  "auth": "OAuth client credentials (client id and secret only from Pointerpro support); API is a paid add-on on Core and included on Plus",
+  "summary": "How Pointerpro's survey and assessment API works (surveys, responses with scores and outcomes, contacts, reports) and why API access needs Pointerpro support, so there is no server yet.",
+  "tools": []
+}

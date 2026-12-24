@@ -1,0 +1,107 @@
+{
+  "data": [
+    {
+      "orderid": 1269434,
+      "amountpaid": 15.0,
+      "calculate_ordercosts": true,
+      "code": "864056970700",
+      "customerid": 1256,
+      "deferredpaymentproperties": {
+        "bankAccount": "BE00000000000000",
+        "bankBic": "TESTBEBB",
+        "bankName": "Example Payments",
+        "transferReference": "+++695/7317/77752+++"
+      },
+      "deliveryaddress": {
+        "city": "Leuven",
+        "street1": "Main street"
+      },
+      "deliveryscenarioid": 1,
+      "deliverystatus": 2602,
+      "expiryhandled": false,
+      "expiryts": "2014-09-26 15:24:36",
+      "firstname": "John",
+      "hasopenpaymentrequest": true,
+      "isauthenticatedcustomer": false,
+      "lastname": "Doe",
+      "lookup": {
+        "events": []
+      },
+      "nbroftickets": 0,
+      "ordercosts": [
+        {
+          "orderid": 123,
+          "amount": 5.5,
+          "servicechargedefinitionid": 12
+        },
+        {
+          "orderid": 123,
+          "amount": 2.0,
+          "servicechargedefinitionid": 13
+        }
+      ],
+      "payments": [
+        {
+          "id": 125,
+          "orderid": 412,
+          "amount": 50.0,
+          "paidts": "2015-04-07 07:00:00",
+          "paymentmethodid": 2,
+          "properties": null,
+          "refundpaymentid": null
+        }
+      ],
+      "paymentscenarioid": 1,
+      "paymentstatus": 0,
+      "products": [
+        {
+          "id": 35539,
+          "orderid": 368,
+          "code": "123412341234",
+          "contactid": null,
+          "price": 15.0,
+          "productid": 234,
+          "properties": null
+        }
+      ],
+      "promocodes": [
+        "PROMO2015",
+        "COOLPROMO"
+      ],
+      "queuetokens": [
+        0,
+        24
+      ],
+      "rappelhandled": false,
+      "rappelts": "2014-09-26 15:24:36",
+      "saleschannelid": 1,
+      "status": 1,
+      "tickets": [
+        {
+          "id": 35539,
+          "orderid": 368,
+          "price": 15.0,
+          "servicecharge": 1.0,
+          "ticketholderid": null,
+          "ticketname": null,
+          "tickettypeid": 111,
+          "tickettypepriceid": 632
+        },
+        {
+          "id": 35540,
+          "orderid": 368,
+          "price": 15.0,
+          "servicecharge": 1.0,
+          "ticketholderid": null,
+          "ticketname": null,
+          "tickettypeid": 111,
+          "tickettypepriceid": 632
+        }
+      ],
+      "totalamount": 25.5,
+      "webskinid": 1,
+      "createdts": "2014-09-26 15:24:36",
+      "lastupdatets": "2014-09-26 15:24:36"
+    }
+  ]
+}

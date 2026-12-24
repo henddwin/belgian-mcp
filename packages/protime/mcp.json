@@ -1,0 +1,23 @@
+{
+  "slug": "protime",
+  "name": "Protime",
+  "category": "Time registration and absence",
+  "site": "https://www.protime.eu",
+  "status": "server",
+  "auth": "OAuth 2.0 client credentials per tenant (client id and secret issued by Protime)",
+  "summary": "Read a Protime tenant: people, departments, clockings, absences, calculated daily totals and flextime balances, planned assignments, hours-to-validate requests, contracts and absence and shift definitions.",
+  "tools": [
+    { "name": "protime_get_status", "summary": "Gets a token and returns tenant, environment and granted scopes. Use first to test the setup.", "write": false },
+    { "name": "protime_list_people", "summary": "People with id, name, e-mail, employee number and in-service dates; no sensitive HR fields.", "write": false },
+    { "name": "protime_get_person", "summary": "One person by Protime id, without sensitive HR fields.", "write": false },
+    { "name": "protime_list_departments", "summary": "All departments with id, name and external code.", "write": false },
+    { "name": "protime_list_clockings", "summary": "Clockings between two dates (max one year): person, date, time in minutes, kind and status.", "write": false },
+    { "name": "protime_list_absences", "summary": "Absence instances between two dates with definition, duration in minutes and approval level.", "write": false },
+    { "name": "protime_list_absence_definitions", "summary": "All absence codes with name, allowed durations and group.", "write": false },
+    { "name": "protime_list_calculated_totals", "summary": "Daily totals per person: normal time, presence, flextime and flextime balance in minutes.", "write": false },
+    { "name": "protime_list_assignments", "summary": "Planned assignments between two dates with start, end and break in minutes.", "write": false },
+    { "name": "protime_list_validation_requests", "summary": "Hours-to-validate requests between two dates with durations, status and comments.", "write": false },
+    { "name": "protime_list_contracts", "summary": "Contracts and addenda with dates, percentage and contract hours in minutes.", "write": false },
+    { "name": "protime_list_shift_definitions", "summary": "All shift definitions with id, code and name.", "write": false }
+  ]
+}

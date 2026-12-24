@@ -1,0 +1,6 @@
+{
+ "detail": {
+  "error_code": "catalogue.not_found",
+  "message": "Catalogue 123 not found in account 890"
+ }
+}

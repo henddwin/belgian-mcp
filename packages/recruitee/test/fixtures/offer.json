@@ -1,0 +1,32 @@
+{
+  "offer": {
+    "education": "master_degree",
+    "category": "information_technology",
+    "published_at": null,
+    "hiring_manager_id": null,
+    "candidates_count": 0,
+    "status": "draft",
+    "country_code": "PL",
+    "disqualified_candidates_count": 0,
+    "qualified_candidates_count": 0,
+    "pipeline_template_id": 2438,
+    "slug": "best-offer545",
+    "employment_type": "fulltime",
+    "city": "Poznań",
+    "id": 945,
+    "lang_code": "de",
+    "followed": false,
+    "primary_lang_code": "en",
+    "salary": { "currency": null, "max": null, "min": null, "period": null },
+    "description": "DE description",
+    "closed_at": null,
+    "location": "Poznań, Poland",
+    "pipeline_template": {
+      "category": "SAMPLE CATEGORY",
+      "id": 2438,
+      "stages": [
+        { "category": "referred", "group": "applicants", "id": 19792, "locked": true, "name": "Referred", "position": -3, "time_limit": null }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "cheqroom",
+  "name": "Cheqroom",
+  "category": "Equipment and asset management",
+  "site": "https://www.cheqroom.com",
+  "status": "server",
+  "auth": "API key (Bearer header) plus the id of the user the key belongs to",
+  "summary": "Look up equipment items, who has what checked out or in custody, reservations, check-outs and contacts in a Cheqroom workspace; with writes on, set custom fields on an item.",
+  "tools": [
+    { "name": "cheqroom_list_item_flags", "summary": "Item flags defined in the workspace; also the connection check.", "write": false },
+    { "name": "cheqroom_search_items", "summary": "Equipment items by status, list, text, custody holder or any field, with paging.", "write": false },
+    { "name": "cheqroom_get_item", "summary": "One item with status, location, category, codes, custom fields and current check-out.", "write": false },
+    { "name": "cheqroom_search_reservations", "summary": "Reservations by list (open, upcoming, overdue...) or any field, with paging.", "write": false },
+    { "name": "cheqroom_get_reservation", "summary": "One reservation with dates, contact, location, items and custom fields.", "write": false },
+    { "name": "cheqroom_search_checkouts", "summary": "Check-outs by list (open, overdue...) or any field, with paging.", "write": false },
+    { "name": "cheqroom_get_checkout", "summary": "One check-out with start and due dates, contact, location, items and custom fields.", "write": false },
+    { "name": "cheqroom_search_contacts", "summary": "Contacts (people equipment goes to) by text such as an email address.", "write": false },
+    { "name": "cheqroom_get_contact", "summary": "One contact with email, kind, status, barcodes and custom fields.", "write": false },
+    { "name": "cheqroom_set_item_fields", "summary": "Writes: sets custom fields on one equipment item.", "write": true }
+  ]
+}

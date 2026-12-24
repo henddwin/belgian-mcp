@@ -1,0 +1,128 @@
+{
+ "events": [
+  {
+   "created": "2022-04-19T06:38:23.044176+00:00",
+   "id": 1,
+   "message": "Order sent to Lightspeed",
+   "modified": "2022-04-19T06:38:23.044176+00:00",
+   "order_id": 1,
+   "project_id": 1,
+   "status": "info"
+  }
+ ],
+ "order": {
+  "attachments": [],
+  "channel_id": "123456789-6049197",
+  "channel_id_internal": "",
+  "channel_name": "ebay",
+  "created": "2022-04-19T06:38:23.044176+00:00",
+  "data": {
+   "billing": {
+    "address1": "Test street 1 bis",
+    "address2": "",
+    "address_is_missing": false,
+    "address_supplement": "Extra address info",
+    "city": "Test",
+    "company": "Test company",
+    "country_code": "NL",
+    "email": "dontemail@me.net",
+    "first_name": "Test order",
+    "house_number": 1,
+    "house_number_ext": "bis",
+    "last_name": "from Channable",
+    "middle_name": "",
+    "region": "Limburg",
+    "region_code": "LI",
+    "street": "Test street",
+    "tax_id_number": "",
+    "vat_number": "NL123456790B01",
+    "zip_code": "1234 AB"
+   },
+   "customer": {
+    "business_order": false,
+    "company": "Test company",
+    "customer_channel_id": "",
+    "email": "dontemail@me.net",
+    "first_name": "Test",
+    "gender": "male",
+    "last_name": "from Channable",
+    "middle_name": "",
+    "mobile": "123456789",
+    "phone": "123456789"
+   },
+   "delivery_request": {
+    "carrier": "",
+    "method": "Standard",
+    "promise": "3 days",
+    "shipment_promise": "2019-11-08"
+   },
+   "extra": {
+    "comment": "Order id: 123",
+    "external_status": "",
+    "is_demo_order": false,
+    "is_test_order": false,
+    "label": "",
+    "memo": "Order from Channable"
+   },
+   "price": {
+    "commission": 0.32,
+    "currency": "EUR",
+    "discount": 0.0,
+    "payment_details_iban": "",
+    "payment_method": "channable",
+    "shipping": 1.0,
+    "subtotal": 8.0,
+    "total": 10.0,
+    "transaction_fee": 1.0,
+    "transaction_id": ""
+   },
+   "products": [
+    {
+     "article_number": "",
+     "commission": 0.32,
+     "delivery_period": "2016-06-28+02:00",
+     "ean": "",
+     "gift_message": "",
+     "id": "3124567",
+     "price": 8.0,
+     "quantity": 1,
+     "reference_code": "123",
+     "shipping": 1.0,
+     "title": "Test item"
+    }
+   ],
+   "shipping": {
+    "address1": "Test street 1 bis",
+    "address2": "",
+    "address_is_missing": false,
+    "address_supplement": "",
+    "city": "Test",
+    "company": "Test company",
+    "country_code": "NL",
+    "email": "dontemail@me.net",
+    "first_name": "Test order",
+    "house_number": 1,
+    "house_number_ext": "bis",
+    "last_name": "from Channable",
+    "middle_name": "",
+    "pickup_point_name": "",
+    "region": "Limburg",
+    "region_code": "LI",
+    "shipping_center_id": "",
+    "street": "Test street",
+    "zip_code": "1234 AB"
+   }
+  },
+  "error": false,
+  "id": 8355,
+  "modified": "2022-05-20T14:47:58.995190+00:00",
+  "obfuscated": false,
+  "order_config_id": 98734,
+  "platform_id": "8355",
+  "platform_name": "lightspeed",
+  "project_id": 53967,
+  "retrieved_at": "2022-04-19T06:38:23.044176+00:00",
+  "status_paid": "paid",
+  "status_shipped": "not_shipped"
+ }
+}

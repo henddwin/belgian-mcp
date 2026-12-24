@@ -1,0 +1,38 @@
+{
+ "data": [
+  {
+   "additional_sources": [
+    124
+   ],
+   "catalogue_id": 123,
+   "channels_count": 3,
+   "name": "Spring Collection",
+   "product_id_key": "sku",
+   "role": "main_source",
+   "status": "enabled"
+  },
+  {
+   "catalogue_id": 124,
+   "channels_count": 2,
+   "name": "Summer Collection",
+   "product_id_key": "product_code",
+   "role": "additional_source",
+   "status": "disabled",
+   "used_by": [
+    123
+   ]
+  },
+  {
+   "catalogue_id": 125,
+   "channels_count": 5,
+   "name": "Winter Collection",
+   "product_id_key": "sku",
+   "role": "main_source",
+   "status": "enabled"
+  }
+ ],
+ "limit": 20,
+ "next": "/catalogues?account_id=1&page=2&limit=20",
+ "page": 1,
+ "total": 3
+}

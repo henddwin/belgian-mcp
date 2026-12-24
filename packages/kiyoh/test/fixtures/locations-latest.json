@@ -1,0 +1,23 @@
+[
+  {
+    "locationId": "JOUW_LOCATION_ID",
+    "uniqueId": 1,
+    "locationName": "Voorbeeld BV",
+    "canonicalName": "voorbeeld",
+    "street": "Voorbeeldstraat",
+    "houseNumber": "1",
+    "postCode": "9000",
+    "city": "Gent",
+    "country": "BE",
+    "averageRating": 8.4,
+    "numberReviews": 120,
+    "percentageRecommendation": 95,
+    "fiveStars": 80,
+    "fourStars": 25,
+    "threeStars": 10,
+    "twoStars": 3,
+    "oneStars": 2,
+    "updatedSince": "2026-12-20T09:00:00.000+01:00",
+    "locationActive": true
+  }
+]

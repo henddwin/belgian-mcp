@@ -1,0 +1,84 @@
+{
+  "id": 1269434,
+  "name": "Bonobo Live",
+  "availability": [
+    {
+      "complimentary": 0,
+      "free": 815,
+      "locked_hard": 10,
+      "locked_soft": 15,
+      "reserved": 0,
+      "sold_paid": 0,
+      "sold_unpaid": 0,
+      "tickettypeid": 89,
+      "total": 840,
+      "lastupdatets": "2015-05-29 09:21:10.38252"
+    }
+  ],
+  "code": "864056970700",
+  "contingents": [
+    {
+      "id": 98,
+      "name": "Tickets",
+      "amount": 100,
+      "eventid": 777701,
+      "eventspecificprices": null,
+      "locks": [],
+      "pricelistid": 6,
+      "withimportedbarcodes": false
+    }
+  ],
+  "currentstatus": 19001,
+  "description": "Panda Dub, leading man of the french dub scene returns with a new show: Circle Live!",
+  "endts": "2014-09-26 15:24:36",
+  "externalcode": "56975647832",
+  "info": "Lockers available in the basement.",
+  "locationid": 125,
+  "locationname": "Concert hall",
+  "productionid": 1256975647,
+  "publishedts": "2014-09-26 15:24:36",
+  "saleendts": "2014-09-26 15:24:36",
+  "salestartts": "2014-09-26 15:24:36",
+  "schedule": "20:00 support act\n21:00 show\n22:30 end",
+  "startts": "2014-09-26 15:24:36",
+  "subtitle": "With live band",
+  "subtitle2": "Exclusive concert",
+  "createdts": "2014-09-26 15:24:36",
+  "lastupdatets": "2014-09-26 15:24:36",
+  "prices": {
+    "contingents": [
+      {
+        "contingentid": 1,
+        "pricetypes": [
+          {
+            "pricetypeid": 2,
+            "saleschannels": [
+              {
+                "costs": [
+                  {
+                    "cost": 5.0,
+                    "costid": 0
+                  }
+                ],
+                "price": 30.5,
+                "saleschannelid": 3,
+                "servicecharge": 1.5,
+                "tickettypepriceid": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "saleschannels": [
+    {
+      "eventid": 123,
+      "haswaitinglist": false,
+      "isactive": true,
+      "saleendts": "2014-09-26 15:24:36",
+      "saleschannelid": 1,
+      "salestartts": null
+    }
+  ]
+}

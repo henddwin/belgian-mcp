@@ -1,0 +1,6 @@
+{
+  "links": [],
+  "businessUnits": [
+    { "id": "507f191e810c19729de860ea", "displayName": "Trustpilot", "name": { "identifying": "trustpilot.com", "referring": ["trustpilot.com"] }, "links": [] }
+  ]
+}

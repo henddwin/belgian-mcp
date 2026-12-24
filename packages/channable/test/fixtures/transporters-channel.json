@@ -1,0 +1,44 @@
+{
+ "transporters": [
+  {
+   "country": "DE",
+   "label": "DHL Germany"
+  },
+  {
+   "country": "ALL",
+   "label": "DHL"
+  },
+  {
+   "country": "ALL",
+   "label": "DHL For You"
+  },
+  {
+   "country": "ALL",
+   "label": "DHL Global Mail"
+  },
+  {
+   "country": "ALL",
+   "label": "DPD Pakketshop Nederland"
+  },
+  {
+   "country": "BE",
+   "label": "DPD Pakketshop België"
+  },
+  {
+   "country": "ALL",
+   "label": "Dynalogic"
+  },
+  {
+   "country": "ALL",
+   "label": "FedEx Nederland"
+  },
+  {
+   "country": "BE",
+   "label": "FedEx België"
+  },
+  {
+   "country": "ALL",
+   "label": "Fiege"
+  }
+ ]
+}

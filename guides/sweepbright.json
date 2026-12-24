@@ -1,0 +1,10 @@
+{
+  "slug": "sweepbright",
+  "name": "SweepBright",
+  "category": "Real estate CRM",
+  "site": "https://www.sweepbright.com",
+  "status": "guide",
+  "auth": "OAuth 2.0 bearer token from a Website API Client ID and Client Secret",
+  "summary": "Receive published properties by webhook and send leads into a Belgian estate agency's CRM; the public Website API has no list or search endpoints, so there is no server here.",
+  "tools": []
+}

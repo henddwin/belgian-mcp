@@ -1,0 +1,95 @@
+{
+ "data": {
+  "User": {
+   "id": "235134",
+   "account_id": "7731",
+   "first_name": "Aron",
+   "prefix": "",
+   "last_name": "de Hoog",
+   "avatar_file_name": null,
+   "locale": "pl-PL",
+   "order": "50",
+   "startdate": "2021-02-19",
+   "enddate": "2021-09-26",
+   "anonymized": false,
+   "street_address": "Michielssingel 11-l",
+   "post_code": "9752GE",
+   "city": "Oostkapelle",
+   "phone_nr": "053 5101190",
+   "mobile_nr": "046 2644862",
+   "emergency_nr": "",
+   "email": "aron@example.com",
+   "verified": true,
+   "hire_date": "1972-07-31",
+   "birthplace": "",
+   "birthdate": "1994-09-29",
+   "nationality": "NPL",
+   "ssn": "",
+   "passport_number": "",
+   "banknr": "",
+   "nr_of_logins": "2",
+   "last_login": "2021-04-08 18:46:49",
+   "employee_nr": "",
+   "custom_fields": "",
+   "roster_note": "",
+   "invited": true,
+   "plus_min_hours": "0.00",
+   "birthday": "2022-09-29",
+   "birthday_age": "28",
+   "age": "27",
+   "has_login": true,
+   "mfa_enabled": false,
+   "name": "Aron de Hoog",
+   "display_name": "Aron de",
+   "startdatetime": {},
+   "enddatetime": {},
+   "language": "nl",
+   "avatar_15x15": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_15x15.png",
+   "avatar_24x24": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_24x24.png",
+   "avatar_30x30": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_30x30.png",
+   "avatar_45x45": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_45x45.png",
+   "avatar_60x60": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_60x60.png",
+   "avatar_150x200": "https://app.shiftbase.com/shiftbase-avatars/avatars/user-picture_150x200.png"
+  },
+  "UsersGroup": [
+   {
+    "id": "2293285",
+    "account_id": "7731",
+    "department_id": "13218",
+    "user_id": "235134",
+    "group_id": "27978"
+   }
+  ],
+  "Team": [
+   {
+    "id": "28805",
+    "account_id": "7731",
+    "department_id": "13218",
+    "name": "South Londen 1",
+    "color": "#e32322",
+    "order": "10",
+    "hidden": false,
+    "created": "2018-10-27 06:54:28",
+    "created_by": "90606",
+    "updated": "2021-03-23 06:48:56",
+    "modified_by": "90606",
+    "deleted": false,
+    "deleted_date": null,
+    "type": "default",
+    "UsersTeam": {
+     "id": "1058208",
+     "user_id": "235134",
+     "team_id": "28805"
+    }
+   }
+  ],
+  "Skill": []
+ },
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "f9be9fcef",
+  "user_refreshed_at": "2022-07-07 14:25:03"
+ }
+}

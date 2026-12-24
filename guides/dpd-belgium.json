@@ -1,0 +1,10 @@
+{
+  "slug": "dpd-belgium",
+  "name": "DPD Belgium (DPD Belux)",
+  "category": "Shipping",
+  "site": "https://www.dpd.com/be/",
+  "status": "guide",
+  "auth": "Delis ID and password issued by DPD Belux to contract customers, exchanged once a day for a token (SOAP Shipper Webservice); Meta API tracking uses an API key issued by the Geopost Meta API team",
+  "summary": "How DPD Belgium's Shipper Webservice (labels, parcelshops, tracking) works, and why access needs a DPD contract and a validated integration, with MyParcel and Sendcloud as routes for merchants.",
+  "tools": []
+}

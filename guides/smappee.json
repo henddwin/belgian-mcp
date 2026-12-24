@@ -1,0 +1,10 @@
+{
+  "slug": "smappee",
+  "name": "Smappee",
+  "category": "Energy monitoring and EV charging",
+  "site": "https://www.smappee.com",
+  "status": "guide",
+  "auth": "OAuth password grant with a client id and secret that Smappee hands out by email (free for personal use, recurring fee for commercial use); local MQTT credentials from the app for Genius Flex",
+  "summary": "How Smappee's cloud API exposes service locations, electricity, solar and grid data in 5-minute to quarterly intervals, appliance events and EV charging sessions, and why credentials come only from Smappee.",
+  "tools": []
+}

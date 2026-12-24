@@ -1,0 +1,46 @@
+{
+ "data": [
+  {
+   "Contract": {
+    "id": "1092648",
+    "user_id": "625996",
+    "department_id": "9704",
+    "contract_type_id": "17676",
+    "vacation_calc": "0.000000000",
+    "function": "",
+    "mo": "0.0000000",
+    "tu": "0.0000000",
+    "we": "0.0000000",
+    "th": "0.0000000",
+    "fr": "0.0000000",
+    "sa": "0.0000000",
+    "su": "0.0000000",
+    "startdate": "2023-05-01",
+    "enddate": null,
+    "wage_tax": false,
+    "note": null,
+    "time_off_accrual": {
+     "1ede8ea6-b4eb-642e-9958-0242ac200111": 0.096153846
+    },
+    "wage": "0.00",
+    "contract_hours": "0.00",
+    "day_list": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "901208fd3",
+  "user_refreshed_at": "2023-05-02 15:09:05"
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "ticketmatic",
+  "name": "Ticketmatic",
+  "category": "Ticketing",
+  "site": "https://www.ticketmatic.com",
+  "status": "server",
+  "auth": "API key pair (access key + secret key, HMAC-SHA256 request signing), issued by Ticketmatic support",
+  "summary": "Read a venue's Ticketmatic account: events with seat availability, orders and payment status, ticket buyers, scans, ticket statistics and read-only SQL on the public data model; with writes on, add contact remarks and e-mail tickets.",
+  "tools": [
+    {
+      "name": "ticketmatic_get_account",
+      "summary": "Account id, name, short name and address. Use first to test the setup.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_list_events",
+      "summary": "Events with start time, location, status and seat availability (free, sold, reserved), filterable and paged.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_get_event",
+      "summary": "One event with every field: prices per price type and channel, contingents, sales dates.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_list_event_tickets",
+      "summary": "Tickets of one event with order, seat, price, barcode, ticket holder and scan status.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_list_orders",
+      "summary": "Orders with customer, totals, amount paid, payment and delivery status; filter by status, customer, channel, date or SQL.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_get_order",
+      "summary": "One order with tickets, products, costs, payments and payment and delivery status.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_get_order_logs",
+      "summary": "Log history of one order: who did what, when.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_list_contacts",
+      "summary": "Contacts (ticket buyers) with name, e-mail, company, VAT number, addresses and opt-ins; search or SQL filter.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_get_contact",
+      "summary": "One contact by id or by e-mail address.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_list_sales_channels",
+      "summary": "Sales channels with id, type and name, to name the channel behind an order or price.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_get_ticket_statistics",
+      "summary": "Tickets processed and sold online per day or month in a period.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_run_query",
+      "summary": "Read-only SELECT on the public data model (tm.event, tm.order, tm.contact, ...) for totals and groupings.",
+      "write": false
+    },
+    {
+      "name": "ticketmatic_add_contact_remark",
+      "summary": "Writes: adds an internal remark to a contact, optionally pinned for sales.",
+      "write": true
+    },
+    {
+      "name": "ticketmatic_send_order_tickets_email",
+      "summary": "Writes: e-mails the tickets of an order to the customer with an order mail template.",
+      "write": true
+    }
+  ]
+}

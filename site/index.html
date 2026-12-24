@@ -12,7 +12,7 @@
 <section class="hero wrap">
 <h1>Belgian software,<br><em>ready for your agents.</em></h1>
 <div class="hero-side"><p class="lead">An open collection for AI agents: every MCP server for the software Belgian companies run on, the kit to build the ones that are missing, and recipes that combine them.</p>
-<p class="stats"><span><strong>234</strong> tools covered</span><span><strong>297</strong> servers</span><span><strong>12</strong> recipes</span></p></div>
+<p class="stats"><span><strong>255</strong> tools covered</span><span><strong>309</strong> servers</span><span><strong>12</strong> recipes</span></p></div>
 <div class="ask" data-reveal><p class="ask-label">Give your agent one line</p>
 <div class="ask-box"><code id="prompt">Read https://mcp.vandam.ai/llms.txt, then connect me to our accounting software.</code><button type="button" data-copy="#prompt">Copy</button></div>
 <p class="ask-label ask-second">Or connect one URL. It checks Belgian numbers, finds the right server for any tool below and reads the recipes.</p>
@@ -21,8 +21,8 @@
 
 <section class="wrap block" id="directory"><h2>Directory</h2>
 <p class="block-lead">Every MCP server we found for Belgian business software, with what we checked and when. Where the vendor runs its own server, we point to it first. We build our own only where none exists.</p>
-<div class="filter"><input type="search" id="q" placeholder="Search 234 tools, for example Peppol, Yuki or payroll" aria-label="Search the directory">
-<div class="kinds" role="group" aria-label="Show"><button type="button" data-kind="all" aria-pressed="true">All</button><button type="button" data-kind="official" aria-pressed="false">Official 163</button><button type="button" data-kind="server" aria-pressed="false">VANDAM 30</button><button type="button" data-kind="community" aria-pressed="false">Community 104</button><button type="button" data-kind="guide" aria-pressed="false">Guides 14</button></div></div>
+<div class="filter"><input type="search" id="q" placeholder="Search 255 tools, for example Peppol, Yuki or payroll" aria-label="Search the directory">
+<div class="kinds" role="group" aria-label="Show"><button type="button" data-kind="all" aria-pressed="true">All</button><button type="button" data-kind="official" aria-pressed="false">Official 164</button><button type="button" data-kind="server" aria-pressed="false">VANDAM 41</button><button type="button" data-kind="community" aria-pressed="false">Community 104</button><button type="button" data-kind="guide" aria-pressed="false">Guides 24</button></div></div>
 <div class="sws"><details class="sw" id="accountable" data-kinds="official guide" data-text="accountable accounting (sole traders) accountable mcp server accountable accountable an agent can read and, if the user allows it per area, change expenses, invoices, credit notes, quotes, clients, bank transactions, tax deadlines, assets and vehicles; it cannot submit tax returns or move money. accountable   how to reach a belgian sole trader's invoices, expenses, bank transactions and tax deadlines in accountable through its official mcp server, and why there is no public api to wrap.">
 <summary><div class="logo"><span class="mono">A</span></div><div class="sw-name"><h3>Accountable</h3><p>Accounting (sole traders)</p></div>
 <p class="sw-routes">Official · Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -44,6 +44,14 @@
 <p class="route-sum">An agent can report on and read campaigns, contacts, automations, deals, SMS, WhatsApp and e-commerce data, and generate campaigns; sending is split into a prepare step and a confirm step the user approves.</p>
 <pre class="cmd"><code>claude mcp add --transport http activecampaign https://mcp.app-us1.com/mcp</code></pre>
 <p class="route-meta">ActiveCampaign · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://developers.activecampaign.com/page/mcp">Docs</a></p>
+</div></div></details><details class="sw" id="admisol" data-kinds="guide" data-text="admisol accounting admisol   what admisol is, how data gets in and out (integrations, xml and excel import, coda, peppol), and why no server can be built without public api docs.">
+<summary><div class="logo"><span class="mono">A</span></div><div class="sw-name"><h3>Admisol</h3><p>Accounting</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">What Admisol is, how data gets in and out (integrations, XML and Excel import, CODA, Peppol), and why no server can be built without public API docs.</p>
+
+<p class="route-meta"> · <a href="/guides/admisol.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="adyen" data-kinds="official" data-text="adyen payments adyen mcp server adyen adyen an agent can call adyen's checkout and management apis, such as creating payment links and sessions or listing webhooks, through a locally run server limited to the roles of its api key.">
 <summary><div class="logo"><span class="mono">A</span></div><div class="sw-name"><h3>Adyen</h3><p>Payments</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -489,6 +497,26 @@
 <p class="route-sum">An agent can search, create, edit and export designs, upload assets, manage folders and comment.</p>
 <pre class="cmd"><code>claude mcp add --transport http canva https://mcp.canva.com/mcp</code></pre>
 <p class="route-meta">Canva · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://www.canva.dev/docs/mcp/">Docs</a></p>
+</div></div></details><details class="sw" id="channable" data-kinds="server" data-text="channable marketplace / product feeds channable   read the marketplace orders, returns, stock updates and order statistics that channable collects per project; with writes on, ship or cancel orders and push stock.">
+<summary><div class="logo"><span class="mono">C</span></div><div class="sw-name"><h3>Channable</h3><p>Marketplace / product feeds</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Read the marketplace orders, returns, stock updates and order statistics that Channable collects per project; with writes on, ship or cancel orders and push stock.</p>
+<pre class="cmd"><code>claude mcp add --transport http channable https://mcp.vandam.ai/channable/mcp \
+  --header &quot;X-Channable-Api-Token: …&quot; \
+  --header &quot;X-Channable-Company-Id: …&quot;</code></pre>
+<p class="route-meta">11 tools · hosted, read-only · API token (Bearer header), generated by a company owner; needs the order-sync add-on · <a href="/packages/channable/README.md">Setup</a></p>
+</div></div></details><details class="sw" id="cheqroom" data-kinds="server" data-text="cheqroom equipment and asset management cheqroom   look up equipment items, who has what checked out or in custody, reservations, check-outs and contacts in a cheqroom workspace; with writes on, set custom fields on an item.">
+<summary><div class="logo"><span class="mono">C</span></div><div class="sw-name"><h3>Cheqroom</h3><p>Equipment and asset management</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Look up equipment items, who has what checked out or in custody, reservations, check-outs and contacts in a Cheqroom workspace; with writes on, set custom fields on an item.</p>
+<pre class="cmd"><code>claude mcp add --transport http cheqroom https://mcp.vandam.ai/cheqroom/mcp \
+  --header &quot;X-Cheqroom-Api-Key: …&quot; \
+  --header &quot;X-Cheqroom-User-Id: …&quot;</code></pre>
+<p class="route-meta">10 tools · hosted, read-only · API key (Bearer header) plus the id of the user the key belongs to · <a href="/packages/cheqroom/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="chift" data-kinds="official" data-text="chift unified api unified api chift mcp server chift unified api (accounting, invoicing, pos, e-commerce, payment, banking) chift an agent can call chift's unified api across accounting, invoicing, pos, e-commerce, pms, payment and banking for one consumer, limited to the verticals and read or write scopes the builder and user grant.">
 <summary><div class="logo"><span class="mono">C</span></div><div class="sw-name"><h3>Chift unified API</h3><p>Unified API</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -728,6 +756,14 @@
   --header &quot;X-Douano-Base-Url: …&quot; \
   --header &quot;X-Douano-Access-Token: …&quot;</code></pre>
 <p class="route-meta">18 tools · hosted, read-only · OAuth2 authorization code (client id + secret from Douano, per-company subdomain) · <a href="/packages/douano/README.md">Setup</a></p>
+</div></div></details><details class="sw" id="dpd-belgium" data-kinds="guide" data-text="dpd belgium shipping dpd belgium (dpd belux)   how dpd belgium's shipper webservice (labels, parcelshops, tracking) works, and why access needs a dpd contract and a validated integration, with myparcel and sendcloud as routes for merchants.">
+<summary><div class="logo"><span class="mono">D</span></div><div class="sw-name"><h3>DPD Belgium</h3><p>Shipping</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">How DPD Belgium's Shipper Webservice (labels, parcelshops, tracking) works, and why access needs a DPD contract and a validated integration, with MyParcel and Sendcloud as routes for merchants.</p>
+
+<p class="route-meta"> · <a href="/guides/dpd-belgium.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="dropbox" data-kinds="official" data-text="dropbox file storage dropbox mcp server dropbox dropbox an agent can browse, search and read files, create folders and text files, copy, move, delete and restore files, and create shared links and file requests.">
 <summary><div class="logo"><span class="mono">D</span></div><div class="sw-name"><h3>Dropbox</h3><p>File storage</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -967,6 +1003,14 @@
 <p class="route-sum">An agent can look up and validate LEIs, search entities by name, country, BIC or ISIN, read parent and child relationships and list LEI issuers, using GLEIF's public API without a key.</p>
 <pre class="cmd"><code>claude mcp add gleif-olgasafonova -- go install github.com/olgasafonova/gleif-mcp-server@latest</code></pre>
 <p class="route-meta">olgasafonova · none · read-only · 12 tools · MIT · checked 24 Dec 2026 · <a href="https://github.com/olgasafonova/gleif-mcp-server">Docs</a></p>
+</div></div></details><details class="sw" id="gls-belgium" data-kinds="guide" data-text="gls belgium shipping gls belgium   how gls belgium's shipit web services handle shipments, labels, parcelshops and tracking, why access needs a gls contract, and how sendcloud offers gls to belgian shops.">
+<summary><div class="logo"><span class="mono">G</span></div><div class="sw-name"><h3>GLS Belgium</h3><p>Shipping</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">How GLS Belgium's ShipIT web services handle shipments, labels, ParcelShops and tracking, why access needs a GLS contract, and how Sendcloud offers GLS to Belgian shops.</p>
+
+<p class="route-meta"> · <a href="/guides/gls-belgium.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="gmail" data-kinds="official" data-text="gmail office and collaboration gmail mcp server gmail google an agent can work with the signed-in user's gmail messages and settings, such as creating filters, within the oauth scopes granted.">
 <summary><div class="logo"><span class="mono">G</span></div><div class="sw-name"><h3>Gmail</h3><p>Office and collaboration</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1089,6 +1133,14 @@
 <p class="route-sum">An agent can plan and draft posts (Perch), triage the social inbox (Nest), and get listening insights (Lumen, Parliament) from the user's Hootsuite account.</p>
 <pre class="cmd"><code>claude mcp add --transport http hootsuite https://mcp.hootsuite.com/perch</code></pre>
 <p class="route-meta">Hootsuite · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://www.hootsuite.com/integrations/mcp">Docs</a></p>
+</div></div></details><details class="sw" id="horus" data-kinds="guide" data-text="horus accounting horus   how to read folders, ledgers, balances and open items of horus office accounting files, and why a server waits on horus confirming who gets credentials and which hosts the per-license api url can have.">
+<summary><div class="logo"><span class="mono">H</span></div><div class="sw-name"><h3>Horus</h3><p>Accounting</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">How to read folders, ledgers, balances and open items of Horus Office accounting files, and why a server waits on Horus confirming who gets credentials and which hosts the per-license API URL can have.</p>
+
+<p class="route-meta"> · <a href="/guides/horus.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="hubspot" data-kinds="official" data-text="hubspot crm hubspot remote mcp server hubspot hubspot an agent can search and read crm records, conversations, analytics and users, and create or update records, activities, marketing content, pipelines, properties and segments within the signed-in user's hubspot permissions.">
 <summary><div class="logo"><span class="mono">H</span></div><div class="sw-name"><h3>HubSpot</h3><p>CRM</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1207,6 +1259,15 @@
 <p class="route-sum">Look up active Belgian enterprises in a local copy of the official KBO Open Data file: by enterprise or VAT number or by name, with legal form, juridical situation, addresses, establishment units, NACE activities with descriptions and contact data.</p>
 <pre class="cmd"><code>claude mcp add kbo -- node belgian-mcp/packages/kbo/dist/stdio.js</code></pre>
 <p class="route-meta">11 tools · run it yourself · None at runtime: reads the official Open Data CSV files that the operator downloads after free registration · <a href="/packages/kbo/README.md">Setup</a></p>
+</div></div></details><details class="sw" id="kiyoh" data-kinds="server" data-text="kiyoh reviews kiyoh (and klantenvertellen)   read a shop's kiyoh or klantenvertellen review score, per-question averages, reviews with replies and removed reviews, per location or location group; with writes on, schedule a review invite e-mail.">
+<summary><div class="logo"><span class="mono">K</span></div><div class="sw-name"><h3>Kiyoh</h3><p>Reviews</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Read a shop's Kiyoh or Klantenvertellen review score, per-question averages, reviews with replies and removed reviews, per location or location group; with writes on, schedule a review invite e-mail.</p>
+<pre class="cmd"><code>claude mcp add --transport http kiyoh https://mcp.vandam.ai/kiyoh/mcp \
+  --header &quot;X-Kiyoh-Api-Token: …&quot;</code></pre>
+<p class="route-meta">7 tools · hosted, read-only · API token (X-Publication-Api-Token header) · <a href="/packages/kiyoh/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="klaviyo" data-kinds="official" data-text="klaviyo email and sms marketing klaviyo mcp server klaviyo klaviyo an agent can work with klaviyo account data such as profiles, lists, segments, campaigns, flows and reporting; adding read-only=true to the url disables all write tools.">
 <summary><div class="logo"><span class="mono">K</span></div><div class="sw-name"><h3>Klaviyo</h3><p>Email and SMS marketing</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1244,6 +1305,14 @@
 <p class="route-sum">An agent can manage lemlist campaigns, search leads and analyse campaign performance for the selected lemlist team.</p>
 <pre class="cmd"><code>claude mcp add --transport http lemlist https://app.lemlist.com/mcp</code></pre>
 <p class="route-meta">lemlist · oauth-dcr · reads and writes · checked 24 Dec 2026 · <a href="https://developer.lemlist.com/mcp/setup">Docs</a></p>
+</div></div></details><details class="sw" id="lengow" data-kinds="server" data-text="lengow marketplace and feed management lengow   read the marketplace orders lengow imported (amazon, bol, zalando and others), follow the actions sent on them, look up each marketplace's order rules and read the product catalogues; with writes on, send accept, refuse, ship or cancel on an order.">
+<summary><div class="logo"><span class="mono">L</span></div><div class="sw-name"><h3>Lengow</h3><p>Marketplace and feed management</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Read the marketplace orders Lengow imported (Amazon, bol, Zalando and others), follow the actions sent on them, look up each marketplace's order rules and read the product catalogues; with writes on, send accept, refuse, ship or cancel on an order.</p>
+<pre class="cmd"><code>claude mcp add lengow -- node belgian-mcp/packages/lengow/dist/stdio.js</code></pre>
+<p class="route-meta">11 tools · run it yourself · API keys (access token + secret) exchanged for a one-hour session token · <a href="/packages/lengow/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="librejustice" data-kinds="official" data-text="librejustice legal (case law) librejustice mcp server librejustice (case law and legal texts of france, belgium, switzerland, luxembourg and others) librejustice an agent can search and fetch court decisions, legal norms and articles as they stood on a date, official journal notices and legal entities across the covered jurisdictions.">
 <summary><div class="logo"><span class="mono">L</span></div><div class="sw-name"><h3>LibreJustice</h3><p>Legal (case law)</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1290,6 +1359,14 @@
 <p class="route-sum">An agent can read ad accounts, campaigns, creatives, audiences, conversions and analytics and create, update or delete campaigns after a one-time LinkedIn OAuth setup.</p>
 <pre class="cmd"><code>claude mcp add linkedin-ads-danielpopamd -- npm install</code></pre>
 <p class="route-meta">danielpopamd · oauth · reads and writes · 25 tools · MIT · checked 24 Dec 2026 · <a href="https://github.com/danielpopamd/linkedin-ads-mcp">Docs</a></p>
+</div></div></details><details class="sw" id="lucca" data-kinds="official" data-text="lucca hr lucca mcp server lucca lucca an agent can read lucca data as the signed-in user: employees, contracts, managers and headcount, departments and legal units, leave dates, balances and requests to approve, working-time rules and overtime, company documents, office occupancy, performance reviews and goals, and hr indicators such as turnover and absenteeism, limited to the scopes granted at consent.">
+<summary><div class="logo"><span class="mono">L</span></div><div class="sw-name"><h3>Lucca</h3><p>HR</p></div>
+<p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="official">
+<p class="route-kind"><span class="k-official">Official</span> Lucca MCP server</p>
+<p class="route-sum">An agent can read Lucca data as the signed-in user: employees, contracts, managers and headcount, departments and legal units, leave dates, balances and requests to approve, working-time rules and overtime, company documents, office occupancy, performance reviews and goals, and HR indicators such as turnover and absenteeism, limited to the scopes granted at consent.</p>
+<pre class="cmd"><code>claude mcp add --transport http lucca https://{account}.ilucca.net/assistant/mcp</code></pre>
+<p class="route-meta">Lucca · oauth · read-only · 94 tools · checked 24 Dec 2026 · <a href="https://developers.luccasoftware.com/documentation/mcp/setup">Docs</a></p>
 </div></div></details><details class="sw" id="lusha" data-kinds="official" data-text="lusha sales prospecting lusha mcp server lusha lusha an agent can search and enrich contacts and companies, get buying signals and lookalikes, score accounts and build workspace tables; it does not send messages or run sequences.">
 <summary><div class="logo"><span class="mono">L</span></div><div class="sw-name"><h3>Lusha</h3><p>Sales prospecting</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1420,6 +1497,15 @@
 <p class="route-sum">An agent can list, filter, create and update contacts, read sales invoices, financial accounts and payments, manage products, projects and time entries, and make custom Moneybird API requests.</p>
 <pre class="cmd"><code>claude mcp add moneybird-vanderheijden86 -- npx moneybird-mcp-server</code></pre>
 <p class="route-meta">vanderheijden86 · api-key · reads and writes · MIT · checked 24 Dec 2026 · <a href="https://github.com/vanderheijden86/moneybird-mcp-server">Docs</a></p>
+</div></div></details><details class="sw" id="myparcel" data-kinds="server" data-text="myparcel shipping myparcel (sendmyparcel.be)   search and track a shop's myparcel or sendmyparcel.be shipments (bpost, dpd, postnl and more) and look up delivery options and pickup points; with writes on, create concept shipments and labels.">
+<summary><div class="logo"><span class="mono">M</span></div><div class="sw-name"><h3>MyParcel</h3><p>Shipping</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Search and track a shop's MyParcel or SendMyParcel.be shipments (bpost, DPD, PostNL and more) and look up delivery options and pickup points; with writes on, create concept shipments and labels.</p>
+<pre class="cmd"><code>claude mcp add --transport http myparcel https://mcp.vandam.ai/myparcel/mcp \
+  --header &quot;X-Myparcel-Api-Key: …&quot;</code></pre>
+<p class="route-meta">9 tools · hosted, read-only · API key (base64, Authorization: bearer header) · <a href="/packages/myparcel/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="n8n" data-kinds="official" data-text="n8n automation n8n instance-level mcp server n8n n8n an agent can search and run workflows enabled for mcp and, from n8n 2.13.0, create and edit workflows and data tables.">
 <summary><div class="logo"><span class="mono">n</span></div><div class="sw-name"><h3>n8n</h3><p>Automation</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1644,6 +1730,14 @@
 <p class="route-sum">An agent can search expenses, find ones missing details, complete them with categories, tags, receipts and notes, act on expenses awaiting review and add them to the export queue; it cannot make payments.</p>
 <pre class="cmd"><code>claude mcp add --transport http pleo https://mcp.pleo.io/mcp</code></pre>
 <p class="route-meta">Pleo · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://developers.pleo.io/docs/current/pleo-mcp/get-started/pleo-mcp-overview">Docs</a></p>
+</div></div></details><details class="sw" id="pointerpro" data-kinds="guide" data-text="pointerpro surveys and assessments pointerpro   how pointerpro's survey and assessment api works (surveys, responses with scores and outcomes, contacts, reports) and why api access needs pointerpro support, so there is no server yet.">
+<summary><div class="logo"><span class="mono">P</span></div><div class="sw-name"><h3>Pointerpro</h3><p>Surveys and assessments</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">How Pointerpro's survey and assessment API works (surveys, responses with scores and outcomes, contacts, reports) and why API access needs Pointerpro support, so there is no server yet.</p>
+
+<p class="route-meta"> · <a href="/guides/pointerpro.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="ponto" data-kinds="server" data-text="ponto bank data (psd2) ponto (isabel group)   read the balances and transactions of a belgian organisation's bank accounts through ponto, find payments by structured communication, counterpart or amount, summarise cash flow, and check bank authorizations; optionally prepare payments that a person then signs in ponto.">
 <summary><div class="logo"><span class="mono">P</span></div><div class="sw-name"><h3>Ponto</h3><p>Bank data (PSD2)</p></div>
 <p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1694,6 +1788,17 @@
 <p class="route-sum">An agent can look up projects, deals and invoices, create and update projects, tasks and time entries, run timers, edit docs and delete records.</p>
 <pre class="cmd"><code>claude mcp add --transport http productive https://mcp.productive.io/mcp</code></pre>
 <p class="route-meta">Productive · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://help.productive.io/en/articles/14817386-mcp-server">Docs</a></p>
+</div></div></details><details class="sw" id="protime" data-kinds="server" data-text="protime time registration and absence protime   read a protime tenant: people, departments, clockings, absences, calculated daily totals and flextime balances, planned assignments, hours-to-validate requests, contracts and absence and shift definitions.">
+<summary><div class="logo"><span class="mono">P</span></div><div class="sw-name"><h3>Protime</h3><p>Time registration and absence</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Read a Protime tenant: people, departments, clockings, absences, calculated daily totals and flextime balances, planned assignments, hours-to-validate requests, contracts and absence and shift definitions.</p>
+<pre class="cmd"><code>claude mcp add --transport http protime https://mcp.vandam.ai/protime/mcp \
+  --header &quot;X-Protime-Tenant: …&quot; \
+  --header &quot;X-Protime-Client-Id: …&quot; \
+  --header &quot;X-Protime-Client-Secret: …&quot;</code></pre>
+<p class="route-meta">12 tools · hosted, read-only · OAuth 2.0 client credentials per tenant (client id and secret issued by Protime) · <a href="/packages/protime/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="qargo" data-kinds="official" data-text="qargo tms transport management (logistics) qargo mcp server qargo tms qargo an agent can read and, if a super admin grants read and write access per user, create, update and delete orders, trips and other tenant records; the first change to a production tenant in a session needs a browser approval.">
 <summary><div class="logo"><span class="mono">Q</span></div><div class="sw-name"><h3>Qargo TMS</h3><p>Transport management (logistics)</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1736,6 +1841,14 @@
 <p class="route-sum">An agent can read employees, contracts, payroll runs and payslips, time off, expenses, contractor invoices and org structure, and employees can use self-service write tools on their own data.</p>
 <pre class="cmd"><code>claude mcp add --transport http remote https://mcp.remote.com/mcp</code></pre>
 <p class="route-meta">Remote Technology Services · oauth-dcr · reads and writes · 51 tools · checked 24 Dec 2026 · <a href="https://developer.remote.com/docs/introduction-to-remote-mcp">Docs</a></p>
+</div></div></details><details class="sw" id="resengo" data-kinds="guide" data-text="resengo restaurant reservations resengo   belgian reservation platform now owned by zenchef; its partner api is closed to new partners, so new work should use the zenchef api instead.">
+<summary><div class="logo"><span class="mono">R</span></div><div class="sw-name"><h3>Resengo</h3><p>Restaurant reservations</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">Belgian reservation platform now owned by Zenchef; its partner API is closed to new partners, so new work should use the Zenchef API instead.</p>
+
+<p class="route-meta"> · <a href="/guides/resengo.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="revolut-fingentic" data-kinds="community" data-text="revolut business banking revolut mcp (fingentic) revolut business fingentic an agent can list accounts and balances, browse transactions, manage counterparties, get exchange rates and move money across 21 tools in eight scopes; defaults to the sandbox. revolut-mcp (firasmosbehi) revolut business firasmosbehi a local go server that lets an agent read balances and transactions and analyse spending; it can optionally create payment drafts that a person sends in the revolut app, and cannot move money. revolut-mcp (samaxbytez) revolut business samaxbytez an agent can use 56 tools for revolut business accounts, transactions, counterparties, payments and transfers; 17 sensitive tools appear only with revolut_enable_sensitive_tools. mcp-revolut-business (trozz) revolut business trozz a self-hosted rust server with oauth 2.1 sign-in, tls, read-only mode and audit log that gives an agent 48 revolut business tools; the three that move money at once need extra opt-in.">
 <summary><div class="logo"><span class="mono">R</span></div><div class="sw-name"><h3>Revolut Business</h3><p>Banking</p></div>
 <p class="sw-routes">4 community</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1857,6 +1970,15 @@
 <p class="route-sum">An agent can work with the SettleMint platform and a deployed use case from an AI editor, such as reading blockchain and smart contract state and helping with project setup.</p>
 <pre class="cmd"><code>claude mcp add settlemint -- npx -y @settlemint/sdk-mcp@latest --path=&lt;project folder&gt; --pat=&lt;personal access token&gt;</code></pre>
 <p class="route-meta">SettleMint · api-key · reads and writes · FSL-1.1-MIT · checked 24 Dec 2026 · <a href="https://github.com/settlemint/sdk/blob/main/sdk/mcp/README.md">Docs</a></p>
+</div></div></details><details class="sw" id="shiftbase" data-kinds="server" data-text="shiftbase staff planning and time registration shiftbase   read a shiftbase account: departments, employees, scheduled and open shifts, timesheets, who is clocked in now, absences with their review checks, absence types and contracts.">
+<summary><div class="logo"><span class="mono">S</span></div><div class="sw-name"><h3>Shiftbase</h3><p>Staff planning and time registration</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Read a Shiftbase account: departments, employees, scheduled and open shifts, timesheets, who is clocked in now, absences with their review checks, absence types and contracts.</p>
+<pre class="cmd"><code>claude mcp add --transport http shiftbase https://mcp.vandam.ai/shiftbase/mcp \
+  --header &quot;X-Shiftbase-Api-Key: …&quot;</code></pre>
+<p class="route-meta">12 tools · hosted, read-only · API key (Authorization: API &lt;key&gt;, from Settings &gt; App center &gt; Public API; needs the App Center Plus add-on) · <a href="/packages/shiftbase/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="shippo" data-kinds="official" data-text="shippo shipping shippo mcp server shippo shippo an agent can compare carrier rates, buy shipping labels, track parcels, validate addresses, handle customs data and process batches on the user's shippo account.">
 <summary><div class="logo"><span class="mono">S</span></div><div class="sw-name"><h3>Shippo</h3><p>Shipping</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -1920,6 +2042,14 @@
 <p class="route-sum">An agent can search and read messages, channels, files and canvases, and send or schedule messages, create canvases and lists, add reactions and upload files as the signed-in user.</p>
 <pre class="cmd"><code>claude mcp add --transport http slack https://mcp.slack.com/mcp</code></pre>
 <p class="route-meta">Slack · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://docs.slack.dev/ai/slack-mcp-server/">Docs</a></p>
+</div></div></details><details class="sw" id="smappee" data-kinds="guide" data-text="smappee energy monitoring and ev charging smappee   how smappee's cloud api exposes service locations, electricity, solar and grid data in 5-minute to quarterly intervals, appliance events and ev charging sessions, and why credentials come only from smappee.">
+<summary><div class="logo"><span class="mono">S</span></div><div class="sw-name"><h3>Smappee</h3><p>Energy monitoring and EV charging</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">How Smappee's cloud API exposes service locations, electricity, solar and grid data in 5-minute to quarterly intervals, appliance events and EV charging sessions, and why credentials come only from Smappee.</p>
+
+<p class="route-meta"> · <a href="/guides/smappee.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="smartschool-abriantolabs" data-kinds="community" data-text="smartschool education (school platform) abrianto smartschool mcp server smartschool abriantolabs an agent can call the school's smartschool v3 webservices api, with every available method exposed as a tool, and destructive operations are off unless the school turns them on. smartschool mcp server (mauro druwel) smartschool maurodruwel a read-only server that lets an agent read a pupil's or parent's smartschool courses, grades, planner, tasks, messages, documents, learning paths and absences. smartschool-mcp (yvan vander sanden) smartschool yvanvds a local server for teachers that lets an agent read and send smartschool messages, manage intradesk files, plan lessons and tests in the planner, edit lesfiches and read or enter skore gradebook data, with approval on every write.">
 <summary><div class="logo"><span class="mono">S</span></div><div class="sw-name"><h3>Smartschool</h3><p>Education (school platform)</p></div>
 <p class="sw-routes">3 community</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -2019,6 +2149,14 @@
 <p class="route-sum">An agent can manage Supabase projects, run SQL, apply migrations and read docs; it can be limited to one project and to read-only.</p>
 <pre class="cmd"><code>claude mcp add --transport http supabase https://mcp.supabase.com/mcp</code></pre>
 <p class="route-meta">Supabase · oauth · reads and writes · Apache-2.0 · checked 24 Dec 2026 · <a href="https://github.com/supabase/mcp">Docs</a></p>
+</div></div></details><details class="sw" id="sweepbright" data-kinds="guide" data-text="sweepbright real estate crm sweepbright   receive published properties by webhook and send leads into a belgian estate agency's crm; the public website api has no list or search endpoints, so there is no server here.">
+<summary><div class="logo"><span class="mono">S</span></div><div class="sw-name"><h3>SweepBright</h3><p>Real estate CRM</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">Receive published properties by webhook and send leads into a Belgian estate agency's CRM; the public Website API has no list or search endpoints, so there is no server here.</p>
+
+<p class="route-meta"> · <a href="/guides/sweepbright.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="tally" data-kinds="official" data-text="tally forms and surveys tally mcp server tally tally an agent can create forms from a description, edit and publish live forms, list and filter forms, and retrieve and analyse submissions.">
 <summary><div class="logo"><span class="mono">T</span></div><div class="sw-name"><h3>Tally</h3><p>Forms and surveys</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -2072,14 +2210,32 @@
 <p class="route-sum">An agent can read and create or update projects, tasks, tickets, documentation and time in Teamwork.com, Teamwork Desk and Teamwork Spaces.</p>
 <pre class="cmd"><code>claude mcp add --transport http teamwork https://mcp.ai.teamwork.com</code></pre>
 <p class="route-meta">Teamwork.com · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://support.teamwork.com/projects/TeamworkAI/use-ai-assistants-teamwork-mcp">Docs</a></p>
-</div></div></details><details class="sw" id="recruitee-appunite" data-kinds="community" data-text="tellent recruitee recruiting recruitee mcp server tellent recruitee appunite an agent can search, filter and summarize recruitee candidates and recruitment data through tools and prompt templates.">
-<summary><div class="logo"><span class="mono">T</span></div><div class="sw-name"><h3>Tellent Recruitee</h3><p>Recruiting</p></div>
-<p class="sw-routes">1 community</p><span class="sw-open" aria-hidden="true">+</span></summary>
-<div class="routes"><div class="route" data-kind="community">
+</div></div></details><details class="sw" id="recruitee" data-kinds="server community" data-text="tellent recruitee recruiting (applicant tracking) tellent recruitee   read a company's recruitee jobs, candidates with their pipeline stage, departments and locations; with writes on, add a candidate to jobs. recruitee mcp server tellent recruitee appunite an agent can search, filter and summarize recruitee candidates and recruitment data through tools and prompt templates.">
+<summary><div class="logo"><span class="mono">T</span></div><div class="sw-name"><h3>Tellent Recruitee</h3><p>Recruiting (applicant tracking)</p></div>
+<p class="sw-routes">VANDAM · 1 community</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Read a company's Recruitee jobs, candidates with their pipeline stage, departments and locations; with writes on, add a candidate to jobs.</p>
+<pre class="cmd"><code>claude mcp add --transport http recruitee https://mcp.vandam.ai/recruitee/mcp \
+  --header &quot;X-Recruitee-Api-Token: …&quot; \
+  --header &quot;X-Recruitee-Company-Id: …&quot;</code></pre>
+<p class="route-meta">7 tools · hosted, read-only · Personal API token (Bearer header) plus company id · <a href="/packages/recruitee/README.md">Setup</a></p>
+</div><div class="route" data-kind="community">
 <p class="route-kind"><span class="k-community">Community</span> Recruitee MCP server</p>
 <p class="route-sum">An agent can search, filter and summarize Recruitee candidates and recruitment data through tools and prompt templates.</p>
 
 <p class="route-meta">appunite · api-key · read-only · checked 24 Dec 2026 · <a href="https://github.com/appunite/recruitee-mcp-server">Docs</a></p>
+</div></div></details><details class="sw" id="ticketmatic" data-kinds="server" data-text="ticketmatic ticketing ticketmatic   read a venue's ticketmatic account: events with seat availability, orders and payment status, ticket buyers, scans, ticket statistics and read-only sql on the public data model; with writes on, add contact remarks and e-mail tickets.">
+<summary><div class="logo"><span class="mono">T</span></div><div class="sw-name"><h3>Ticketmatic</h3><p>Ticketing</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Read a venue's Ticketmatic account: events with seat availability, orders and payment status, ticket buyers, scans, ticket statistics and read-only SQL on the public data model; with writes on, add contact remarks and e-mail tickets.</p>
+<pre class="cmd"><code>claude mcp add --transport http ticketmatic https://mcp.vandam.ai/ticketmatic/mcp \
+  --header &quot;X-Ticketmatic-Account: …&quot; \
+  --header &quot;X-Ticketmatic-Access-Key: …&quot; \
+  --header &quot;X-Ticketmatic-Secret-Key: …&quot;</code></pre>
+<p class="route-meta">14 tools · hosted, read-only · API key pair (access key + secret key, HMAC-SHA256 request signing), issued by Ticketmatic support · <a href="/packages/ticketmatic/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="toggl" data-kinds="official" data-text="toggl track and toggl plan time tracking toggl mcp server toggl track and toggl plan toggl an agent can read plans, capacity and reports, and create or edit tasks, projects, time entries and timesheets, with a confirmation step on each change.">
 <summary><div class="logo"><span class="mono">T</span></div><div class="sw-name"><h3>Toggl Track and Toggl Plan</h3><p>Time tracking</p></div>
 <p class="sw-routes">Official</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -2104,6 +2260,15 @@
 <p class="route-sum">An agent can search and read conversations, contacts and reports, and reply, assign, create, update, merge and delete, acting as the signed-in Trengo user; tools that send, cost money, delete, merge or change access show a preview and run only after approval.</p>
 <pre class="cmd"><code>claude mcp add --transport http trengo https://mcp.trengo.com/mcp</code></pre>
 <p class="route-meta">Trengo · oauth-dcr · reads and writes · 88 tools · checked 24 Dec 2026 · <a href="https://developers.trengo.com/docs/mcp-server">Docs</a></p>
+</div></div></details><details class="sw" id="trustpilot" data-kinds="server" data-text="trustpilot reviews trustpilot   look up any company's trustscore and public reviews by domain, and with an api secret read your own reviews with order references, invitation templates; with writes on, reply to reviews and send review invitations.">
+<summary><div class="logo"><span class="mono">T</span></div><div class="sw-name"><h3>Trustpilot</h3><p>Reviews</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Look up any company's TrustScore and public reviews by domain, and with an API secret read your own reviews with order references, invitation templates; with writes on, reply to reviews and send review invitations.</p>
+<pre class="cmd"><code>claude mcp add --transport http trustpilot https://mcp.vandam.ai/trustpilot/mcp \
+  --header &quot;X-Trustpilot-Api-Key: …&quot;</code></pre>
+<p class="route-meta">14 tools · hosted, read-only · API key (apikey header) for public data; API key + secret (OAuth client credentials) for private reviews and invitations. API access needs the Enterprise plan or the paid API module add-on. · <a href="/packages/trustpilot/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="twikey" data-kinds="server" data-text="twikey payments (sepa direct debit) twikey   look up sepa direct debit mandates, transactions, invoices, payment links, customers, subscriptions and collection batches in twikey; with writes on, invite customers to sign a mandate, create debits, invoices and payment links.">
 <summary><div class="logo"><span class="mono">T</span></div><div class="sw-name"><h3>Twikey</h3><p>Payments (SEPA direct debit)</p></div>
 <p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -2190,6 +2355,14 @@
 <p class="route-sum">An agent can look up businesses, WhatsApp accounts and phone numbers, onboard and register numbers, create, update and delete message templates, configure webhooks and send test messages.</p>
 <pre class="cmd"><code>claude mcp add --transport http whatsapp-business https://mcp.facebook.com/whatsapp_business_tools</code></pre>
 <p class="route-meta">Meta · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp">Docs</a></p>
+</div></div></details><details class="sw" id="whise" data-kinds="guide" data-text="whise real estate crm whise   read an estate agency's properties, appointments and activity history and create contacts (leads); access goes through the whise marketplace with manual activation per agency, so there is no server here.">
+<summary><div class="logo"><span class="mono">W</span></div><div class="sw-name"><h3>Whise</h3><p>Real estate CRM</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">Read an estate agency's properties, appointments and activity history and create contacts (leads); access goes through the Whise Marketplace with manual activation per agency, so there is no server here.</p>
+
+<p class="route-meta"> · <a href="/guides/whise.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="winbooks" data-kinds="server" data-text="winbooks on web accounting winbooks on web   find customers and suppliers, read the chart of accounts, journals, periods, journal entries, account and party transactions, open items (unverified filter) and invoicing documents in a winbooks on web folder; optionally create customers.">
 <summary><div class="logo"><span class="mono">W</span></div><div class="sw-name"><h3>WinBooks on Web</h3><p>Accounting</p></div>
 <p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -2254,6 +2427,16 @@
 <p class="route-sum">An agent can create and read hosted checkouts and payments through the Commerce server, and create and read refunds and disputes through the Operations server, on a Worldline Connect merchant account.</p>
 <pre class="cmd"><code>claude mcp add worldline -- pip install mcp-proxy</code></pre>
 <p class="route-meta">Worldline · oauth · reads and writes · checked 24 Dec 2026 · <a href="https://docs.connect.worldline-solutions.com/documentation/ConnectAI/globalcollect-model-context-protocol-mcp-server">Docs</a></p>
+</div></div></details><details class="sw" id="yesplan" data-kinds="server" data-text="yesplan venue and event planning yesplan   search a venue's events, locations, contacts, resources and bookings with the yesplan query language, read custom data and costings, and pull dataview results; with writes on, change custom data fields.">
+<summary><div class="logo"><span class="mono">Y</span></div><div class="sw-name"><h3>Yesplan</h3><p>Venue and event planning</p></div>
+<p class="sw-routes">VANDAM</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="server">
+<p class="route-kind"><span class="k-server">VANDAM</span></p>
+<p class="route-sum">Search a venue's events, locations, contacts, resources and bookings with the Yesplan query language, read custom data and costings, and pull dataview results; with writes on, change custom data fields.</p>
+<pre class="cmd"><code>claude mcp add --transport http yesplan https://mcp.vandam.ai/yesplan/mcp \
+  --header &quot;X-Yesplan-Url: …&quot; \
+  --header &quot;X-Yesplan-Api-Key: …&quot;</code></pre>
+<p class="route-meta">11 tools · hosted, read-only · API key (api_key query parameter, per installation) · <a href="/packages/yesplan/README.md">Setup</a></p>
 </div></div></details><details class="sw" id="yuki" data-kinds="server community" data-text="yuki accounting yuki   read a company's yuki bookkeeping: open receivables and payables with aging, ledger balances and transactions, bank movements, contacts, archive documents and the accountant's open questions. yuki-mcp (codemill solutions) yuki (nmbrs accounting) codemill-solutions an agent can read yuki administrations, contacts, ledgers and documents over the soap api and, with six write tools, post sales and purchase invoices and journals, upsert contacts and upload documents; yuki_region=be targets belgian yuki. yuki-mcp (dytto) yuki (nmbrs accounting) dytto-ai an agent can call 102 yuki soap operations across accounting, archive, contacts and more against api.yukiworks.be; yuki_read_only=1 hides the 16 tools that change data. fiscai yuki api connector yuki (nmbrs accounting) mnralci an agent can read a yuki administration with 70 read-only tools (ledger, vat, kpis for a dashboard), with an optional booking workflow that needs yuki_write_enabled=ja and confirmation tokens. yuki-mcp (wyre ai) yuki (nmbrs accounting) wyre-ai an agent can read yuki administrations, contacts, ledger, archive, vat and projects for nl and be hosts, with tiered write tools (contacts, documents, projects) and admin ledger-posting tools that need an explicit confirm flag.">
 <summary><div class="logo"><img src="/logos/yuki.png" alt="" width="40" height="40" loading="lazy"></div><div class="sw-name"><h3>Yuki</h3><p>Accounting</p></div>
 <p class="sw-routes">VANDAM · 4 community</p><span class="sw-open" aria-hidden="true">+</span></summary>
@@ -2292,6 +2475,14 @@
 <p class="route-sum">An agent can run actions in thousands of connected apps through Zapier, such as sending messages, creating tasks and updating records.</p>
 <pre class="cmd"><code>claude mcp add --transport http zapier https://mcp.zapier.com/api/v1/connect</code></pre>
 <p class="route-meta">Zapier · oauth · reads and writes · MIT · checked 24 Dec 2026 · <a href="https://docs.zapier.com/mcp/home">Docs</a></p>
+</div></div></details><details class="sw" id="zenchef" data-kinds="guide" data-text="zenchef restaurant reservations zenchef   read and manage reservations, availability, guests, tables and reviews of a restaurant; the api is in the grow plan and its documentation is sent on request, so there is no server here.">
+<summary><div class="logo"><span class="mono">Z</span></div><div class="sw-name"><h3>Zenchef</h3><p>Restaurant reservations</p></div>
+<p class="sw-routes">Guide</p><span class="sw-open" aria-hidden="true">+</span></summary>
+<div class="routes"><div class="route" data-kind="guide">
+<p class="route-kind"><span class="k-guide">Guide</span></p>
+<p class="route-sum">Read and manage reservations, availability, guests, tables and reviews of a restaurant; the API is in the Grow plan and its documentation is sent on request, so there is no server here.</p>
+
+<p class="route-meta"> · <a href="/guides/zenchef.md">Read the guide</a></p>
 </div></div></details><details class="sw" id="zendesk-reminia" data-kinds="community" data-text="zendesk customer support reminia zendesk mcp server zendesk reminia an agent can retrieve and manage zendesk tickets and comments and read help center content, using each operator's own zendesk oauth authorization.">
 <summary><div class="logo"><span class="mono">Z</span></div><div class="sw-name"><h3>Zendesk</h3><p>Customer support</p></div>
 <p class="sw-routes">1 community</p><span class="sw-open" aria-hidden="true">+</span></summary>

@@ -1,0 +1,14 @@
+{
+ "account_id": 1,
+ "action_type": "ship",
+ "carrier": "ups",
+ "created_at": "2024-06-03T07:25:36.690773Z",
+ "id": 117874286,
+ "marketplace": "boulanger",
+ "marketplace_order_id": "1234-ABC",
+ "processed": false,
+ "queued": true,
+ "tracking_number": "123456",
+ "tracking_url": "https://www.ups.com/track?trackNums=123456",
+ "updated_at": "2024-06-03T07:25:36.690798Z"
+}

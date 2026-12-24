@@ -80,6 +80,17 @@ the user before anything that creates, sends, cancels or pays. Some of those ser
 | [yuki](packages/yuki) | Yuki | Accounting | 14 |
 | [teamleader](packages/teamleader) | Teamleader Focus | CRM | 27 |
 | [douano](packages/douano) | Douano | ERP (food & beverage) | 18 |
+| [channable](packages/channable) | Channable | Marketplace / product feeds | 11 |
+| [cheqroom](packages/cheqroom) | Cheqroom | Equipment and asset management | 10 |
+| [kiyoh](packages/kiyoh) | Kiyoh (and Klantenvertellen) | Reviews | 7 |
+| [lengow](packages/lengow) | Lengow | Marketplace and feed management | 11 |
+| [myparcel](packages/myparcel) | MyParcel (SendMyParcel.be) | Shipping | 9 |
+| [protime](packages/protime) | Protime | Time registration and absence | 12 |
+| [recruitee](packages/recruitee) | Tellent Recruitee | Recruiting (applicant tracking) | 7 |
+| [shiftbase](packages/shiftbase) | Shiftbase | Staff planning and time registration | 12 |
+| [ticketmatic](packages/ticketmatic) | Ticketmatic | Ticketing | 14 |
+| [trustpilot](packages/trustpilot) | Trustpilot | Reviews | 14 |
+| [yesplan](packages/yesplan) | Yesplan | Venue and event planning | 11 |
 
 ### Guides (`guides/<slug>.md`)
 
@@ -100,6 +111,16 @@ the user before anything that creates, sends, cancels or pays. Some of those ser
 | [sendcloud](guides/sendcloud.md) | Sendcloud | Shipping | Yes, read + write |
 | [social-secretariats](guides/social-secretariats.md) | Belgian social secretariats (SD Worx, Liantis, Acerta, Partena Professional, Securex) | Payroll | No (see guide) |
 | [staatsblad](guides/staatsblad.md) | Belgisch Staatsblad / Moniteur belge and Justel | Legal (official gazette, legislation, company publications) | No (see guide) |
+| [admisol](guides/admisol.md) | Admisol | Accounting | No (see guide) |
+| [dpd-belgium](guides/dpd-belgium.md) | DPD Belgium (DPD Belux) | Shipping | No (see guide) |
+| [gls-belgium](guides/gls-belgium.md) | GLS Belgium | Shipping | No (see guide) |
+| [horus](guides/horus.md) | Horus | Accounting | No (see guide) |
+| [pointerpro](guides/pointerpro.md) | Pointerpro | Surveys and assessments | No (see guide) |
+| [resengo](guides/resengo.md) | Resengo | Restaurant reservations | No (see guide) |
+| [smappee](guides/smappee.md) | Smappee | Energy monitoring and EV charging | No (see guide) |
+| [sweepbright](guides/sweepbright.md) | SweepBright | Real estate CRM | No (see guide) |
+| [whise](guides/whise.md) | Whise | Real estate CRM | No (see guide) |
+| [zenchef](guides/zenchef.md) | Zenchef | Restaurant reservations | No (see guide) |
 
 ## Trust
 

@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {
+      "id": 945, "position": 1, "status": "published", "title": "Backend Developer", "category": "information_technology",
+      "slug": "backend-developer", "guid": "6bl4y", "lang_code": "nl", "published_at": "2026-11-02T09:00:00Z", "department_id": 95727,
+      "closed_at": null, "education": "master_degree", "employment_type": "fulltime", "experience": "mid_level",
+      "hiring_manager_id": null, "pipeline_template_id": 2438, "recruiter_id": 21775, "followed": false,
+      "mailbox_email": "job.backend-developer@example.test",
+      "candidates_count": 12, "qualified_candidates_count": 9, "hired_candidates_count": 0,
+      "hired_candidates_without_openings_count": 0, "disqualified_candidates_count": 3, "number_of_openings": 1
+    }
+  ],
+  "meta": { "limit": 1000, "page": 1, "total_count": 1 }
+}

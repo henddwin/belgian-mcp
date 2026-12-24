@@ -1,0 +1,21 @@
+{
+  "locationId": "JOUW_LOCATION_ID",
+  "locationName": "Voorbeeld BV",
+  "averageRating": 8.4,
+  "numberReviews": 120,
+  "viewReviewUrl": "https://www.kiyoh.com/reviews/JOUW_LOCATION_ID/voorbeeld",
+  "reviews": [
+    {
+      "reviewId": "REVIEW-ID",
+      "reviewAuthor": "Jan",
+      "city": "Amsterdam",
+      "rating": 9,
+      "reviewLanguage": "nl",
+      "dateSince": "2024-06-01T10:15:00.000+02:00",
+      "reviewContent": [
+        { "questionGroup": "DEFAULT_OVERALL", "questionType": "INT", "rating": "9", "order": 0, "questionTranslation": "Totaalscore" },
+        { "questionGroup": "DEFAULT_ONELINER", "questionType": "TEXT", "rating": "Fijne service", "order": 1, "questionTranslation": "Samenvatting" }
+      ]
+    }
+  ]
+}

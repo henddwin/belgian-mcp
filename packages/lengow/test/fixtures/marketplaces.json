@@ -1,0 +1,177 @@
+{
+ "leroymerlin": {
+  "country": "FRA",
+  "country_iso_a2": "FR",
+  "feed_ids": [
+   1234,
+   1235
+  ],
+  "legacy_code": "leroymerlin",
+  "name": "Leroy Merlin",
+  "orders": {
+   "actions": {
+    "accept": {
+     "args_description": {
+      "line": {
+       "accept_free_values": true,
+       "type": "line_number"
+      }
+     },
+     "optional_args": [
+      "line"
+     ],
+     "status": [
+      "waiting_acceptance"
+     ]
+    },
+    "refund": {
+     "args": [
+      "refund_reason"
+     ],
+     "args_description": {
+      "currency_iso_code": {
+       "accept_free_values": true,
+       "default_value": "EUR",
+       "type": "list",
+       "valid_values": {
+        "ARS": {
+         "label": "ARS"
+        },
+        "AUD": {
+         "label": "AUD"
+        }
+       }
+      },
+      "line": {
+       "accept_free_values": true,
+       "type": "line_number"
+      },
+      "refund_reason": {
+       "accept_free_values": false,
+       "type": "list",
+       "valid_values": {
+        "15": {
+         "label": "Out of stock"
+        },
+        "16": {
+         "label": "Cancelled by the client prior to shipping"
+        }
+       }
+      },
+      "refund_shipping": {
+       "accept_free_values": false,
+       "default_value": "True",
+       "type": "boolean"
+      },
+      "refund_shipping_taxes": {
+       "accept_free_values": false,
+       "default_value": "True",
+       "type": "boolean"
+      },
+      "refund_taxes": {
+       "accept_free_values": false,
+       "default_value": "True",
+       "type": "boolean"
+      }
+     },
+     "optional_args": [
+      "currency_iso_code",
+      "line",
+      "refund_shipping",
+      "refund_shipping_taxes",
+      "refund_taxes"
+     ],
+     "status": [
+      "shipped",
+      "closed"
+     ]
+    },
+    "refuse": {
+     "args_description": {
+      "line": {
+       "accept_free_values": true,
+       "type": "line_number"
+      }
+     },
+     "optional_args": [
+      "line"
+     ],
+     "status": [
+      "waiting_acceptance"
+     ]
+    },
+    "ship": {
+     "args": [
+      "tracking_number"
+     ],
+     "args_description": {
+      "carrier": {
+       "accept_free_values": false,
+       "type": "list",
+       "valid_values": {
+        "BRT": {
+         "label": "IT_BRT Italia"
+        },
+        "DHL": {
+         "label": "FR_DHL"
+        }
+       }
+      },
+      "carrier_name": {
+       "accept_free_values": true,
+       "type": "string"
+      },
+      "tracking_number": {
+       "accept_free_values": true,
+       "type": "string"
+      },
+      "tracking_url": {
+       "accept_free_values": true,
+       "type": "string"
+      }
+     },
+     "optional_args": [
+      "carrier",
+      "carrier_name",
+      "tracking_url"
+     ],
+     "status": [
+      "waiting_shipment"
+     ]
+    }
+   },
+   "carriers": {
+    "BRT": {
+     "label": "IT_BRT Italia"
+    },
+    "DHL": {
+     "label": "FR_DHL"
+    }
+   },
+   "shipping_methods": {
+    "Home Delivery - Express": {
+     "label": "Home Delivery - Express"
+    },
+    "Home Delivery - Standard": {
+     "label": "Home Delivery - Standard"
+    }
+   },
+   "status": {
+    "closed": [
+     "RECEIVED",
+     "CLOSED"
+    ],
+    "new": [
+     "STAGING"
+    ],
+    "refused": [
+     "REFUSED"
+    ],
+    "shipped": [
+     "SHIPPED"
+    ]
+   }
+  },
+  "package": "mp_leroymerlin"
+ }
+}

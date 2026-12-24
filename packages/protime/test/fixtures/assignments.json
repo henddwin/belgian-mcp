@@ -1,0 +1,52 @@
+{
+ "value": [
+  {
+   "id": 1234,
+   "isRejected": false,
+   "person": {
+    "id": 5678
+   },
+   "from": "2025-06-01",
+   "until": "2025-06-01",
+   "startTimeInMinutes": 480,
+   "endTimeInMinutes": 1020,
+   "breakDurationInMinutes": 30,
+   "comments": "Regular shift assignment",
+   "activityLevels": [
+    {
+     "level": 1,
+     "activityDefinition": {
+      "id": "12345678-1234-1234-1234-123456789012"
+     }
+    },
+    {
+     "level": 2,
+     "activityDefinition": {
+      "id": "87654321-4321-4321-4321-210987654321"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1235,
+   "person": {
+    "id": 5679
+   },
+   "from": "2025-06-02",
+   "until": "2025-06-02",
+   "startTimeInMinutes": 540,
+   "endTimeInMinutes": 1080,
+   "breakDurationInMinutes": 60,
+   "comments": "Imported assignment from external system",
+   "activityLevels": [
+    {
+     "level": 1,
+     "activityDefinition": {
+      "id": "b5d1e361-48c4-4b81-9959-2ea6a0b8c043"
+     }
+    }
+   ]
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/assignments?externalReferences=(people,@badgeNumber)&filter=date ge '2025-06-01' and date le '2025-06-30'&continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkFTU0lHTk1FTlQiLCJWYWx1ZSI6MTIzNH1d"
+}

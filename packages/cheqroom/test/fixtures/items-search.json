@@ -1,0 +1,27 @@
+{
+  "count": 1,
+  "docs": [
+    {
+      "_id": "KMoP3xysHcA9iVtbLgNrRH",
+      "status": "available",
+      "name": "A New Item",
+      "brand": "aBrand",
+      "model": "aModel",
+      "category": "xhQSbDZXEN6MQhReHCHBLY",
+      "location": "K2yPo9xpBYRvekLs9rPGKo",
+      "fields": {
+        "Custom Field": "The field value"
+      },
+      "by": "QBw45jhfXdTfrj5cQLEw27",
+      "created": "2025-01-07T12:05:02.711634+00:00",
+      "modified": "2025-01-07T12:05:02.733676+00:00",
+      "codes": [],
+      "barcodes": [],
+      "kind": "simple",
+      "quantity": 1,
+      "geo": null,
+      "address": null,
+      "order": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "locationGroupId": "GROEP_ID",
+    "averageRating": 8.2,
+    "numberReviews": 300,
+    "recommendation": 93,
+    "numberLocations": 3,
+    "last12MonthAverageRating": 8.3,
+    "last12MonthNumberReviews": 110,
+    "last12MonthRecommendation": 94,
+    "locationGroupName": "Voorbeeld Groep",
+    "locationGroupActive": true,
+    "viewReviewUrl": "https://www.kiyoh.com/reviews/GROEP_ID/voorbeeld-groep",
+    "locationGroupQuestionAverage": []
+  }
+]

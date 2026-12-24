@@ -1,0 +1,66 @@
+{
+  "slug": "yesplan",
+  "name": "Yesplan",
+  "category": "Venue and event planning",
+  "site": "https://www.yesplan.be",
+  "status": "server",
+  "auth": "API key (api_key query parameter, per installation)",
+  "summary": "Search a venue's events, locations, contacts, resources and bookings with the Yesplan query language, read custom data and costings, and pull dataview results; with writes on, change custom data fields.",
+  "tools": [
+    {
+      "name": "yesplan_check_connection",
+      "summary": "Proves the key works on the installation and says whether writes are on.",
+      "write": false
+    },
+    {
+      "name": "yesplan_search_events",
+      "summary": "Events matching a Yesplan query (e.g. date:#thisweek), with times and locations, paged.",
+      "write": false
+    },
+    {
+      "name": "yesplan_get_event",
+      "summary": "One event in full by id, optionally with custom data fields.",
+      "write": false
+    },
+    {
+      "name": "yesplan_search_entities",
+      "summary": "Groups, contacts, resources, placeholders, locations or bookings matching a query, paged.",
+      "write": false
+    },
+    {
+      "name": "yesplan_get_entity",
+      "summary": "One group, contact, resource, placeholder, location or booking by id.",
+      "write": false
+    },
+    {
+      "name": "yesplan_get_custom_data",
+      "summary": "Custom data fields of one object, all or by keyword, or values only.",
+      "write": false
+    },
+    {
+      "name": "yesplan_get_costings",
+      "summary": "Cost and price data of an event or group, optionally summarized per resource group.",
+      "write": false
+    },
+    {
+      "name": "yesplan_request_dataview",
+      "summary": "Starts (or reuses) the computation of a dataview result and returns its id and status.",
+      "write": false
+    },
+    {
+      "name": "yesplan_get_dataview_status",
+      "summary": "Status of a dataview result: running, success or failed, row count and page size.",
+      "write": false
+    },
+    {
+      "name": "yesplan_get_dataview_result",
+      "summary": "Rows of a ready dataview result, from..to, at most 750 per call.",
+      "write": false
+    },
+    {
+      "name": "yesplan_update_custom_data",
+      "summary": "Writes: overwrites custom data field values on an event, group, contact, location, resource or booking.",
+      "write": true
+    }
+  ]
+}

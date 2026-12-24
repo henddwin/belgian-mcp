@@ -1,0 +1,44 @@
+{
+ "value": [
+  {
+   "changeVersion": "0002C7HF0000248DE192",
+   "id": 721,
+   "name": {
+    "default": "External staff",
+    "translations": {
+     "en-GB": "External staff",
+     "fr-FR": "Personnel externe",
+     "es-ES": "Personal externo"
+    }
+   },
+   "externalCode": "ExtSt_01"
+  },
+  {
+   "changeVersion": "0001D8JK0000379FA203",
+   "id": 723,
+   "name": {
+    "default": "R&D",
+    "translations": {
+     "en-GB": "R&D",
+     "fr-FR": "R&D",
+     "es-ES": "R&D"
+    }
+   },
+   "externalCode": "RD_01"
+  },
+  {
+   "changeVersion": "0003E9LM000048AFB314",
+   "id": 725,
+   "name": {
+    "default": "Sales",
+    "translations": {
+     "en-GB": "Sales",
+     "fr-FR": "Ventes",
+     "es-ES": "Ventas"
+    }
+   },
+   "externalCode": "Sal_01"
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/departments?continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkNPVU5URVIiLCJWYWx1ZSI6Mjg0OH1d"
+}

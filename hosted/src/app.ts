@@ -61,9 +61,11 @@ export const UPSTREAM_DOMAINS: Record<string, string[]> = {
   clearfacts: ["clearfacts.be"],
   douano: ["douano.com"],
   "exact-online": ["exactonline.be", "exactonline.nl", "exactonline.co.uk", "exactonline.de", "exactonline.fr", "exactonline.es", "exactonline.com"],
+  myparcel: ["myparcel.nl", "sendmyparcel.be"],
   silverfin: ["getsilverfin.com"],
   twikey: ["twikey.com"],
   winbooks: ["winbooksonweb.be", "winbooksapis.be"],
+  yesplan: ["yesplan.be"],
 };
 
 const URL_VAR = /(_URL|_HOST|_BASE)$/;

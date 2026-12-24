@@ -1,0 +1,10 @@
+{
+  "slug": "gls-belgium",
+  "name": "GLS Belgium",
+  "category": "Shipping",
+  "site": "https://gls-group.com/BE/en/home/",
+  "status": "guide",
+  "auth": "ShipIT web services: HTTP Basic user from GLS Field IT (OAuth app on the GLS Developer Portal for ShipIT Farm); needs a GLS business customer contract",
+  "summary": "How GLS Belgium's ShipIT web services handle shipments, labels, ParcelShops and tracking, why access needs a GLS contract, and how Sendcloud offers GLS to Belgian shops.",
+  "tools": []
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "recruitee",
+  "name": "Tellent Recruitee",
+  "category": "Recruiting (applicant tracking)",
+  "site": "https://recruitee.com",
+  "status": "server",
+  "auth": "Personal API token (Bearer header) plus company id",
+  "summary": "Read a company's Recruitee jobs, candidates with their pipeline stage, departments and locations; with writes on, add a candidate to jobs.",
+  "tools": [
+    { "name": "recruitee_check_connection", "summary": "Whether the token and company id work, the number of departments and whether writes are on.", "write": false },
+    { "name": "recruitee_list_offers", "summary": "Jobs and talent pools by status, department, location, recruiter or hiring manager, with optional candidate counters.", "write": false },
+    { "name": "recruitee_get_offer", "summary": "One job with its full record, salary, candidate counts and pipeline stages.", "write": false },
+    { "name": "recruitee_search_candidates", "summary": "Candidates by free text or Recruitee filters, with their jobs, current stage, disqualification and GDPR retention date.", "write": false },
+    { "name": "recruitee_list_departments", "summary": "Departments with id, name and number of offers.", "write": false },
+    { "name": "recruitee_list_locations", "summary": "Office locations with address, country code and optional active offer counts.", "write": false },
+    { "name": "recruitee_create_candidate", "summary": "Writes: adds a candidate by hand (name, contact details, CV link), optionally on jobs in their default stage.", "write": true }
+  ]
+}

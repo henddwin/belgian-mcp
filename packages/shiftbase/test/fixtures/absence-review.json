@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "message": "Enough accrued or projected balance by the end of the year or contract.",
+   "status": "pass"
+  },
+  {
+   "message": "Requested hours match contract or schedule.",
+   "status": "pass"
+  },
+  {
+   "message": "Overlapping or adjacent absences exist.",
+   "status": "warning"
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "f9be9fcef",
+  "user_refreshed_at": "2022-07-07 14:25:03"
+ }
+}

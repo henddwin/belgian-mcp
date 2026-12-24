@@ -1,0 +1,12 @@
+{
+  "links": [{ "href": "https://api.trustpilot.com/v1/business-units/507f191e810c19729de860ea", "method": "GET", "rel": "self" }],
+  "id": "507f191e810c19729de860ea",
+  "displayName": "Trustpilot",
+  "name": { "identifying": "trustpilot.com", "referring": ["trustpilot.com", "www.trustpilot.com"] },
+  "websiteUrl": "http://www.trustpilot.com",
+  "country": "DK",
+  "numberOfReviews": { "total": 14, "usedForTrustScoreCalculation": 12, "oneStar": 2, "twoStars": 3, "threeStars": 2, "fourStars": 5, "fiveStars": 2 },
+  "status": "active",
+  "score": { "trustScore": 4.6, "stars": 4.5 },
+  "badFit": true
+}

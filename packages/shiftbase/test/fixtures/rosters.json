@@ -1,0 +1,67 @@
+{
+ "data": [
+  {
+   "Roster": {
+    "id": "20657072",
+    "occurrence_id": "20657072:2022-05-27",
+    "department_id": "33209",
+    "team_id": "63983",
+    "shift_id": "252292",
+    "user_id": "233039",
+    "date": "2022-05-27",
+    "starttime": "08:00:00",
+    "endtime": "16:30:00",
+    "hide_end_time": false,
+    "break": "30",
+    "paid_break": "0",
+    "description": "",
+    "custom_fields": "",
+    "recurring": false,
+    "color": "#0696bb",
+    "name": "LF",
+    "loaned": false,
+    "total": 8,
+    "salary": 0,
+    "coc": 0,
+    "hours": 8,
+    "published": true
+   },
+   "Exchange": null
+  },
+  {
+   "Roster": {
+    "id": "20657078",
+    "occurrence_id": "20657078:2022-05-28",
+    "department_id": "33209",
+    "team_id": "63983",
+    "shift_id": "252295",
+    "user_id": "233039",
+    "date": "2022-05-28",
+    "starttime": "09:30:00",
+    "endtime": "18:00:00",
+    "hide_end_time": false,
+    "break": "30",
+    "paid_break": "0",
+    "description": "",
+    "custom_fields": "",
+    "recurring": false,
+    "color": "#2a71b0",
+    "name": "LS",
+    "loaned": false,
+    "total": 8,
+    "salary": 0,
+    "coc": 0,
+    "hours": 8,
+    "published": true
+   },
+   "Exchange": null
+  }
+ ],
+ "meta": {
+  "status": "ok",
+  "status_message": "",
+  "feedback": [],
+  "version": "b9240cec2",
+  "user_refreshed_at": "2022-05-27 09:09:47"
+ }
+}

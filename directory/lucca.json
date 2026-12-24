@@ -1,0 +1,32 @@
+{
+  "slug": "lucca",
+  "name": "Lucca MCP server",
+  "software": "Lucca",
+  "vendor": "Lucca",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "Lucca",
+  "endpoint": "https://{account}.ilucca.net/assistant/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.luccasoftware.com/documentation/mcp/setup",
+  "auth": "oauth",
+  "access": "read",
+  "tools": 94,
+  "license": null,
+  "belgian_relevance": "Lucca is a French HR suite for employee files, leave and absences, time tracking, performance reviews and expenses, sold to European companies; Belgian use is not stated on Lucca's own pages.",
+  "summary": "An agent can read Lucca data as the signed-in user: employees, contracts, managers and headcount, departments and legal units, leave dates, balances and requests to approve, working-time rules and overtime, company documents, office occupancy, performance reviews and goals, and HR indicators such as turnover and absenteeism, limited to the scopes granted at consent.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.luccasoftware.com/documentation/mcp/tools",
+  "unverified": [
+    "Lucca labels the MCP server beta: tools may be added, renamed or removed without notice.",
+    "The tools page says every tool is read-only (94 available, 31 planned), but the setup page lists a leave-requests.readwrite scope for creating leave requests; no write tool is listed.",
+    "The role permission 'Connect an AI agent to the lucca MCP' is required; whether it depends on the Lucca plan is not stated.",
+    "Claude, ChatGPT, Codex, VS Code, Zed, Goose and Grok register themselves (Codex through a client metadata URL); Cursor and Gemini CLI need a personal client id and secret made under My account > Connected AI. Whether self-registration is DCR or CIMD for Claude is not stated.",
+    "The endpoint is per account on ilucca.net; whether Swiss accounts (ilucca.ch) use the same path is not stated.",
+    "Use by Belgian companies is not stated on Lucca's own sites (lucca-software.com, lucca.fr), which list France, Spain, Germany and Switzerland."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "value": [
+  {
+   "changeVersion": "0001AC120000B045009F",
+   "id": 1010,
+   "name": {
+    "default": "Vacation",
+    "translations": {
+     "EN": "Vacation",
+     "NL": "Vakantie",
+     "FR": "Vacances"
+    }
+   },
+   "code": "VAC",
+   "friendlyName": {
+    "default": "Annual Vacation",
+    "translations": {
+     "EN": "Annual Vacation",
+     "NL": "Jaarlijkse Vakantie",
+     "FR": "Vacances annuelles"
+    }
+   },
+   "friendlyCode": {
+    "default": "VAC2025",
+    "translations": {
+     "EN": "VAC2025",
+     "NL": "VAK2025",
+     "FR": "VAC2025"
+    }
+   },
+   "allowedDurations": [
+    "FullDay",
+    "HalfDay"
+   ],
+   "isEnabled": true,
+   "isReasonForClocking": false,
+   "absenceGroup": {
+    "id": 3
+   }
+  },
+  {
+   "changeVersion": "00000979000092380003",
+   "id": 2846,
+   "name": {
+    "default": "ANCIËNNITEIT",
+    "translations": {
+     "EN": "SENIORITY",
+     "FR": "ANCIENNETÉ"
+    }
+   },
+   "code": "AND",
+   "friendlyName": {
+    "default": "ANCIËNNITEIT",
+    "translations": {
+     "en": "SENIORITY",
+     "fr": "ANCIENNETÉ"
+    }
+   },
+   "friendlyCode": {
+    "default": "AND",
+    "translations": {
+     "en": "SEN",
+     "fr": "ANC"
+    }
+   },
+   "allowedDurations": [
+    "Interval",
+    "Duration"
+   ],
+   "isEnabled": true,
+   "isReasonForClocking": true,
+   "absenceGroup": {
+    "id": 2
+   }
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/absence-definitions?externalReferences=(absence-groups,groupReference)&continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkNPVU5URVIiLCJWYWx1ZSI6Mjg0OH1d"
+}

@@ -1,0 +1,17 @@
+{
+ "offers": [
+  {
+   "client_id": "2026523",
+   "created": "2022-04-19T07:18:44.436934+00:00",
+   "gtin": "1234567890123",
+   "id": 2251,
+   "modified": "2022-04-19T07:18:44.436934+00:00",
+   "price": 10.5,
+   "project_id": -1,
+   "stock": 0,
+   "stock_tracking": true,
+   "title": "test title"
+  }
+ ],
+ "total": 1
+}

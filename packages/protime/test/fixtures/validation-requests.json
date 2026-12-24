@@ -1,0 +1,65 @@
+{
+ "value": [
+  {
+   "changeVersion": "0001E7C5000098FA0013",
+   "id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+   "person": {
+    "id": 123
+   },
+   "date": "2025-01-15",
+   "durations": [
+    {
+     "id": 1,
+     "startTimeInMinutes": 480,
+     "endTimeInMinutes": 720,
+     "durationInMinutes": 240,
+     "originalDurationInMinutes": 240
+    }
+   ],
+   "status": "Requested",
+   "requested": {
+    "person": {
+     "id": 456
+    },
+    "requestedAt": "2025-01-16T09:01:01.376+00:00"
+   },
+   "isStale": false,
+   "conversation": [
+    {
+     "person": {
+      "id": 456
+     },
+     "commentedAt": "2025-01-19T10:25:01.376+00:00",
+     "comment": "ad-hoc question"
+    }
+   ]
+  },
+  {
+   "changeVersion": "0001E7C5000098FA0014",
+   "id": "9c858901-8a57-4791-81fe-4c455b099bc9",
+   "person": {
+    "id": 124
+   },
+   "date": "2025-01-16",
+   "durations": [
+    {
+     "id": 2,
+     "startTimeInMinutes": 540,
+     "endTimeInMinutes": 780,
+     "durationInMinutes": 240,
+     "originalDurationInMinutes": 180
+    }
+   ],
+   "status": "Approved",
+   "requested": {
+    "person": {
+     "id": 457
+    },
+    "requestedAt": "2025-01-17T08:30:00+00:00"
+   },
+   "isStale": false,
+   "conversation": []
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/hours-to-validate-requests?filter=date ge '2025-01-01' and date le '2025-01-31'&continuationToken=W3siVGFibGVBbGlhcyI6InEiLCJGaWVsZCI6IkNPVU5URVIiLCJWYWx1ZSI6Mjg0OH1d"
+}

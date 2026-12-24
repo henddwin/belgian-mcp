@@ -1,0 +1,6 @@
+{
+ "error": {
+  "code": "NotFound",
+  "message": "No data was found for the request"
+ }
+}

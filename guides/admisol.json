@@ -1,0 +1,10 @@
+{
+  "slug": "admisol",
+  "name": "Admisol",
+  "category": "Accounting",
+  "site": "https://admisol.be",
+  "status": "guide",
+  "auth": "No public API documentation; webservices are mentioned but not documented",
+  "summary": "What Admisol is, how data gets in and out (integrations, XML and Excel import, CODA, Peppol), and why no server can be built without public API docs.",
+  "tools": []
+}

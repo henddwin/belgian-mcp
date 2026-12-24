@@ -1,0 +1,1 @@
+{ "httpCode": "400", "errorCode": "BAD_REQUEST", "id": "00000000-0000-0000-0000-000000000001", "detailedError": [{ "errorCode": "INVITATION_ALREADY_PLACED", "message": "An invitation has already been sent to this email address in the last 30 days" }] }

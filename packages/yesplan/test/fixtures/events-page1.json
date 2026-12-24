@@ -1,0 +1,10 @@
+{
+  "pagination": {
+    "next": "https://theater.yesplan.be/api/events?page=2&book=1018634753",
+    "expires": "2014-02-17T15:26:14+01:00"
+  },
+  "data": [
+    { "id": "58287617-1368693346", "url": "https://theater.yesplan.be/api/event/58287617-1368693346", "name": "New Event" },
+    { "id": "68268033-1369725038", "url": "https://theater.yesplan.be/api/event/68268033-1369725038" }
+  ]
+}

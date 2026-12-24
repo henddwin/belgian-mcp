@@ -6,6 +6,8 @@ import * as basisregisters from "@belgian-mcp/basisregisters/dist/hosted.js";
 import * as belgium from "@belgian-mcp/belgium/dist/hosted.js";
 import * as bol from "@belgian-mcp/bol/dist/hosted.js";
 import * as bpost from "@belgian-mcp/bpost/dist/hosted.js";
+import * as channable from "@belgian-mcp/channable/dist/hosted.js";
+import * as cheqroom from "@belgian-mcp/cheqroom/dist/hosted.js";
 import * as clearfacts from "@belgian-mcp/clearfacts/dist/hosted.js";
 import * as combell from "@belgian-mcp/combell/dist/hosted.js";
 import * as companyweb from "@belgian-mcp/companyweb/dist/hosted.js";
@@ -16,19 +18,28 @@ import * as exactOnline from "@belgian-mcp/exact-online/dist/hosted.js";
 import * as flexmail from "@belgian-mcp/flexmail/dist/hosted.js";
 import * as fluvius from "@belgian-mcp/fluvius/dist/hosted.js";
 import * as kbo from "@belgian-mcp/kbo/dist/hosted.js";
+import * as kiyoh from "@belgian-mcp/kiyoh/dist/hosted.js";
+import * as lengow from "@belgian-mcp/lengow/dist/hosted.js";
 import * as lightspeed from "@belgian-mcp/lightspeed/dist/hosted.js";
 import * as mobilityBe from "@belgian-mcp/mobility-be/dist/hosted.js";
+import * as myparcel from "@belgian-mcp/myparcel/dist/hosted.js";
 import * as nbbCbso from "@belgian-mcp/nbb-cbso/dist/hosted.js";
 import * as octopus from "@belgian-mcp/octopus/dist/hosted.js";
 import * as officient from "@belgian-mcp/officient/dist/hosted.js";
 import * as ponto from "@belgian-mcp/ponto/dist/hosted.js";
+import * as protime from "@belgian-mcp/protime/dist/hosted.js";
+import * as recruitee from "@belgian-mcp/recruitee/dist/hosted.js";
+import * as shiftbase from "@belgian-mcp/shiftbase/dist/hosted.js";
 import * as silverfin from "@belgian-mcp/silverfin/dist/hosted.js";
 import * as strobbo from "@belgian-mcp/strobbo/dist/hosted.js";
 import * as teamleader from "@belgian-mcp/teamleader/dist/hosted.js";
+import * as ticketmatic from "@belgian-mcp/ticketmatic/dist/hosted.js";
+import * as trustpilot from "@belgian-mcp/trustpilot/dist/hosted.js";
 import * as twikey from "@belgian-mcp/twikey/dist/hosted.js";
 import * as vdab from "@belgian-mcp/vdab/dist/hosted.js";
 import * as vlaamseCodex from "@belgian-mcp/vlaamse-codex/dist/hosted.js";
 import * as winbooks from "@belgian-mcp/winbooks/dist/hosted.js";
+import * as yesplan from "@belgian-mcp/yesplan/dist/hosted.js";
 import * as yuki from "@belgian-mcp/yuki/dist/hosted.js";
 
 export const MODULES: Record<string, HostedModule> = {
@@ -38,6 +49,8 @@ export const MODULES: Record<string, HostedModule> = {
   "belgium": belgium as HostedModule,
   "bol": bol as HostedModule,
   "bpost": bpost as HostedModule,
+  "channable": channable as HostedModule,
+  "cheqroom": cheqroom as HostedModule,
   "clearfacts": clearfacts as HostedModule,
   "combell": combell as HostedModule,
   "companyweb": companyweb as HostedModule,
@@ -48,18 +61,27 @@ export const MODULES: Record<string, HostedModule> = {
   "flexmail": flexmail as HostedModule,
   "fluvius": fluvius as HostedModule,
   "kbo": kbo as HostedModule,
+  "kiyoh": kiyoh as HostedModule,
+  "lengow": lengow as HostedModule,
   "lightspeed": lightspeed as HostedModule,
   "mobility-be": mobilityBe as HostedModule,
+  "myparcel": myparcel as HostedModule,
   "nbb-cbso": nbbCbso as HostedModule,
   "octopus": octopus as HostedModule,
   "officient": officient as HostedModule,
   "ponto": ponto as HostedModule,
+  "protime": protime as HostedModule,
+  "recruitee": recruitee as HostedModule,
+  "shiftbase": shiftbase as HostedModule,
   "silverfin": silverfin as HostedModule,
   "strobbo": strobbo as HostedModule,
   "teamleader": teamleader as HostedModule,
+  "ticketmatic": ticketmatic as HostedModule,
+  "trustpilot": trustpilot as HostedModule,
   "twikey": twikey as HostedModule,
   "vdab": vdab as HostedModule,
   "vlaamse-codex": vlaamseCodex as HostedModule,
   "winbooks": winbooks as HostedModule,
+  "yesplan": yesplan as HostedModule,
   "yuki": yuki as HostedModule,
 };

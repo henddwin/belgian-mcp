@@ -1,0 +1,6 @@
+{
+ "error": {
+  "code": 400,
+  "message": "Authentication error - Secret is not accepted"
+ }
+}

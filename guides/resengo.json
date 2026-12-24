@@ -1,0 +1,10 @@
+{
+  "slug": "resengo",
+  "name": "Resengo",
+  "category": "Restaurant reservations",
+  "site": "https://www.zenchef.com",
+  "status": "guide",
+  "auth": "Partner subscription key (subscription-key header) plus a company token; closed to new partners since the Zenchef acquisition",
+  "summary": "Belgian reservation platform now owned by Zenchef; its partner API is closed to new partners, so new work should use the Zenchef API instead.",
+  "tools": []
+}

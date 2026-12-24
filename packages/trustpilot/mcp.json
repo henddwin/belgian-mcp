@@ -1,0 +1,25 @@
+{
+  "slug": "trustpilot",
+  "name": "Trustpilot",
+  "category": "Reviews",
+  "site": "https://business.trustpilot.com",
+  "status": "server",
+  "auth": "API key (apikey header) for public data; API key + secret (OAuth client credentials) for private reviews and invitations. API access needs the Enterprise plan or the paid API module add-on.",
+  "summary": "Look up any company's TrustScore and public reviews by domain, and with an API secret read your own reviews with order references, invitation templates; with writes on, reply to reviews and send review invitations.",
+  "tools": [
+    { "name": "trustpilot_get_status", "summary": "Checks the API key (and the secret, by getting a token) and says which parts are configured.", "write": false },
+    { "name": "trustpilot_find_business_unit", "summary": "Business unit for a website domain: id, TrustScore, stars and review counts per star.", "write": false },
+    { "name": "trustpilot_search_business_units", "summary": "Business units matching a name, optionally in one country, with ids and domains.", "write": false },
+    { "name": "trustpilot_get_business_unit", "summary": "One business unit by id: TrustScore, stars, review counts, website and country.", "write": false },
+    { "name": "trustpilot_get_business_unit_profile", "summary": "Public profile: company name, contact details, address, description, claimed and subscriber flags.", "write": false },
+    { "name": "trustpilot_get_review_links", "summary": "Profile URL and review-writing (evaluate) URL in a locale such as nl-BE.", "write": false },
+    { "name": "trustpilot_list_reviews", "summary": "Public reviews by stars, language and reply state, sorted by date or stars.", "write": false },
+    { "name": "trustpilot_get_review", "summary": "One public review in full, with the company reply.", "write": false },
+    { "name": "trustpilot_list_private_reviews", "summary": "Reviews with private fields (status, reference id, customer e-mail, tags) by filters and date window.", "write": false },
+    { "name": "trustpilot_get_private_review", "summary": "One review with its private fields and report data.", "write": false },
+    { "name": "trustpilot_list_invitation_templates", "summary": "Invitation e-mail templates with id, name, locale and type.", "write": false },
+    { "name": "trustpilot_reply_to_review", "summary": "Writes: publishes the company's public reply under a review.", "write": true },
+    { "name": "trustpilot_create_invitation_link", "summary": "Writes: creates a unique review invitation link for one customer (counts against the invitation allowance).", "write": true },
+    { "name": "trustpilot_send_email_invitation", "summary": "Writes: has Trustpilot e-mail one customer a service review invitation.", "write": true }
+  ]
+}

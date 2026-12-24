@@ -1,6 +1,6 @@
 # Belgian software library
 
-> An open collection for AI agents working with the software Belgian companies run on: a checked directory of official, community and VANDAM MCP servers (234 tools), a kit to build missing servers, and recipes that combine them. Open source (MIT) at https://github.com/henddwin/belgian-mcp. Everything in the library is read-only by default.
+> An open collection for AI agents working with the software Belgian companies run on: a checked directory of official, community and VANDAM MCP servers (255 tools), a kit to build missing servers, and recipes that combine them. Open source (MIT) at https://github.com/henddwin/belgian-mcp. Everything in the library is read-only by default.
 
 Start with [AGENTS.md](https://mcp.vandam.ai/AGENTS.md). Connect [https://mcp.vandam.ai/mcp](https://mcp.vandam.ai/mcp) (keyless, streamable HTTP) to search this directory, read recipes and check Belgian enterprise, VAT, IBAN and OGM numbers from inside your agent.
 
@@ -36,6 +36,8 @@ Official servers are listed first; community servers are third-party code.
   - guide: https://mcp.vandam.ai/guides/accountable.md
 - ActiveCampaign (Email marketing and CRM)
   - official (ActiveCampaign): https://mcp.app-us1.com/mcp, auth oauth, read-write
+- Admisol (Accounting)
+  - guide: https://mcp.vandam.ai/guides/admisol.md
 - Adyen (Payments)
   - official (Adyen): npx -y @adyen/mcp --env=TEST, auth api-key, read-write
 - Ahrefs (SEO)
@@ -142,6 +144,10 @@ Official servers are listed first; community servers are third-party code.
   - community (kanopi): npx @kanopi/campaign-monitor-mcp, auth api-key, read-write
 - Canva (Design)
   - official (Canva): https://mcp.canva.com/mcp, auth oauth, read-write
+- Channable (Marketplace / product feeds)
+  - VANDAM server, 11 tools, hosted read-only at https://mcp.vandam.ai/channable/mcp (send X-Channable-Api-Token, X-Channable-Company-Id): https://mcp.vandam.ai/packages/channable/AGENTS.md
+- Cheqroom (Equipment and asset management)
+  - VANDAM server, 10 tools, hosted read-only at https://mcp.vandam.ai/cheqroom/mcp (send X-Cheqroom-Api-Key, X-Cheqroom-User-Id): https://mcp.vandam.ai/packages/cheqroom/AGENTS.md
 - Chift unified API (Unified API)
   - official (Chift): https://mcp.chift.eu/mcp, auth oauth-dcr, read-write
 - ClearFacts (Accounting)
@@ -198,6 +204,8 @@ Official servers are listed first; community servers are third-party code.
   - official (Docusign): https://mcp.docusign.com/mcp, auth oauth, read-write
 - Douano (ERP (food & beverage))
   - VANDAM server, 18 tools, hosted read-only at https://mcp.vandam.ai/douano/mcp (send X-Douano-Base-Url, X-Douano-Access-Token): https://mcp.vandam.ai/packages/douano/AGENTS.md
+- DPD Belgium (Shipping)
+  - guide: https://mcp.vandam.ai/guides/dpd-belgium.md
 - Dropbox (File storage)
   - official (Dropbox): https://mcp.dropbox.com/mcp, auth oauth-dcr, read-write
 - e-invoice.be (E-invoicing)
@@ -254,6 +262,8 @@ Official servers are listed first; community servers are third-party code.
   - official (GitLab): https://gitlab.com/api/v4/mcp, auth oauth-dcr, read-write
 - GLEIF LEI database (Company information)
   - community (olgasafonova): go install github.com/olgasafonova/gleif-mcp-server@latest, auth none, read
+- GLS Belgium (Shipping)
+  - guide: https://mcp.vandam.ai/guides/gls-belgium.md
 - Gmail (Office and collaboration)
   - official (Google): https://gmailmcp.googleapis.com/mcp/v1, auth oauth, read-write
 - GoCardless (Payments (direct debit))
@@ -284,6 +294,8 @@ Official servers are listed first; community servers are third-party code.
   - official (HiBob): https://apidocs.hibob.com/docs/hibob-mcp-server.md, auth oauth, read-write
 - Hootsuite (Social media management)
   - official (Hootsuite): https://mcp.hootsuite.com/perch, auth oauth, read-write
+- Horus (Accounting)
+  - guide: https://mcp.vandam.ai/guides/horus.md
 - HubSpot (CRM)
   - official (HubSpot): https://mcp.hubspot.com, auth oauth, read-write
 - iBanFirst (Banking)
@@ -312,6 +324,8 @@ Official servers are listed first; community servers are third-party code.
   - official (Katana): https://mcp.katanamrp.com, auth oauth, read-write
 - KBO / BCE Open Data (Company register)
   - VANDAM server, 11 tools, run it yourself: https://mcp.vandam.ai/packages/kbo/AGENTS.md
+- Kiyoh (Reviews)
+  - VANDAM server, 7 tools, hosted read-only at https://mcp.vandam.ai/kiyoh/mcp (send X-Kiyoh-Api-Token): https://mcp.vandam.ai/packages/kiyoh/AGENTS.md
 - Klaviyo (Email and SMS marketing)
   - official (Klaviyo): https://mcp.klaviyo.com/mcp, auth oauth-cimd, read-write
 - Lansweeper (IT asset management)
@@ -321,6 +335,8 @@ Official servers are listed first; community servers are third-party code.
   - official (Online Solution Attorney SRL (LawgiSkill)): https://connect.lawgi.tech/mcp, auth oauth-dcr, read
 - lemlist (Sales outreach)
   - official (lemlist): https://app.lemlist.com/mcp, auth oauth-dcr, read-write
+- Lengow (Marketplace and feed management)
+  - VANDAM server, 11 tools, run it yourself: https://mcp.vandam.ai/packages/lengow/AGENTS.md
 - LibreJustice (Legal (case law))
   - official (librejustice): https://librejustice.fr/mcp, auth oauth-dcr, read
 - Lightspeed Restaurant (Restaurant POS)
@@ -332,6 +348,8 @@ Official servers are listed first; community servers are third-party code.
   - community (stickerdaniel): uvx mcp-server-linkedin@latest, auth other, read-write
 - LinkedIn Ads (Advertising)
   - community (danielpopamd): npm install, auth oauth, read-write
+- Lucca (HR)
+  - official (Lucca): https://{account}.ilucca.net/assistant/mcp, auth oauth, read
 - Lusha (Sales prospecting)
   - official (Lusha): https://mcp.lusha.com/mcp, auth oauth, read-write
 - Luzmo (Embedded analytics)
@@ -364,6 +382,8 @@ Official servers are listed first; community servers are third-party code.
   - official (monday.com): https://mcp.monday.com/mcp, auth oauth, read-write
 - Moneybird (Accounting (small businesses))
   - community (vanderheijden86): npx moneybird-mcp-server, auth api-key, read-write
+- MyParcel (Shipping)
+  - VANDAM server, 9 tools, hosted read-only at https://mcp.vandam.ai/myparcel/mcp (send X-Myparcel-Api-Key): https://mcp.vandam.ai/packages/myparcel/AGENTS.md
 - n8n (Automation)
   - official (n8n): https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/, auth oauth, read-write
 - NBB Central Balance Sheet Office (Company data)
@@ -416,6 +436,8 @@ Official servers are listed first; community servers are third-party code.
   - official (Planday): https://public-mcp-server.prod-westeurope.planday.cloud/mcp, auth oauth, read-write
 - Pleo (Spend management and expenses)
   - official (Pleo): https://mcp.pleo.io/mcp, auth oauth, read-write
+- Pointerpro (Surveys and assessments)
+  - guide: https://mcp.vandam.ai/guides/pointerpro.md
 - Ponto (Bank data (PSD2))
   - VANDAM server, 23 tools, hosted read-only at https://mcp.vandam.ai/ponto/mcp (send X-Ponto-Client-Id, X-Ponto-Client-Secret): https://mcp.vandam.ai/packages/ponto/AGENTS.md
 - PostNL (Shipping / carrier)
@@ -428,6 +450,8 @@ Official servers are listed first; community servers are third-party code.
   - official (eludum (KoseLogic)): https://api.proclogic.be/mcp, auth oauth, read
 - Productive.io (Agency management)
   - official (Productive): https://mcp.productive.io/mcp, auth oauth, read-write
+- Protime (Time registration and absence)
+  - VANDAM server, 12 tools, hosted read-only at https://mcp.vandam.ai/protime/mcp (send X-Protime-Tenant, X-Protime-Client-Id, X-Protime-Client-Secret): https://mcp.vandam.ai/packages/protime/AGENTS.md
 - Qargo TMS (Transport management (logistics))
   - official (Qargo): https://mcp.qargo.com/mcp, auth oauth, read-write
 - Qonto (Banking)
@@ -438,6 +462,8 @@ Official servers are listed first; community servers are third-party code.
   - community (Factnetize): https://github.com/Factnetize/recycleapp-afvalkalender-mcp, auth none, read
 - Remote (HR)
   - official (Remote Technology Services): https://mcp.remote.com/mcp, auth oauth-dcr, read-write
+- Resengo (Restaurant reservations)
+  - guide: https://mcp.vandam.ai/guides/resengo.md
 - Revolut Business (Banking)
   - community (fingentic): https://github.com/fingentic/revolut-mcp, auth api-key, read-write
   - community (firasmosbehi): https://github.com/firasmosbehi/revolut-mcp, auth api-key, read
@@ -467,6 +493,8 @@ Official servers are listed first; community servers are third-party code.
   - official (Sentry): https://mcp.sentry.dev/mcp, auth oauth, read-write
 - SettleMint (Blockchain platform (developer tools))
   - official (SettleMint): npx -y @settlemint/sdk-mcp@latest --path=<project folder> --pat=<personal access token>, auth api-key, read-write
+- Shiftbase (Staff planning and time registration)
+  - VANDAM server, 12 tools, hosted read-only at https://mcp.vandam.ai/shiftbase/mcp (send X-Shiftbase-Api-Key): https://mcp.vandam.ai/packages/shiftbase/AGENTS.md
 - Shippo (Shipping)
   - official (Shippo): https://mcp.shippo.com, auth oauth, read-write
 - ShipStation (Shipping)
@@ -482,6 +510,8 @@ Official servers are listed first; community servers are third-party code.
   - VANDAM server, 25 tools, hosted read-only at https://mcp.vandam.ai/silverfin/mcp (send X-Silverfin-Access-Token, X-Silverfin-Firm-Id): https://mcp.vandam.ai/packages/silverfin/AGENTS.md
 - Slack (Team chat)
   - official (Slack): https://mcp.slack.com/mcp, auth oauth, read-write
+- Smappee (Energy monitoring and EV charging)
+  - guide: https://mcp.vandam.ai/guides/smappee.md
 - Smartschool (Education (school platform))
   - community (AbriantoLabs): npx -y @abrianto/smartschool-mcp, auth api-key, read-write
   - community (MauroDruwel): uvx smartschool-mcp, auth other, read
@@ -506,6 +536,8 @@ Official servers are listed first; community servers are third-party code.
   - official (SumUp): https://mcp.sumup.com/mcp, auth oauth, read-write
 - Supabase (Databases)
   - official (Supabase): https://mcp.supabase.com/mcp, auth oauth, read-write
+- SweepBright (Real estate CRM)
+  - guide: https://mcp.vandam.ai/guides/sweepbright.md
 - Tally (Forms and surveys)
   - official (Tally): https://api.tally.so/mcp, auth oauth, read-write
 - Teamleader Focus (CRM)
@@ -518,14 +550,19 @@ Official servers are listed first; community servers are third-party code.
   - official (Teamtailor): https://mcp.teamtailor.com/mcp, auth oauth, read-write
 - Teamwork.com (Project management)
   - official (Teamwork.com): https://mcp.ai.teamwork.com, auth oauth, read-write
-- Tellent Recruitee (Recruiting)
+- Tellent Recruitee (Recruiting (applicant tracking))
+  - VANDAM server, 7 tools, hosted read-only at https://mcp.vandam.ai/recruitee/mcp (send X-Recruitee-Api-Token, X-Recruitee-Company-Id): https://mcp.vandam.ai/packages/recruitee/AGENTS.md
   - community (appunite): https://github.com/appunite/recruitee-mcp-server, auth api-key, read
+- Ticketmatic (Ticketing)
+  - VANDAM server, 14 tools, hosted read-only at https://mcp.vandam.ai/ticketmatic/mcp (send X-Ticketmatic-Account, X-Ticketmatic-Access-Key, X-Ticketmatic-Secret-Key): https://mcp.vandam.ai/packages/ticketmatic/AGENTS.md
 - Toggl Track and Toggl Plan (Time tracking)
   - official (Toggl): https://app.eu.toggl.com/mcp, auth oauth, read-write
 - Trello (Project management)
   - community (delorenj): npx -y @delorenj/mcp-server-trello, auth api-key, read-write
 - Trengo (Customer service)
   - official (Trengo): https://mcp.trengo.com/mcp, auth oauth-dcr, read-write
+- Trustpilot (Reviews)
+  - VANDAM server, 14 tools, hosted read-only at https://mcp.vandam.ai/trustpilot/mcp (send X-Trustpilot-Api-Key): https://mcp.vandam.ai/packages/trustpilot/AGENTS.md
 - Twikey (Payments (SEPA direct debit))
   - VANDAM server, 22 tools, hosted read-only at https://mcp.vandam.ai/twikey/mcp (send X-Twikey-Api-Key): https://mcp.vandam.ai/packages/twikey/AGENTS.md
 - Twilio (Messaging and voice)
@@ -547,6 +584,8 @@ Official servers are listed first; community servers are third-party code.
   - official (Webflow): https://mcp.webflow.com/mcp, auth oauth, read-write
 - WhatsApp Business Platform (Messaging)
   - official (Meta): https://mcp.facebook.com/whatsapp_business_tools, auth oauth, read-write
+- Whise (Real estate CRM)
+  - guide: https://mcp.vandam.ai/guides/whise.md
 - WinBooks on Web (Accounting)
   - VANDAM server, 21 tools, hosted read-only at https://mcp.vandam.ai/winbooks/mcp (send X-Winbooks-Api-Host, X-Winbooks-Email, X-Winbooks-Exchange-Token): https://mcp.vandam.ai/packages/winbooks/AGENTS.md
 - Wise (Banking)
@@ -562,6 +601,8 @@ Official servers are listed first; community servers are third-party code.
   - official (Workday): https://us.agent.workday.com/mcp, auth oauth, read-write
 - Worldline Connect (Payments)
   - official (Worldline): pip install mcp-proxy, auth oauth, read-write
+- Yesplan (Venue and event planning)
+  - VANDAM server, 11 tools, hosted read-only at https://mcp.vandam.ai/yesplan/mcp (send X-Yesplan-Url, X-Yesplan-Api-Key): https://mcp.vandam.ai/packages/yesplan/AGENTS.md
 - Yuki (Accounting)
   - VANDAM server, 14 tools, hosted read-only at https://mcp.vandam.ai/yuki/mcp (send X-Yuki-Access-Key, X-Yuki-Administration-Id): https://mcp.vandam.ai/packages/yuki/AGENTS.md
   - community (CodeMill-Solutions): npx -y @codemill-solutions/yuki-mcp, auth api-key, read-write
@@ -570,6 +611,8 @@ Official servers are listed first; community servers are third-party code.
   - community (WYRE-AI): https://github.com/WYRE-AI/yuki-mcp, auth api-key, read-write
 - Zapier (Automation)
   - official (Zapier): https://mcp.zapier.com/api/v1/connect, auth oauth, read-write
+- Zenchef (Restaurant reservations)
+  - guide: https://mcp.vandam.ai/guides/zenchef.md
 - Zendesk (Customer support)
   - community (reminia): uv venv && uv pip install -e ., auth oauth, read-write
 - Zoho CRM (CRM)
@@ -666,6 +709,17 @@ the user before anything that creates, sends, cancels or pays. Some of those ser
 | [yuki](packages/yuki) | Yuki | Accounting | 14 |
 | [teamleader](packages/teamleader) | Teamleader Focus | CRM | 27 |
 | [douano](packages/douano) | Douano | ERP (food & beverage) | 18 |
+| [channable](packages/channable) | Channable | Marketplace / product feeds | 11 |
+| [cheqroom](packages/cheqroom) | Cheqroom | Equipment and asset management | 10 |
+| [kiyoh](packages/kiyoh) | Kiyoh (and Klantenvertellen) | Reviews | 7 |
+| [lengow](packages/lengow) | Lengow | Marketplace and feed management | 11 |
+| [myparcel](packages/myparcel) | MyParcel (SendMyParcel.be) | Shipping | 9 |
+| [protime](packages/protime) | Protime | Time registration and absence | 12 |
+| [recruitee](packages/recruitee) | Tellent Recruitee | Recruiting (applicant tracking) | 7 |
+| [shiftbase](packages/shiftbase) | Shiftbase | Staff planning and time registration | 12 |
+| [ticketmatic](packages/ticketmatic) | Ticketmatic | Ticketing | 14 |
+| [trustpilot](packages/trustpilot) | Trustpilot | Reviews | 14 |
+| [yesplan](packages/yesplan) | Yesplan | Venue and event planning | 11 |
 
 ### Guides (`guides/<slug>.md`)
 
@@ -686,6 +740,16 @@ the user before anything that creates, sends, cancels or pays. Some of those ser
 | [sendcloud](guides/sendcloud.md) | Sendcloud | Shipping | Yes, read + write |
 | [social-secretariats](guides/social-secretariats.md) | Belgian social secretariats (SD Worx, Liantis, Acerta, Partena Professional, Securex) | Payroll | No (see guide) |
 | [staatsblad](guides/staatsblad.md) | Belgisch Staatsblad / Moniteur belge and Justel | Legal (official gazette, legislation, company publications) | No (see guide) |
+| [admisol](guides/admisol.md) | Admisol | Accounting | No (see guide) |
+| [dpd-belgium](guides/dpd-belgium.md) | DPD Belgium (DPD Belux) | Shipping | No (see guide) |
+| [gls-belgium](guides/gls-belgium.md) | GLS Belgium | Shipping | No (see guide) |
+| [horus](guides/horus.md) | Horus | Accounting | No (see guide) |
+| [pointerpro](guides/pointerpro.md) | Pointerpro | Surveys and assessments | No (see guide) |
+| [resengo](guides/resengo.md) | Resengo | Restaurant reservations | No (see guide) |
+| [smappee](guides/smappee.md) | Smappee | Energy monitoring and EV charging | No (see guide) |
+| [sweepbright](guides/sweepbright.md) | SweepBright | Real estate CRM | No (see guide) |
+| [whise](guides/whise.md) | Whise | Real estate CRM | No (see guide) |
+| [zenchef](guides/zenchef.md) | Zenchef | Restaurant reservations | No (see guide) |
 
 ## Trust
 
@@ -2584,6 +2648,171 @@ conservative anyway:
 
 ---
 
+# Server: Channable (packages/channable/AGENTS.md)
+
+# Channable for agents
+
+What an AI agent must know before using the `channable_*` tools. Sources: the
+[Channable order connection API reference](https://api.channable.com/v1/docs) and its OpenAPI document
+(`https://api.channable.com/v1/openapi`), and the help centre article
+[Using the Channable API for an order connection](https://helpcenter.channable.com/list-advertise/orders/get-started-with-orders/using-the-channable-api-for-an-order-connection),
+all read on 24 December 2026.
+
+## The data model in plain words
+
+* **Company**: the Channable account. One token covers the whole company; `CHANNABLE_COMPANY_ID` identifies it.
+* **Project**: usually one shop or one country inside the company. Every order, return, stock update and statistic
+  belongs to one project; there is no API call that lists projects, so the user must give the project id (project
+  Settings > Project id) or the operator sets `CHANNABLE_PROJECT_ID`.
+* **Order connection** (also "order config", `order_config_id`): one marketplace account linked to the project, for
+  example bol or Amazon. `channable_list_returns` returns the project's connections as `channels`.
+* **Order**: a purchase on a marketplace. `id` is Channable's number (use it in tools); `channel_id` is the
+  marketplace's own order number (what the shop owner sees in the bol seller account); `channel_name` is the
+  marketplace; `platform_name` and `platform_id` are the shop system the order was sent to (for example Lightspeed).
+  `status_shipped` is one of `shipped`, `not_shipped`, `waiting`, `cancelled`, `processing`, `pending_shipment`,
+  `pending_cancellation`, `cancellation_request`, `awaiting_confirmation`, `partial`, `manual`; `status_paid` says
+  whether it was paid. `error` is true when Channable could not process it.
+* **Order products**: `data.products[]`, each with `channable_order_item_id` (the id a partial shipment or
+  cancellation needs), `ean`, `quantity`, `price` (per unit), `shipping` and `commission`.
+* **Return**: reported by the marketplace, with a `status` (`new`, `accepted`, `rejected`, `repaired`, `keeps`,
+  `exchanged`, `cancelled`, `manual`, `processing`), the item, the reason and the customer.
+* **Offer / stock update**: a stock value that was posted for an item, shown in Channable under Orders > Product
+  updates. `channable_list_stock_updates` lists what was sent; it is not the live stock of the marketplaces.
+* **Transporter code**: Channable's standard carrier code (for example `POSTNL`, `BPOST`, `DPD`, `GLS`,
+  `DHL_PARCEL`). Shipments must use one of these codes; look them up with `channable_list_transporters`.
+
+## Belgian specifics
+
+* Belgian sellers mostly use bol (`bol`), Amazon, Zalando, and Mirakl-based marketplaces such as `mirakl_inno`,
+  `mirakl_mediamarkt`, `mirakl_maxeda_brico` (Brico) or `mirakl_maxeda_praxis` (Praxis). Channel names are the fixed list in the reference.
+* Addresses come in two forms: `street`, `house_number`, `house_number_ext` (the reference calls this the form used in the Netherlands) or
+  `address1` and `address2`. Read both; the reference says both are supported.
+* `billing.vat_number` holds the buyer's VAT number when the marketplace sends one (Belgian format BE0xxxxxxxxx, see
+  [guides/belgium.md](../../guides/belgium.md)); `customer.business_order` tells a B2B order apart.
+* Bpost appears as several codes (`BPOST`, `BPOST_API`, `BPOST_BPACK_24H_PRO`, `BPOST_INTERNATIONAL`, ...); ask which
+  service was used rather than guess.
+* Amounts are numbers in the order's `price.currency` (EUR for Belgian marketplaces). Statistics amounts are decimal
+  strings.
+
+## Rate limits
+
+Per company, not per token: at most 4 requests per second with a burst of 200 (leaky bucket). The shop's own
+Channable integration shares this budget. On a 429 the tool returns the error; wait before trying again, and page with
+`limit` 100 rather than many small calls.
+
+## Gotchas
+
+* All date filters are read as UTC, and returned timestamps are UTC (+00:00). A Belgian "today" starts at 23:00 or
+  22:00 UTC the day before.
+* Paging is `limit` (max 100) and `offset`. In the reference examples `total` counts the results of that answer, not
+  all matching orders, so keep paging while `next_offset` is not null. **Unverified** on a live account.
+* `price.total` is the full order including shipping and fees (in the reference example subtotal 8 + shipping 1 +
+  transaction fee 1 = total 10). Whether `products[].price` is per unit or per line is **unverified**: the example has
+  quantity 1.
+* `channable_list_orders` uses the v2 endpoint; the v1 order list is deprecated.
+* A buyer's cancellation is not something you can confirm through the API: the seller does that in the marketplace's
+  own seller account.
+
+## Before you write
+
+Write tools exist only with `CHANNABLE_ALLOW_WRITE=1`. Before calling one, tell the user exactly what will happen and
+get a yes.
+
+* `channable_ship_order` marks the order (or the listed items) as shipped and Channable sends the transporter and
+  track and trace code to the marketplace, which normally mails the buyer. Spartoo and Veepee do not accept partial
+  shipments. You cannot un-ship from here.
+* `channable_cancel_order` cancels the order (or the listed items) as the seller; the marketplace refunds the buyer
+  and it may count against the seller's performance score. Amazon, Cdiscount and Spartoo do not accept partial
+  cancellations. It cannot be undone.
+* `channable_update_stock` sends absolute stock values (not a difference) for up to 50 items to every marketplace of
+  the project. A 0 takes the product offline everywhere.
+
+## Good first questions
+
+* "Is the Channable connection working?"
+* "Which orders from bol are not shipped yet, oldest first?"
+* "Which orders have an error, and what does their events log say?"
+* "Which returns are still new, and what reasons do buyers give?"
+* "How much revenue and commission did each marketplace bring this month?"
+
+---
+
+# Server: Cheqroom (packages/cheqroom/AGENTS.md)
+
+# Cheqroom for agents
+
+What an AI agent must know before using the `cheqroom_*` tools. Sources: Cheqroom's official API documentation on
+its public Notion site ([index](https://cheqroom.notion.site/15ba28376bc980278cb3e90801cb0f2e),
+[Items](https://cheqroom.notion.site/173a28376bc980aea910ee2a4334e532),
+[Reservations & Check-outs](https://cheqroom.notion.site/27ba28376bc9806cb7b8ce47c2788861),
+[Users](https://cheqroom.notion.site/253a28376bc980708d66f2294b86641a),
+[Basics Requests](https://cheqroom.notion.site/Cheqroom-API-Basics-Requests-170a28376bc9808dacbac66eb4d2b6b4)) and the
+[help centre](https://knowledge.cheqroom.com/helpcenter/how-to-managing-api-keys), all read on 24 December 2026.
+
+## The data model in plain words
+
+* **Workspace**: one Cheqroom account. The API key belongs to one user in it and sees what that user may see
+  ([help centre](https://knowledge.cheqroom.com/helpcenter/how-to-managing-api-keys)).
+* **Item**: one piece of equipment, with `name`, `status`, `brand`, `model`, `category` and `location` (ids),
+  `codes` (QR codes), `barcodes`, `kind` (`simple` in the samples) and `quantity`, and `order` (the current check-out,
+  or null) ([Items](https://cheqroom.notion.site/173a28376bc980aea910ee2a4334e532)). Statuses listed there:
+  `available`, `unavailable`, `await_checkout`, `checkedout`, `empty`, `expired`, `in_custody`,
+  `in_custody_with_link`, `in_transit`, `incomplete`, `unknown`, plus the obsolete `maintenance`, `repair`,
+  `inspection`.
+* **Kit**: a set of items that go out together (`kit.name` on an item).
+* **Reservation**: equipment booked for a contact from `fromDate` to `toDate`. When it is converted to a check-out,
+  its `order` is filled in ([Basics](https://cheqroom.notion.site/Cheqroom-API-Basics-Requests-170a28376bc9808dacbac66eb4d2b6b4)).
+* **Check-out** (the API also says "order"): equipment that is out now, with `started`, `due` and `finished`.
+* **Contact** (the API says "customer"): the person or team equipment goes to, with `name`, `email`, `kind`
+  (`contact` or `maintenance`), `status` and `barcodes`. A **user** is someone who can log in; the Basics page says role
+  changes happen on the user, everything else (name, email, custom fields) on the customer.
+* **Custody**: an item can be in someone's custody without a check-out. Find it with
+  `cheqroom_search_items` and `list_name: "in_custody"`, `custody: <contact id>`
+  ([Users](https://cheqroom.notion.site/253a28376bc980708d66f2294b86641a)).
+* **Flags**: workspace-defined markers such as "Broken" or "Missing". A flag with `available: false` makes the item
+  unavailable for reservation, check-out and custody ([Items](https://cheqroom.notion.site/173a28376bc980aea910ee2a4334e532)).
+* **Custom fields**: keyed by their display name, case-sensitive, under `fields` (for example
+  `{"Custom Field": "The field value"}`); filter with `fields__<Field Name>`. They differ per workspace.
+* `_fields` decides what comes back. `*` gives the top-level attributes; related records need dotted names such as
+  `location.name`, `category.name`, `order.customer.name`, `order.due`, `items.name`, `customer.name`.
+
+## Belgian specifics
+
+Cheqroom is made in Ghent, but nothing in the API is Belgian-specific: no VAT, enterprise numbers or Peppol. Dates are
+ISO 8601, in UTC in the samples (`2025-02-03T10:00:00.000Z`); convert to Belgian time (Europe/Brussels) before you
+tell the user a due date. `purchasePrice` and `residualValue` exist on items; the currency is not stated in the docs.
+
+## Rate limits
+
+None are documented. The server returns a 429 as an error with the `Retry-After` value when present.
+
+## Gotchas
+
+* Ids in samples look like `KMoP3xysHcA9iVtbLgNrRH`. Resolve names to ids with a search first.
+* `category` and `location` on an item are ids. Ask for `category.name,location.name` in `fields` to get names.
+* Searches are paged with `limit`/`skip`. Use `next_skip` until it is null before you say "all".
+* The check-out path `checkouts` and the bookings list parameter `_listName` are **unverified** (the docs contradict
+  each other; see the README). If a check-out call returns 404, say so rather than guessing.
+* Sample booking responses in the docs look copied from item samples (**unverified** field set); read the real
+  response rather than assuming fields.
+* `maintenance`, `repair` and `inspection` are obsolete statuses; do not build logic on them.
+
+## Before you write
+
+`cheqroom_set_item_fields` exists only with `CHEQROOM_ALLOW_WRITE=1`. It changes custom field values on an item,
+visible to the whole workspace. Tell the user which item and which values, and get a yes first. Cheqroom rejects
+`category`, `location`, `allowOrder`, `allowReserve` and `allowCustody` through this call.
+
+## Good first questions
+
+* "Is the Cheqroom connection working, and which item flags do we use?"
+* "Which items are checked out right now, and who has them until when?"
+* "What does jan@example.be have in custody?"
+* "Which check-outs are overdue?"
+* "What is reserved for this week?"
+
+---
+
 # Server: ClearFacts (packages/clearfacts/AGENTS.md)
 
 # ClearFacts: what an agent should know
@@ -3621,6 +3850,173 @@ and the [licence](https://economie.fgov.be/sites/default/files/Files/Entreprises
 
 ---
 
+# Server: Kiyoh (and Klantenvertellen) (packages/kiyoh/AGENTS.md)
+
+# Kiyoh for agents
+
+What an AI agent must know before using the `kiyoh_*` tools. Sources: Kiyoh's "Review Publishing API: reviews en
+statistieken ophalen" (November 2026) and "Review invite interface, Version 2.2", both attached to Kiyoh's knowledge base
+under [API Documentation](https://ekomi01.atlassian.net/wiki/spaces/KB/pages/3130097707/API+Documentation), read on 24
+December 2026.
+
+## The data model in plain words
+
+* **Platform**: Kiyoh (`www.kiyoh.com`, tenant 98) or its sister Klantenvertellen (`www.klantenvertellen.nl`, tenant
+  99). Same API on both; the token belongs to one of them.
+* **Location**: one shop or branch, identified by `locationId` (the account id). It has an average score
+  (`averageRating`), `numberReviews`, a recommendation percentage, last-12-month figures, a public review page
+  (`viewReviewUrl`) and a page where customers write a review (`createReviewUrl`).
+* **Location group**: several locations under one brand, with its own figures (`locationGroupId`). Only tokens linked to
+  a group can read it; others get 401 `INVALID_GROUP_LOCATION_FOR_API_KEY`.
+* **Review**: `reviewId`, `reviewAuthor` (a name as the reviewer entered it), `city`, total `rating`, the answers per
+  question in `reviewContent`, the shop's reply in `reviewComments`, `reviewLanguage`, `referenceCode` (the `ref_code`
+  sent with the invite, often an order number), `dateSince` (created) and `updatedSince`.
+* **reviewContent**: one entry per question. `questionGroup` says which question it is (`DEFAULT_OVERALL` the total
+  score, `DEFAULT_ONELINER` the headline, `DEFAULT_OPINION` the text, `DEFAULT_RECOMMEND` would recommend, `CUSTOM`
+  and others). The answer is always a string in `rating`, also for text answers.
+
+## Belgian specifics
+
+* Belgian shops write and receive reviews in Dutch and French (and some German and English). `reviewLanguage` says
+  which; `locale` only changes the language of the question texts, not the review text.
+* Location addresses use `postCode` and `country`; a Belgian postcode is four digits.
+* Kiyoh holds no VAT or enterprise numbers. To tie a review to an invoice or order, use `referenceCode`, if the shop
+  sent the order number as `ref_code` with the invite. For who the shop is, see
+  [guides/belgium.md](../../guides/belgium.md) and the KBO server.
+
+## Rate limits
+
+No numeric limit is documented. Kiyoh asks callers to cache the data and refresh it at a quiet moment, and not to
+retry endlessly when the API is down. The tools return Kiyoh's error as it is.
+
+## Gotchas
+
+* Scores are on a 1 to 10 scale, not 5 stars. `averageRating` is a decimal.
+* `orderBy` only takes `CREATE_DATE` or `RATING`; there is no sort by update date.
+* Pages start at 0 (`page` / `pageNumber`) and hold at most 250 reviews. `next_page` is a guess from a full page: if
+  the next page comes back empty, you have everything.
+* `kiyoh_list_updated_locations` needs `date_since` or `updated_since`, otherwise Kiyoh answers 400 `INVALID_DATE`. A
+  very old date can be refused with `DATE_OUT_OF_RANGE`.
+* Dates go in as `YYYY-MM-DD` or `YYYY-MM-DDTHH:mm:ss.SSSZ`. Dates come back with a time zone offset.
+* Removed reviews disappear from the lists; use `kiyoh_list_removed_reviews` to know which ones went.
+* Non-public reviews only appear with `include_non_public: true`, and never for a limited token.
+* The `email` field on a review may be missing (**unverified** whether it is ever filled here). Do not expect it.
+
+## Before you write
+
+`kiyoh_send_review_invite` exists only with `KIYOH_ALLOW_WRITE=1`. It schedules a real e-mail from Kiyoh to a
+customer, now (`delay_days: 0`) or after some days. It cannot be recalled through this server. Kiyoh refuses a second
+invite to the same address within 30 days (`INVITATION_ALREADY_PLACED`). Before calling it, tell the user the address,
+the timing and the language, and get a yes. Never invite a list of customers without explicit approval of that list.
+
+## Good first questions
+
+* "What is our Kiyoh score, and how did the last 12 months compare?"
+* "Show the lowest-rated reviews of the last month and whether we replied."
+* "Which reviews were removed since 1 December?"
+* "Across all our branches, which location scores lowest?"
+
+---
+
+# Server: Lengow (packages/lengow/AGENTS.md)
+
+# Lengow for agents
+
+What an AI agent should know before using the `lengow_*` tools. Sources, all read on 24 December 2026: the
+[Lengow API reference](https://api.lengow.io/docs/) ("the reference") and the help centre articles
+[Getting started](https://help.lengow.com/hc/en-us/articles/360011980072),
+[API - Overview](https://help.lengow.com/hc/en-us/articles/4412018074642),
+[API - Orders](https://help.lengow.com/hc/en-us/articles/4412026155922) and
+[API - Use cases](https://help.lengow.com/hc/en-us/articles/4412017814290).
+
+## The data model in plain words
+
+* **Account**: one Lengow account (a sub-account has its own API keys). Every call is scoped to the `account_id` that
+  the login returns; the tools add it for you.
+* **Marketplace**: a sales channel such as `amazon_fr`, `bol`, `zalando` or `laredoute`, named by a code. The code
+  is the key used everywhere else; `lengow_list_marketplaces` lists them (reference, "Marketplace code").
+* **Feed**: the link between a catalogue and one marketplace. An account can have several feeds on one marketplace;
+  `feed_ids` on a marketplace lists the active ones (reference, `GET /v3.1/marketplaces/`).
+* **Order**: imported from the marketplace by Lengow about every 15 minutes (reference, "Orders Workflow"). It has a
+  `marketplace_order_id` (the marketplace's reference), an optional `merchant_order_id` (your own reference, once you
+  set it), a normalised `lengow_status` and the raw `marketplace_status`, and `packages`, each with a `cart` of
+  order lines and a `delivery` address with `trackings`.
+* **Order action**: accept, refuse, ship, cancel, refund and a few others, sent on an order or one order line. It is
+  queued and sent to the marketplace in the background (reference, `POST /v3.0/orders/actions/`).
+* **Catalogue**: a product source with a `product_id_key` (for example `sku`). Products are identified by the value
+  of that key, `product_id_value` (reference, Catalogues).
+
+## Order statuses
+
+The reference's "List of order statuses": `new`, `waiting_acceptance` (accept or refuse), `refused`, `accepted`,
+`waiting_shipment` (ship, cancel or refund), `shipped` (refund), `closed`, `canceled` (refund), `refunding`,
+`refunded`, `partial_refunded`, the eBay pickup statuses `pickup_to_prepare`, `to_pickup`, `pickup_completed`,
+`pickup_canceled`, and `to_refund`. Filter on `lengow_status`, not on `marketplace_status`, which differs per
+marketplace. Which actions a marketplace really allows, at which status and with which arguments, is in
+`lengow_list_marketplaces` for that code.
+
+## Belgian specifics
+
+* The marketplace code names the channel and often the country store (for example `amazon_fr` or `amazon_uk` in the
+  reference samples); `marketplace_country_iso2` gives the country. Which codes exist for bol or other stores used in
+  Belgium is in `lengow_list_marketplaces`; this package does not list them from memory.
+* Amounts are converted to the account currency by default; `set_currency` converts to another ISO 4217 currency and
+  `original_*` fields keep the marketplace's own amounts (help centre, API - Orders). `total_tax` and line `tax` are
+  whatever the marketplace sent and can be `0.00` when the marketplace does not report VAT; do not compute Belgian VAT
+  from them.
+* Addresses carry a `vat_number` field when the buyer is a company and the marketplace passes it. Check a Belgian
+  enterprise number with the KBO server before relying on it; see [guides/belgium.md](../../guides/belgium.md).
+* `commission` is the marketplace's fee on the order when the marketplace reports it: negative in the help centre's
+  Amazon UK sample (`-56.47`, API - Orders), `null` in its La Redoute sample (API - Use cases).
+
+## Rate limits
+
+* The reference documents per-account limits for the catalogue API (600 reads and 250 writes a minute, refilling
+  continuously) and per-route limits for other endpoints. `lengow_get_rate_limits` shows the account's real numbers.
+* Every 429 carries `Retry-After` in seconds; the tool returns the error with that wait. Wait, then retry.
+* The login is limited far more strictly; Lengow warns that a login per request can get the IP banned (help centre,
+  API - Authentication). The local server reuses its session for 55 minutes.
+
+## Gotchas
+
+* Order data differs per marketplace: many fields are `null` on one marketplace and filled on another (reference,
+  `GET /v3.0/orders/`). Say "not provided by the marketplace" instead of guessing.
+* An action's result is not in the answer to sending it. `queued` true means waiting; `queued` false with
+  `processed` true means the marketplace accepted it (an `errors` text is then only a warning); `queued` false with
+  `processed` false means it failed and `errors` says why (reference, `GET /v3.0/orders/actions/`).
+* Sending the same action again while it is pending saves nothing. On most marketplaces, once a pending action is
+  more than two hours old without a result, an identical call creates a new action (reference,
+  `POST /v3.0/orders/actions/`).
+* Pages hold at most 100 orders or actions. `count` is the total; read `next_page` until it is `null`.
+* Dates are ISO 8601, mostly in UTC with a `Z`.
+* `lengow_get_order` returns buyer names, addresses, phone numbers and masked e-mails. Show only what the user needs.
+
+## Before you write
+
+The write tool exists only with `LENGOW_ALLOW_WRITE=1`. Before calling it, tell the user exactly what will happen and
+get a yes.
+
+* `lengow_send_order_action` sends one action to the marketplace through Lengow:
+  * `accept` / `refuse`: the marketplace is told the order is taken or refused. A refusal cannot be
+    undone. What the marketplace then does with the order and the payment is up to the marketplace (**unverified**).
+  * `ship`: marks the order or one line shipped and sends the carrier and tracking number to the marketplace. Many
+    marketplaces require arguments such as `carrier` and `tracking_number` (La Redoute does, in the help centre
+    use case); check with `lengow_list_marketplaces` first.
+  * `cancel`: cancels the order or one line. It cannot be undone; the reference lists refund as the next possible
+    action on a `canceled` order.
+  * Refunds, returns, click-and-collect actions and label purchases are not offered.
+  After sending, follow the returned `id` with `lengow_list_order_actions` until `queued` is false.
+
+## Good first questions
+
+* "Is the Lengow connection working?"
+* "Which marketplace orders still wait for shipment?"
+* "Which shipment confirmations did a marketplace refuse this week, and why?"
+* "What does bol need before I can mark an order shipped?"
+* "How many products does my main catalogue hold, and when was it last indexed?"
+
+---
+
 # Server: Lightspeed Restaurant (K-Series) (packages/lightspeed/AGENTS.md)
 
 # Lightspeed Restaurant K-Series: what an agent should know
@@ -3830,6 +4226,105 @@ or change anything. For trains, STIB, De Lijn and TEC timetables, KBO, addresses
 * "Is there a free Villo! dock near Rue du Lombard?" (`mobility_be_find_stations` with `bruxelles`)
 * "How many shared scooters are within 500 m of our shop on the Korenmarkt?" (`mobility_be_find_vehicles`)
 * "Where can our visitors park near the Vrijdagmarkt, and how full is it?" (`mobility_be_list_ghent_car_parks`)
+
+---
+
+# Server: MyParcel (SendMyParcel.be) (packages/myparcel/AGENTS.md)
+
+# MyParcel (SendMyParcel.be) for agents
+
+What an AI agent must know before using the `myparcel_*` tools. Sources: the
+[MyParcel API reference](https://developer.myparcel.nl/api-reference/), read on 24 December 2026. Lines marked
+**unverified** were not confirmed on a primary source.
+
+## The data model in plain words
+
+* **Account and shop.** One API key belongs to one shop of one account. MyParcel runs two platforms on the same API:
+  `myparcel` (MyParcel.nl) and `belgie` (SendMyParcel.be, the Belgian one)
+  ([data types: platform](https://developer.myparcel.nl/api-reference/04.data-types.html)).
+* **Shipment.** One parcel with a numeric `id` (what the tools take), a carrier `barcode` (what the customer sees),
+  your own `reference_identifier` (usually the webshop order number), a `recipient` and `sender` address, `options`,
+  a `carrier_id`, a `status` number and a `price` in euro cents
+  ([Shipment object](https://developer.myparcel.nl/api-reference/07.shipment-related-object-definitions.html)).
+* **Status numbers** ([data types: shipment_status](https://developer.myparcel.nl/api-reference/04.data-types.html)):
+  1 concept, 2 registered (label made), 3 handed to carrier, 4 sorting, 5 distribution, 6 customs, 7 delivered at the
+  recipient, 8 ready for pickup, 9 picked up, 10 and 11 return shipment ready and picked up, 12 printed letter,
+  13 credited, 14 printed digital stamp, 15 printed external shipment, 16 expired, 17 cancelled, 18 printed untracked,
+  19 delivered at agreed location, 30 to 38 the same states marked inactive.
+* **Track and trace** has a `status` object with `current` (a status number), `main` (registered, handed_to_carrier,
+  sorting, distribution or delivered) and `final` (no more updates expected), plus the carrier's own event `code` and
+  `description`, a `history`, `link_tracktrace` (carrier page) and `link_consumer_portal` (the shop's own page)
+  ([6.G](https://developer.myparcel.nl/api-reference/06.shipments.html#_6-g-track-shipment)).
+* **Carriers** by id: 1 PostNL, 2 bpost (SendMyParcel.be only), 3 CheapCargo, 4 DPD, 9 DHL For You, 10 DHL Parcel
+  Connect, 11 DHL Europlus, 12 and 13 UPS (MyParcel.nl only), 14 GLS (MyParcel.nl only), 15 BRT, 16 Trunkrs,
+  17 InPost, 18 Poste Italiane, 19 Spring, 20 ViaTim and 21 DHL Freight (MyParcel.nl only); 5 to 8 are deprecated
+  ([data types: carrier](https://developer.myparcel.nl/api-reference/04.data-types.html)). Which of these a Belgian
+  shop can actually use depends on its contract.
+
+## Belgian specifics
+
+* A Belgian address carries the bus or box number in `box_number` (up to 8 characters), not in `number`. `number` is
+  required for domestic Belgian and Dutch shipments
+  ([Address object](https://developer.myparcel.nl/api-reference/07.shipment-related-object-definitions.html)).
+* SendMyParcel.be allows only package type 1 (package) and 2 (mailbox package)
+  ([data types: package_type](https://developer.myparcel.nl/api-reference/04.data-types.html)).
+* bpost and DPD pickup points in Belgium: find them with `myparcel_find_pickup_locations` (`platform` `belgie`,
+  `carrier` `bpost` or `dpd`), then pass the point's `location_code`, `location_name` and address (plus
+  `retail_network_id` when the point has one) as `pickup` with `delivery_type` 4. The reference's Belgian bpost and DPD
+  examples do this without `retail_network_id`; its Belgian PickupLocation example includes one
+  ([6.B examples](https://developer.myparcel.nl/api-reference/06.shipments.html),
+  [7.O](https://developer.myparcel.nl/api-reference/07.shipment-related-object-definitions.html)). The carrier names `bpost` and `dpd`
+  were checked with a live keyless call on 24 December 2026; `dpd` does not appear in the reference's examples.
+* Saturday delivery is a bpost option for parcels handed in before 15:00 on Friday
+  ([8.A](https://developer.myparcel.nl/api-reference/08.delivery-options.html)). **Unverified** which `dropoff_days`
+  it needs: the same page says to pass 6 (Saturday) in `dropoff_days`.
+* VAT and EORI numbers on an address are only needed for DPD shipments to the United Kingdom
+  ([data types](https://developer.myparcel.nl/api-reference/04.data-types.html)); this server does not create
+  non-EU shipments.
+* Times in track and trace come with `timezone: Europe/Amsterdam`, which is the same offset as Brussels.
+
+## Rate limits
+
+A sliding window per method and endpoint; HTTP 429 when full, and those 429 calls count too. Waiting 5 minutes always
+resets it. Documented limits include: `GET /shipments` 500 per 5 minutes, `GET /shipments/{ids}` 1000 per 5 minutes,
+`GET /tracktraces/{ids}` 300 per 5 minutes, `GET /delivery_options` and `GET /pickup_locations` 60 per minute,
+`GET /shipment_labels/{ids}` 500 per 5 minutes, `POST /shipments` 500 per 5 minutes, `DELETE /shipments/{ids}` 300
+per 5 minutes ([1.D](https://developer.myparcel.nl/api-reference/01.requests.html)). Track many shipments in one call
+(up to 25 ids here) instead of one by one. The server returns a 429 as an error and never retries.
+
+## Gotchas
+
+* Prices and insurance are in euro **cents** (`{"amount": 535, "currency": "EUR"}` is EUR 5.35).
+* `myparcel_list_shipments` pages are 30 to 200 long (default 30) and stop at page 1000; `results` is the total.
+  `q` searches every field, including the recipient.
+* `from` and `to` filter on the creation date of the shipment, not the shipping date.
+* There is no test environment. Concepts and labels cost nothing until the parcel is actually shipped, except digital
+  stamps, which are invoiced at once ([API reference](https://developer.myparcel.nl/api-reference/)).
+* Accounts that pay in advance get HTTP 402 with payment instructions when a label has not been paid
+  ([6.F](https://developer.myparcel.nl/api-reference/06.shipments.html#_6-f-get-shipment-label)).
+* The label link may not be ready at once when many labels are asked for; it answers 404 until it is (same page).
+* Shipments hold personal data of the shop's customers. Show only what the user asked for.
+
+## Before you write
+
+Write tools exist only with `MYPARCEL_ALLOW_WRITE=1`. Before calling one, tell the user exactly what will happen and
+get a yes.
+
+* `myparcel_create_shipment` creates a concept. Nothing goes to the carrier and nothing is invoiced yet, and it can be
+  deleted while it is a concept.
+* `myparcel_create_labels` makes the labels. A concept becomes registered with the carrier (status 2) and the
+  shipment is invoiced once shipped; it can no longer be deleted. **Unverified** that every label call registers the
+  shipment: the reference states it for related returns.
+* `myparcel_delete_concept_shipments` permanently removes concepts. MyParcel refuses shipments with a label (HTTP 422).
+
+## Good first questions
+
+* "Is the MyParcel connection working?"
+* "Which shipments are still concepts?" (`myparcel_list_shipments` with `status` [1])
+* "Where is the parcel for order 1042?" (`myparcel_list_shipments` with `reference_identifier`, then
+  `myparcel_track_shipments`)
+* "Which parcels from last week are not delivered yet?"
+* "Which bpost pickup points are near 9000 Gent?"
 
 ---
 
@@ -4274,6 +4769,262 @@ deletion and every manual synchronization with the user before calling the tool.
 
 ---
 
+# Server: Protime (packages/protime/AGENTS.md)
+
+# Protime for agents
+
+What an AI agent must know before using the `protime_*` tools.
+
+Sources: the [Protime API documentation](https://documentation.myprotime.eu/protimeapi/) and its
+[OpenAPI document](https://documentation.myprotime.eu/protimeapi/swagger/swagger.json), and the
+[Protime home page](https://www.protime.eu/), read on 24 December 2026. Anything not confirmed there is marked
+**unverified**.
+
+## The data model in plain words
+
+* **Tenant**: one Protime customer, reached at `https://<tenant>.myprotime.eu`. Everything below belongs to exactly
+  one tenant; no call crosses tenants.
+* **Person**: an employee with an integer Protime `id`, an `employeeNumber`, in-service and out-of-service dates. Protime
+  returns `externalReferences` (for example the payroll number) only when a request asks for them, and this server
+  never does. Clockings, absences and totals point at
+  `person.id`; use `protime_get_person` to put a name on it.
+* **Department**, **shift definition**, **absence definition**: reference lists with an id, a code and a name with
+  translations (`name.default` plus `translations` such as `NL`, `FR`, `EN`).
+* **Clocking**: one registration on a terminal or app on a `date`, at `timeOfDayInMinutes` (minutes since midnight,
+  documented as between -1440 and 2880, so a time can fall on the day before or after `date`). `kind` is `InOut` (in or out), `Reason` (with an absence reason), `Activity` or `ActivityEnd` (`NotSupported` for kinds the API does not expose), and `status` is `Active`, `Deleted` or `Unknown`. `calculatedTimeOfDayInMinutes` is the
+  time after corrections, and `originalTimeOfDayInMinutes` only appears when someone edited the clocking.
+* **Absence** (absence instance): one absence of one person on one `date`, with the requested and the resulting
+  absence definition, `durationInMinutes`, `dayPart` and `approvalLevel` (`AwaitingApproval`, `Approved`,
+  `NotApproved`, `NotApprovedByPriorities`, `NotApprovedByCalculations`, `Unknown`). `status` says how it was registered
+  (`Manual`, `Auto`, `Calendar` and others), not whether it was approved.
+* **Calculated totals**: Protime's own day result per person: normal time, time present, calculated presence, weekly
+  and pay-period hours, flextime of the day and the running `flextimeBalanceInMinutes`.
+* **Assignment**: a planned period of work for a person (from and until date, start and end time, break), optionally
+  on activities.
+* **Hours-to-validate request**: a request to have extra hours validated, with the durations asked for, a `status`
+  (`Requested`, `Approved`, `Refused`, `Deleted`, `Uninitialized`), who asked and a comment thread.
+* **Contract**: the work-time contract (or an `Addendum` with a `parentContract`), with a `contractPercentage`,
+  `contractHoursInMinutes` and `fullTimeEquivalentInMinutes` per contract period of `numberOfDaysInContractPeriod`
+  days.
+
+## Belgian specifics
+
+Protime is based in Mechelen and part of the SD Worx group (footer of protime.eu). It registers time and absences; it
+is not the payroll: worked hours and absences go to the social secretariat. Absence codes are the employer's own and
+usually follow Belgian leave types (the reference sample has `ANCIËNNITEIT`, seniority days), with names in Dutch,
+French and English. Protime does not store enterprise numbers, Dimona or joint committees in these collections. For
+Belgian payroll rules read [guides/belgium.md](../../guides/belgium.md) and
+[guides/social-secretariats.md](../../guides/social-secretariats.md).
+
+## Rate limits
+
+Application rate limiting is "not currently active", but infrastructure throttling can still answer 429, and the
+guide warns that "excessively broad requests" are throttled (Reference > Responses; How-to > Fetch resources). Filter
+on people and keep date ranges short. Each dated list allows at most one year per request (assignments: no documented
+maximum).
+
+## Gotchas
+
+* **Minutes, not hours.** Every time and duration is in minutes. 480 is 8 hours; a time of 855 is 14:15.
+* **Pages.** Every list returns one page and a `next_link`. A page with an empty list and a `next_link` is not the
+  end: keep going until `next_link` is null. With a person filter, pages are cut per 100 people; if the people change
+  between pages Protime answers 409 and you start again.
+* **Soft-deleted clockings are included** with `status: "Deleted"`. Leave them out when you count hours.
+* **A date range is required** for clockings, absences, totals, assignments and validation requests. Departments,
+  absence definitions and shift definitions take no filter at all.
+* **Approval is `approvalLevel`**, not `status`, on absences.
+* **Scopes shape the answer.** A 403 (and, per the collection pages, sometimes a 401) means the credentials lack the
+  read scope for that collection;
+  `protime_get_status` shows the granted scopes.
+* **Trimmed personal data.** Person answers never include national register or social security number, bank account,
+  passport, PIN, badge, birth date, address or hourly rate, and clockings drop GPS. Do not tell the user Protime lacks
+  them.
+* The value 9999 for `timeOfDayInMinutes` appears in the reference samples on deleted and reason clockings; its meaning
+  is not documented (**unverified**: treat it as "no time").
+
+## Before you write
+
+This server has no write tools. To correct a clocking, approve an absence or change planning, the user does it in
+myProtime.
+
+## Good first questions
+
+* "Is the Protime connection working, and which scopes do we have?"
+* "Show the clockings of person 31 last week, without deleted ones."
+* "What is everybody's flextime balance at the end of last month?"
+* "Who has an absence awaiting approval next week, and of which type?"
+* "Which hours-to-validate requests are still open this month?"
+* "What is the contract percentage of each part-timer?"
+
+---
+
+# Server: Tellent Recruitee (packages/recruitee/AGENTS.md)
+
+# Tellent Recruitee for agents
+
+What an AI agent must know before using the `recruitee_*` tools.
+
+Sources, all read on 24 December 2026: the [Recruitee API reference](https://docs.recruitee.com/reference/getting-started)
+(endpoint pages linked below), Tellent's [/offers refactor and rate limiting document](https://www.tellent.com/hubfs/API%20Changes_Offers%20and%20Rate%20Limiting.pdf)
+and the [API FAQ](https://support.recruitee.com/en/articles/8213076-faq-api).
+
+## The data model in plain words
+
+* **Company.** One Recruitee account. Every call is scoped to its id (`/c/<company_id>/...`); a token works for one
+  company only ([getting started](https://docs.recruitee.com/reference/getting-started)).
+* **Offer.** A job or a talent pool (`kind` is `job` or `talent_pool`). Its `status` is one of `draft`, `internal`,
+  `published`, `closed`, `archived` ([offers/:id](https://docs.recruitee.com/reference/offersid-get)). An offer has a
+  department, locations, a recruiter, a hiring manager and a pipeline template with ordered stages.
+* **Pipeline stage.** A step such as "Phone interview". The stage list of a job comes with
+  `recruitee_get_offer` (`pipeline_template.stages`).
+* **Candidate.** A person, with emails, phones, tags, a source (`career_site`, `email`, `manual`, `import`) and GDPR
+  fields ([search](https://docs.recruitee.com/reference/searchnewcandidates)).
+* **Placement.** A candidate on one offer, with the current stage and whether they were disqualified (and why). One
+  candidate can have several placements. "Who is in stage X for job Y" means: search candidates, then read their
+  placements.
+* **Department** and **location.** Lookup lists; use their ids to filter offers
+  ([departments](https://docs.recruitee.com/reference/departments-get), [locations](https://docs.recruitee.com/reference/locations)).
+
+## Belgian specifics
+
+Recruitee is not Belgian software and stores nothing Belgian-specific such as enterprise numbers or PCMN codes. What
+matters for Belgian use:
+
+* **Languages.** Offers and locations carry a `lang_code` and can have translations
+  ([locations](https://docs.recruitee.com/reference/locations)). A Belgian company often posts the same job in Dutch
+  and French; read the translations before saying a job exists in only one language. See
+  [guides/belgium.md](../../guides/belgium.md) for the language regions.
+* **Locations** have a `country_code` (`BE` for Belgium) and free-text city names, so "Gent", "Ghent" and "Gand" can
+  all occur. Search with `recruitee_list_locations` rather than matching one spelling.
+* **GDPR.** Each candidate has `gdpr_status` and `gdpr_expires_at` (end of the retention period), and search filters
+  exist for open correction and removal requests ([search](https://docs.recruitee.com/reference/searchnewcandidates)).
+  Treat candidate data as personal data: answer with counts and names only as far as the question needs.
+
+## Rate limits
+
+1000 requests per minute per API token. Over the limit Recruitee answers 429 with an `x-ratelimit` header about the
+remaining quota ([getting started](https://docs.recruitee.com/reference/getting-started),
+[Tellent document](https://www.tellent.com/hubfs/API%20Changes_Offers%20and%20Rate%20Limiting.pdf)). The server
+returns that error; wait and try again.
+
+## Gotchas
+
+* **The token is a user.** Results show only what the token's user may see. A reviewer's token may miss jobs and
+  candidates an admin sees. Say so when a list looks short.
+* **Times in filters are Unix seconds**, for example `{"field":"created_at","gte":1767225600}` for 1 January 2026
+  00:00 UTC ([search](https://docs.recruitee.com/reference/searchnewcandidates)). Belgian time is UTC+1 in winter and
+  UTC+2 in summer. Response dates are ISO strings in UTC.
+* **Paging.** Candidate search returns 60 by default; `total` says how many match. Offers return up to 1000 per page
+  with `meta.total_count` ([Tellent document](https://www.tellent.com/hubfs/API%20Changes_Offers%20and%20Rate%20Limiting.pdf)).
+  Do not report a count from one page as the total.
+* **Counters need include.** `/offers` returns a basic record; candidate counts only come with `include: ["counters"]`
+  and the description only with `include: ["description"]`.
+* **Filter shapes differ.** Some filters use `field` (`{"field":"status","in":["qualified"]}`), others `filter` with a
+  nested object (`{"filter":"stages","name":{"in":["Phone interview"]}}`). Copy the shape from the reference table.
+  Whether status values are matched case-sensitively is **unverified**.
+* **Several placements per candidate.** A candidate disqualified on one job can still be active on another.
+* **Talent pools are offers too.** Filter or check `kind` when the question is about jobs only.
+
+## Before you write
+
+The write tool exists only with `RECRUITEE_ALLOW_WRITE=1`. Before calling it, tell the user exactly what will happen
+and get a yes.
+
+* `recruitee_create_candidate` adds a person to the account as if a user added them by hand: the candidate gets no
+  confirmation mail, the profile says it was added by the token's user, and with `offer_ids` the candidate lands in
+  each job's default stage ([candidates](https://docs.recruitee.com/reference/candidates-post)). This stores personal
+  data; only do it when the candidate agreed to be in the company's recruitment files. Recruitee may flag the new
+  record as a duplicate of an existing one (`duplicates` in the reply); tell the user.
+
+## Good first questions
+
+* "Is the Recruitee connection working?"
+* "Which jobs are published right now, and how many candidates does each have?"
+* "Who is in the phone interview stage for the backend developer job?"
+* "Which candidates were added this month through the career site?"
+* "Whose GDPR retention period ends in the next 30 days?"
+* "Which offices do we hire for, and which jobs are linked to the Gent location?"
+
+---
+
+# Server: Shiftbase (packages/shiftbase/AGENTS.md)
+
+# Shiftbase for agents
+
+What an AI agent must know before using the `shiftbase_*` tools.
+
+Sources: the [Shiftbase API reference](https://developer.shiftbase.com) and its OpenAPI document
+(`openapi/reference/shiftbase-core.json`), read on 24 December 2026. Anything not confirmed there is marked
+**unverified**.
+
+## The data model in plain words
+
+* **Account**: the one company this key belongs to, with a country, locale and time zone (`shiftbase_get_account`).
+* **Location** and **department**: a department is a site or unit where people are scheduled (a restaurant, a shop).
+  Each department belongs to a location and has its own timesheet rules (clock rounding, break calculation, approval).
+* **Team**: a group inside a department; every roster and timesheet carries a `team_id`.
+* **User** (employee): a person with a Shiftbase user id. `UsersGroup` links a user to departments with a permission
+  group; the server turns that into `department_ids`.
+* **Shift**: a template (code, name, start and end time). A **roster** is one scheduled shift for one user on one
+  date. Recurring rosters share an `id`; `occurrence_id` (`<id>:<date>`) is unique per date.
+* **Open shift**: a shift without an employee yet, with `instances_remaining` places left.
+* **Timesheet**: the hours actually worked for one user on one date, with clock times, break, `total` hours, surcharges
+  and a `status` of `Approved`, `Declined` or `Pending`.
+* **Absentee** (absence): leave, sickness or another absence type (`absentee_option_id`, see
+  `shiftbase_list_absence_types`) from `startdate` to `enddate` with `hours`, `days`, a status and `AbsenteeDay`
+  hours per date (in the documented sample; **unverified** whether it is always returned). `open_ended` absences have no end date yet.
+* **Contract**: the agreed hours per weekday (`mo` to `su`), their sum `contract_hours`, a start and end date (`null`
+  is indefinite) and the hourly `wage`.
+
+All ids are strings of digits. Rosters, timesheets and absences point at the employee with `user_id`.
+
+## Belgian specifics
+
+Shiftbase is Dutch software (Shiftbase B.V.); nothing in the API is specific to Belgium. It does not store Belgian
+enterprise numbers, Dimona declarations or joint committees (paritair comité / commission paritaire), and it does not
+calculate Belgian payroll: hours go to the social secretariat or payroll package through an export or a marketplace
+link (Shiftbase lists one with SD Worx). For Belgian payroll rules read [guides/belgium.md](../../guides/belgium.md)
+and [guides/social-secretariats.md](../../guides/social-secretariats.md). Whether many Belgian companies use Shiftbase
+is **unverified**: Shiftbase's own pages do not say so.
+
+## Rate limits
+
+180 requests per minute per key. Over the limit Shiftbase answers 429 with a `Retry-After` header; the tool returns
+that error with the wait time. Do not loop over days one call at a time: ask for a date range in one call.
+
+## Gotchas
+
+* **No dates means today.** Rosters, timesheets, absences and open shifts return only today when `min_date` and
+  `max_date` are left out. Always pass the range you mean.
+* **Times are local** to the account's time zone (`time_zone` in `shiftbase_get_account`), written as `HH:MM:SS`.
+  Hours are decimal hours, often as strings (`"6.500000"`), not minutes.
+* **Break** in a roster or timesheet is unpaid break minutes; `paid_break` is separate.
+* **Unpublished rosters** (`published: false`) are drafts the employees have not seen.
+* **Permissions shape the answer.** The key only sees departments and fields its permissions allow. A missing field or
+  a 403 is a permission question, not missing data. Contracts need `View contracts` and `View salary`.
+* **Plan gates.** Absences, the absence review and open shifts need at least the Basic plan; above the plan the API
+  answers 426.
+* **Trimmed personal data.** Employee answers never include birth date, social security number, bank account, passport,
+  address or nationality, and timesheets drop clock-in GPS and IP fields. Do not tell the user Shiftbase lacks them.
+* **No paging is documented** for these lists; a long date range returns everything in one answer (**unverified**
+  whether Shiftbase caps it).
+
+## Before you write
+
+This server has no write tools. To approve hours or leave, or to change the schedule, the user does it in Shiftbase.
+`shiftbase_check_absence_request` only runs Shiftbase's checks; it approves nothing.
+
+## Good first questions
+
+* "Is the Shiftbase connection working, and what time zone is the account in?"
+* "Who is scheduled in the restaurant this Saturday?"
+* "Who is clocked in right now?"
+* "Which timesheets of last week are still pending?"
+* "Who is off next week, and which leave requests still wait for approval?"
+* "Which open shifts are left for the coming weekend?"
+
+---
+
 # Server: Silverfin (packages/silverfin/AGENTS.md)
 
 # Silverfin: what an agent should know
@@ -4497,6 +5248,181 @@ All facts below come from Strobbo's OpenAPI document (`owr-public-services` 1.10
 - OpenAPI document: <https://services.strobbo.com/api/documentation>
 - API request form: <https://strobbo.com/be-nl/api/>
 - Help centre: <https://help.strobbo.com/nl>
+
+---
+
+# Server: Ticketmatic (packages/ticketmatic/AGENTS.md)
+
+# Ticketmatic for agents
+
+What an AI agent must know before using the `ticketmatic_*` tools. Sources: the
+[Ticketmatic API documentation](https://apps.ticketmatic.com/docs/api/), read on 24 December 2026, and the official Go
+client [ticketmatic/tm-go](https://github.com/ticketmatic/tm-go) where noted. Lines marked **unverified** were not
+confirmed on a primary source.
+
+## The data model in plain words
+
+* **Account**: one Ticketmatic customer (a venue, festival or organisation), identified in every URL by its short name
+  ([Get account information](https://apps.ticketmatic.com/docs/api/tools/account/)).
+* **Event**: one performance or session with a start and end time (`startts`, `endts`), a location, an optional
+  production it belongs to (`productionid`) and a status: 19001 draft, 19002 active, 19003 closed
+  ([Event type](https://apps.ticketmatic.com/docs/api/types/Event/)). By default the list returns active and closed
+  events ([EventFilter](https://apps.ticketmatic.com/docs/api/types/EventFilter/)).
+* **Contingent / ticket type**: a block of tickets within an event (`contingents`, `tickettypeid`). **Availability**
+  per ticket type counts `total`, `free`, `sold_paid`, `sold_unpaid`, `reserved`, `complimentary`, `locked_hard` and
+  `locked_soft` ([Get a single event](https://apps.ticketmatic.com/docs/api/events/get/)). The short view in
+  `ticketmatic_list_events` adds these up over all ticket types.
+* **Prices** are set per contingent, per price type and per sales channel, with a service charge on top
+  (`prices.contingents[].pricetypes[].saleschannels[]`).
+* **Order**: what one customer bought, with `tickets`, `products`, `ordercosts` and `payments`. `totalamount` includes
+  all costs and fees; `amountpaid` is what was paid. Status 21001 unconfirmed, 21002 confirmed, 21003 archived;
+  payment status 0 incomplete, 1 fully paid, 2 overpaid; delivery status 2601 not delivered, 2602 delivered, 2603
+  changed after delivery ([Get a single order](https://apps.ticketmatic.com/docs/api/orders/get/)). The order id
+  field is `orderid`; the customer is `customerid`, a contact id.
+* **Ticket**: one seat or entry within an order and an event, with `price`, `servicecharge`, a barcode, an optional
+  ticket holder (`ticketholderid`, a contact) and `accesscontrolstatus` 0 not scanned, 1 entered, 2 exited
+  ([Get all tickets for an event](https://apps.ticketmatic.com/docs/api/events/gettickets/)).
+* **Contact**: a ticket buyer or relation, with names, e-mail, `company`, `vatnumber`, `addresses`, `phonenumbers`,
+  `languagecode`, opt-ins and relationships ([Get a single contact](https://apps.ticketmatic.com/docs/api/contacts/get/)).
+* **Sales channel**: where an order was placed (box office, website, ...); orders and prices refer to it by
+  `saleschannelid`.
+
+## Belgian specifics
+
+* Contacts carry a `vatnumber` (the documentation's sample is `BE123456789`) and a `company`. Read
+  [guides/belgium.md](../../guides/belgium.md) before treating it as an enterprise number: check and normalise it
+  (BE0xxx.xxx.xxx) before joining with KBO data.
+* Bank transfer orders have `deferredpaymentproperties` with the account, BIC and a Belgian structured reference
+  (OGM, `+++xxx/xxxx/xxxxx+++`) in the documentation's sample. Use the OGM to match a bank payment to an order.
+* Accounts can be multilingual (the documentation names en, nl, fr, ...). Translatable fields come back in the account's default language
+  unless `TICKETMATIC_LANGUAGE` asks for another; untranslated fields fall back to the default language
+  ([translations](https://apps.ticketmatic.com/docs/api/coreconcepts/translations/)).
+* Amounts are decimals in the account currency (EUR for Belgian accounts), not cents.
+
+## Rate limits
+
+Ticketmatic answers 429 when "a rate limit configured for this account or for this API key" is exceeded, with a
+`Retry-After` header in seconds ([errors](https://apps.ticketmatic.com/docs/api/coreconcepts/errors/)). No numbers are
+published. The server returns the error with the wait time; do not loop. Prefer one `ticketmatic_run_query` over
+many single lookups for totals.
+
+## Gotchas
+
+* Timestamps are `"YYYY-MM-DD hh:mm:ss"`. The documentation does not say which time zone event times use
+  (**unverified**); the API's own clock call is in UTC.
+* `limit` and `offset` page every list. When the response has `nbrofresults`, the tool gives `total` and
+  `next_offset`; when it does not, keep paging until a page comes back shorter than `limit` (**unverified** which
+  lists include it).
+* `filter` on the list tools takes SQL that returns ids (for example `select id from tm.order where totalamount > 100`).
+  Table and column names come from Ticketmatic's public data model, whose reference page did not open on 24 December
+  2026 (**unverified**); start from the documented examples and read errors carefully.
+* `ticketmatic_run_query` is for short queries. Ticketmatic stops queries that run too long or use too much memory
+  ([queries](https://apps.ticketmatic.com/docs/api/tools/queries/)). Default 100 rows.
+* `ticketmatic_list_event_tickets` reads the whole event; for a large hall cap it with `max_tickets` and say when the
+  result is truncated.
+* The `createdsince` order filter is documented as "orders older than the given timestamp" (**unverified** which way
+  it works).
+* A contact can be looked up by e-mail only through id 0 plus the e-mail address; `ticketmatic_get_contact` does that.
+
+## Before you write
+
+Write tools exist only with `TICKETMATIC_ALLOW_WRITE=1`. Before calling one, tell the user exactly what will happen
+and get a yes.
+
+* `ticketmatic_add_contact_remark` adds an internal remark to a contact. Box office staff will see it; a pinned remark
+  is flagged as relevant for sales.
+* `ticketmatic_send_order_tickets_email` e-mails the order's tickets to the customer with the chosen order mail
+  template. The customer gets a real e-mail and it cannot be unsent.
+
+Nothing in this server creates, cancels, refunds or pays.
+
+## Good first questions
+
+* "Is the Ticketmatic connection working?"
+* "How many seats are still free for this weekend's events?"
+* "Which confirmed orders from last month are not fully paid?"
+* "How many people have scanned in for tonight's show?"
+* "What has this buyer (by e-mail) ordered, and was it delivered?"
+* "How many tickets did we process per month this year?"
+
+---
+
+# Server: Trustpilot (packages/trustpilot/AGENTS.md)
+
+# Trustpilot for agents
+
+What an AI agent must know before using the `trustpilot_*` tools. Sources: the
+[Trustpilot developer documentation](https://developers.trustpilot.com), checked on 24 December 2026. Anything marked
+**unverified** was not confirmed on a primary source.
+
+## The data model in plain words
+
+* **Business unit**: one company's Trustpilot profile, usually one website domain. Its id is the `business_unit_id`
+  every tool takes; `trustpilot_find_business_unit` turns a domain into that id
+  ([Business Units API (public)](https://developers.trustpilot.com/business-units-api-(public)/)).
+* **Score**: `score.trustScore` (for example 4.6) and `score.stars` (the star rating, for example 4.5 next to a TrustScore of 4.6 in the documented sample) are
+  different numbers. `numberOfReviews.total` counts all reviews; `usedForTrustScoreCalculation` counts only those in the
+  TrustScore. Quote the TrustScore when asked for "the score".
+* **Service review**: what a customer wrote about the company: 1 to 5 `stars`, `title`, `text`, `language`,
+  `createdAt`, `experiencedAt`, `isVerified`, and the company's reply in `companyReply`
+  ([Service Reviews API](https://developers.trustpilot.com/service-reviews-api)).
+* **Private review data**: the same review plus `status` ("active" or "reported"), `referenceId` (what the shop sent
+  with the invitation, often an order number), `referralEmail` (the customer's e-mail), `source` and `tags`. Only with
+  the API secret ([Business Units API](https://developers.trustpilot.com/business-units-api)).
+* **Invitation**: a request to a customer to write a review, sent by Trustpilot by e-mail or as a unique link, using a
+  template ([Invitation API](https://developers.trustpilot.com/invitation-api)).
+
+## Belgian specifics
+
+* Trustpilot does not store enterprise or VAT numbers. Match a Belgian company by its website domain, then check the
+  company itself with the KBO server if you need the legal entity ([guides/belgium.md](../../guides/belgium.md)).
+* A Belgian shop often runs one business unit per domain (`.be`, `.nl`, `.fr`). Ask which domain, or look up each.
+* Reviews come in nl, fr, de and en; filter with `language`. Locales for links and invitations look like `nl-BE` or
+  `fr-BE`.
+* `country` on a business unit and in search is a two-letter code (`BE`, `NL`).
+* Belgian and Dutch shops often also collect reviews on Kiyoh, whose scores are on a different scale; do not mix the two numbers.
+
+## Rate limits
+
+Trustpilot recommends at most 833 calls per 5 minutes and 10,000 calls per hour, and asks you to reuse tokens and
+cache data ([rate limiting](https://developers.trustpilot.com/rate-limiting)). Calls also count against the yearly
+API module tier ([API module overview](https://developers.trustpilot.com/api-module-overview)). On a 429 the tool
+returns the error; wait before trying again.
+
+## Gotchas
+
+* The API is a paid add-on (or part of Enterprise). A 401 or 403 on a key that looks right can mean the plan has no API
+  module.
+* Public tools do not show customer e-mails or order ids; the private ones do. Do not paste those into places the user
+  did not ask for.
+* Paging: pass `page` and stop when a page comes back with fewer reviews than `per_page` (or empty). The list tools
+  report `returned`; they do not report a total. For the total, use `trustpilot_get_business_unit`.
+* `startDateTime` / `endDateTime` without a time mean 00:00:00 ([Business Units API](https://developers.trustpilot.com/business-units-api)).
+* `stars`, `language` and `orderBy` take one value each here; how Trustpilot takes several is **unverified**.
+* The public reviews endpoint has an `includeReportedReviews` switch that this server does not send, so reported reviews
+  may be missing from `trustpilot_list_reviews` (**unverified** what Trustpilot's default is); use the private list with
+  `reported: true` to see them.
+
+## Before you write
+
+Write tools exist only with `TRUSTPILOT_ALLOW_WRITE=1`. Before calling one, tell the user exactly what will happen and
+get a yes.
+
+* `trustpilot_reply_to_review`: publishes a public reply under the review, visible to everyone on the profile, in the
+  name of a business user. Show the exact text first.
+* `trustpilot_create_invitation_link`: creates a unique review link for one customer. Nothing is mailed, but it counts
+  against the invitation allowance.
+* `trustpilot_send_email_invitation`: Trustpilot mails a real customer an invitation, now or at the preferred send
+  time. It counts against the invitation allowance and needs an Admin or Manager user id. Do not send to customers who
+  did not buy, and never offer anything in exchange for a review.
+
+## Good first questions
+
+* "Is the Trustpilot connection working?"
+* "What is the TrustScore of example.be, and how many reviews per star?"
+* "Show the 1- and 2-star reviews from this month that we have not replied to."
+* "Which order is review X about?" (private: reference id)
+* "Give me the nl-BE link where customers can write a review."
 
 ---
 
@@ -4934,6 +5860,115 @@ number with the user before calling it. Do not ask the user to turn writing on t
 - "Show me the lines of that entry." → `winbooks_get_entry`
 - "Which months are closed, and is VAT done for them?" → `winbooks_list_book_periods`
 - "What is the VAT number and address of supplier EDDYMERCKX?" → `winbooks_get_supplier`
+
+---
+
+# Server: Yesplan (packages/yesplan/AGENTS.md)
+
+# Yesplan for agents
+
+What an AI agent must know before using the `yesplan_*` tools. Sources, all read on 24 December 2026: the Yesplan
+manual's [developers overview](https://manual.yesplan.be/en/developers/), [REST API](https://manual.yesplan.be/en/developers/rest-api/),
+[Dataviews API](https://manual.yesplan.be/en/developers/dataviews/) and the query language pages
+([search queries](https://manual.yesplan.be/en/use/query-language/search-queries/),
+[scopes](https://manual.yesplan.be/en/use/query-language/list-scopes/),
+[keywords](https://manual.yesplan.be/en/use/query-language/list-keywords/)). Anything marked **unverified** was not
+confirmed on a primary source.
+
+## The data model in plain words
+
+From the [developers overview](https://manual.yesplan.be/en/developers/) ("What Are the Core Concepts"):
+
+* **Installation**: one venue or organisation, at its own address `https://<organization>.yesplan.be`.
+* **Event**: an occasion that has to be planned: a concert, a play, a meeting. Always has a date, a status and a
+  profile. Times come as ISO 8601 with an offset, e.g. `2013-03-28T07:00:00+01:00`.
+* **Event group**: events that belong together (a festival, a conference, a concert with its support act); the group
+  and its events have "a relation of inheritance" (the manual does not say here which fields are inherited).
+* **Location**: where an event takes place on a date (theatre, black box, foyer). An event lists its locations.
+* **Contact**: a person, an organisation, or a link between both (artist, booking agency, freelance technician).
+  Contacts are booked on events (**contact bookings**).
+* **Resource**: material, services and staff used to run an event (microphone, sound engineer, catering). Resources are
+  booked on events (**resource bookings**). A **placeholder** is a temporary resource with a role, swapped later for a
+  real one. **Price definitions** decide what a booked resource costs; `yesplan_get_costings` reads the result.
+* **Custom data field**: a field the venue added itself (capacity, expected attendance, external contact). Readable
+  and writable through the API. **System fields** (event name, status, profile, …) can be read but not changed.
+* **Dataview**: a dataset a Yesplan user defined (for example all events in a period with their bookings and prices).
+  Its result is computed asynchronously and read in pages.
+* **Yesplan id**: looks like `2677668865-1351067918`. Every object has one; tools need it to read one object.
+
+Every result object carries a `url` to its full representation; follow it with `yesplan_get_entity` (kind + id).
+
+## The query language
+
+Searches (`yesplan_search_events`, `yesplan_search_entities`) take a query in the Yesplan query language
+([search queries](https://manual.yesplan.be/en/use/query-language/search-queries/)):
+
+* Form `keyword:word`, e.g. `name:othello`, `location:theater`, `label:rental`. In the tools, leave out the scope
+  (`event:`), because the collection already sets it, as in the manual's example `/api/events/date:28-03-2013`.
+* Words match partially and are case-insensitive for text; put words with spaces or `* # : ( )` in double quotes:
+  `name:"The Film Festival"`.
+* Dates are **always dd-mm-yyyy**, whatever the installation's display setting: `date:28-03-2013`, a range
+  `date:15-03-2013 TO 30-03-2013`, or `dateafter:15-03-2013`.
+* Dynamic dates: `#today`, `#tomorrow`, `#thisweek` (Monday to Sunday), `#nextweek`, `#thismonth`, `#next7days`,
+  `#previous3months`, and so on.
+* Find by id only with the keyword: `id:3046435073-1631780039`.
+* `""` checks for absence (`location:""`: events without a location), `*` for presence.
+* Custom data keywords work as query keywords too, e.g. `production_info_manager:"Sarah Peeters"`.
+
+## Belgian specifics
+
+* Yesplan is a SaaS for venues that plan concerts, plays, meetings and conferences
+  ([developers overview](https://manual.yesplan.be/en/developers/)). In Belgian installations, names of locations,
+  events and custom data fields are often Dutch or French (**unverified**, varies per venue); the manual itself exists in
+  English, Dutch and French. Query scopes and keywords are always English, whatever the user's language.
+* Times carry the venue's offset (`+01:00` in winter, `+02:00` in summer for Belgium). Keep the offset when you report a time.
+* Many Belgian venues link Yesplan to Ticketmatic for ticketing; the API key list has a "Client" column used only for
+  that link ([Managing API Keys](https://manual.yesplan.be/en/administration/integrations/#managing-api-keys)). Ticket
+  sales themselves live in the ticketing system, not in Yesplan; capacity or sold counts in Yesplan are usually custom
+  data or integration data fields.
+* Yesplan does not hold enterprise or VAT numbers as system fields in the manual's samples; if a venue stores them, it
+  is in custom data with an installation-specific keyword (**unverified** per installation).
+
+## Rate limits
+
+From the [REST API](https://manual.yesplan.be/en/developers/rest-api/) chapter ("Rate Limitations"): about 200 requests
+per minute if you only use URLs with an `{id}`. Query URLs cost more, in proportion to how long the query takes, and
+both kinds add up (a token bucket). On a 429 the server returns the error with the `Retry-After` wait; it does not
+retry on its own. Prefer one narrow query over many id lookups of a broad one, and dataviews for big exports.
+
+## Gotchas
+
+* **Custom data keywords differ per installation.** The same field (capacity, attendance) may not exist, or have
+  another keyword, at the next venue. Read an object's custom data first (`yesplan_get_custom_data`) to learn them.
+* Query results are paged. Read `next_page` until it is null before saying "these are all". Pages expire (see
+  `next_page_expires`); start again if one has expired.
+* Converted "remote data" number fields may still come back as JSON strings while a deprecated system setting is on;
+  the manual describes the header `X-No-String-Wrap-Numeric-Remote-Info-Value` to opt out. This server does not send it,
+  so treat such values as possibly strings.
+* Fields of type Contact, Resource, Labels, Derived, Label and Remote info cannot be changed through the API.
+* Dataview results are snapshots from their creation time, cached for a while (requests in that window get the cached
+  result) and removed 15 minutes after the cache time; then you get a 404 and must request a new one.
+* A 404 on a query URL can simply mean a typo in the collection or the query.
+* Deleting the user behind the key breaks the integration; that is a Yesplan admin action, not something the agent does.
+
+## Before you write
+
+The write tool exists only with `YESPLAN_ALLOW_WRITE=1`. Before calling it, tell the user exactly what will change and
+get a yes.
+
+* `yesplan_update_custom_data` overwrites custom data field values on one event, event group, contact, location,
+  resource, resource booking or placeholder. Planners see the new value at once and the old value is gone. Values must
+  match the field type (string, number, `"Yes"`/`"No"`, an existing dropdown option, an array of checkbox options, ISO
+  date `2013-12-01`, time `14:08`); attachment fields only take links.
+
+## Good first questions
+
+* "Is the Yesplan connection working?"
+* "What is planned this week, per location?" (`yesplan_search_events` with `date:#thisweek`)
+* "What are the expected and actual attendance of event X?" (custom data)
+* "Which contacts are booked on this event?" (`yesplan_search_entities` on `contactbookings`; the right query keyword
+  to filter bookings by event is **unverified**: check the [keyword list](https://manual.yesplan.be/en/use/query-language/list-keywords/))
+* "What does this production cost, per resource group?" (`yesplan_get_costings` with `summarized`)
 
 ---
 
@@ -5420,6 +6455,120 @@ On an exported file:
 
 - "From this export, what were my revenue and expenses per quarter, and which categories grew most?"
 - "Which sales invoices in this export have no matching bank transaction?"
+
+---
+
+# Guide: Admisol (guides/admisol.md)
+
+# Admisol
+
+Checked on 24 December 2026 against admisol.be and its manual (the "wiki").
+
+## What it is
+
+Belgian online accounting software, sold since 2000, for entrepreneurs and for accounting firms, fully in the cloud
+([admisol.be](https://admisol.be/)). Product lines include Office (bookkeeping and invoicing), Accountancy (for
+firms: bookkeeping with their clients, file and task management, time registration), Stock, Retail (till), Vrij
+beroep (liberal professions), Immo and Elektro (for Cebeo customers) ([admisol.be](https://admisol.be/)). Admisol has
+been part of the Visma group since 2020 ([job page](https://admisol.be/ai-native-full-stack-software-engineer)); the
+site footer gives Kortrijksesteenweg 180, 9830 Sint-Martens-Latem and info@admisol.com.
+
+Prices for entrepreneurs start at €36 per user per month plus €54 per 1,000 booking lines; firms have their own price
+scheme ([prijzen](https://admisol.be/prijzen)).
+
+## Why there is no server in this library
+
+There is no public API documentation. The manual mentions, in one sentence, that "webservices" can send XML files
+to Admisol directly ([XML import](https://admisol.be/nl/wiki/import-en-beschrijving-xml-bestanden)), but no page on
+admisol.be documents those webservices: no endpoint, no authentication, no access steps. The integrations page lists
+ready-made links with partners and asks anyone with another tool to get in touch ("Aanvraag integratie?")
+([integraties](https://admisol.be/integraties)). Building tools would mean guessing, so this stays a guide.
+
+To ask about API access, write to info@admisol.com (the only address on the site). Whether Admisol gives webservice
+access to customers, only to partners, or not at all: **unverified**.
+
+## Official docs
+
+- Manual: [admisol.be/nl/wiki](https://admisol.be/nl/wiki) (also in French at `admisol.be/fr/wiki`).
+- XML import format: [Import en beschrijving XML-bestanden](https://admisol.be/nl/wiki/import-en-beschrijving-xml-bestanden).
+- Integrations: [admisol.be/integraties](https://admisol.be/integraties).
+- No developer portal or API reference found on admisol.be (sitemap checked 24 December 2026).
+
+## Auth
+
+Not documented. The web app signs in at `login.admisol.be` ([admisol.be](https://admisol.be/)).
+
+## MCP server
+
+No official server: admisol.be does not mention MCP, and the official MCP registry returned nothing for "admisol"
+(24 December 2026). No community server found either.
+
+## How data gets in and out today
+
+All from the manual and the integrations page:
+
+- **Integrations** named by Admisol: Silverfin, Lucy (by Yuki), Maventa (Peppol access point), Partena, Isabel (bank
+  transactions), Liantis, SD Worx, Securex, Acerta, Cebeo, Desco, Rexel, Omni-Term, Scrada, Billit, OkiOki, Billtobox,
+  Robaws, Furoo, Bright Analytics and Teamleader ([integraties](https://admisol.be/integraties)). For an agent, the
+  practical route is often one of these: [Silverfin](../packages/silverfin), [Teamleader](../packages/teamleader),
+  [Billit](billit.md) or [Banqup](../packages/banqup) (Billtobox) hold copies of part of the data.
+- **Silverfin Sync** pushes the bookkeeping to Silverfin after a Silverfin admin logs in from Admisol's settings
+  ([Silverfin](https://admisol.be/nl/wiki/hoe-silverfin-koppelen)).
+- **XML import** (Bijkomende functies, Import dagboek) for addresses, invoices, financial lines and timesheets: root
+  element `<ADMISOL>`, tag names in capitals, no accented or special characters. An `<ADDRESS>` needs `AT_ID`
+  (`CUST` or `VEND`), `AD_ID` and `AD_NAME`; an `<INVOICE>` has one `<HEAD>` (with `DT_ID`, `AT_ID`, `AD_ID` and the
+  VAT-inclusive `AMOUNT`) and optional `<LINE>` elements whose net plus tax must equal the head amount
+  ([XML import](https://admisol.be/nl/wiki/import-en-beschrijving-xml-bestanden)).
+- **Excel import and export** of customers and suppliers; never change column names or order
+  ([klanten en leveranciers importeren](https://admisol.be/nl/wiki/klanten-en-leveranciers-importeren)). The chart of
+  accounts imports from a template too ([rekeningstelsel](https://admisol.be/nl/wiki/rekeningstelsel-importeren)).
+
+## Belgian specifics
+
+- **Peppol**: Admisol uses scheme `0208` with the enterprise number, so a Peppol ID reads `0208:<enterprise number>`.
+  On a customer card the Peppol ID is optional and defaults to that; another scheme, such as a GLN with `0088`, can be
+  entered by hand ([wat is mijn Peppol ID](https://admisol.be/nl/wiki/wat-is-mijn-peppol-id),
+  [Peppol ID op de klantenfiche](https://admisol.be/nl/wiki/wat-moet-ik-invullen-bij-peppol-id-bij-de-klantenfiche)).
+  When a Peppol send fails "for a valid reason", Admisol mails the invoice instead through its provider Maventa
+  ([facturen verzenden via Peppol](https://admisol.be/nl/wiki/hoe-facturen-verzenden-via-peppol)).
+- **VAT numbers** in the XML format: Belgian as `123456789` or `BE-123.456.789`, foreign as `XX-1111111111111`
+  ([XML import](https://admisol.be/nl/wiki/import-en-beschrijving-xml-bestanden)). See [belgium.md](belgium.md) for the
+  checksum.
+- **Default accounts** on a new customer: concentration account `400000` and counter account `702000`, depending on
+  the file's settings ([klanten en leveranciers importeren](https://admisol.be/nl/wiki/klanten-en-leveranciers-importeren)).
+- **CODA**: bank statements arrive by CODA for KBC, CBC, Fortis, Fintro, ING, Belfius, Bank Van Breda, Recordbank,
+  bpost, Nagelmackers, Crelan and Beobank; the bank sends them each night and Admisol processes them the next working
+  day before noon ([CODA aanvragen](https://admisol.be/nl/wiki/financi%C3%ABle-dagboeken-aanmaken-en-codas-aanvragen)).
+  KBC mandates are done fully in KBC's apps; for the other supported banks the mandate is signed by hand and mailed to
+  info@admisol.be; Argenta and Keytrade are not supported for this
+  ([CODA volmacht](https://admisol.be/nl/wiki/hoe-geef-ik-een-coda-volmacht)).
+- **Languages**: the app runs in Dutch, French or English; each file has output language codes (French, Dutch,
+  English and German by default) and more can be added ([taal instellen](https://admisol.be/nl/wiki/taal-instellen)).
+- The manual covers Belgian outputs such as the customer listing, the VAT return, Intrastat and form 281.50
+  (see the [manual](https://admisol.be/nl/wiki)).
+
+## Rate limits
+
+Not documented.
+
+## Gotchas
+
+- Bank data has two documented routes: the integrations page says the Isabel integration reads bank transactions in,
+  and the manual describes CODA files by bank mandate. How the two relate inside one file is **unverified**.
+- CODA statements are booked by the user after import ("je boekt ze zelf"), so recent bank lines may not be in the
+  ledger yet ([CODA volmacht](https://admisol.be/nl/wiki/hoe-geef-ik-een-coda-volmacht)).
+- XML is case-sensitive and rejects special characters; when you send XML, turn off automatic customer numbering
+  ("automatische sleutel") and manage the numbers yourself, as the manual advises.
+- Users whose account is managed by their accountant may not see the integration settings
+  ([Silverfin](https://admisol.be/nl/wiki/hoe-silverfin-koppelen)).
+
+## Good first questions
+
+These assume the data reached a system an agent can read (Silverfin, a Peppol access point, an export):
+
+- "Which customers have no Peppol ID other than the default 0208 one?"
+- "Which bank journals have a CODA mandate that is still waiting?"
+- "Which sales invoices of last month were sent by e-mail because Peppol failed?"
 
 ---
 
@@ -5988,6 +7137,616 @@ queried.
 - "Which customers have not connected to us on Doccle and still get paper or email invoices?" (answer from the
   sender's own billing system or Doccle's company environment)
 - "Draft the request to Doccle sales for a sender connection: document types, volume per year, channels we want."
+
+---
+
+# Guide: DPD Belgium (DPD Belux) (guides/dpd-belgium.md)
+
+# DPD Belgium (DPD Belux)
+
+All sources below were read on 2026-12-24. Lines marked **unverified** were not confirmed on a primary DPD page.
+
+## What it is
+
+DPD Belux is the Belgian and Luxembourg business unit of the DPD parcel network (DPDgroup / Geopost). For shippers it
+offers a web application (DPD Shipper Online), free webshop plugins (WooCommerce, PrestaShop, Shopify, Magento, Picqer,
+Lightspeed, bol.com and others), the SOAP **Shipper Webservice**, parcelshop lookups and several tracking options. Its
+developer documentation lives on a separate knowledge portal, `it-integration.dpd.be`, built by X-Interactive on behalf
+of DPD Belux ([knowledge portal](https://it-integration.dpd.be/)). This guide is about the parcel carrier at
+dpd.com/be, not the unrelated getdpd.com.
+
+## Why there is no server here
+
+The API is documented in public, but an ordinary merchant cannot get credentials by themselves:
+
+- The Shipper Webservice "is only available to customers of DPD Belgium and Luxemburg. Credentials are needed to access
+  the service" ([API developer guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)).
+- "Each development using the DPD Shipper Webservice service must be validated and approved by DPD. This validation is
+  mandatory to get started." Production access comes only after the handling, the services and the products have been
+  tested and validated with the DPD Customer IT team, reachable at `it.cs@dpd.be`
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)).
+- DPD "will activate your API credentials upon signing of the contract (or provide them if you are already a DPD
+  Customer)" ([Sendcloud page](https://it-integration.dpd.be/dpd-shipper/paas_saas_solutions/paas-solutions/)).
+  The Delis ID and password are "provided by DPD"
+  ([login service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/login-service/)).
+- Stage and Live use different credentials
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)). How a customer
+  gets Stage credentials (on request to Customer IT or with the contract) is **unverified**.
+- The newer REST **Meta API** is aimed at shippers active in more than one DPD country. Onboarding goes through the DPD
+  sales representative and the Meta API team at DPDgroup in Paris
+  ([Meta API introduction](https://it-integration.dpd.be/dpd-shipper/meta-api/introduction-2/)). Its tracking API key
+  is generated by the central Geopost team after an e-mail to `metaapi@geopost.com` with the legal entity, sample
+  parcel numbers per account and estimated volumes ([Meta API tracking](https://it-integration.dpd.be/dpd-shipper/meta-api/tracking/)).
+- The terms also forbid the kind of use an agent server invites: the parcel life cycle (tracking) service is "for
+  on-demand track and trace purposes only", each request "must be executed by a real user", and "you are not allowed to
+  create any automated queries using programs, scripts, robots or similar tools"
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)). A hosted,
+  shared server would also break the rule of at most 10 login calls a day per account.
+
+So the gate is a DPD Belux contract plus a validated integration. A merchant who already has both can point their own
+software at the webservice using the facts below.
+
+### Routes for a Belgian merchant without their own integration
+
+- **MyParcel** (the Belgian platform is sendmyparcel.be) can create DPD shipments: carrier id `4` is DPD in the
+  MyParcel API ([MyParcel data types](https://developer.myparcel.nl/api-reference/04.data-types.html)). See
+  `packages/myparcel` in this repo. Whether DPD through MyParcel uses MyParcel's own DPD rates or the merchant's DPD
+  contract is **unverified**.
+- **Sendcloud**: DPD Belux documents loading your own DPD contract and credentials into Sendcloud. This needs a paid
+  Sendcloud plan; the free plan does not apply to DPD contract shipping. Shipments made in Sendcloud do not appear in
+  DPD Shipper Online and the other way round. Separately, you can buy DPD labels from Sendcloud on Sendcloud's own
+  contract, without your DPD rates and with Sendcloud as customer service
+  ([Sendcloud page](https://it-integration.dpd.be/dpd-shipper/paas_saas_solutions/paas-solutions/)). Sendcloud runs an
+  official MCP server; see [sendcloud.md](sendcloud.md).
+- For large or multi-country shippers DPD Belux lists IT integrators it knows (Centiro, Metapack, nShift, Paazl,
+  ProShip, Effisys), without a certification programme
+  ([IT integrators](https://it-integration.dpd.be/dpd-shipper/paas_saas_solutions/it-integrators/)).
+
+## Official docs
+
+- Knowledge portal: [it-integration.dpd.be](https://it-integration.dpd.be/)
+- Shipper Webservice index: [shipper-webservice](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/)
+- WSDL list (Live and Stage): [WSDL's](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/wsdls/)
+- API developer guidelines (last reviewed June 2026 by DPD Customer IT):
+  [guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)
+- Meta API (REST, multi-country): [Meta API](https://it-integration.dpd.be/dpd-shipper/meta-api/), Swagger at
+  `https://api.dpdgroup.com/shipping/v1/` (live) and `https://api-preprod.dpsin.dpdgroup.com:8443/shipping/v1` (stage)
+  ([Swagger page](https://it-integration.dpd.be/dpd-shipper/meta-api/swagger/)). The Swagger UI itself was not opened;
+  its contents are **unverified**.
+- Support form (asks for company name, account number and Delis ID): [contact](https://it-integration.dpd.be/contact/)
+- The dpd.com/be shipping tools FAQ points to plugins and the docu portal and to "your commercial contact person"; it
+  does not describe API access ([FAQ](https://www.dpd.com/be/nl/contact/faq/shipping-tools/)).
+
+## Auth
+
+Shipper Webservice, SOAP over HTTPS:
+
+- Base URLs: Live `https://wsshipper.dpd.be/soap/…`, Stage `https://shipperadmintest.dpd.be/PublicApi/…`
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)).
+- Login Service 2.1 (`LoginServiceV21.wsdl`), operation `getAuth` with `delisId` (6 to 10 characters), `password` and
+  `messageLanguage` (default `en_EN`). The response holds `delisId`, `customerUid`, `authToken`, `depot` and
+  `authTokenExpires` (UTC). Login Service 2.0 still works but omits `authTokenExpires`
+  ([login service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/login-service/)).
+- Every other call carries an `authentication` SOAP header with `delisId`, `authToken` and `messageLanguage`
+  ([parcelshop finder](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/parcelshopfinder-service/)).
+- The token is valid 24 hours and must be cached. Calling login more than 10 times a day is prohibited, and calling it
+  before every shipment, tracking or parcelshop call is "specifically prohibited". A login call within the 24 hours
+  returns the same token. On `LOGIN_5` (token invalid) or `LOGIN_6` (session expired) you must log in again
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/),
+  [login service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/login-service/)).
+- Shipment errors about the token: `ERR_DELICOM_TOKEN_EXPIRED` (older than 24 hours), `ERR_DELICOM_TOKEN_INCORRECT`
+  (from another set of credentials) and `DELICOM_ERR_AUTHENTICATION` (not a 64 character token; often a password sent
+  in its place) ([login service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/login-service/)).
+- Stage tokens do not work on Live and the other way round
+  ([WSDL's](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/wsdls/)).
+
+Meta API tracking: `POST https://api.dpdgroup.com/tracking/v2/parcels` with header `apiKey` (36 characters) and a JSON
+body `{"language": "EN", "parcelNumbers": ["…"]}`
+([Meta API tracking](https://it-integration.dpd.be/dpd-shipper/meta-api/tracking/)).
+
+## MCP server
+
+No official DPD MCP server found. The official MCP registry search for "dpd" (read 2026-12-24) returned only unrelated
+servers (PDF tools, India's DPDP Act, `dpdns` domains), and the DPD Belux knowledge portal does not mention MCP or AI
+connectors ([registry search](https://registry.modelcontextprotocol.io/v0/servers?search=dpd),
+[knowledge portal](https://it-integration.dpd.be/)). Third-party wrappers such as Vinkius, viaSocket or Pipedream are
+not official. A wider web search for an official DPD server could not be completed during this task; treat "none" as
+**unverified** beyond the two sources named.
+
+## Data model in plain words
+
+Shipper Webservice services ([introduction](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/introduction-expectations/),
+[WSDL's](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/wsdls/)):
+
+- **Login Service 2.1**: the token, see Auth.
+- **Shipment Service 3.4** (`storeOrders`): creates labels. An order has `printOptions` (`printerLanguage` PDF or ZPL,
+  `paperFormat` A6 or A4), `generalShipmentData` (`sendingDepot`, the four-digit depot DPD assigns; `product`;
+  `sender`; `recipient`; up to four `mpsCustomerReferenceNumber` fields, of which only 1 and 2 are kept in later data
+  flows), one or more `parcels` (weight, references) and `productAndServiceData` (`orderType` `consignment`, plus
+  `predict`, `parcelShopDelivery`, returns and more). The response returns the label as Base64 in `parcellabelsPDF`,
+  an `mpsId` and each 14-digit `parcelLabelNumber`
+  ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- **Products**: `E10`, `E12`, `E18` (Express 10h, 12h, 18h Guarantee), `B2B MSG option` (B2B Predict, case
+  sensitive, not active by default) and `CL` for all other shipment types
+  ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- **Predict**: the delivery notice to the recipient, inside `productAndServiceData`: `channel` 1 is e-mail, 3 is SMS;
+  `value` the address or number; `language` ISO 639-1 (NL, FR, EN; `BE` is not a language). For a parcelshop shipment
+  the same notice goes in `parcelShopNotification` under `parcelShopDelivery`, next to the `parcelShopId`
+  ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- **ParcelShop Finder Service 5.0**: `findParcelShopsByGeoData` (longitude, latitude, `limit` with a server maximum of
+  10, optional `availabilityDate`, `hideClosed`, `searchCountry`) and `findParcelShops` (country, zip code, city, limit).
+  Each result has a parcelshop id, address and coordinates
+  ([parcelshop finder](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/parcelshopfinder-service/)).
+- **Parcel Lifecycle Service 2.0** (`getTrackingData` with `parcelLabelNumber`): current status and history of any
+  DPD parcel you shipped, also ones not created through the webservice, but not parcels outside your own volumes.
+  Status values include `PickedUp`, `Depot`, `BetweenDepots`, `Courier`, `ReturningFromDelivery`, `DeliveryFailure`,
+  `Customs`, `Warehouse`, `ParcelShop`, `Consolidation` and `Delivered`. It does not explain why a delivery failed
+  ([parcel lifecycle](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/parcellifecycle-service/)).
+- **End-of-Day Service 1.0** (`endOfDay`): a Base64 PDF list of all shipments created through the webservice in a
+  period (`dateFrom`/`dateTo` as YYYYMMDD, `timeFrom`/`timeTo` as HHMM). It reflects API activity, not what physically
+  left the warehouse ([end of day](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/end-of-day-service/)).
+- For bulk tracking DPD points to EDI over SFTP (SCANINFO), MyDPD 4 Business reports, and a public tracking link
+  `https://www.dpdgroup.com/be/mydpd/my-parcels/search?lang=<en|fr|nl>&parcelNumber=<14 digits>`, which asks for the
+  destination zip code ([tracking](https://it-integration.dpd.be/dpd-shipper/tracking/),
+  [public URL](https://it-integration.dpd.be/dpd-shipper/tracking/public-url-tracking/)).
+
+## Belgian specifics
+
+- Three languages: the public tracking link takes `en`, `fr` or `nl`, and Predict messages take NL, FR or EN
+  ([public URL](https://it-integration.dpd.be/dpd-shipper/tracking/public-url-tracking/),
+  [shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- `recipient.type` is `B` for a business (B2B) or `P` for a private person (B2C); it goes into the data only, not on
+  the label. B2B Predict and B2C Predict look alike in code but are delivered differently
+  ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- Phone numbers in Predict use `+<country code>#<rest>`, for example `+32#479123456`; sender phone numbers use
+  `+32470123456` ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- Countries are ISO 3166-1 alpha-2 and zip codes go without prefix ("Please do not add prefixes"), so `1000`
+  for Brussels ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- The login page says a valid token is a 64 character string, while the shipment and parcelshop pages give the
+  `authToken` field a length of 128. Size your storage for 128; the exact length is **unverified**
+  ([login service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/login-service/),
+  [shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- Shipments outside the EU, including Switzerland, Norway and Iceland, need an `international` section with a
+  `commercialInvoiceLine` per HS code
+  ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- Cash on delivery (`cod`) is discontinued since January 2019
+  ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+
+## Rate limits
+
+From the guidelines ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)):
+
+| Service | Per minute | Per hour | Per day (standard) | Per day (extended) |
+|---|---|---|---|---|
+| Login | n/a | n/a | 10 | 10 |
+| Shipment | 30 | 1,800 | 8,000 | 15,000 |
+| Parcelshop Finder | 20 | 800 | 2,000 | 4,000 |
+| Parcel Life Cycle | 15 | 2,000 | 12,000 | 20,000 |
+| End of Day | n/a | n/a | 10 | 10 |
+
+- Extended limits need a separate, manual approval from DPD Customer IT.
+- Exceeding a limit gives HTTP 429 and a temporary suspension; limits apply per account and per IP address. Repeated
+  breaches can lead to an application ban.
+- Shipment calls must be strictly sequential: one request at a time, also across a load-balanced cluster.
+- Meta API tracking: refresh the whole parcel base at most once an hour; consult Geopost above 100,000 active parcels
+  ([Meta API tracking](https://it-integration.dpd.be/dpd-shipper/meta-api/tracking/)).
+
+## Gotchas
+
+- Labels made on Stage are not valid and are never picked up. Stage keeps your requests for analysis and training, so
+  anonymise names, phone numbers and e-mail addresses in test calls
+  ([WSDL's](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/wsdls/)).
+- `weight` is in decagrams as a whole number: `315` means 3.15 kg. Under 3 kg the parcel becomes a Small Parcel
+  automatically ([shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- A valid parcel number is exactly 14 digits
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)).
+- The parcelshop list changes daily. Look it up at checkout, store the parcelshop id with the full address on the order,
+  and use that to create the label
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)).
+- Two DPD pages disagree on where tracking runs. The guidelines table marks the Parcel Life Cycle and End of Day
+  services as available on Stage and not on Live, while the Parcel Lifecycle page says tracking is "only on the LIVE
+  environment" and both services list a Live WSDL. Which is right is **unverified**
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/),
+  [parcel lifecycle](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/parcellifecycle-service/)).
+- The WSDL page calls Shipment Service 3.4 the current version, but the shipment page's samples use namespace 3.3 and
+  says the QR `dropOffType` option needs endpoint 3.5 or higher. Whether a 3.5 endpoint is published is **unverified**
+  ([WSDL's](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/wsdls/),
+  [shipment service](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/shipment-service-all-products/)).
+- No cancel or delete operation for a created label is documented on the Shipper Webservice pages read for this
+  guide. Whether one exists is **unverified**.
+- Shipments made through the webservice or Sendcloud do not show in DPD Shipper Online
+  ([Sendcloud page](https://it-integration.dpd.be/dpd-shipper/paas_saas_solutions/paas-solutions/)).
+- DPD may retire old service versions with notice; moving to a new version is mandatory
+  ([guidelines](https://it-integration.dpd.be/dpd-shipper/shipper-webservice/api-developer-guidelines/)).
+
+## Good first questions
+
+For an agent working through software that already has a validated DPD connection, or through MyParcel or Sendcloud:
+
+- "Where is parcel 0530… now, and when did it leave the depot?" (one parcel at a time, on a user's request)
+- "Which DPD Pickup parcelshops are open near 9000 Gent on Saturday?"
+- "Which of today's DPD parcels ended in DeliveryFailure or are back at the depot?"
+- "Should this order go as B2C Predict, B2B Predict or to a parcelshop?"
+
+---
+
+# Guide: GLS Belgium (guides/gls-belgium.md)
+
+# GLS Belgium
+
+## What it is
+
+GLS Belgium is the Belgian branch of GLS (General Logistics Systems), a parcel, freight and express carrier. Business
+shippers get daily, weekly or on-demand pickups, and the price is an individual offer for anyone who ships regularly
+([regular shipment](https://gls-group.com/BE/en/shipping/regular-shipment/),
+[FAQ](https://gls-group.com/BE/en/faq/), both read 2026-12-24). The base product is BusinessParcel: at most 31.5 kg,
+200 cm long, 80 cm wide, 60 cm high, and 300 cm length plus girth
+([regular shipment](https://gls-group.com/BE/en/shipping/regular-shipment/), read 2026-12-24).
+
+For connecting software, GLS Belgium lists these dispatch systems
+([dispatch systems](https://gls-group.com/BE/en/shipping/regular-shipment/dispatch-systems/), read 2026-12-24):
+
+- Label-Lite Online and YourGLS: password-protected web portals for up to 30 parcels a day.
+- Label-Lite: a Windows program for up to 200 parcels or freight shipments a day.
+- **ShipIT**: "Professional shipping solution for medium to large-scale customers. Ideal for regular shipping of more
+  than 30 parcels a day." This is the product with the REST and SOAP web services.
+- FreightBox: a server linked to the shipper's ERP, for more than 50 freight shipments a day.
+- The GLS Shipping Portal (`shipping.mygls.be`) with plug-ins for Lightspeed, Picqer, Shopify, PrestaShop and
+  WooCommerce ([plug-ins](https://gls-group.com/BE/en/gls-plug-ins/), read 2026-12-24).
+
+## Why there is no server here
+
+The ShipIT web service documentation is public, but the credentials and the endpoint come from GLS. An ordinary
+company cannot get them by itself:
+
+- "The endpoints can be obtained from your primary GLS contact and will be given with your credentials for the
+  Service." And: "If you connect to the centrally hosted GLS ShipIT, the user you are using for authentication will be
+  provided by GLS Field IT to you" ([ShipIT REST 5.3.4](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/index.html),
+  read 2026-12-24).
+- The docs add that "Services and conditions may vary between countries and relations. If you have any questions in
+  this regard please contact your local sales team or your main GLS contact" (same page).
+- Every shipment carries a `ContactID`, the "Shipper identifier as given by GLS"
+  ([processing shipments](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_shipment_processing.html),
+  read 2026-12-24). It only exists after GLS has taken the company on as a customer.
+- The GLS Developer Portal at [dev-portal.gls-group.net](https://dev-portal.gls-group.net/) lets anyone create an
+  account and an app. But "restricted APIs require an approval after you requested them (click Request). Please contact
+  your local GLS representative for more information" ([get started](https://dev-portal.gls-group.net/get-started),
+  read 2026-12-24). The FAQ says approval "usually takes 1-3 business days"
+  ([FAQ](https://dev-portal.gls-group.net/faq), read 2026-12-24).
+- The portal's terms say the APIs serve "solely the purpose to exchange data between API Provider and user as a
+  business customer of the GLS Group" ([terms](https://dev-portal.gls-group.net/general-terms-and-conditions), point
+  1.2, read 2026-12-24).
+- The portal's API reference is only shown after signing in. Signed out, its API list is empty
+  ([dev-portal.gls-group.net/apis](https://dev-portal.gls-group.net/apis), read 2026-12-24). It does have a "Belgium"
+  category. Which APIs sit in it, and whether any of them is public (usable without approval), is **unverified**.
+- In Belgium, prices are an individual offer, and the sales page sends you to a quote form
+  ([regular shipment](https://gls-group.com/BE/en/shipping/regular-shipment/), read 2026-12-24).
+
+So access to GLS Belgium's API needs a GLS business customer relationship, credentials from GLS Field IT or an approval
+on the developer portal. We document it instead of shipping a server nobody can switch on alone.
+
+**Routes that work today for a Belgian SME:**
+
+- **Through Sendcloud.** Sendcloud's Belgian GLS page says GLS Belgium is available "alleen ... met Sendcloud-tarieven
+  in combinatie met een ophaalservice, vanaf 100 zendingen per maand", with no service point drop-off. BusinessParcel,
+  EuroBusinessParcel Belgium, International ShopDelivery and BusinessParcel ShopDelivery come with Sendcloud rates.
+  The other GLS methods (Letterbox, National, EuroBusinessParcel, EuroExpress Parcel, LimitedQuantities Service,
+  BusinessParcel Return) work only with your own direct GLS contract
+  ([sendcloud.com/be/vervoerders/gls](https://www.sendcloud.com/be/vervoerders/gls/), read 2026-12-24). Sendcloud has
+  an official MCP server; see [sendcloud.md](sendcloud.md).
+- **Not through MyParcel.** MyParcel's carrier list marks carrier 14 as "GLS. Only available on MyParcel.nl", so it is
+  not on the Belgian platform ([MyParcel data types](https://developer.myparcel.nl/api-reference/04.data-types.html),
+  read 2026-12-24).
+- **With a GLS contract.** Ask your GLS account manager for ShipIT web service access. Belgian and Luxembourg IT
+  support is `It.customer.systems@gls-belgium.com` ([ShipIT support](https://cs-sw.gls-group.eu/support/), read
+  2026-12-24). The general contact address is `info@gls-belgium.com`
+  ([dispatch systems](https://gls-group.com/BE/en/shipping/regular-shipment/dispatch-systems/), read 2026-12-24).
+
+## Official docs
+
+- ShipIT documents page, with the REST and SOAP web service docs for versions 5.3, 5.2, 5.1, 5.0 and 3.5, the user
+  manual and a Track & Trace status mapping file:
+  [cs-sw.gls-group.eu/documentation](https://cs-sw.gls-group.eu/documentation/) (read 2026-12-24).
+- ShipIT REST 5.3.4: [main page](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/index.html),
+  [processing shipments](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_shipment_processing.html),
+  [ParcelShop search](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_parcel_shop.html),
+  [tracking](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_tracking.html),
+  [sporadic collection](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_sporadic_collection.html)
+  (all read 2026-12-24; the pages say they were generated on 28 October 2026).
+- GLS Developer Portal (an Apigee portal of GLS IT Services GmbH):
+  [dev-portal.gls-group.net](https://dev-portal.gls-group.net/), with
+  [get started](https://dev-portal.gls-group.net/get-started), [FAQ](https://dev-portal.gls-group.net/faq) and
+  [error codes](https://dev-portal.gls-group.net/error-codes) (read 2026-12-24). The pages are rendered with
+  JavaScript.
+
+## Auth
+
+From the [ShipIT REST main page](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/index.html)
+(read 2026-12-24):
+
+- Centrally hosted ShipIT "webbackends" use HTTP Basic auth with the user GLS Field IT gives you:
+  `Authorization: Basic base64(login:password)`.
+- "For ShipIT Farm it is OAuth2.0 - please generate an app in Developer Portal." The token URL and the scopes are not
+  on the public pages: **unverified**.
+- A self-installed ShipIT (Windows or Linux, on your own network) uses a user you create in the ShipIT client
+  application.
+- Every request sends `Accept: application/glsVersion1+json, application/json` and
+  `Content-Type: application/glsVersion1+json`. An optional `Requester` header names the person issuing the request,
+  for the data protection log.
+- TLS 1.2. Use the URL GLS gives you, not an IP address. `{BackendURL}/backend/backendinfo/name` shows the backend
+  version.
+
+The developer portal says its APIs use "OAuth 2.0 or via API Key", and that the app's key and secret are shown under
+"API Keys" ([FAQ](https://dev-portal.gls-group.net/faq), read 2026-12-24).
+
+## MCP server
+
+None found. We checked the official MCP registry (`registry.modelcontextprotocol.io/v0/servers?search=gls`, where
+every result was a WinDbg server, not GLS), the GLS Developer Portal's public pages and the GLS Belgium site, all on
+2026-12-24. No entry in this repo's `directory/` either. A web search was not possible during this pass, so a community
+server we did not hear about may exist: **unverified**.
+
+## Data model in plain words
+
+From the ShipIT REST 5.3.4 pages (read 2026-12-24). All paths are under `{BackendURL}/backend/rs/`.
+
+- **Shipment**: one or more parcels from address A to address B that share the same services. Fields include
+  `ShipmentReference`, `ShippingDate`, `IncotermCode`, `Product` (`PARCEL` or `EXPRESS`; ShipIT picks the concrete
+  product from weight and addresses), `Consignee`, `Shipper` (with `ContactID`), `ShipmentUnit` (the parcels) and
+  `Service`. Create with `POST shipments`, check first with `POST shipments/validate`, list allowed services with
+  `POST shipments/allowedservices`, cancel with `POST shipments/cancel/{id}`, change a weight with
+  `POST shipments/updateparcelweight`, close the day with `POST shipments/endofday?date=` ([processing
+  shipments](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_shipment_processing.html)).
+  These all write data and create labels or charges.
+- **Services**: named like `service_flexdelivery`, `service_shopdelivery` (with a `ParcelShopID`; the parcel shop must
+  be in the consignee's country), `service_shopreturn`, and for Express `service_1000`.
+- **ParcelShop**: `GET parcelshop/{id}` (id format `{partnerID}-{local id}`, for example `GLS_DE-2761234567`),
+  `GET parcelshop/country/{code}`, `POST parcelshop/address`, `POST parcelshop/distance`. Opening hours come as
+  milliseconds since midnight with a one hour offset. Search results only show shops with 50% availability over the
+  next 15 days that accept parcels ([ParcelShop
+  search](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_parcel_shop.html)).
+- **Tracking**: `POST tracking/parcels` (search by `DateFrom` and `DateTo`, both mandatory, plus identifiers such as
+  `TrackID`, `ParcelNumber`, `ShipmentReference`), `POST tracking/parceldetails` (history, delivery date, signature),
+  `POST tracking/parcelpod` (proof of delivery). Statuses: `DATA_RECEIVED`, `PICKUP`, `HUB`, `IN_DELIVERY`,
+  `DELIVERED`, `CANCELLED` ([tracking](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_tracking.html)).
+- **Sporadic collection**: `POST sporadiccollection` with `ContactID`, `PreferredPickUpDate`, `NumberOfParcels` and
+  `Product` books an extra pickup ([sporadic
+  collection](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_sporadic_collection.html)).
+
+## Belgian specifics
+
+- The GLS Belgium site comes in English, French and Dutch (`/BE/en/`, `/BE/fb/`, `/BE/vl/`)
+  ([dispatch systems](https://gls-group.com/BE/en/shipping/regular-shipment/dispatch-systems/), read 2026-12-24).
+- National parcels usually arrive in under 24 hours; Europe takes 24 to 96 hours; delivery is Monday to Friday
+  ([FAQ](https://gls-group.com/BE/en/faq/), read 2026-12-24).
+- Customs data for shipments outside the EU goes through the AEB customs self-service portal
+  ([dispatch systems](https://gls-group.com/BE/en/shipping/regular-shipment/dispatch-systems/), read 2026-12-24).
+- Through Sendcloud, GLS Belgium needs at least 100 shipments a month with pickup
+  ([Sendcloud](https://www.sendcloud.com/be/vervoerders/gls/), read 2026-12-24).
+- Whether GLS Belgium's hosted ShipIT is a "webbackend" (Basic auth) or "ShipIT Farm" (OAuth through the developer
+  portal) is **unverified**. Ask GLS.
+
+## Rate limits
+
+None published on the ShipIT pages or the public developer portal pages we read. The hosted backends have a
+maintenance window "saturdays between 10 and 12 pm CET" when they may be down
+([ShipIT REST main page](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/index.html), read
+2026-12-24). The portal FAQ says apps can have "rate limits or quotas"; the numbers are **unverified**.
+
+## Gotchas
+
+- Tracking only finds parcels created on the same backend you query. "Only parcels that went through ...
+  getEndOfDayReport are being found by the tracking service." On webbackends and ShipIT Farm, end of day runs on its
+  own 4 days after the label was created
+  ([tracking](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_tracking.html),
+  [processing shipments](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_shipment_processing.html)).
+- If the backend is inactive in GLS's datahub, tracking answers HTTP 490.
+- A tracking search with no match answers `{}`, not an error. Bad input answers 400 with the details in response
+  headers (`message`, `error`, `args`) and an empty body.
+- Search parameters must match exactly. Partial or wildcard matches are not supported.
+- Cancelling is only possible before the parcel's first scan: `CANCELLED` is "Not possible anymore once the parcel was
+  initially scanned" ([tracking](https://cs-sw.gls-group.eu/documentation/webservices/5_3_4/WS-REST-API/rest_tracking.html)).
+- End of day sends every open parcel the user can see to GLS and sets them to `CLOSED`, for all shippers the user has
+  access to.
+- Certificates on `https://shipit-wbm-...` backends change without notice.
+- Developer portal APIs return errors as `{"errors": [{"type", "fieldKey", "fieldValue", "documentationUrl"}]}`, with
+  types such as `400-INVALID-PATTERN` and `403-RESOURCE-FORBIDDEN`
+  ([error codes](https://dev-portal.gls-group.net/error-codes), read 2026-12-24). ShipIT's own REST pages show a
+  different, header-based error format.
+
+## Good first questions
+
+For an agent that already has a GLS-connected tool (Sendcloud, or a ShipIT account set up by GLS):
+
+- "Which GLS parcels from last week are still not `DELIVERED`?"
+- "Get the proof of delivery for this parcel number."
+- "Which GLS ParcelShops are closest to this customer's address?"
+- "Book an extra GLS pickup for tomorrow for 12 parcels."
+
+---
+
+# Guide: Horus (guides/horus.md)
+
+# Horus
+
+Checked on 24 December 2026 against the official documentation at
+[docs.horus-software.be](https://docs.horus-software.be/docs/welcome) (pages dated 9 October 2026) and the Horus
+website.
+
+## What it is
+
+Horus Office is Belgian online accounting software made by Horus Software in Liège (Sq. des Conduites d'Eau 9-10,
+4031 Liège, as printed in the site footer), for accounting firms ("fiduciaires") and SMEs. Falco is its companion app
+for the firm's clients: they consult and pay invoices, send reminders and make invoices, quotes and credit notes
+([FAQ](https://www.horussoftware.be/faq/)). A Horus customer is a **license**: one fiduciary or one SMB, each with its
+own database ([data model](https://docs.horus-software.be/docs/data-model)).
+
+## Why there is no server in this library
+
+The API is public and well documented, but two things stop an honest server today:
+
+- **Credentials come from Horus by e-mail.** Every application is registered as an "integration" (an OAuth 2 client).
+  You ask for it by writing to developer@horus-software.be with the subject "New Api Integration Request", the
+  integration's name, a contact, what it does with the API and why, and its redirect URLs; Horus then sends a
+  `client_id` and a `client_secret`
+  ([register your integration](https://docs.horus-software.be/docs/register-your-integration)). There is no
+  self-service sign-up, and the docs say the API "is designed for software vendors and integrators"
+  ([welcome](https://docs.horus-software.be/docs/welcome)). Whether Horus also registers an integration for a single
+  firm that only wants its own data, and whether it accepts a `localhost` redirect URL for a local tool, is
+  **unverified**.
+- **The API host differs per license and is not on a documented domain.** The authorization flow starts on
+  `my-horus.com`, but every later call, including the token exchange, goes to an `api_url` that Horus returns at the
+  end of the flow for the license the user picked. The docs only show it as a placeholder
+  (`https://api.fiduciary.example`) and say never to hard-code it
+  ([authentication overview](https://docs.horus-software.be/docs/authentication-overview)). This library requires
+  that a server only sends keys to https hosts on the vendor's own domain; without a documented list of the domains an
+  `api_url` can have, that check cannot be written. Which domains Horus uses for `api_url`: **unverified**.
+
+A server can follow once Horus confirms both points. Until then, use the third-party MCP server below, or the Horus
+data where it already lands (for example Silverfin, which Horus links to: [Silverfin](silverfin.md)).
+
+## Official docs
+
+- Developer documentation: [docs.horus-software.be](https://docs.horus-software.be/docs/welcome), with a machine
+  index at [docs.horus-software.be/llms.txt](https://docs.horus-software.be/llms.txt) and an OpenAPI reference per
+  method (for example [companies.list](https://docs.horus-software.be/reference/companies_list)).
+- The French FAQ links these docs ([FAQ](https://www.horussoftware.be/faq/)). The Dutch FAQ still links the older
+  Apiary page `horussoftwareapi.docs.apiary.io` ([vragen](https://www.horussoftware.be/nl/vragen/)), which answered
+  "Apiary is temporarily unavailable" (HTTP 403) on 24 December 2026.
+- The Postman collection is announced on [Testing the API](https://docs.horus-software.be/docs/testing-the-api), but
+  its download link is still a placeholder (`https://REPLACE-WITH-THE-COLLECTION-URL`).
+- [Changes & versioning](https://docs.horus-software.be/docs/changes-and-versioning): breaking changes are announced
+  in a Changelog and by e-mail to integrators in advance.
+- Support: developer@horus-software.be ([support](https://docs.horus-software.be/docs/support)).
+
+## Auth
+
+OAuth 2 authorization code flow ([authorization flow](https://docs.horus-software.be/docs/authorization-flow)):
+
+1. Send the user's browser to `https://my-horus.com/fr/api/oauth2/authorize` (or `/nl/` for Dutch) with
+   `client_id`, `response_type=code`, `redirect_uri` (must be registered, character for character) and a random
+   `state`.
+2. The user logs in, **selects a license** and grants access.
+3. Horus redirects to your `redirect_uri` with `code` (valid for **2 minutes**), `state` and `api_url`. On refusal:
+   `error=access_denied`.
+4. Your server posts to `{api_url}/oauth2/access_token` (form-encoded) with `client_id`, `client_secret`, `code`,
+   `redirect_uri` and `grant_type=auth_code`. Note: `auth_code`, not the usual `authorization_code`.
+5. The answer is `{"token_type": "Bearer", "expires_in": 3600, "access_token": "...", "refresh_token": "..."}`. Every
+   call then sends `Authorization: Bearer <access_token>` to the same `api_url`.
+
+Tokens ([token lifecycle](https://docs.horus-software.be/docs/token-lifecycle)): access tokens last 1 hour. Refresh
+with `grant_type=refresh_token` on the same `{api_url}/oauth2/access_token`. **Refresh tokens are single-use** and
+rotate on every refresh; save the new pair before using it, and serialise refreshes per connection. Refresh tokens stay
+valid until the user revokes access or uninstalls the integration. One integration can connect any number of licenses;
+each connection has its own `api_url` and tokens ([authentication overview](https://docs.horus-software.be/docs/authentication-overview)).
+
+What a user can see through the API depends on that user's access in Horus
+([data model](https://docs.horus-software.be/docs/data-model)). Scopes are not mentioned in the docs.
+
+## MCP server
+
+- **Official**: none found. The Horus website and docs do not mention MCP, and the official MCP registry has no Horus
+  accounting server (searched 24 December 2026).
+- **Third party**: Peliqan (a Belgian data platform, see the [Peliqan directory entry](../directory/peliqan.json))
+  offers a Horus MCP connector. Its page says it is read-only ("Peliqan never writes to Horus"), exposes 23 Horus tools
+  over 21 synced tables plus 2 live lookups, keeps the Horus login on Peliqan's side, and costs €15 per connection per
+  month billed yearly or €30 billed monthly, with a 7-day trial
+  ([mcp.peliqan.io/connectors/horus](https://mcp.peliqan.io/connectors/horus/)). The data then sits in Peliqan's
+  warehouse, not only in Horus.
+
+## Data model in plain words
+
+All from the [data model](https://docs.horus-software.be/docs/data-model) and
+[making requests](https://docs.horus-software.be/docs/making-requests) pages.
+
+- Methods are JSON-RPC style paths: `{api_url}/{category}.{action}`, such as `companies.list` or
+  `invoices.sales.new`. `.info` and `.me` reads use `GET` with query parameters; most `.list` reads use `POST` with a
+  JSON body; creates and updates use `POST`.
+- **License**: `licenses.me` (the license of the signed-in user), `licenses.main` (the fiduciary or SMB license).
+- **Users**: accountants in Horus Office (`IsAccountant: true`) or entrepreneurs in the mobile app. `users.me`,
+  `users.list`, `users.info`.
+- **Folder**: the accounting file of one company. Nearly every call needs a `FolderId`. `folders.list` takes `Mode`
+  `0` (all folders) or `1` (my folders, for an accountant the ones they are responsible for) and filters such as
+  `VatNumber`. Folders say which modules are on (`WithAssets`, `WithAnalytics`).
+- **Fiscal years**: start and end, last VAT closure, last closure per daybook type, `IsClosed`.
+- **Daybooks** (journals), with a `SearchKey` such as `ACH` or `VEN` and a `Type`: `100`/`150` purchase and purchase
+  credit note, `200`/`250` sale and sale credit note, `500` bank, `590` financial, `600` miscellaneous operation.
+- **Accounts**: the folder's own chart, each with a unique search key that is usually the account number (`400000`,
+  `604000`, `700000`).
+- **Companies**: customers, suppliers and beneficiaries (for example employees), with concentration accounts
+  (for example `400000` and `440000`), payment terms and IBANs (`ibans.*`).
+- **Book entries** and their **account history** lines (one line per account movement). `book-entries.list` reads one
+  daybook over a period; `account-histories.list` is the general ledger across daybooks; `account-balance.list` is the
+  trial balance.
+- **Outstanding items**: `customers.outstanding`, `suppliers.outstanding`, `invoices.sales.outstanding.list` and
+  `.info` ([outstanding items & matching](https://docs.horus-software.be/docs/outstanding-and-matching)).
+- **Documents** linked to entries, and **library documents** that are not linked to any entry; both can be listed and
+  downloaded.
+- **Analytics**: up to 8 cost schemas per folder, cost sections and cost histories.
+- Responses put the payload under `Data`; creates and updates return only `{"Id": ...}`. Related objects appear as
+  `{"Type": "Companies", "Id": "..."}` ([responses & errors](https://docs.horus-software.be/docs/responses-and-errors)).
+
+Writes exist for companies, IBANs, daybooks, accounts, cost sections, sales and purchase invoices, bank, financial and
+miscellaneous operations, documents and matching (see the [llms.txt index](https://docs.horus-software.be/llms.txt)).
+
+## Belgian specifics
+
+- VAT numbers are written `BE0478696879` (no dots) in samples, and `companies.list` filters on `VatNumber` with an
+  exact match only when `IsVatLiable` is true; a company that is not VAT-liable carries an `EnterpriseNumber` instead
+  ([companies.list](https://docs.horus-software.be/reference/companies_list)). See [belgium.md](belgium.md) for the
+  checksum.
+- Company `Language` is one of `FR`, `NL`, `DE`, `EN`, `ES`, `PT`, `XX`
+  ([companies.info](https://docs.horus-software.be/reference/companies_info)). The authorization pages exist in French
+  and Dutch.
+- Accounts follow the Belgian chart (PCMN): filter `account-histories.list` with `AccountSearchKeys: ["6", "7"]` for
+  profit and loss ([reading accounting data](https://docs.horus-software.be/docs/reading-accounting-data)).
+- Document upload accepts PDF, images, XML, CODA and SODA files for automatic processing into entries
+  ([welcome](https://docs.horus-software.be/docs/welcome)).
+- Sales invoice numbers can be looked up as `{DaybookSearchKey}-{Number}`, for example `VEN-202409001`
+  ([outstanding items & matching](https://docs.horus-software.be/docs/outstanding-and-matching)).
+- Horus also works in Luxembourg (the site has a [Luxembourg page](https://www.horussoftware.be/luxembourg/)).
+
+## Rate limits
+
+The official docs publish no rate limit. Chift, a third-party integrator, writes that Horus caps three heavy list
+endpoints at 360 requests per minute per user and answers HTTP 429 above that
+([Chift Horus connector](https://docs.chift.eu/connectors/accounting/horus)); **unverified** on a Horus page.
+
+Gzip is available on every endpoint ([making requests](https://docs.horus-software.be/docs/making-requests)).
+
+## Gotchas
+
+- Store `api_url` with each connection and use it for the token exchange too, not `my-horus.com`
+  ([support](https://docs.horus-software.be/docs/support)).
+- **Lists include unconfirmed entries by default.** Entries pushed through the API are unconfirmed until the
+  accountant confirms them. Pass `ConfirmedOnly: true` for figures the accountant has validated
+  ([reading accounting data](https://docs.horus-software.be/docs/reading-accounting-data)).
+- **Updating an invoice or operation creates a new book entry with a new Id.** Do not track entries by Id alone;
+  reconcile on daybook and entry number ([responses & errors](https://docs.horus-software.be/docs/responses-and-errors)).
+- Periods are month and year (`StartMonth`, `StartYear`, `EndMonth`, `EndYear`), not dates.
+- String filters match on "contains" unless the reference says otherwise; all filters must match; `null` filters are
+  ignored ([making requests](https://docs.horus-software.be/docs/making-requests)).
+- On `.update` of master data, `null` keeps a value and an empty string **erases** it.
+- `ModifiedAfter` on `companies.list`, `book-entries.list` and `account-histories.list` allows incremental sync.
+- Sideloading with `Include` works only on `book-entries.list`, `account-histories.list`, `companies.list` and
+  `invoices.sales.outstanding.list` ([sideloading](https://docs.horus-software.be/docs/sideloading)).
+- Errors (except auth errors) are `{"ErrorType", "Details", "Message"}`. On 401, refresh once and retry; do not retry
+  a 400 as-is.
+- There is no sandbox in the docs: "Requests run against the license's real database. Use a test license or a test
+  folder for write operations" ([testing the API](https://docs.horus-software.be/docs/testing-the-api)). Chift says it
+  can request a Horus sandbox account for its customers; whether Horus hands test licenses to other integrators is
+  **unverified**.
+- Check the fiscal year's closure dates before posting anything
+  ([data model](https://docs.horus-software.be/docs/data-model)).
+
+## Good first questions
+
+- "Which customers of this folder have open invoices older than 60 days?" (`customers.outstanding`,
+  `invoices.sales.outstanding.list`)
+- "What is the trial balance of folder X for January to November, confirmed entries only?" (`account-balance.list`)
+- "Which suppliers do we still owe money, and how much?" (`suppliers.outstanding`)
+- "Which bank lines are not matched yet?" (`account-histories.list` with `NotMatchedOnly: true`)
+- "Is the VAT period for Q3 closed in this folder?" (`fiscal-years.list`)
 
 ---
 
@@ -6562,6 +8321,225 @@ Set by your access point. Directory API limits: not published (**unverified**).
 
 ---
 
+# Guide: Pointerpro (guides/pointerpro.md)
+
+# Pointerpro
+
+## What it is
+
+Pointerpro builds online assessments and surveys that give each respondent automated, personalised feedback, sent by
+email or as branded PDF reports. The product includes AI reports, a report builder, a dashboard builder,
+benchmarking, aggregate reports and question logic ([about us](https://pointerpro.com/about-us/)). The company
+started in 2012 and has people in Belgium and Los Angeles ([about us](https://pointerpro.com/about-us/)); its pricing
+FAQ says its headquarters are in Belgium ([pricing](https://pointerpro.com/pricing/), checked 24 December 2026).
+
+## Why there is no server here
+
+The API exists and is documented in public, but an ordinary customer cannot switch it on alone:
+
+- **Plan.** The pricing table (Free, Lite, Core, Plus) shows "Webhooks & API" as not included on Free and Lite, a
+  "Paid add-on" on Core and included on Plus ([pricing](https://pointerpro.com/pricing/), checked 24 December 2026).
+  The older help article names Professional, Enterprise, ReportR and DistributR as the plans with API access
+  ([help: Pointerpro API](https://help.pointerpro.com/pointerpro-api)); those plan names no longer appear on the
+  pricing page.
+- **Credentials only through support.** The current API uses OAuth client credentials. The help article says: "To
+  use APIs, it is necessary to possess the Client secret and Client ID. Please contact support@pointerpro.com and they
+  will provide you with these credentials."
+  ([help article](https://help.pointerpro.com/en/support/solutions/articles/35000148495-pointerpro-api)). There is no
+  documented self-service screen to create them.
+- **The self-service key belongs to the deprecated API.** An API key "under My Account" exists for the old v1 API
+  ([deprecated reference](https://documenter.getpostman.com/view/2178574/S11KRK2H)), but that API is marked
+  deprecated and only has four POST calls (create access codes, create a contact, trigger an invitation, copy a
+  survey). It cannot read surveys or responses, so it cannot answer the questions an agent gets.
+
+Building a server would mean testing against credentials only support hands out, so this library documents the API
+instead. What would change this: a documented self-service way to create client credentials.
+
+## Official docs
+
+- Current API reference (Postman): [documenter.getpostman.com/view/184445/UV5dfFca](https://documenter.getpostman.com/view/184445/UV5dfFca)
+  (read 24 December 2026 through its public collection data).
+- Deprecated v1 reference: [documenter.getpostman.com/view/2178574/S11KRK2H](https://documenter.getpostman.com/view/2178574/S11KRK2H).
+- Help: [Pointerpro API](https://help.pointerpro.com/pointerpro-api) and
+  [the help article on credentials](https://help.pointerpro.com/en/support/solutions/articles/35000148495-pointerpro-api).
+
+## Auth
+
+- **Token.** `POST https://api.pointerpro.com/oauth/token`, form-encoded, with `grant_type=client_credentials`,
+  `client_id`, `client_secret` and `scope` (space-separated). The sample answer is
+  `{"token_type": "Bearer", "expires_in": 31536000, "access_token": "<TOKEN>"}`, so a token lives one year
+  ([reference, Authentication](https://documenter.getpostman.com/view/184445/UV5dfFca)).
+- **Calls** send `Authorization: Bearer <TOKEN>` and `Accept: application/json`
+  ([reference](https://documenter.getpostman.com/view/184445/UV5dfFca)).
+- **Scopes** listed in the reference: `can_create_user`, `can_delete_user`, `can_get_surveys`,
+  `can_update_survey_authorizations`, `can_get_dashboards`, `can_update_dashboard_authorizations`,
+  `can_email_reports`, `can_manage_respondents`, `can_manage_respondent_groups`, `can_manage_responses`. Individual
+  endpoints also name `can_upload_responses` and `can_manage_webhooks`, which the scope list does not include. For a
+  read-only agent, ask only for `can_get_surveys` and `can_manage_responses` (the response endpoints need both).
+- **Hosts.** `https://api.pointerpro.com` for the EU; the reference names `https://api.au.pointerpro.com` for
+  Australia ([reference](https://documenter.getpostman.com/view/184445/UV5dfFca)).
+
+## MCP servers
+
+No official Pointerpro MCP server was found: nothing on pointerpro.com or its help centre, and none in the official MCP
+registry (`registry.modelcontextprotocol.io`, search "pointerpro", 24 December 2026). Zapier lists Pointerpro actions
+for its own MCP product ([zapier.com/mcp/pointerpro](https://zapier.com/mcp/pointerpro)); that is Zapier's service,
+not Pointerpro's, and which actions it offers was not checked.
+
+## Data model in plain words
+
+From the current reference ([Postman](https://documenter.getpostman.com/view/184445/UV5dfFca)); all paths start with
+`https://api.pointerpro.com/v3/oauth`.
+
+- **Survey** (an assessment or questionnaire). `GET /surveys/{surveyUUID}` returns title, status, response counts
+  (`response_count`, `incomplete_response_count`) and the question blocks with their questions. The list of surveys is
+  per user: `GET /{userId}/surveys` returns the surveys that user is authorised for (`id`, `unique_identifier`,
+  `title`, `url`).
+- **Session** (one response). `GET /surveys/{unique_identifier}/sessions` lists a survey's responses, with optional
+  `from` and `until` (format `2021-03-20 10:38:03`), paged with `links` and `meta`. `GET
+  /surveys/{unique_identifier}/sessions/{session_unique_identifier}` returns one response in full: timestamps
+  (local and UTC), duration, `partial`, `score` and `max_score`, custom score and percentages, respondent, campaign,
+  language, `outcomes`, `custom_fields`, each question with its answer and score, question block scores and
+  formula results. `GET /sessions/{unique_identifier}` lists the responses of one contact.
+- **Contact** (respondent). `POST /respondents` creates or updates contacts by email in bulk; `GET`, `PUT` and
+  `DELETE /respondents/{unique_identifier}` read, change and remove one. Fields include `email`, `name`,
+  `last_name`, `external_id`, `custom_data`, `do_not_mail` and `language_code`.
+- **Contact list** (respondent group). `/respondent-groups` with endpoints to create, read, change, delete and add
+  or remove contacts.
+- **Users, dashboards and authorisations.** Endpoints to create users and set which surveys, dashboards, report
+  templates and preconfigured campaigns a user may use.
+- **Reports.** `POST /report-templates/{template}/sessions/{session}/email` mails a report PDF of one response.
+- **Invites.** `POST /respondent-emails/{respondentEmail}/trigger` sends an email invitation.
+- **Webhooks.** `POST /surveys/{surveyUniqueIdentifier}/webhooks` with a `target_url`, plus update and delete. The
+  payload format is not described on the reference page (**unverified**).
+- **Upload response.** `POST /surveys/{surveyUniqueIdentifier}/upload-response` imports a response from outside.
+
+## Belgian specifics
+
+- **Languages.** Responses carry a `language` (`name`, `code`) and contacts a `language_code`
+  ([reference](https://documenter.getpostman.com/view/184445/UV5dfFca)). A Belgian assessment often runs in Dutch
+  and French side by side; split results by language before comparing groups. See [belgium.md](belgium.md).
+- **Personal data.** A response holds the respondent's email, name, IP address, device and, in the sample, latitude
+  and longitude ([reference, Get survey response](https://documenter.getpostman.com/view/184445/UV5dfFca)). Under the
+  GDPR an agent should report scores and outcomes, not these fields, unless the user needs them.
+- **Data location.** EU and Australian hosts are separate ([reference](https://documenter.getpostman.com/view/184445/UV5dfFca));
+  a Belgian account normally sits on `api.pointerpro.com`. Whether that host stores data inside the EU is
+  **unverified**.
+
+## Rate limits
+
+60 requests per minute per API key ([help](https://help.pointerpro.com/pointerpro-api)). The page says this for the
+API key; whether the same limit applies per OAuth token is **unverified**. The error shape on the limit is not
+documented.
+
+## Gotchas
+
+- The survey list needs a user id (`/{userId}/surveys`); there is no documented "all surveys of the organisation"
+  call. Where the user id comes from (for example the create-user answer) is **unverified** for existing users.
+- Response timestamps come twice: `timestamp` (account time) and `timestamp_utc`. Use the UTC one for periods.
+- `partial: true` marks an unfinished response. Leave those out of averages unless the user asks.
+- `POST /respondents` updates an existing contact when the email already exists, so it is not a pure create
+  ([reference, Create contact](https://documenter.getpostman.com/view/184445/UV5dfFca)).
+- Several endpoints send mail to real people (report email, invitation trigger). Never call them without the user's
+  yes.
+- The help pages and the pricing page use different plan names; check the customer's plan with Pointerpro, not from
+  this guide.
+
+## Good first questions
+
+Once a customer has client credentials from support:
+
+- "How many complete responses did the maturity scan get this month, and what is the average score?"
+- "Which outcomes do respondents get most often, split by language?"
+- "Show the five lowest-scoring question blocks across all responses this quarter."
+- "Which contacts in this list have not answered yet?" (contact list plus sessions per contact).
+
+---
+
+# Guide: Resengo (guides/resengo.md)
+
+# Resengo
+
+Checked on 24 December 2026 against the Resengo partner portal linked below.
+
+## What it is
+
+Belgian online reservation platform for restaurants and leisure venues. Zenchef acquired Resengo at the end of 2023
+([Resengo partner portal](https://resengo-api.developer.azure-api.net/)). The Resengo sites now redirect to Zenchef:
+`www.resengo.com` goes to `explore.zenchef.com`, `pro.resengo.com` to `www.zenchef.com`, and the old help centre
+`community.resengo.com` to `help.zenchef.com` (checked 24 December 2026). For a restaurant that has moved to Zenchef,
+see [zenchef.md](zenchef.md).
+
+## Why there is no server in this library
+
+The Resengo API is closed. The partner portal says: since the acquisition by Zenchef, Resengo has "decided not to
+onboard any new partners on the Resengo API" and only supports existing partnerships
+([Resengo partner portal](https://resengo-api.developer.azure-api.net/)). Even before that, access was for certified
+partners whose subscription request Resengo reviewed by hand
+([Get started](https://resengo-api.developer.azure-api.net/get-started)). A customer cannot get access themselves, so
+there is nothing to build on.
+
+## Official docs
+
+- Partner portal: [resengo-api.developer.azure-api.net](https://resengo-api.developer.azure-api.net/)
+- [Get started](https://resengo-api.developer.azure-api.net/get-started)
+- API details pages (sign-in needed to subscribe): [api-details](https://resengo-api.developer.azure-api.net/api-details#api=partner)
+  and [partner.resengo.com/api-details](https://partner.resengo.com/api-details). Their content was not read for this
+  guide (**unverified**).
+- Contact: `partners@resengo.com` ([partner portal](https://resengo-api.developer.azure-api.net/)).
+
+## MCP server
+
+No official Resengo MCP server was found: the official MCP registry returns nothing for "resengo"
+([registry search](https://registry.modelcontextprotocol.io/v0/servers?search=resengo), 24 December 2026), and given
+that the API is closed to new partners an official server is unlikely. No community MCP server was found on GitHub
+(24 December 2026). A wider web search could not be completed on 24 December 2026: **unverified** beyond the registry
+and GitHub.
+
+## Auth (existing partners only)
+
+From [Get started](https://resengo-api.developer.azure-api.net/get-started):
+
+1. A partner account is created in the portal (first name "Partner", last name the company name).
+2. The partner subscribes to a Resengo product; Resengo reviews the request and mails when it is approved. At most
+   one subscription per product.
+3. Every REST request sends the subscription key in a `subscription-key` header. An `environment` header selects
+   `dev` or `acc`; `prd` is the default.
+4. Company-specific calls need a **company token**, fetched from the `/partner/{companyKey}` endpoint; the
+   `companyKey` comes from the Connect/Companies endpoint. A token's rights can differ per company.
+5. Demo accounts are requested at `partners@resengo.com`.
+
+The base URL, the full paths and the response shapes are not on a public page (**unverified**).
+
+## Data model in plain words
+
+Not documented publicly. Third-party Go clients (for example `omniboost/go-resengo` on GitHub) name event
+reservations and persons, but they are not official and this guide does not rely on them (**unverified**).
+
+## Belgian specifics
+
+- Resengo was widely used by Belgian restaurants. Many of them are being moved to Zenchef; ask the restaurant which
+  system holds its bookings today before looking for an API.
+- Reservation and guest data is personal data under the GDPR.
+
+## Rate limits
+
+Each product in the portal carries its own usage quota ([partner portal](https://resengo-api.developer.azure-api.net/));
+the numbers are not public (**unverified**).
+
+## Gotchas
+
+- A new integration cannot start on Resengo. Build on the Zenchef API instead ([zenchef.md](zenchef.md)).
+- Existing integrations (POS, staff planning, channel managers) were built by partners; ask the partner whether
+  theirs keeps working after the move to Zenchef.
+
+## Good first questions
+
+- "Is this restaurant still on Resengo, or already on Zenchef?"
+- "Which existing integration (POS, staff planning) still uses the Resengo API, and does it keep working?"
+
+---
+
 # Guide: Robaws (guides/robaws.md)
 
 # Robaws
@@ -6816,6 +8794,144 @@ Not stated on the pages read; see the [API v3 reference](https://sendcloud.dev/a
 - "Which parcels shipped last week are not delivered yet?"
 - "How many returns this month, by reason?"
 - "Which orders from today have no label yet?"
+
+---
+
+# Guide: Smappee (guides/smappee.md)
+
+# Smappee
+
+## What it is
+
+Smappee makes energy management and EV charging hardware with a cloud platform: the Smappee Infinity energy
+management system, metering, the Genius Flex, and the EV One, EV Wall, EV Dual and EV Ultra chargers, bringing
+"energy production, storage and consumption under one intelligent system" ([smappee.com](https://www.smappee.com/),
+checked 24 December 2026). The company has worked on this "since 2012" from Harelbeke, West Flanders
+([our story](https://www.smappee.com/eu/our-story)). Its data covers consumption, solar production, grid import and
+export, appliances and charging sessions (see the data model below).
+
+## Why there is no server here
+
+The cloud API is documented in public, but a customer cannot get credentials by themselves:
+
+- Every call needs a `client_id` and `client_secret`. The API overview says: "For personal use, access to the API is
+  free and credentials can be obtained by contacting support@smappee.com. For commercial usage, it is based on a
+  recurring fee and credentials can be obtained by contacting info@smappee.com."
+  ([Smappee API](https://smappee.atlassian.net/wiki/x/PQCO), page updated 25 January 2023).
+- The terms of usage say: "The API is based on a recurring monthly fee"
+  ([terms of usage](https://smappee.atlassian.net/wiki/x/VACO), updated 18 January 2022). The fee is not published.
+- On top of the app credentials, the token call takes the customer's own Smappee username and password (OAuth
+  password grant, see Auth). A server would have to hold that password.
+
+So access depends on an email to Smappee and, for a business, a contract with an unpublished fee. This library
+documents the API instead. What would change this: a self-service page where a customer creates API credentials.
+
+## Official docs
+
+- Developer wiki (Confluence space DEVAPI): [Smappee API](https://smappee.atlassian.net/wiki/x/PQCO), with one page
+  per call. Pages read on 24 December 2026 are linked below.
+- Local interfaces on the same wiki: [Local MQTT API](https://smappee.atlassian.net/wiki/x/KwDYIgE) (updated
+  7 July 2026) and Modbus/TCP pages for the EV line.
+
+## Auth
+
+- **Get a token**: `POST https://app1pub.smappee.net/dev/v3/oauth2/token`, form-encoded, with
+  `grant_type=password`, `client_id`, `client_secret`, `username` and `password` (the Smappee account). The answer
+  holds `access_token`, `expires_in: 36000` (10 hours) and `refresh_token`
+  ([Get token](https://smappee.atlassian.net/wiki/x/D4CC)). The page's text names `/dev/v1/oauth2/token` and its
+  example uses `/dev/v3/oauth2/token`; which one to prefer is **unverified**.
+- **Refresh**: the same URL with `grant_type=refresh_token`, `refresh_token`, `client_id` and `client_secret`. Each
+  refresh returns a new access token and a new refresh token ([Refresh token](https://smappee.atlassian.net/wiki/x/DYCC)),
+  so store the newest refresh token every time.
+- **Calls** send `Authorization: Bearer <ACCESS_TOKEN>` to `https://app1pub.smappee.net/dev/v3/...`
+  ([Get Servicelocations](https://smappee.atlassian.net/wiki/x/H4BhHw)).
+- **Local MQTT** (Genius Flex only) uses a separate username and password that the customer creates in the Smappee
+  app: Control > Smappee Store > Manage > MQTT > Install Integration. The broker runs on the local network only, at
+  `genius<serial>.local` port 443 with MQTTS and a self-signed certificate
+  ([Local MQTT API](https://smappee.atlassian.net/wiki/x/KwDYIgE)). This route is self-service, but it cannot run as
+  a hosted cloud service and needs a machine on the same network.
+
+## MCP servers
+
+No official Smappee MCP server was found: nothing on smappee.com or the developer wiki, and none in the official MCP
+registry (`registry.modelcontextprotocol.io`, search "smappee", 24 December 2026). No community MCP server for
+Smappee was found in a web search the same day.
+
+## Data model in plain words
+
+- **Service location.** One installation (a home, a building, a charging park), with `serviceLocationId`,
+  `serviceLocationUuid`, `name` and `deviceSerialNumber`. `GET /dev/v3/servicelocation` lists those the account can
+  see; an EV Dual can appear twice with the same id and two serial numbers
+  ([Get Servicelocations](https://smappee.atlassian.net/wiki/x/H4BhHw)).
+- **Location info.** `GET /dev/v3/servicelocation/{id}/info` returns timezone, electricity cost and currency,
+  appliances, actuators (switches and plugs with their states), gas and water sensors, and the channel configuration
+  ([Get Servicelocation Info](https://smappee.atlassian.net/wiki/x/GIBjHw)). For Infinity-generation devices,
+  `GET /dev/v3/servicelocation/{id}/meteringconfiguration` returns measurements (grid, solar and others) with the
+  `consumptionIndex` of each channel ([Get metering configuration](https://smappee.atlassian.net/wiki/x/BYCfNg)).
+- **Electricity consumption.** `GET /dev/v3/servicelocation/{id}/consumption?aggregation=&from=&to=` returns per
+  interval: `consumption`, `solar`, `alwaysOn`, `gridImport`, `gridExport` (Wh), `selfConsumption` and
+  `selfSufficiency` (%), plus per-channel `active` and `reactive` energy, voltages and currents. `aggregation` is 1
+  (5 minutes), 2 (hour), 3 (day), 4 (month), 5 (quarter), 6 (10 minutes), 7 (15 minutes), 8 (20 minutes) or 9 (30
+  minutes). Which fields come back depends on the monitor model
+  ([Get Electricity Consumption](https://smappee.atlassian.net/wiki/x/NQBjHw)).
+- **Sensor consumption** (gas and water) and **switch consumption** have their own calls
+  ([Get Sensor Consumption](https://smappee.atlassian.net/wiki/x/OQBjHw),
+  [Get Switch Consumption](https://smappee.atlassian.net/wiki/x/DoBPJw)).
+- **Events.** `GET /dev/v3/servicelocation/{id}/events` returns appliance on and off events (`activePower`,
+  `totalPower`, `applianceId`, `timestamp`), filtered by repeated `applianceId`, `from`, `to` and `maxNumber`
+  ([Get Events](https://smappee.atlassian.net/wiki/x/GQBhHw)).
+- **Cost analysis.** `GET /dev/v3/servicelocation/{id}/costanalysis` returns energy and cost per appliance, in kWh
+  and EUR in the sample ([Get Cost analysis](https://smappee.atlassian.net/wiki/x/AQBvIQ)).
+- **Charging.** `GET /dev/v3/chargingstations/{serialNumber}/sessions?range=<from>,<to>` returns charging sessions
+  with RFID, status (`INITIAL`, `STARTED`, `CHARGING`, `SUSPENDED`, `STOPPING`, `STOPPED`), start and stop meter
+  readings; `active=true` returns only sessions still running
+  ([charging sessions at a station](https://smappee.atlassian.net/wiki/x/BYAHpw)). There are calls for sessions at a
+  charging park, RFID card whitelists and the charging mode of a connector.
+- **Control and changes.** The API can also switch actuators, set a charging mode, set a battery's power set point,
+  run smart device actions, and create, update, share or delete service locations (see the page list in the
+  [developer wiki](https://smappee.atlassian.net/wiki/x/PQCO)). These change real equipment.
+
+## Belgian specifics
+
+- **Time.** `from` and `to` are UTC timestamps in milliseconds, and ranges are closed-open: start included, end
+  excluded. The wiki's own example builds a Belgian day from midnight Europe/Brussels to the next midnight
+  ([Get Electricity Consumption](https://smappee.atlassian.net/wiki/x/NQBjHw)). A Belgian day is 23 or 25 hours on
+  the daylight saving change days.
+- **Quarter-hour data.** `aggregation=7` gives 15-minute intervals. That matches the Flemish capacity tariff
+  (capaciteitstarief): the digital meter records every quarter-hour, the monthly peak is "de hoogste kwartierpiek van
+  de maand", and the charge follows the average of recent monthly peaks
+  ([Fluvius: op mijn factuur](https://www.fluvius.be/nl/factuur-en-tarieven/capaciteitstarief/gezinnen-en-kleine-ondernemingen/op-mijn-factuur)).
+  Smappee measures behind the meter, so its peak is an estimate, not the grid operator's billing figure.
+- **Energy versus power.** Interval values are energy in Wh. For a 5-minute interval, multiply by 12 to get average
+  power in W, as the wiki explains; for a quarter-hour, multiply by 4
+  ([Get Electricity Consumption](https://smappee.atlassian.net/wiki/x/NQBjHw)).
+- **Costs** use the electricity cost and currency set on the location (`electricityCost`, `electricityCurrency`),
+  not the customer's real contract ([Get Servicelocation Info](https://smappee.atlassian.net/wiki/x/GIBjHw)).
+
+## Rate limits
+
+None are published on the wiki pages read on 24 December 2026 (**unverified**).
+
+## Gotchas
+
+- Without `aggregation`, the consumption and sensor calls answer HTTP 500, not a clear error
+  ([Smappee API, common pitfalls](https://smappee.atlassian.net/wiki/x/PQCO)).
+- Seconds instead of milliseconds in `from` and `to` silently ask for 1970. Check the length of the number.
+- The `active`, `reactive` and `current` arrays are indexed by channel; read the metering configuration to know which
+  index is which circuit ([Get metering configuration](https://smappee.atlassian.net/wiki/x/BYCfNg)).
+- The refresh token rotates. A tool that keeps using the first refresh token will be logged out.
+- The developer wiki has pages for v1, v2 and v3 of some calls; use the v3 path where the page lists one
+  ([Smappee API, versioning](https://smappee.atlassian.net/wiki/x/PQCO)).
+- Actuator, charging mode and battery calls act on real devices in a building. Never call them without the user's yes.
+
+## Good first questions
+
+With credentials from Smappee, or with exports from the Smappee Dashboard:
+
+- "What was our self-sufficiency last month, and how much did we export to the grid?"
+- "What was the highest quarter-hour of grid import this month, and when did it happen?"
+- "How many kWh did each charging station deliver last week, and how many sessions were there?"
+- "Which appliances cost the most last quarter, according to Smappee's cost analysis?"
 
 ---
 
@@ -7198,3 +9314,400 @@ None published. Automated access to the search, ELI, Justel, annex and PDF paths
 - "Here is our enterprise number. Where can I see our publications in the Staatsblad annex, and what was the last one?"
 - "I pasted article 5:3 of the WVV from Justel. Up to which date is this text updated, and what does it mean for a BV?"
 - "Draft a mail to the Justel service asking whether we can reuse consolidated legislation in bulk."
+
+---
+
+# Guide: SweepBright (guides/sweepbright.md)
+
+# SweepBright
+
+Checked on 24 December 2026 against the Website API documentation and the help articles linked below.
+
+## What it is
+
+Real estate CRM for estate agencies and agent networks in France and Belgium
+([sweepbright.com](https://www.sweepbright.com/)): properties (called **estates**), projects with units, contacts and
+leads, matching of properties to buyers, and publication to portals and the agency's own website. The homepage quotes
+a press headline that calls it a Belgian company (same source).
+
+## Why there is no server in this library
+
+The only public API is the **Website API**, and it is built to feed an agency's own website, not to be queried:
+
+- It is push-driven. When an agent publishes a property to the Website API channel, SweepBright calls your webhook;
+  only then may you fetch that one property with `GET /estates/{estate}`. There is no endpoint that lists properties,
+  contacts or anything else ([Website API docs](https://docs.website.sweepbright.com/)).
+- The docs say the API is "not build nor intended to be actively used in your application": you must download and
+  store the data on your own infrastructure, and the API is rate limited and "should only be accessed after receiving a
+  webhook" (same source).
+- The request body of `POST /oauth/token` is not documented; only the response is (same source). A token call would be
+  guesswork.
+- Getting production credentials involves SweepBright: the docs say you first get a testing account, build to the
+  basic requirements, and receive production credentials after SweepBright has checked the website, with about a week
+  for verification (same source). A help article describes a Company Admin creating a Website API channel and copying
+  a Client ID and Client Secret, for a developer "working with a paying SweepBright customer"
+  ([Client ID article](https://get.sweepbright.help/en/articles/2529969-get-a-client-id-and-client-secret-to-build-an-integration-with-the-website-api)).
+  The two pages do not agree on whether this is self-service; treat it as **unverified** until SweepBright confirms.
+
+An agent cannot answer "which properties are for sale" or "which leads came in this week" through this API, so a
+server would be a thin wrapper around lead creation. What would change this: a documented read API for the CRM itself.
+
+## Official docs
+
+- Website API reference: [docs.website.sweepbright.com](https://docs.website.sweepbright.com/) (Redoc page with a
+  downloadable OpenAPI file).
+- [Get a Client ID and Client Secret](https://get.sweepbright.help/en/articles/2529969-get-a-client-id-and-client-secret-to-build-an-integration-with-the-website-api)
+- [Website API FAQ for developers](https://get.sweepbright.help/en/articles/9075945-website-api-faq-for-developers)
+- A GraphQL schema for a "Contacts service" is published at
+  [docs.contacts.sweepbright.com](https://docs.contacts.sweepbright.com/) (queries, mutations, `Contact`,
+  `Preference`, `LocationPreference`), with no page on who may use it, its endpoint or its auth. This guide does not
+  rely on it (**unverified**).
+
+## MCP server
+
+No official SweepBright MCP server was found: the official MCP registry returns nothing for "sweepbright"
+([registry search](https://registry.modelcontextprotocol.io/v0/servers?search=sweepbright), 24 December 2026), and
+the SweepBright homepage does not mention MCP, although its menu has an "Agents IA" item without details
+([sweepbright.com](https://www.sweepbright.com/), 24 December 2026). No community MCP server was found on GitHub
+(24 December 2026). A wider web search could not be completed on 24 December 2026: **unverified** beyond the
+registry, the homepage and GitHub. Zapier lists a SweepBright app
+([zapier.com/apps/sweepbright](https://zapier.com/apps/sweepbright/integrations)); whether its triggers and actions reach more than
+the Website API is **unverified**.
+
+## The Website API in short
+
+All from the [Website API docs](https://docs.website.sweepbright.com/).
+
+- Base URL `https://website.sweepbright.com/api`; HTTPS only; OAuth 2.0 bearer token from `POST /oauth/token`. The
+  sample token response has `token_type: "Bearer"` and `expires_in: 604800` (seven days).
+- Versioned media type in the `Accept` header: `application/vnd.sweepbright.v{version}+json`. Version 1 is the
+  default; later versions are `20190920`, `20191121`, `20191206`, `20210723`, `20221213` and `20241030`. Request
+  examples in the docs are for the latest version only.
+- Endpoints:
+  - `GET /estates/{estate}`: one property, only after its webhook.
+  - `PUT /estates/{estate}/url`: tell SweepBright the property's URL on the website (204, or 422 when `url` is missing).
+  - `POST /contacts`: a lead. Required `first_name`, `last_name`, `email`, `phone`, `message`; optional `locale`
+    (`nl`, `fr`, `en`), `property_id` (without it the lead is general), `preferences`, `location_preference`,
+    `pronouns`, `office_id`. Answers 201, 202 or 422.
+  - `POST /contacts/owners`: an owner lead (someone who wants to sell); creates or updates, matched on `id` or `email`.
+  - `POST /estates/{estate}/contacts`: deprecated; use `/contacts`.
+- Errors: 422 with `{ "code": 422, "message": "The given data failed to pass validation.", "errors": { "<field>": [...] } }`.
+- Webhook: one URL per company; `POST` with `event` (`estate-added`, `estate-updated`, `estate-deleted`),
+  `estate_id`, `happened_at`, `company_id`. Answer 200 at once, then fetch. Verify `X-Hook-Signature`, an HMAC-SHA1 of
+  the JSON payload keyed with your OAuth secret.
+- Files: images, plans and documents come as temporary URLs with an expiry time in the response; the Website API
+  exposes only public files ([FAQ](https://get.sweepbright.help/en/articles/9075945-website-api-faq-for-developers)).
+- Projects: a project is a collection of units; users publish the project, not the units one by one.
+- Listing URLs you send back are used in SweepBright's match mails, with `utm_source=sweepbright`,
+  `utm_medium=email`, `utm_campaign=match-mail`, `utm_content` and `sender_email` appended.
+
+## Data model in plain words
+
+From the sample `GET /estates/{estate}` response in the [docs](https://docs.website.sweepbright.com/):
+
+- **Estate**: `id` (UUID), `is_project`, `project_id`, `type` and `sub_type`, `negotiation` (`sale` or `let`),
+  `status`, multilingual `description` and `description_title` (`en`, `fr`, `nl`), rooms, `price` (`amount`,
+  `currency`, `hidden`), `location` (with `postal_code`, `country`, `hidden`), `sizes`, `features`, `images`,
+  `negotiator`, `mandate`, `office`, `legal_entity`, `buyers` and `vendors`.
+- **Legal block** (`legal`): `energy` (`epc_value`, `epc_category`, `epc_reference`, `e_level`, `co2_emissions`, French
+  `dpe` and `greenhouse_emissions`), `regulations` (`building_permit`, `priority_purchase_right`,
+  `subdivision_authorisation`, `urban_planning_breach`, `asbestos_certificate`, `asbestos_certificate_reference` and
+  more), `property_and_land` (`cadastral_income`, `land_use_designation`, `flood_risk`, `flood_risk_plot_score`,
+  `flood_risk_building_score`).
+
+## Belgian specifics
+
+- The legal fields map to Belgian sales obligations: EPC (energy performance certificate), asbestos certificate,
+  cadastral income (kadastraal inkomen), flood risk scores and pre-emption right are all fields of the estate (same
+  source). Version `20221213` changed `e_level` from a string such as `E80` to a number and added the asbestos fields.
+- Descriptions are multilingual (`nl`, `fr`, `en`); show the user's language and do not translate legal mentions
+  yourself.
+- `buyers`, `vendors` and `negotiator` hold personal data. Fetch and show them only when the question needs them.
+
+## Rate limits
+
+The API is rate limited (same source); the numbers are not published (**unverified**).
+
+## Gotchas
+
+- No list endpoint: a property you never received a webhook for cannot be fetched.
+- File URLs expire; download files when you fetch the property, not later.
+- SweepBright gives documentation and access only, no training or technical support to developers who are not
+  certified partners ([Client ID article](https://get.sweepbright.help/en/articles/2529969-get-a-client-id-and-client-secret-to-build-an-integration-with-the-website-api)).
+- A lead sent with `POST /contacts` lands in the agency's CRM and may start their follow-up; confirm with the user
+  before sending one.
+
+## Good first questions
+
+These need data the agency stored from the webhooks, not live calls:
+
+- "Which published properties have an EPC label of E or worse?"
+- "Which properties for rent were updated this week?"
+- "Which projects still have units available?"
+
+---
+
+# Guide: Whise (guides/whise.md)
+
+# Whise
+
+Checked on 24 December 2026 against the Whise API reference (Website Designer edition) and the pages linked below.
+
+## What it is
+
+CRM for real estate agencies: properties (called **estates**), contacts (owners, buyers, tenants and others),
+calendars, activities, offices and the publication of properties to the agency's website and portals. The company is
+WHISE NV/SA with a Belgian VAT number in the site footer
+([FAQ](https://www.whise.eu/en/frequently-asked-questions/)). Agencies can work with Whise for free for up to five
+properties published online ([Marketplace](https://www.whise.eu/en/marketplace/)).
+
+## Why there is no server in this library
+
+The API is public and well documented, but access to an agency's data goes through the **Whise Marketplace** and a
+manual activation by Whise, not through a key the agency can create itself:
+
+- The API is for marketplace **service suppliers** (web agencies, product or service providers, property portals);
+  "real estate agents don't have this view"
+  ([API reference](https://api.whise.eu/WebsiteDesigner.html), introduction).
+- To connect to an agency's data, the agency's `ClientID` and `OfficeID` must be sent to `helpdesk@whise.eu`; "only
+  then you will be able to get a token and access the data". Whise says this "will be automated in the near future"
+  (same source).
+- A supplier account moves through statuses **Pending** (tests on dummy data), **Testing** (after the first real
+  activation) and **Production**; Whise validates the tests before the commercial test phase, and the integration is
+  free until 15 agencies are activated ([API reference](https://api.whise.eu/WebsiteDesigner.html),
+  [Marketplace](https://www.whise.eu/en/marketplace/)).
+
+That is an approval step by Whise, so an ordinary agency cannot get access by itself and this library does not offer
+a server it cannot honestly tell users how to switch on. What would change this: the automated activation Whise
+announces, or a per-agency API key. Once that exists, a read-only server over `estates/list`, `calendars/list` and
+`activities/histories` is a good candidate.
+
+## Official docs
+
+- API reference (Redoc): [api.whise.eu/WebsiteDesigner.html](https://api.whise.eu/WebsiteDesigner.html). The
+  OpenAPI 3.0 file behind it is
+  [api.whise.eu/v1/swagger?consumerType=WebsiteDesigner](https://api.whise.eu/v1/swagger?consumerType=WebsiteDesigner)
+  (about 400 KB JSON). It covers the Website Designer consumer type; whether other supplier types see more endpoints
+  is **unverified**.
+- Postman collection and lookup lists (purposes, categories, statuses, countries, languages, energy labels) are linked
+  from the reference, for example [purposes](https://api.whise.eu/reference?item=purpose) and
+  [estate statuses](https://api.whise.eu/docs/data/estatestatus.json).
+- [Marketplace](https://www.whise.eu/en/marketplace/) (onboarding steps and pricing for suppliers).
+- `docs.whise.eu` redirects to a login page (checked 24 December 2026).
+
+## MCP server
+
+No official Whise MCP server was found: the official MCP registry returns nothing for "whise"
+([registry search](https://registry.modelcontextprotocol.io/v0/servers?search=whise), 24 December 2026) and the
+Marketplace and FAQ pages do not mention MCP or AI (24 December 2026). No community MCP server was found on GitHub;
+there are community PHP clients such as `fw4-bvba/whise-api` (24 December 2026). A wider web search could not be
+completed on 24 December 2026: **unverified** beyond the registry, Whise's pages and GitHub.
+
+## Auth
+
+From the [API reference](https://api.whise.eu/WebsiteDesigner.html):
+
+1. `POST https://api.whise.eu/token` with `{ "Username": "...", "Password": "..." }` (the marketplace account's
+   credentials) returns a JWT as a plain string (401 on wrong credentials).
+2. `POST /v1/admin/clients/list` with that token lists the agencies (clients) activated for your service.
+3. `POST /v1/admin/clients/token` with `{ "ClientId": ..., "OfficeId": ... }` returns the JWT for one client. The
+   `OfficeId` is required to select an activated office, and always required for a service activated at office level.
+4. Every call sends `Authorization: Bearer <token>`.
+
+Token lifetime and refresh are not described (**unverified**).
+
+## Calling the API
+
+Everything here is from the [OpenAPI file](https://api.whise.eu/v1/swagger?consumerType=WebsiteDesigner).
+
+- Base URL `https://api.whise.eu`. Almost every call, including reads, is a `POST` with a JSON body.
+- List calls take `{ "Filter": {...}, "Page": { "Offset": 0, "Limit": 10 }, "Sort": [...], "Field": {...} }`.
+  `Limit` cannot exceed 300. Request fields are PascalCase; the documented sample responses are camelCase.
+- Read endpoints: `estates/list`, `estates/owned/list`, `estates/details/list`, `estates/regions/list`,
+  `estates/usedcities/list`, `estates/usedcountries/list`, `calendars/list`, `calendars/actions/list`,
+  `activities/calendars`, `activities/histories`, `activities/audits`, `activities/historyexports`,
+  `contacts/origins/list`, `contacts/titles/list`, `contacts/types/list`, `admin/offices/list`,
+  `admin/representatives/list`, `admin/clients/settings` (all under `/v1/`).
+- Write endpoints in the same file: `contacts/create`, `contacts/upsert`, `calendars/upsert`, `calendars/update`
+  (PATCH), `calendars/delete` (DELETE) and `admin/clients/settings/update` (PATCH). The introduction still says the
+  API is read-only "except for update of contact", so the calendar writes may not be open to every supplier
+  (**unverified**).
+- `estates/list` filters include `PurposeIds`, `CategoryIds`, `StatusIds`, `PurposeStatusIds`, `City`, `ZipCodes`,
+  `PriceRange`, `EnergyLabelRange`, `UpdateDateTimeRange`, `PutOnlineDateTimeRange`, `OfficeIds`, `EstateIds`,
+  `ReferenceNumber`, `ShowDetails`, `IsTopParent` (projects) and `ProjectId` (a project with its units). Only details
+  that are activated, set to `public` and filled in come back.
+- Responses carry `IsValidRequest` and `ValidationErrors` (each with `Message`, `Code`, `Property`).
+- Throttled endpoints return `X-RateLimit-Limit`, `X-RateLimit-Window`, `X-RateLimit-Remaining` and
+  `X-RateLimit-Reset`. The limits themselves are not published (**unverified**).
+- Webhook: set one URL under Marketplace > Settings. The payload has `clientId`, `officeId`, `userId` and `events`,
+  each with `name` (`calendar_update`, `calendar_created`, `estate_update`, `estate_created`, `user_update`,
+  `office_update`, `region_update`, `group_estate_shared`, `group_estate_unshared`), `objectId` and `officeId`.
+  No signature on the webhook is described (**unverified**).
+
+## Data model in plain words
+
+- **Client**: the agency (the commercial name); it has one or more **offices**, which are usually legally
+  independent and invoiced separately; **users** are the people who use Whise
+  ([API reference](https://api.whise.eu/WebsiteDesigner.html), definitions). An estate carries a list of
+  **representatives** (`admin/representatives/list`); that they are the agents in charge of the property is
+  **unverified**.
+- **Estate**: a property, with `id`, `referenceNumber`, `name`, address fields, `zip`, `city`, `price`, `currency`,
+  `purpose` (for sale, for rent, life annuity sale), `purposeStatus`, `status`, `category` and `subCategory`,
+  `energyClass` and `energyValue`, rooms, areas, `pictures`, `documents`, `details` (the extra fields) and, on
+  request, `contacts` and `representatives`. Projects are estates with units (`parentId`).
+- **Contact**: anyone involved in a property: owners, buyers, tenants, brokers. Created with `contacts/create`
+  (always a new record, duplicates are not prevented) or `contacts/upsert` (matched mainly on `PrivateEmail`).
+- **Calendar** items are appointments; **activities** are the history and audit trail.
+- IDs for purposes, categories, statuses, countries and languages are numbers from the lookup lists; resolve them
+  before showing anything to a user.
+
+## Belgian specifics
+
+- Descriptions are multilingual: `shortDescription` holds entries with `languageId` such as `en-GB`, and the lookup
+  lists exist in English, French (`fr-BE`), Dutch (`nl-BE`) and Spanish
+  ([API reference](https://api.whise.eu/WebsiteDesigner.html)).
+- Energy labels have their own lookup list ([energy labels](https://api.whise.eu/docs/data/energylabel.json)); which
+  regional EPC scale (Flanders, Wallonia, Brussels) a label follows is **unverified**.
+- Contact creation has consent fields: `AgreementEmail`, `AgreementSms`, `AgreementMailingCampaign`,
+  `AgreementSmsCampaign` and `AgreePhoneCall`. The reference says `AgreePhoneCall` records a phone-call agreement the
+  person really gave (`true` agreed, `false` refused, absent never asked), dated by Whise's clock and valid for one
+  year, and ties it to a French decree of July 2026. Send these only when the person actually answered.
+- Contacts hold personal data, including optional `NationalId` and `PassportId` fields; never fill or read them
+  without a clear need.
+
+## Gotchas
+
+- Read calls are `POST`. A gateway or proxy that treats every `POST` as a write will block reads.
+- One token per client: switch tokens when you switch agency, and keep `clientId` and `officeId` on every record.
+- `contacts/create` creates a duplicate every time; use `contacts/upsert` when the contact may exist.
+- Agencies send mails with links to a property's detail page on their website; a website supplier must store that URL
+  in Whise (the reference names an `UpdateSettings` method for it).
+
+## Good first questions
+
+- "Which properties for sale were put online this month, per office?"
+- "Which rental properties have been available for more than 60 days?"
+- "Which appointments are planned tomorrow, per agent?"
+- "Which properties had a price change in the last two weeks?"
+
+---
+
+# Guide: Zenchef (guides/zenchef.md)
+
+# Zenchef
+
+Checked on 24 December 2026 against the Zenchef help centre pages linked below. The help centre refuses automated
+browsers (HTTP 403), so the articles were read through its public Zendesk article API
+(`help.zenchef.com/api/v2/help_center/en-gb/articles/<id>.json`); open the links in a normal browser.
+
+## What it is
+
+Restaurant reservation and guest management software (ZenchefOS). Zenchef runs a Belgian Dutch site at
+[zenchef.com/be-nl](https://www.zenchef.com/be-nl) (checked 24 December 2026). Zenchef took over the Belgian reservation platform Resengo at the end of 2023
+([Resengo partner portal](https://resengo-api.developer.azure-api.net/)); resengo.com and pro.resengo.com now redirect
+to zenchef.com (checked 24 December 2026). See [resengo.md](resengo.md) for the old Resengo API.
+
+## Why there is no server in this library
+
+The Zenchef API exists, but its documentation is not public and access is requested by mail
+([Zenchef API article](https://help.zenchef.com/hc/en-gb/articles/27690768125597-Zenchef-API), last updated
+16 December 2026):
+
+- The API is included in the **Grow** plan.
+- For an integration for one restaurant or a group, the restaurant itself sends a request for the API documentation
+  (and, if wanted, a demo restaurant on the pre-production environment) to `help@zenchef.com`, ideally with its
+  Zenchef `restaurantId` and the reason it wants the API.
+- For an official partnership and integration, register via [zenchef.com/integrations](https://www.zenchef.com/integrations).
+  That page only holds a partner form; it has no developer documentation or API link (checked 24 December 2026).
+
+So endpoints, paths, base URLs and the auth scheme cannot be read on a public page, and this library does not build a
+server on guesses. What would change this: Zenchef publishing the API reference.
+
+## Official docs
+
+- [Zenchef API](https://help.zenchef.com/hc/en-gb/articles/27690768125597-Zenchef-API): plan, how to get the
+  documentation, usage rules and what is supported. This is the only public description of the API.
+- Partner integrations: [Partners category](https://help.zenchef.com/hc/en-gb/categories/20065361909789-Partners) of
+  the help centre (one article per partner, each with its own setup steps).
+- No public developer portal was found: `docs.zenchef.com` and `developers.zenchef.com` did not answer and
+  `api.zenchef.com` returned 404 (checked 24 December 2026).
+
+## MCP server
+
+No official Zenchef MCP server was found. The official MCP registry returns nothing for "zenchef"
+([registry search](https://registry.modelcontextprotocol.io/v0/servers?search=zenchef), 24 December 2026) and the
+Zenchef help centre has no article on MCP (search of help.zenchef.com for "MCP", 24 December 2026). No community MCP
+server was found on GitHub. A wider web search for announcements could not be completed on 24 December 2026:
+**unverified** beyond the registry, the help centre and GitHub.
+
+Do not mistake these for an MCP server:
+
+- **Your AI Connector** is a third-party partner: an AI messaging assistant that answers guests on WhatsApp,
+  Instagram, Messenger, SMS and web chat and creates, changes and cancels reservations in Zenchef. It is switched on
+  in Zenchef under Settings > Integrations > Partners, then linked with the Zenchef restaurant ID
+  ([Your AI connector](https://help.zenchef.com/hc/en-gb/articles/30499052037149-Your-AI-connector)).
+- **AI Concierge** is Zenchef's own voice assistant that answers the restaurant's phone
+  ([AI Concierge overview](https://help.zenchef.com/hc/en-gb/articles/32270919614493-Zenchef-s-AI-Concierge-Overview-and-Setup));
+  it is not an API for agents.
+
+## What the API covers
+
+From the support table in the [Zenchef API article](https://help.zenchef.com/hc/en-gb/articles/27690768125597-Zenchef-API):
+
+| Area | Supported |
+|---|---|
+| Availability and opening hours | read |
+| Reservations, with filters | read |
+| Create and modify reservations, update status (for example cancel) | write |
+| Sold experiences, gift vouchers, takeaway orders | read (overview) |
+| Services: details and settings | read and write |
+| Restaurant metadata and settings | read and write |
+| Rooms and tables | read |
+| Guest profiles | read, create and modify |
+| Reviews | read, create replies |
+| Webhooks on new or updated reservations | yes; installed, added, changed and deleted via API or set up in the Zenchef marketplace |
+| Messages from or to guests | not supported |
+
+Field names, enum values and the data model are in the documentation Zenchef sends on request and are not described
+here.
+
+## Auth
+
+Not public. How a key or token is issued, and whether it is per restaurant, is in the documentation Zenchef sends on
+request (**unverified** here).
+
+## Rate limits and usage rules
+
+From the [Zenchef API article](https://help.zenchef.com/hc/en-gb/articles/27690768125597-Zenchef-API):
+
+- Calls that answer in less than one second: at most 100 per minute.
+- Calls that take longer than one second must be sent one after the other, never in parallel.
+- Use page sizes around 250 to 500 rather than many small pages.
+- A slow full download of guests or bookings is fine during onboarding; after that, fetch only what changed since the
+  last call.
+- Zenchef monitors all calls and may shut down an integration on its own if it is misused.
+
+## Belgian specifics
+
+- Several restaurants under one account each have their own Zenchef restaurant ID
+  ([Your AI connector](https://help.zenchef.com/hc/en-gb/articles/30499052037149-Your-AI-connector)); keep the ID next
+  to every record when you combine restaurants.
+- Guest profiles are personal data under the GDPR. Ask only for the guests the question needs.
+- Former Resengo customers in Belgium are being moved to Zenchef; which API a given restaurant should use is
+  **unverified** (ask Zenchef).
+
+## Gotchas
+
+- Only the Grow plan includes the API; a restaurant on another plan has to upgrade first.
+- The request for documentation comes from the restaurant, not from the developer.
+- Guest messaging is not in the API, so an agent cannot read or send guest conversations through it.
+- Writes change a real floor plan: a created or cancelled reservation is visible to staff and guests at once. Confirm
+  with the user before any write.
+
+## Good first questions
+
+- "How many covers do we have booked for Friday and Saturday evening?"
+- "Which reservations for tonight are still unconfirmed?"
+- "Which regular guests have not booked in the last three months?"
+- "Which reviews from this week still have no reply?"
+- "How many gift vouchers did we sell this month?"

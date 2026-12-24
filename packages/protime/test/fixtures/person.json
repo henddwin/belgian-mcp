@@ -1,0 +1,46 @@
+{
+ "id": 1234,
+ "externalReferences": {
+  "sapNr": "Pers13"
+ },
+ "changeVersion": "0001DC350000B079001E",
+ "periodClosingDate": "2025-12-31",
+ "hourlyRateCurrencyDefinition": {
+  "id": 1
+ },
+ "advanceCurrencyDefinition": {
+  "id": 2
+ },
+ "lastName": "Doe",
+ "firstName": "John",
+ "initials": "JD",
+ "telephone": "+32 2 123 45 67",
+ "mobile": "+32 472 12 34 56",
+ "email": "john.doe@protime.com",
+ "address": "Main Street 1",
+ "postalCode": "1000",
+ "town": "Brussels",
+ "countryISOCode": "BE",
+ "nationalityISOCode": "BE",
+ "sex": "Male",
+ "maritalStatus": "Married",
+ "birthDate": "1985-05-20",
+ "placeOfBirth": "Brussels",
+ "drivingLicense": "B",
+ "registerNumber": "12345678901",
+ "passportNumber": "BE1234567",
+ "socialSecurityNumber": "85052012345",
+ "bankAccount": "BE71 0961 2345 6769",
+ "inServiceDate": "2021-01-15",
+ "wtdStartDate": "2021-01-15",
+ "employeeNumber": "EMP1234",
+ "payGroup": "Monthly",
+ "hourlyRate": 25.5,
+ "maxAdvance": 500.0,
+ "terminalGroup": {
+  "id": 3
+ },
+ "badgeNumber": "123456",
+ "pinCode": 4321,
+ "terminalLanguageISOCode": "nl"
+}

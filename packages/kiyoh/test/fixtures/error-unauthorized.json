@@ -1,0 +1,1 @@
+{ "httpCode": "401", "errorCode": "UNAUTHORIZED", "id": "00000000-0000-0000-0000-000000000000", "detailedError": [{ "errorCode": "INVALID_TOKEN", "message": "Token is not valid" }] }

@@ -1,0 +1,23 @@
+{
+  "slug": "shiftbase",
+  "name": "Shiftbase",
+  "category": "Staff planning and time registration",
+  "site": "https://www.shiftbase.com",
+  "status": "server",
+  "auth": "API key (Authorization: API <key>, from Settings > App center > Public API; needs the App Center Plus add-on)",
+  "summary": "Read a Shiftbase account: departments, employees, scheduled and open shifts, timesheets, who is clocked in now, absences with their review checks, absence types and contracts.",
+  "tools": [
+    { "name": "shiftbase_get_account", "summary": "Company name, country, locale, time zone and day start and end. Use first to test the key.", "write": false },
+    { "name": "shiftbase_list_departments", "summary": "Departments with id, name, address and timesheet settings.", "write": false },
+    { "name": "shiftbase_list_employees", "summary": "Employees with id, number, name, e-mail, start and end date, departments and teams; no sensitive HR fields.", "write": false },
+    { "name": "shiftbase_get_employee", "summary": "One employee by user id or e-mail address, without sensitive HR fields.", "write": false },
+    { "name": "shiftbase_list_rosters", "summary": "Scheduled shifts between two dates: who, where, start and end, break, hours, published.", "write": false },
+    { "name": "shiftbase_list_open_shifts", "summary": "Unfilled shifts between two dates, optionally only those waiting for your approval.", "write": false },
+    { "name": "shiftbase_list_timesheets", "summary": "Worked hours between two dates with clock times, break, total and approval status.", "write": false },
+    { "name": "shiftbase_list_clocked_in", "summary": "Who is clocked in right now, with department, shift and clock-in time.", "write": false },
+    { "name": "shiftbase_list_absences", "summary": "Absences between two dates with type, hours, days and status (Approved, Declined, Pending).", "write": false },
+    { "name": "shiftbase_list_absence_types", "summary": "Absence types with id, name and how they count against leave.", "write": false },
+    { "name": "shiftbase_check_absence_request", "summary": "Shiftbase's own pass or warning checks on one absence request; approves nothing.", "write": false },
+    { "name": "shiftbase_list_contracts", "summary": "Contracts with employee, department, dates, contract hours per weekday and hourly wage.", "write": false }
+  ]
+}

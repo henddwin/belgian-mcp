@@ -1,0 +1,10 @@
+{
+  "groupId": "GROEP_ID",
+  "groupName": "Voorbeeld Groep",
+  "averageRating": 8.2,
+  "numberReviews": 300,
+  "numberLocations": 3,
+  "reviews": [
+    { "reviewId": "REVIEW-ID", "reviewAuthor": "Jan", "rating": 9, "reviewLanguage": "nl", "dateSince": "2024-06-01T10:15:00.000+02:00", "reviewContent": [] }
+  ]
+}

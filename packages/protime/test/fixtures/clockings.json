@@ -1,0 +1,81 @@
+{
+ "value": [
+  {
+   "changeVersion": "0001D8420000B3E1009A",
+   "id": 7282,
+   "calculatedTimeOfDayInMinutes": 855,
+   "isGenerated": false,
+   "status": "Active",
+   "person": {
+    "id": 31
+   },
+   "date": "2024-02-13",
+   "timeOfDayInMinutes": 855,
+   "terminal": {
+    "id": 8256
+   },
+   "geolocation": {
+    "longitude": 4.47762,
+    "latitude": 51.02574
+   },
+   "kind": "InOut"
+  },
+  {
+   "changeVersion": "0001A6FF0000927C0035",
+   "id": 7286,
+   "calculatedTimeOfDayInMinutes": 735,
+   "isGenerated": false,
+   "originalTimeOfDayInMinutes": 735,
+   "status": "Deleted",
+   "person": {
+    "id": 31
+   },
+   "date": "2024-02-14",
+   "timeOfDayInMinutes": 9999,
+   "reason": {
+    "id": 1934
+   },
+   "kind": "Reason"
+  },
+  {
+   "changeVersion": "0001D8420000B3E1009A",
+   "id": 7295,
+   "isGenerated": false,
+   "originalTimeOfDayInMinutes": 30,
+   "status": "Deleted",
+   "person": {
+    "id": 31
+   },
+   "date": "2024-02-15",
+   "timeOfDayInMinutes": 9999,
+   "activityLevels": [
+    {
+     "level": 1,
+     "activityDefinition": {
+      "id": "a122a040-78b2-43ce-be17-0df10240d79d"
+     }
+    },
+    {
+     "level": 3,
+     "activityDefinition": {
+      "id": "86e054b5-6073-439c-979c-55d0891c5e12"
+     }
+    }
+   ],
+   "kind": "Activity"
+  },
+  {
+   "changeVersion": "0001A6FF0000927C0035",
+   "id": 7296,
+   "isGenerated": false,
+   "status": "Active",
+   "person": {
+    "id": 31
+   },
+   "date": "2024-02-15",
+   "timeOfDayInMinutes": 50,
+   "kind": "ActivityEnd"
+  }
+ ],
+ "nextLink": "/connector/protimeapi/api/v1/clockings?person eq 31 and date ge '2024-02-01' and date le '2024-03-31' and kind in ('InOut','Reason','Activity','ActivityEnd')"
+}

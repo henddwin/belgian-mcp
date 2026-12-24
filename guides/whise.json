@@ -1,0 +1,10 @@
+{
+  "slug": "whise",
+  "name": "Whise",
+  "category": "Real estate CRM",
+  "site": "https://www.whise.eu",
+  "status": "guide",
+  "auth": "Marketplace supplier login for a JWT, then a per-client JWT; each agency is activated by Whise's helpdesk",
+  "summary": "Read an estate agency's properties, appointments and activity history and create contacts (leads); access goes through the Whise Marketplace with manual activation per agency, so there is no server here.",
+  "tools": []
+}

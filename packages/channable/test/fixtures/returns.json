@@ -1,0 +1,65 @@
+{
+ "channels": [
+  {
+   "id": 1,
+   "name": "Example order connection"
+  }
+ ],
+ "error_count": 0,
+ "returns": [
+  {
+   "channel_id": "31234567",
+   "channel_name": "bol",
+   "created": "2017-02-09T12:39:48+00:00",
+   "data": {
+    "address": {
+     "address1": "streetname 1",
+     "address_supplement": "",
+     "city": "cityname",
+     "company": "",
+     "country_code": "NL",
+     "email": "noreply@example.com",
+     "first_name": "Firstname",
+     "house_number": "1",
+     "house_number_ext": "",
+     "last_name": "Lastname",
+     "region_code": "",
+     "street": "streetname",
+     "zip_code": "1234 AB"
+    },
+    "customer": {
+     "email": "noreply@example.com",
+     "first_name": "Firstname",
+     "gender": "female",
+     "last_name": "Lastname"
+    },
+    "item": {
+     "comment": "Some extra info",
+     "delivery_period": "",
+     "gtin": "1234567890123",
+     "id": "123456-some-item",
+     "quantity": 1,
+     "reason": "Not as pictured",
+     "title": "Product Title"
+    },
+    "meta": {
+     "channel_order_id": "123456-some-order",
+     "channel_order_id_internal": "",
+     "channel_return_id": "123456-some-return",
+     "platform_order_id": "ABC9839833"
+    }
+   },
+   "error": false,
+   "id": 1,
+   "log": [],
+   "modified": "2017-02-09T12:39:48+00:00",
+   "obfuscated": false,
+   "platform_id": "123456",
+   "platform_name": "lightspeed",
+   "project_id": 1,
+   "retrieved_at": "2017-02-09T12:39:48+00:00",
+   "status": "new"
+  }
+ ],
+ "total": 1
+}

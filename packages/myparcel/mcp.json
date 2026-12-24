@@ -1,0 +1,20 @@
+{
+  "slug": "myparcel",
+  "name": "MyParcel (SendMyParcel.be)",
+  "category": "Shipping",
+  "site": "https://www.sendmyparcel.be",
+  "status": "server",
+  "auth": "API key (base64, Authorization: bearer header)",
+  "summary": "Search and track a shop's MyParcel or SendMyParcel.be shipments (bpost, DPD, PostNL and more) and look up delivery options and pickup points; with writes on, create concept shipments and labels.",
+  "tools": [
+    { "name": "myparcel_check_connection", "summary": "Whether the API key works, the number of shipments, the API host and whether writes are on.", "write": false },
+    { "name": "myparcel_list_shipments", "summary": "Shipments by free text, reference, status or creation date, with barcode, carrier, recipient and price.", "write": false },
+    { "name": "myparcel_get_shipments", "summary": "Up to 25 shipments by MyParcel id, with full details.", "write": false },
+    { "name": "myparcel_track_shipments", "summary": "Track and trace of up to 25 shipments: current status, history, tracking links and delivery window.", "write": false },
+    { "name": "myparcel_get_delivery_options", "summary": "Delivery days, time windows and prices a carrier offers for an address (public endpoint).", "write": false },
+    { "name": "myparcel_find_pickup_locations", "summary": "Pickup points near an address with location code, distance and opening hours (public endpoint).", "write": false },
+    { "name": "myparcel_create_shipment", "summary": "Writes: creates one concept shipment for an EU recipient; not sent or invoiced until labelled and shipped.", "write": true },
+    { "name": "myparcel_create_labels", "summary": "Writes: makes labels for up to 25 shipments, registers concepts with the carrier and returns the PDF link.", "write": true },
+    { "name": "myparcel_delete_concept_shipments", "summary": "Writes: permanently deletes up to 25 concept shipments that have no label yet.", "write": true }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2677668865-1351067918",
+  "url": "https://theater.yesplan.be/api/event/2677668865-1351067918",
+  "name": "Nieuw",
+  "starttime": "2013-03-28T07:00:00+01:00",
+  "endtime": "2013-03-29T07:00:00+01:00",
+  "locations": [
+    { "_type": "location", "name": "Concertzaal", "id": "803222785-1347529798", "url": "https://theater.yesplan.be/api/location/803222785-1347529798" }
+  ],
+  "customdata": [
+    { "name": "Prognose opkomst", "keyword": "xls_prognose", "type": "Number", "value": 500 },
+    { "name": "Werkelijke opkomst", "keyword": "xls_opkomst", "type": "Number", "value": 533 }
+  ]
+}
