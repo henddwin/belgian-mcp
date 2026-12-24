@@ -1,0 +1,27 @@
+{
+  "slug": "make",
+  "name": "Make MCP server",
+  "software": "Make",
+  "vendor": "Make (Celonis)",
+  "category": "Automation",
+  "kind": "official",
+  "maintainer": "Make",
+  "endpoint": "https://mcp.make.com/v2",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.make.com/mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Make is a no-code automation platform used by Belgian SMEs and agencies to link their apps.",
+  "summary": "An agent can run scenarios and, on paid plans, view and change scenarios, connections, webhooks, data stores, teams and organisations.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.make.com/mcp-server",
+  "unverified": [
+    "An API key in a Bearer header also works; zone URLs follow https://<MAKE_ZONE>/mcp/v2."
+  ]
+}

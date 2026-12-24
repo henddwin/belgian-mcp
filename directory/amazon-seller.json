@@ -1,0 +1,30 @@
+{
+  "slug": "amazon-seller",
+  "name": "Local MCP for SP-API (Amazon Selling Partner API)",
+  "software": "Amazon Seller Central (Selling Partner API)",
+  "vendor": "Amazon",
+  "category": "Marketplace / e-commerce",
+  "kind": "official",
+  "maintainer": "Amazon (amzn)",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @amazon-sp-api-release/sp-api-dev-mcp sp-api-dev-assistant-mcp-server",
+  "repo": "https://github.com/amzn/selling-partner-api-samples/tree/main/1-sp-api-application-setup/sp-api-dev-mcp",
+  "docs": "https://github.com/amzn/selling-partner-api-samples/tree/main/1-sp-api-application-setup/sp-api-dev-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT-0",
+  "belgian_relevance": "Belgian sellers reach Amazon customers through amazon.com.be and the other European Amazon stores.",
+  "summary": "An agent can search SP-API documentation, explore endpoints, generate code, run live SP-API requests and build and execute multi-step SP-API workflows.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/amzn/selling-partner-api-samples/blob/main/1-sp-api-application-setup/sp-api-dev-mcp/README.md",
+  "unverified": [
+    "The README calls these example MCP servers for developer integration workflows.",
+    "The package holds two servers: a developer assistant (6 tools) and a workflow builder; live calls need SP_API_CLIENT_ID, SP_API_CLIENT_SECRET and SP_API_REFRESH_TOKEN.",
+    "The MIT-0 licence is the repository-wide licence; no per-package licence was checked.",
+    "The repo also contains a separate Data Kiosk MCP server, not covered here."
+  ]
+}

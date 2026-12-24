@@ -1,0 +1,28 @@
+{
+  "slug": "invoice-ninja-ambaloo",
+  "name": "ambaloo Invoice Ninja MCP server",
+  "software": "Invoice Ninja",
+  "vendor": "Invoice Ninja",
+  "category": "Invoicing",
+  "kind": "community",
+  "maintainer": "ambaloo",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx invoiceninja-mcp",
+  "repo": "https://github.com/ambaloo/invoiceninja-mcp",
+  "docs": "https://github.com/ambaloo/invoiceninja-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Invoice Ninja is open-source invoicing software that lists Belgium among its supported Peppol countries, which matters since Belgian B2B e-invoicing became mandatory on 1 January 2026.",
+  "summary": "An agent can create, list and delete clients, invoices, quotes and time-tracking tasks in Invoice Ninja v5.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/ambaloo/invoiceninja-mcp",
+  "unverified": [
+    "Auth is assumed to be an Invoice Ninja API token.",
+    "Three stars; last push 23 January 2026."
+  ]
+}

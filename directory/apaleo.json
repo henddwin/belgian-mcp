@@ -1,0 +1,30 @@
+{
+  "slug": "apaleo",
+  "name": "Apaleo MCP server",
+  "software": "Apaleo",
+  "vendor": "Apaleo",
+  "category": "Hotel property management (PMS)",
+  "kind": "official",
+  "maintainer": "Apaleo",
+  "endpoint": "https://mcp.apaleo.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://apaleo.dev/mcp/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Apaleo is a cloud hotel PMS used by European hotel groups and serviced-apartment operators, including in Belgium.",
+  "summary": "An agent can read and, after the user approves a preview, change reservations, rates, units, folios and reports in the properties the user's MCP Read or MCP Manage role covers.",
+  "verified_on": "2026-12-24",
+  "source": "https://apaleo.dev/mcp/",
+  "unverified": [
+    "The endpoint and transport come from the official MCP registry entry io.github.apaleo/mcp-server, not from apaleo.dev itself.",
+    "The registry links github.com/apaleo/mcp, which is not publicly reachable.",
+    "Use by Belgian hotels is not confirmed on a primary source.",
+    "No tool count is published."
+  ]
+}

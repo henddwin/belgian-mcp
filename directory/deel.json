@@ -1,0 +1,30 @@
+{
+  "slug": "deel",
+  "name": "Deel MCP server",
+  "software": "Deel",
+  "vendor": "Deel",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "Deel",
+  "endpoint": "https://api.letsdeel.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/deel-public/deel-public-mcp",
+  "docs": "https://developer.deel.com/mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Belgian companies use Deel to hire and pay contractors and employees abroad through its employer-of-record service.",
+  "summary": "An agent can work with Deel contracts, people, time off, invoices, payments, payslips and reference data, and with write scopes it can create or amend contracts, file time-off requests and adjust invoices.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/deel-public/deel-public-mcp",
+  "unverified": [
+    "The developer docs also mention https://developer.deel.com/_mcp/server, which appears to be the docs search server, not the account server.",
+    "The docs describe JSON-RPC over HTTP with SSE responses; the exact MCP transport name is not stated.",
+    "A personal access token is offered as an alternative to OAuth.",
+    "No tool count is published."
+  ]
+}

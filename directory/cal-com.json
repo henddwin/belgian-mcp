@@ -1,0 +1,30 @@
+{
+  "slug": "cal-com",
+  "name": "Cal.com MCP server",
+  "software": "Cal.com",
+  "vendor": "Cal.com",
+  "category": "Scheduling",
+  "kind": "official",
+  "maintainer": "Cal.com",
+  "endpoint": "https://mcp.cal.com/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "npx @calcom/cal-mcp@latest",
+  "repo": "https://github.com/calcom/cal-mcp",
+  "docs": "https://cal.com/docs/mcp-server",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Cal.com is an open-source scheduling tool that Belgian businesses use as a Calendly alternative, including self-hosted.",
+  "summary": "An agent can manage bookings, event types, schedules, availability, teams and contacts through the Cal.com API v2.",
+  "verified_on": "2026-12-24",
+  "source": "https://cal.com/docs/mcp-server.md",
+  "unverified": [
+    "Hosted server uses OAuth 2.1 with DCR or a Client ID Metadata Document; the local npm server uses an API key.",
+    "Cal.com pages disagree on the tool count (34 vs 91).",
+    "The calcom/cal-mcp repo was last pushed in May 2025 and has no licence set on GitHub."
+  ]
+}

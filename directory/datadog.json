@@ -1,0 +1,29 @@
+{
+  "slug": "datadog",
+  "name": "Datadog MCP server",
+  "software": "Datadog",
+  "vendor": "Datadog",
+  "category": "Monitoring",
+  "kind": "official",
+  "maintainer": "Datadog",
+  "endpoint": "https://mcp.datadoghq.eu/v1/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.datadoghq.com/bits_ai/mcp_server/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Datadog is used by larger Belgian tech and e-commerce companies for infrastructure and application monitoring.",
+  "summary": "An agent can query monitoring data and, with the right permissions, change items such as monitors.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.datadoghq.com/bits_ai/mcp_server/",
+  "unverified": [
+    "The endpoint shown is EU1; US1 is https://mcp.datadoghq.com/v1/mcp.",
+    "The page does not name the transport or say whether it is in preview.",
+    "Service access tokens are an alternative to user sign-in."
+  ]
+}

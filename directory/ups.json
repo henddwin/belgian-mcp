@@ -1,0 +1,29 @@
+{
+  "slug": "ups",
+  "name": "UPS MCP server",
+  "software": "UPS",
+  "vendor": "UPS",
+  "category": "Shipping / carrier",
+  "kind": "official",
+  "maintainer": "UPS-API",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "uvx --from git+https://github.com/UPS-API/ups-mcp ups-mcp",
+  "repo": "https://github.com/UPS-API/ups-mcp",
+  "docs": "https://github.com/UPS-API/ups-mcp",
+  "auth": "api-key",
+  "access": "read",
+  "tools": 2,
+  "license": "MIT",
+  "belgian_relevance": "UPS is one of the main express and parcel carriers for Belgian businesses shipping abroad.",
+  "summary": "An agent can track a UPS package by inquiry number and validate US or Puerto Rico addresses through the UPS APIs.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/UPS-API/ups-mcp",
+  "unverified": [
+    "Auth uses OAuth client credentials (CLIENT_ID and CLIENT_SECRET) from the UPS Developer Portal, recorded here as api-key.",
+    "The GitHub org UPS-API lists developer.ups.com as its site but is not a verified organisation.",
+    "The README says it is still in active development; last push July 2025."
+  ]
+}

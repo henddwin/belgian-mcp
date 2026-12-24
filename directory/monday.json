@@ -1,0 +1,29 @@
+{
+  "slug": "monday",
+  "name": "monday.com MCP server",
+  "software": "monday.com",
+  "vendor": "monday.com",
+  "category": "Project management",
+  "kind": "official",
+  "maintainer": "monday.com",
+  "endpoint": "https://mcp.monday.com/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "npx @mondaydotcomorg/monday-api-mcp",
+  "repo": "https://github.com/mondaycom/mcp",
+  "docs": "https://github.com/mondaycom/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "monday.com is a work management platform used by Belgian SMEs for projects, CRM and operations boards.",
+  "summary": "An agent can read and change monday.com boards, items and updates through the hosted server or a local server with an API token.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/mondaycom/mcp",
+  "unverified": [
+    "The hosted transport is assumed to be streamable HTTP from the /mcp URL.",
+    "The local server uses a monday.com API token."
+  ]
+}

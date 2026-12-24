@@ -1,0 +1,30 @@
+{
+  "slug": "dhl",
+  "name": "DHL API Assistant MCP server",
+  "software": "DHL (Post & Parcel Germany APIs)",
+  "vendor": "DHL",
+  "category": "Shipping / carrier",
+  "kind": "official",
+  "maintainer": "DHL",
+  "endpoint": "https://api-sandbox.dhl.com/development/mcp/v1/",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.dhl.com/dhl-api-assistant-manual-mcp-integration-guide",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "DHL is a major parcel and express carrier for Belgian businesses, and DHL Parcel is a common shipping option for Belgian webshops.",
+  "summary": "A developer's agent can call DHL Shipment Tracking and the Parcel DE Shipping, Private Shipping and Returns APIs in the DHL sandbox to build and test an integration.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.dhl.com/dhl-api-assistant-manual-mcp-integration-guide",
+  "unverified": [
+    "Sandbox only; the server gives no access to production.",
+    "Auth is a dhl-api-key header, with optional dhl-api-secret, dhl-username and dhl-password.",
+    "The supported shipping APIs are for Post & Parcel Germany; DHL Parcel Benelux and DHL Express Belgium accounts are not mentioned.",
+    "No tool list is published; access is recorded as read-write because sandbox shipments and returns can be created."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "gitlab",
+  "name": "GitLab MCP server",
+  "software": "GitLab",
+  "vendor": "GitLab",
+  "category": "Code hosting",
+  "kind": "official",
+  "maintainer": "GitLab",
+  "endpoint": "https://gitlab.com/api/v4/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "GitLab is used by Belgian companies and public bodies that self-host their code and CI.",
+  "summary": "An agent can work with GitLab projects, issues, merge requests and pipelines within the user's permissions; a header limits it to read-only tools.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/",
+  "unverified": [
+    "Generally available from GitLab 19.5; some toolsets remain beta.",
+    "Self-managed instances use https://<host>/api/v4/mcp.",
+    "Fine-grained personal access tokens also work; the summary's resource list was not checked against the tools reference."
+  ]
+}

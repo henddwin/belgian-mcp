@@ -1,0 +1,31 @@
+{
+  "slug": "shopware",
+  "name": "Shopware MCP server (built into Shopware 6)",
+  "software": "Shopware",
+  "vendor": "Shopware",
+  "category": "E-commerce platform",
+  "kind": "official",
+  "maintainer": "Shopware",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "Built into Shopware 6 core at /api/_mcp; optional extension: composer require swag/mcp-merchant-tools",
+  "repo": "https://github.com/shopware/shopware/tree/trunk/src/Core/Framework/Mcp",
+  "docs": "https://github.com/shopware/SwagMcpMerchantTools",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Shopware is used by mid-sized Belgian and Benelux webshops, often through local Shopware agencies.",
+  "summary": "An agent can search, read and upsert Shopware entities, change order states and, with the merchant tools extension, look up customers, pull revenue and bestseller reports and manage carts and checkout.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/shopware/shopware/blob/trunk/src/Core/Framework/Mcp/AGENTS.md",
+  "unverified": [
+    "Marked experimental until Shopware 6.8.0; the merchant tools extension is a proof of concept that may be removed.",
+    "The endpoint is per shop (https://<shop>/api/_mcp); auth is the Admin API OAuth stack or integration keys.",
+    "Merchant write tools default to dryRun=true.",
+    "The MIT licence is that of SwagMcpMerchantTools; Shopware core is licensed separately.",
+    "Use by Belgian shops is not confirmed on a primary source."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "buffer",
+  "name": "Buffer MCP server",
+  "software": "Buffer",
+  "vendor": "Buffer",
+  "category": "Social media management",
+  "kind": "official",
+  "maintainer": "Buffer",
+  "endpoint": "https://mcp.buffer.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.buffer.com/guides/integrations/mcp.html",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Buffer is a social media scheduling tool used by Belgian small businesses and freelancers.",
+  "summary": "An agent can read channels, browse the queue and drafts, schedule, edit and delete posts on networks such as Instagram, Facebook, LinkedIn and TikTok, upload media, capture ideas and pull post analytics.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.buffer.com/guides/integrations/mcp.html",
+  "unverified": [
+    "Most AI tools connect over OAuth; an API key is the alternative.",
+    "Tool count is not stated."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "activecampaign",
+  "name": "ActiveCampaign Remote MCP server",
+  "software": "ActiveCampaign",
+  "vendor": "ActiveCampaign",
+  "category": "Email marketing and CRM",
+  "kind": "official",
+  "maintainer": "ActiveCampaign",
+  "endpoint": "https://mcp.app-us1.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.activecampaign.com/page/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "ActiveCampaign is an email marketing, automation and small CRM tool used by Belgian SMEs and agencies.",
+  "summary": "An agent can report on and read campaigns, contacts, automations, deals, SMS, WhatsApp and e-commerce data, and generate campaigns; sending is split into a prepare step and a confirm step the user approves.",
+  "verified_on": "2026-12-24",
+  "source": "https://registry.modelcontextprotocol.io/v0/servers?search=activecampaign",
+  "unverified": [
+    "The endpoint comes from the official MCP registry entry com.activecampaign/mcp-server; the help centre says each account also has its own Remote MCP URL under Settings > Developer.",
+    "Auth is inferred from the Claude setup page (each person signs in with their own ActiveCampaign login); only account admins can set up the connection.",
+    "Tool count is not stated."
+  ]
+}

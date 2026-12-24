@@ -1,0 +1,30 @@
+{
+  "slug": "linkedin-stickerdaniel",
+  "name": "LinkedIn MCP server",
+  "software": "LinkedIn",
+  "vendor": "LinkedIn (Microsoft)",
+  "category": "Recruiting",
+  "kind": "community",
+  "maintainer": "stickerdaniel",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "uvx mcp-server-linkedin@latest",
+  "repo": "https://github.com/stickerdaniel/linkedin-mcp-server",
+  "docs": "https://github.com/stickerdaniel/linkedin-mcp-server",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "LinkedIn is the main professional network and job board Belgian recruiters and job seekers use.",
+  "summary": "An agent can read LinkedIn profiles, companies, job postings and messages through a local browser session signed in to the user's own LinkedIn account.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/stickerdaniel/linkedin-mcp-server",
+  "unverified": [
+    "It drives a Patchright Chromium browser with the user's LinkedIn login rather than an official LinkedIn API; LinkedIn's terms on automated access may apply.",
+    "No official LinkedIn MCP server was found.",
+    "The exact tool count was not confirmed."
+  ]
+}

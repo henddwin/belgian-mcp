@@ -1,0 +1,30 @@
+{
+  "slug": "contentsquare",
+  "name": "Contentsquare MCP server",
+  "software": "Contentsquare (Hotjar)",
+  "vendor": "Contentsquare",
+  "category": "Web analytics",
+  "kind": "official",
+  "maintainer": "Contentsquare",
+  "endpoint": "https://api.contentsquare.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.contentsquare.com/en/mcp/",
+  "auth": "oauth",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Hotjar, now part of Contentsquare, is the heatmap and session recording tool many Belgian websites and webshops use.",
+  "summary": "An agent can find projects, compute metrics, analyse funnels and journeys and investigate errors in Contentsquare data the user already has permission to see.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.contentsquare.com/en/mcp/index.md",
+  "unverified": [
+    "Read-only access comes from a search summary of the Contentsquare support article (HTTP 403 when opened).",
+    "Contentsquare's Hotjar page says the free plan includes MCP with 300 tool calls a month; whether all Hotjar-only accounts can use it is not confirmed.",
+    "Only Customer Admins can set it up.",
+    "Transport confirmed by probing the endpoint on 2026-12-24: a POST returns 401 with MCP OAuth protected-resource metadata."
+  ]
+}

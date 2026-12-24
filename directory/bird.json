@@ -1,0 +1,30 @@
+{
+  "slug": "bird",
+  "name": "Bird MCP server",
+  "software": "Bird (MessageBird)",
+  "vendor": "Bird",
+  "category": "Messaging and voice",
+  "kind": "official",
+  "maintainer": "Bird",
+  "endpoint": "https://mcp.bird.com",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "bird mcp",
+  "repo": "https://github.com/messagebird/bird-ai",
+  "docs": "https://bird.com/docs/ai/mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Bird, formerly MessageBird from the Netherlands, is a messaging platform that Belgian businesses use for SMS, WhatsApp and email.",
+  "summary": "An agent can send and receive across email, SMS, WhatsApp and voice, set up channels and inspect the workspace; https://mcp.bird.com/dynamic exposes the same operations through search and execute tools.",
+  "verified_on": "2026-12-24",
+  "source": "https://bird.com/docs/ai/mcp-server",
+  "unverified": [
+    "The local stdio server runs inside the bird CLI and needs a credential already in place.",
+    "The MIT licence covers the bird-ai repo (skills and plugins), not the hosted server.",
+    "Tool count is not stated."
+  ]
+}

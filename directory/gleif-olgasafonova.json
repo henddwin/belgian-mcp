@@ -1,0 +1,27 @@
+{
+  "slug": "gleif-olgasafonova",
+  "name": "GLEIF MCP Server",
+  "software": "GLEIF LEI database",
+  "vendor": "GLEIF",
+  "category": "Company information",
+  "kind": "community",
+  "maintainer": "olgasafonova",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "go install github.com/olgasafonova/gleif-mcp-server@latest",
+  "repo": "https://github.com/olgasafonova/gleif-mcp-server",
+  "docs": "https://github.com/olgasafonova/gleif-mcp-server",
+  "auth": "none",
+  "access": "read",
+  "tools": 12,
+  "license": "MIT",
+  "belgian_relevance": "Belgian banks, funds and companies that trade financial instruments need a Legal Entity Identifier, and GLEIF holds the global LEI register.",
+  "summary": "An agent can look up and validate LEIs, search entities by name, country, BIC or ISIN, read parent and child relationships and list LEI issuers, using GLEIF's public API without a key.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/olgasafonova/gleif-mcp-server",
+  "unverified": [
+    "No official GLEIF MCP server was found."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "zoho-crm",
+  "name": "Zoho CRM MCP servers",
+  "software": "Zoho CRM",
+  "vendor": "Zoho",
+  "category": "CRM",
+  "kind": "official",
+  "maintainer": "Zoho",
+  "endpoint": null,
+  "transport": [],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.zoho.com/crm/developer/docs/mcp/overview.html",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Zoho CRM is a lower-cost CRM that Belgian small businesses use for sales, contacts and workflows, alongside other Zoho apps.",
+  "summary": "An agent can query CRM data through a read-only Data Insights server or create, update and delete records, change modules and fields, and manage workflow rules through the Data Operations, Modules and Workflow servers.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.zoho.com/crm/developer/mcp.html",
+  "unverified": [
+    "Endpoints are not published; the config comes from Zoho's in-product Server Registry.",
+    "Transport and tool counts are not stated.",
+    "The overview page describes Global, Quick Start and Custom servers; the product page names four servers."
+  ]
+}

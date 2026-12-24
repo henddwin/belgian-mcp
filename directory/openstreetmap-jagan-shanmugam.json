@@ -1,0 +1,29 @@
+{
+  "slug": "openstreetmap-jagan-shanmugam",
+  "name": "OpenStreetMap MCP server",
+  "software": "OpenStreetMap",
+  "vendor": "OpenStreetMap Foundation",
+  "category": "Maps and geodata",
+  "kind": "community",
+  "maintainer": "jagan-shanmugam",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/jagan-shanmugam/open-streetmap-mcp",
+  "docs": "https://github.com/jagan-shanmugam/open-streetmap-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "OpenStreetMap is the open map of Belgian addresses, roads and points of interest that many Belgian apps and logistics tools build on.",
+  "summary": "An agent can geocode addresses, find nearby places, schools, EV chargers and parking, get route directions, compare commute options and suggest meeting points from OpenStreetMap data.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/jagan-shanmugam/open-streetmap-mcp",
+  "unverified": [
+    "The README configures it with uvx; the exact install command was not confirmed.",
+    "The last push was in July 2025.",
+    "The tool count was not confirmed."
+  ]
+}

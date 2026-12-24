@@ -1,0 +1,29 @@
+{
+  "slug": "bunq-wilcokruijer",
+  "name": "WilcoKruijer bunq MCP server",
+  "software": "bunq",
+  "vendor": "bunq",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "WilcoKruijer",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "npm install -g bunq-mcp mcp-remote",
+  "repo": "https://github.com/WilcoKruijer/bunq-mcp",
+  "docs": "https://github.com/WilcoKruijer/bunq-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": 8,
+  "license": "MIT",
+  "belgian_relevance": "bunq offers online business accounts to Belgian companies and freelancers through its Belgian site.",
+  "summary": "An agent can list bunq accounts and balances, view transactions and top counterparties, create payment requests and draft payments, and, with an API key, send real-money payments immediately.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/WilcoKruijer/bunq-mcp",
+  "unverified": [
+    "Supports both bunq OAuth and API keys; real payments only work with an API key.",
+    "Transport inferred from the use of mcp-remote and a local callback server.",
+    "18 stars; last push 22 May 2025."
+  ]
+}

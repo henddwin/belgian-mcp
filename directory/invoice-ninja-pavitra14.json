@@ -1,0 +1,28 @@
+{
+  "slug": "invoice-ninja-pavitra14",
+  "name": "pavitra14 Invoice Ninja MCP server",
+  "software": "Invoice Ninja",
+  "vendor": "Invoice Ninja",
+  "category": "Invoicing",
+  "kind": "community",
+  "maintainer": "pavitra14",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "docker run -p 3000:3000 -e PUBLIC_URL=... -e IN_URL=... -e IN_API_TOKEN=... (see README)",
+  "repo": "https://github.com/pavitra14/invoiceninja-mcp",
+  "docs": "https://github.com/pavitra14/invoiceninja-mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 47,
+  "license": "MIT",
+  "belgian_relevance": "Invoice Ninja is open-source invoicing software that lists Belgium among its supported Peppol countries, which matters since Belgian B2B e-invoicing became mandatory on 1 January 2026.",
+  "summary": "An agent can manage clients, projects, quotes, invoices, payments, expenses and reports in a self-hosted Invoice Ninja v5, with a read-only mode and per-tool switches; creating invoices never emails anyone.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/pavitra14/invoiceninja-mcp",
+  "unverified": [
+    "The server runs its own OAuth 2.1 with DCR guarded by one password; Invoice Ninja itself is reached with an API token.",
+    "Two stars; last push 20 December 2026."
+  ]
+}

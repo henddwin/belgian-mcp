@@ -1,0 +1,29 @@
+{
+  "slug": "notion",
+  "name": "Notion MCP server",
+  "software": "Notion",
+  "vendor": "Notion",
+  "category": "Knowledge base",
+  "kind": "official",
+  "maintainer": "Notion",
+  "endpoint": "https://mcp.notion.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "npx -y @notionhq/notion-mcp-server",
+  "repo": "https://github.com/makenotion/notion-mcp-server",
+  "docs": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Notion is widely used by Belgian start-ups and agencies for wikis, notes and project databases.",
+  "summary": "An agent can search the workspace, read pages, create and edit pages and manage databases.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+  "unverified": [
+    "The open-source local server (npx) is no longer actively supported; Notion recommends the remote server.",
+    "MCP tokens without browser sign-in are limited to Business and Enterprise plans.",
+    "The legacy SSE endpoint is planned to be retired on 23 February 2027."
+  ]
+}

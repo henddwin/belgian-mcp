@@ -1,0 +1,30 @@
+{
+  "slug": "microsoft-365",
+  "name": "Work IQ MCP server (Microsoft 365)",
+  "software": "Microsoft 365",
+  "vendor": "Microsoft",
+  "category": "Office and collaboration",
+  "kind": "official",
+  "maintainer": "Microsoft",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 12,
+  "license": null,
+  "belgian_relevance": "Microsoft 365 with Outlook, Teams, SharePoint and OneDrive is the standard office suite in most Belgian SMEs.",
+  "summary": "An agent can read, create, update and delete Microsoft 365 data such as mail, calendar events and Teams chats through generic path-based tools, ask Microsoft 365 Copilot and search content.",
+  "verified_on": "2026-12-24",
+  "source": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview",
+  "unverified": [
+    "The overview page does not print the endpoint URL; it is set up per tenant via Microsoft Entra ID.",
+    "Tool count is from the overview's tool table (12 tools); the Agent 365 page says 10 generic tools.",
+    "The retrieve tool is in public preview; licensing requirements are not stated on the overview page.",
+    "Older per-workload servers (Mail, Calendar, Teams, SharePoint, OneDrive, Word) exist in preview but Microsoft says to use them only for backward compatibility."
+  ]
+}

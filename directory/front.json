@@ -1,0 +1,30 @@
+{
+  "slug": "front",
+  "name": "Front MCP server",
+  "software": "Front",
+  "vendor": "Front",
+  "category": "Customer support",
+  "kind": "official",
+  "maintainer": "Front",
+  "endpoint": "https://mcp.frontapp.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://dev.frontapp.com/docs/mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Front is a shared inbox for email and chat that Belgian service, logistics and support teams use.",
+  "summary": "An agent can act on Front conversation data as a specific Front user, with read, write and send scopes that an admin can restrict.",
+  "verified_on": "2026-12-24",
+  "source": "https://dev.frontapp.com/docs/mcp-server",
+  "unverified": [
+    "OAuth 2.1 with PKCE through a confidential client (client ID and secret) from a Front developer app; clients without confidential connections cannot connect.",
+    "Launched as beta in April 2026 per a community post (not opened).",
+    "A separate Admin MCP server exists.",
+    "Tool count is not stated."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "whatsapp-business",
+  "name": "WhatsApp Business Tools MCP",
+  "software": "WhatsApp Business Platform",
+  "vendor": "Meta",
+  "category": "Messaging",
+  "kind": "official",
+  "maintainer": "Meta",
+  "endpoint": "https://mcp.facebook.com/whatsapp_business_tools",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "WhatsApp is the messaging app most Belgian customers use, and businesses use the WhatsApp Business Platform to message them.",
+  "summary": "An agent can look up businesses, WhatsApp accounts and phone numbers, onboard and register numbers, create, update and delete message templates, configure webhooks and send test messages.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp?locale=en_US",
+  "unverified": [
+    "Beta; the interface and tool set may change and it is rolling out gradually.",
+    "OAuth with a Meta developer account, scopes business_management, whatsapp_business_management and whatsapp_business_messaging.",
+    "It is a setup tool, not a tool for answering customer chats."
+  ]
+}

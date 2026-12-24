@@ -1,0 +1,27 @@
+{
+  "slug": "linear",
+  "name": "Linear MCP server",
+  "software": "Linear",
+  "vendor": "Linear",
+  "category": "Project management",
+  "kind": "official",
+  "maintainer": "Linear",
+  "endpoint": "https://mcp.linear.app/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://linear.app/docs/mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Linear is the issue tracker used by many Belgian software start-ups and product teams.",
+  "summary": "An agent can find, create and update issues, projects, comments and documents; a read-only endpoint exists at /mcp/readonly.",
+  "verified_on": "2026-12-24",
+  "source": "https://linear.app/docs/mcp",
+  "unverified": [
+    "A Linear API key or OAuth token can also be passed as a Bearer header."
+  ]
+}

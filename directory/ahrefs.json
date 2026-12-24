@@ -1,0 +1,30 @@
+{
+  "slug": "ahrefs",
+  "name": "Ahrefs SEO MCP",
+  "software": "Ahrefs",
+  "vendor": "Ahrefs",
+  "category": "SEO",
+  "kind": "official",
+  "maintainer": "Ahrefs",
+  "endpoint": "https://api.ahrefs.com/mcp/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.ahrefs.com/mcp/docs/introduction",
+  "auth": "oauth",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Ahrefs is an SEO tool for backlinks and keyword research that Belgian agencies and marketing teams use.",
+  "summary": "An agent can pull live Ahrefs data for keyword research, competitor analysis, backlink audits and content gap analysis, consuming API units from the plan.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.ahrefs.com/mcp/docs/introduction.md",
+  "unverified": [
+    "Available on paid plans (Lite, Standard, Advanced, Enterprise).",
+    "OAuth creates an MCP-scoped API key; a manually generated MCP key is the alternative.",
+    "The old GitHub repo ahrefs/ahrefs-mcp-server is archived.",
+    "Access is assumed read-only."
+  ]
+}

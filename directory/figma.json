@@ -1,0 +1,29 @@
+{
+  "slug": "figma",
+  "name": "Figma MCP server",
+  "software": "Figma",
+  "vendor": "Figma",
+  "category": "Design",
+  "kind": "official",
+  "maintainer": "Figma",
+  "endpoint": "https://mcp.figma.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Figma is the design tool used by Belgian design agencies and product teams.",
+  "summary": "An agent can read design context from Figma files and create new designs or capture a web UI into a file.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+  "unverified": [
+    "Only clients in Figma's MCP catalog can connect; others join a waitlist.",
+    "A separate desktop server exists; it was not checked.",
+    "The docs say HTTP; streamable HTTP is assumed."
+  ]
+}

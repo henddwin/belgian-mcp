@@ -1,0 +1,28 @@
+{
+  "slug": "airtable",
+  "name": "Airtable MCP server",
+  "software": "Airtable",
+  "vendor": "Airtable",
+  "category": "Databases and no-code",
+  "kind": "official",
+  "maintainer": "Airtable",
+  "endpoint": "https://mcp.airtable.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Airtable is a no-code database that Belgian teams use for content calendars, inventories and light CRMs.",
+  "summary": "An agent can read bases and records and, with editor rights, create and update records and create new bases.",
+  "verified_on": "2026-12-24",
+  "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
+  "unverified": [
+    "A personal access token is an alternative to OAuth.",
+    "The transport is described as remote MCP over HTTP; streamable HTTP is assumed."
+  ]
+}

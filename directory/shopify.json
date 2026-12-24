@@ -1,0 +1,29 @@
+{
+  "slug": "shopify",
+  "name": "Shopify Dev MCP server",
+  "software": "Shopify",
+  "vendor": "Shopify",
+  "category": "E-commerce platform",
+  "kind": "official",
+  "maintainer": "Shopify",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @shopify/dev-mcp@latest",
+  "repo": null,
+  "docs": "https://shopify.dev/docs/apps/build/devmcp",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Shopify is one of the most used webshop platforms among Belgian online retailers and D2C brands.",
+  "summary": "An agent can search shopify.dev documentation and API schemas while building Shopify apps, themes and integrations; it does not manage store data.",
+  "verified_on": "2026-12-24",
+  "source": "https://shopify.dev/docs/apps/build/devmcp",
+  "unverified": [
+    "The page does not list tool names, a tool count or a licence.",
+    "The page says the server sends usage data to Shopify by default, with an opt-out.",
+    "Shopify also documents a per-store Catalog MCP at https://{shop}/api/ucp/mcp and a Customer Accounts MCP; these are not covered by this entry."
+  ]
+}

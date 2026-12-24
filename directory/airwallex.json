@@ -1,0 +1,30 @@
+{
+  "slug": "airwallex",
+  "name": "Airwallex AgentOS MCP server",
+  "software": "Airwallex",
+  "vendor": "Airwallex",
+  "category": "Business accounts, FX and payouts",
+  "kind": "official",
+  "maintainer": "Airwallex",
+  "endpoint": "https://mcp.airwallex.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.airwallex.com/docs/developer-tools/ai/agentos",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Airwallex opens multi-currency business accounts for companies registered in Belgium and is used for FX conversions and cross-border payouts.",
+  "summary": "An agent can read and write production Airwallex resources such as accounts, FX and payouts within the scopes granted at sign-in; write tools are marked and money-out actions are off by default.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.airwallex.com/docs/developer-tools/ai/agentos.md",
+  "unverified": [
+    "The transport is not named.",
+    "No tool count is given; AgentOS skills are in beta.",
+    "Airwallex also runs a Developer MCP (https://mcp.sandbox.airwallex.com/developer, sandbox only) and a Docs MCP without auth.",
+    "Belgian eligibility comes from a Finder review, not an Airwallex page."
+  ]
+}

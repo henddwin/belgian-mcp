@@ -1,0 +1,29 @@
+{
+  "slug": "bamboohr",
+  "name": "BambooHR MCP server",
+  "software": "BambooHR",
+  "vendor": "BambooHR",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "BambooHR",
+  "endpoint": "https://{your-subdomain}.bamboohr.com/api/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://documentation.bamboohr.com/docs/mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 56,
+  "license": null,
+  "belgian_relevance": "BambooHR is an HR system for employee records and time off used by some Belgian SMEs and by international companies with Belgian staff.",
+  "summary": "An agent can read employee, time-off, goal and other HR data in BambooHR, and write tools can change data, including two tools that delete goals.",
+  "verified_on": "2026-12-24",
+  "source": "https://documentation.bamboohr.com/docs/mcp-server",
+  "unverified": [
+    "The server and AI connectors are in beta.",
+    "The count of 56 tools is counted from the tables on the docs page; the page gives no total.",
+    "Use by Belgian companies is not stated on BambooHR's page."
+  ]
+}

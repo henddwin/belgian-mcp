@@ -1,0 +1,29 @@
+{
+  "slug": "clockify-https-eduardo",
+  "name": "https-eduardo Clockify MCP server",
+  "software": "Clockify",
+  "vendor": "CAKE.com",
+  "category": "Time tracking",
+  "kind": "community",
+  "maintainer": "https-eduardo",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @smithery/cli install @https-eduardo/clockify-mcp-server --client claude",
+  "repo": "https://github.com/https-eduardo/clockify-mcp-server",
+  "docs": "https://github.com/https-eduardo/clockify-mcp-server",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Clockify is a free time tracker used by Belgian freelancers and small teams.",
+  "summary": "An agent can register and manage time entries in Clockify from a prompt, using a Clockify API key.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/https-eduardo/clockify-mcp-server",
+  "unverified": [
+    "No licence on the repo.",
+    "The install command goes through Smithery; the manual path builds from a clone.",
+    "No official Clockify MCP server was found."
+  ]
+}

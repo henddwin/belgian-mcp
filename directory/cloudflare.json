@@ -1,0 +1,28 @@
+{
+  "slug": "cloudflare",
+  "name": "Cloudflare API MCP server",
+  "software": "Cloudflare",
+  "vendor": "Cloudflare",
+  "category": "Web hosting and DNS",
+  "kind": "official",
+  "maintainer": "Cloudflare",
+  "endpoint": "https://mcp.cloudflare.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "docs": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Cloudflare provides DNS, CDN and security for many Belgian websites and web shops.",
+  "summary": "An agent can read account configuration and make changes across Cloudflare's APIs; separate servers cover docs, browser rendering, containers and more.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "unverified": [
+    "The recommended API server lives in the cloudflare/mcp repo, which was not opened.",
+    "Auth type for the API server was not confirmed."
+  ]
+}

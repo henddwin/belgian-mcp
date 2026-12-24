@@ -1,6 +1,6 @@
 # Belgian software library
 
-> An open collection for AI agents working with the software Belgian companies run on: a checked directory of official, community and VANDAM MCP servers (88 tools), a kit to build missing servers, and recipes that combine them. Open source (MIT) at https://github.com/henddwin/belgian-mcp. Everything in the library is read-only by default.
+> An open collection for AI agents working with the software Belgian companies run on: a checked directory of official, community and VANDAM MCP servers (234 tools), a kit to build missing servers, and recipes that combine them. Open source (MIT) at https://github.com/henddwin/belgian-mcp. Everything in the library is read-only by default.
 
 Start with [AGENTS.md](https://mcp.vandam.ai/AGENTS.md). Connect [https://mcp.vandam.ai/mcp](https://mcp.vandam.ai/mcp) (keyless, streamable HTTP) to search this directory, read recipes and check Belgian enterprise, VAT, IBAN and OGM numbers from inside your agent.
 
@@ -34,12 +34,41 @@ Official servers are listed first; community servers are third-party code.
 - Accountable (Accounting (sole traders))
   - official (Accountable): https://app.accountable.eu/mcp, auth oauth-cimd, read-write
   - guide: https://mcp.vandam.ai/guides/accountable.md
+- ActiveCampaign (Email marketing and CRM)
+  - official (ActiveCampaign): https://mcp.app-us1.com/mcp, auth oauth, read-write
+- Adyen (Payments)
+  - official (Adyen): npx -y @adyen/mcp --env=TEST, auth api-key, read-write
+- Ahrefs (SEO)
+  - official (Ahrefs): https://api.ahrefs.com/mcp/mcp, auth oauth, read
 - Aikido Security (Security (code scanning))
   - official (Aikido Security): npx -y @aikidosec/mcp, auth oauth, read-write
+  - community (lasergoat): git clone https://github.com/lasergoat/aikido-mcp.git && cd aikido-mcp && npm install && npm run build, auth api-key, read
+- Airbnb (Travel and accommodation)
+  - community (openbnb-org): npx -y @openbnb/mcp-server-airbnb, auth none, read
+- Aircall (Telephony)
+  - official (Aircall): https://mcp.aircall.io/mcp, auth oauth, read
+- Airtable (Databases and no-code)
+  - official (Airtable): https://mcp.airtable.com/mcp, auth oauth, read-write
+- Airwallex (Business accounts, FX and payouts)
+  - official (Airwallex): https://mcp.airwallex.com/mcp, auth oauth, read-write
+- Akeneo PIM (Product information management (PIM))
+  - official (Akeneo): https://server.mcp.akeneo.cloud/mcp, auth api-key, read-write
+- Amazon Seller Central (Marketplace / e-commerce)
+  - official (Amazon (amzn)): npx -y @amazon-sp-api-release/sp-api-dev-mcp sp-api-dev-assistant-mcp-server, auth other, read-write
+- Amazon Web Services (Cloud hosting)
+  - official (AWS): https://aws-mcp.us-east-1.api.aws/mcp, auth other, read-write
+- Apaleo (Hotel property management (PMS))
+  - official (Apaleo): https://mcp.apaleo.com/mcp, auth oauth, read-write
 - Apideck Unified API (Unified API)
   - official (Apideck (apideck-libraries)): https://mcp.apideck.dev/mcp, auth api-key, read-write
+- Apollo.io (Sales prospecting)
+  - official (Apollo.io): https://mcp.apollo.io/mcp, auth oauth, read-write
 - Argus (Public procurement)
   - official (Argus): https://argus.ing/mcp, auth oauth-dcr, read-write
+- Asana (Project management)
+  - official (Asana): https://mcp.asana.com/v2/mcp, auth oauth, read-write
+- BambooHR (HR)
+  - official (BambooHR): https://{your-subdomain}.bamboohr.com/api/mcp, auth oauth, read-write
 - Bancontact Payconiq (Payments)
   - VANDAM server, 16 tools, hosted read-only at https://mcp.vandam.ai/bancontact-payconiq/mcp (send X-Bancontact-Payconiq-Api-Key): https://mcp.vandam.ai/packages/bancontact-payconiq/AGENTS.md
 - Banqup (Invoicing / Peppol access point)
@@ -67,6 +96,8 @@ Official servers are listed first; community servers are third-party code.
   - VANDAM server, 15 tools, hosted read-only at https://mcp.vandam.ai/mcp: https://mcp.vandam.ai/packages/belgium/AGENTS.md
 - Belgium Data Desk (Open data)
   - community (vecture-be): https://data.vecture.be/mcp, auth none, read
+- BigCommerce (E-commerce platform)
+  - official (BigCommerce): https://api.bigcommerce.com/mcp, auth oauth, read-write
 - Billit (Invoicing / Peppol access point)
   - official (Billit): https://mcp.my.billit.eu, auth oauth-dcr, read-write
   - community (B-Deforce): https://github.com/B-Deforce/mcp-server-billit, auth api-key, read-write
@@ -74,18 +105,55 @@ Official servers are listed first; community servers are third-party code.
   - community (eltyBelgium): https://github.com/eltyBelgium/billit-mcp, auth api-key, read-write
   - community (tailormade-eu): https://github.com/tailormade-eu/Tailormade.BillitMcp, auth api-key, read-write
   - guide: https://mcp.vandam.ai/guides/billit.md
+- Bird (Messaging and voice)
+  - official (Bird): https://mcp.bird.com, auth oauth, read-write
+- Bitwarden (Password management)
+  - official (Bitwarden): npx -y @bitwarden/mcp-server, auth other, read-write
 - bol (Marketplace / e-commerce)
   - VANDAM server, 28 tools, hosted read-only at https://mcp.vandam.ai/bol/mcp (send X-Bol-Client-Id, X-Bol-Client-Secret): https://mcp.vandam.ai/packages/bol/AGENTS.md
   - community (BartWaardenburg): npx -y bol-mcp, auth api-key, read-write
+- Booking.com (Travel and accommodation)
+  - official (Booking.com): https://demandapi-mcp.booking.com/v1/sp/mcp/, auth api-key, read
+- Box (File storage)
+  - official (Box): https://mcp.box.com, auth oauth, read-write
 - bpost (Shipping)
   - VANDAM server, 13 tools, hosted read-only at https://mcp.vandam.ai/bpost/mcp (send X-Bpost-Account-Id, X-Bpost-Passphrase): https://mcp.vandam.ai/packages/bpost/AGENTS.md
   - community (markminnoye): https://bpost.sonicrocket.app/mcp, auth oauth, read-write
+- Brevo (Email and SMS marketing)
+  - official (Brevo): https://mcp.brevo.com/v1/brevo/mcp, auth api-key, read-write
+- Brex (Spend management and corporate cards)
+  - official (Brex): https://api.brex.com/mcp, auth oauth-dcr, read-write
+- BricsCAD (CAD and BIM)
+  - community (alesdev88): uvx bricscad-mcp, auth none, read-write
+  - community (Psalmustrack): git clone https://github.com/Psalmustrack/lambdacad-mcp && cd lambdacad-mcp && ./install.sh, auth none, read-write
+- Buffer (Social media management)
+  - official (Buffer): https://mcp.buffer.com/mcp, auth oauth, read-write
+- bunq (Banking (API documentation))
+  - official (bunq): https://doc.bunq.com/~gitbook/mcp, auth none, read
+  - community (ErfanMomeniii): npx bunq-mcp-server --api-key=YOUR_BUNQ_API_KEY, auth api-key, read-write
+  - community (WilcoKruijer): npm install -g bunq-mcp mcp-remote, auth other, read-write
 - Busibee (Company information)
   - official (Busibee): https://api.busibee.be/mcp, auth oauth-dcr, read-write
+- Cal.com (Scheduling)
+  - official (Cal.com): https://mcp.cal.com/mcp, auth oauth-dcr, read-write
+- Calendly (Scheduling)
+  - official (Calendly): https://mcp.calendly.com, auth oauth-dcr, read-write
+- Campaign Monitor (Email marketing)
+  - community (kanopi): npx @kanopi/campaign-monitor-mcp, auth api-key, read-write
+- Canva (Design)
+  - official (Canva): https://mcp.canva.com/mcp, auth oauth, read-write
 - Chift unified API (Unified API)
   - official (Chift): https://mcp.chift.eu/mcp, auth oauth-dcr, read-write
 - ClearFacts (Accounting)
   - VANDAM server, 15 tools, hosted read-only at https://mcp.vandam.ai/clearfacts/mcp (send X-Clearfacts-Access-Token): https://mcp.vandam.ai/packages/clearfacts/AGENTS.md
+- ClickUp (Project management)
+  - official (ClickUp): https://mcp.clickup.com/mcp, auth oauth-cimd, read-write
+- Clockify (Time tracking)
+  - community (https-eduardo): npx -y @smithery/cli install @https-eduardo/clockify-mcp-server --client claude, auth api-key, read-write
+- Cloudbeds (Hotel property management (PMS))
+  - official (Cloudbeds): https://developers.cloudbeds.com/mcp, auth other, read
+- Cloudflare (Web hosting and DNS)
+  - official (Cloudflare): https://mcp.cloudflare.com/mcp, auth oauth, read-write
 - CodaBox (Bank statements and payroll files (CODA, SODA))
   - guide: https://mcp.vandam.ai/guides/codabox.md
 - Collibra Data Intelligence Platform (Data governance)
@@ -97,31 +165,63 @@ Official servers are listed first; community servers are third-party code.
   - community (Joehoel): https://github.com/Joehoel/combell-mcp, auth other, read
 - Companyweb (Company information)
   - VANDAM server, 13 tools, hosted read-only at https://mcp.vandam.ai/companyweb/mcp (send X-Companyweb-Login, X-Companyweb-Password, X-Companyweb-Service-Integrator, X-Companyweb-Integrator-Secret): https://mcp.vandam.ai/packages/companyweb/AGENTS.md
+- Contentsquare (Web analytics)
+  - official (Contentsquare): https://api.contentsquare.com/mcp, auth oauth, read
+- Copper (CRM)
+  - community (hasankhadra): npm install && npm run build, auth api-key, read-write
+- Crisp (Customer support)
+  - official (Crisp): https://api.crisp.chat/mcp/, auth api-key, read-write
+- data.europa.eu (Open data)
+  - community (Pipeworx): https://gateway.pipeworx.io/data-europa/mcp, auth none, read
+- DataCamp (Learning (data and AI skills))
+  - official (DataCamp): https://mcp.datacamp.com/v1/mcp, auth oauth, read-write
+- Datadog (Monitoring)
+  - official (Datadog): https://mcp.datadoghq.eu/v1/mcp, auth oauth, read-write
 - De Lijn (Public transport)
   - VANDAM server, 20 tools, hosted read-only at https://mcp.vandam.ai/delijn/mcp: https://mcp.vandam.ai/packages/delijn/AGENTS.md
   - community (jbrems): https://github.com/jbrems/de-lijn-mcp, auth api-key, read
+- Deel (HR)
+  - official (Deel): https://api.letsdeel.com/mcp, auth oauth-dcr, read-write
 - Deliverect (Restaurant ordering and delivery)
   - official (Deliverect): https://developers.deliverect.com/mcp?branch=1.1-restaurants, auth none, read
   - official (Deliverect): https://mcp.deliverect.com/mcp, auth oauth-dcr, read
   - community (NoBanks): https://github.com/NoBanks/deliverect-mcp, auth api-key, read-write
 - Dexxter (Accounting (sole traders))
   - guide: https://mcp.vandam.ai/guides/dexxter.md
+- DHL (Shipping / carrier)
+  - official (DHL): https://api-sandbox.dhl.com/development/mcp/v1/, auth api-key, read-write
+- DigitalOcean (Cloud hosting)
+  - official (DigitalOcean): https://mcp.digitalocean.com/mcp, auth oauth, read-write
 - Doccle (Document box (invoices, payslips, registered mail))
   - guide: https://mcp.vandam.ai/guides/doccle.md
+- Docusign eSignature (E-signature)
+  - official (Docusign): https://mcp.docusign.com/mcp, auth oauth, read-write
 - Douano (ERP (food & beverage))
   - VANDAM server, 18 tools, hosted read-only at https://mcp.vandam.ai/douano/mcp (send X-Douano-Base-Url, X-Douano-Access-Token): https://mcp.vandam.ai/packages/douano/AGENTS.md
+- Dropbox (File storage)
+  - official (Dropbox): https://mcp.dropbox.com/mcp, auth oauth-dcr, read-write
 - e-invoice.be (E-invoicing)
   - official (e-invoice-be): npx -y e-invoice-api-mcp@latest, auth api-key, read-write
+- eBay (Marketplace / e-commerce)
+  - official (eBay): npx -y @ebay/npm-public-api-mcp, auth api-key, read
+- ECB Data Portal (Statistics)
+  - community (scka-de): npx -y ecb-mcp, auth none, read
 - Elia Open Data (Energy / grid data)
   - community (Junaid-Bashir): https://energy-mcp-belgium.junaidbashir392.workers.dev/mcp, auth none, read
 - Equivista (Company information)
   - official (peterloomans): https://equivista.be/mcp, auth api-key, read
+- Esko WebCenter (Packaging and label workflow)
+  - community (dgrammatico): Download esko-webcenter-<version>.mcpb from the GitHub releases and install it in Claude Desktop under Settings, Extensions, Advanced settings., auth other, read
+- Etsy (Marketplace / e-commerce)
+  - official (Etsy): https://mcp.api.etsycloud.com/mcp, auth other, read
 - EU Publications Office SPARQL endpoint (EUR-Lex, CJEU) and GDPRhub (Legislation)
   - community (matematicsolutions): npx -y @matematicsolutions/mcp-eu-sparql, auth none, read
 - EUR-Lex and CELLAR (Legislation)
   - community (cyanheads): https://eur-lex.caseyjhand.com/mcp, auth none, read
   - community (scimorph): https://github.com/scimorph/eur-lex-mcp, auth other, read
   - community (Honeyfield-Org): npx -y eurlex-mcp-server, auth none, read
+- Eurostat (Statistics)
+  - community (cyanheads): https://eurostat.caseyjhand.com/mcp, auth none, read
 - Exact Online (Accounting)
   - VANDAM server, 25 tools, hosted read-only at https://mcp.vandam.ai/exact-online/mcp (send X-Exact-Online-Access-Token): https://mcp.vandam.ai/packages/exact-online/AGENTS.md
   - community (boostuagency): npx boostu-exactonline-mcp, auth oauth, read-write
@@ -133,48 +233,147 @@ Official servers are listed first; community servers are third-party code.
   - community (lemon-official): https://github.com/lemon-official/exact-mcp, auth oauth, read-write
   - community (reallars927): https://github.com/reallars927/exact-online-mcp, auth oauth-dcr, read-write
   - community (TimPelgrim): https://github.com/TimPelgrim/exactonline-mcp, auth oauth, read
+- Factorial (HR)
+  - official (Factorial): https://mcp.factorialhr.com, auth oauth-dcr, read-write
+  - community (t4dhg): npx -y @t4dhg/mcp-factorial, auth api-key, read-write
+- Figma (Design)
+  - official (Figma): https://mcp.figma.com/mcp, auth oauth, read-write
 - firmbase (Company information)
   - official (firmbase-be): https://api.firmbase.be/mcp, auth oauth-dcr, read-write
 - Flexmail (Email marketing)
   - VANDAM server, 26 tools, hosted read-only at https://mcp.vandam.ai/flexmail/mcp (send X-Flexmail-Account-Id, X-Flexmail-Personal-Access-Token): https://mcp.vandam.ai/packages/flexmail/AGENTS.md
 - Fluvius open data (Energy / grid data)
   - VANDAM server, 14 tools, hosted read-only at https://mcp.vandam.ai/fluvius/mcp: https://mcp.vandam.ai/packages/fluvius/AGENTS.md
+- Freshdesk (Customer support)
+  - official (Freshworks): https://<subdomain>.freshdesk.com/mcp, auth api-key, read-write
+- Front (Customer support)
+  - official (Front): https://mcp.frontapp.com/mcp, auth oauth, read-write
+- GitHub (Code hosting)
+  - official (GitHub): https://api.githubcopilot.com/mcp/, auth oauth, read-write
+- GitLab (Code hosting)
+  - official (GitLab): https://gitlab.com/api/v4/mcp, auth oauth-dcr, read-write
+- GLEIF LEI database (Company information)
+  - community (olgasafonova): go install github.com/olgasafonova/gleif-mcp-server@latest, auth none, read
+- Gmail (Office and collaboration)
+  - official (Google): https://gmailmcp.googleapis.com/mcp/v1, auth oauth, read-write
+- GoCardless (Payments (direct debit))
+  - official (GoCardless): https://mcp.gocardless.com, auth oauth, read-write
+- Google Ads (Advertising)
+  - official (Google): pipx run --spec "google-ads-mcp==X.Y.Z" google-ads-mcp, auth oauth, read-write
+- Google Analytics (Web analytics)
+  - official (Google): pipx run analytics-mcp, auth oauth, read-write
+- Google Calendar (Office and collaboration)
+  - official (Google): https://calendarmcp.googleapis.com/mcp/v1, auth oauth, read-write
+- Google Cloud (Cloud hosting)
+  - official (Google): npx -y @google-cloud/gcloud-mcp, auth other, read-write
+- Google Drive (Office and collaboration)
+  - official (Google): https://drivemcp.googleapis.com/mcp/v1, auth oauth, read-write
+- Gorgias (Customer support)
+  - official (Gorgias): https://mcp.gorgias.com/mcp, auth oauth, read-write
+- Greenhouse (Recruiting)
+  - official (Greenhouse Software): https://mcp.greenhouse.io/mcp, auth oauth-dcr, read-write
+  - community (benmonopoli): pip install open-greenhouse-mcp, auth oauth, read-write
+- Harvest (Time tracking)
+  - official (Harvest): https://api.harvestapp.com/mcp, auth oauth, read-write
+- Help Scout (Customer support)
+  - official (Help Scout): https://mcp.helpscout.net/mcp, auth oauth-dcr, read
+- Hetzner Cloud (Cloud hosting)
+  - community (dkruyt): pip install git+https://github.com/dkruyt/mcp-hetzner.git, auth api-key, read-write
+  - community (lazyants): npx -y @lazyants/hetzner-mcp-server, auth api-key, read-write
+- HiBob (HR)
+  - official (HiBob): https://apidocs.hibob.com/docs/hibob-mcp-server.md, auth oauth, read-write
+- Hootsuite (Social media management)
+  - official (Hootsuite): https://mcp.hootsuite.com/perch, auth oauth, read-write
+- HubSpot (CRM)
+  - official (HubSpot): https://mcp.hubspot.com, auth oauth, read-write
 - iBanFirst (Banking)
   - official (iBanFirst): https://mcp.ibanfirst.com/mcp, auth oauth-dcr, read
+- Intercom (Customer support)
+  - official (Intercom): https://mcp.intercom.com/mcp, auth oauth, read
 - Intigriti (Security (bug bounty))
   - official (Intigriti): https://api.intigriti.com/external/company/mcp, auth oauth, read-write
   - community (alpernae): https://github.com/alpernae/intigriti-mcp, auth api-key, read-write
   - guide: https://mcp.vandam.ai/guides/intigriti.md
+- Invoice Ninja (Invoicing)
+  - community (ambaloo): npx invoiceninja-mcp, auth api-key, read-write
+  - community (halviclabs): npx @halviclabs/invoiceninja-mcp, auth api-key, read-write
+  - community (pavitra14): docker run -p 3000:3000 -e PUBLIC_URL=... -e IN_URL=... -e IN_API_TOKEN=... (see README), auth oauth-dcr, read-write
 - iRail (Public transport)
   - community (olli757): go install github.com/olli757/irail-cli/cmd/irail-mcp@latest, auth none, read
   - community (HansF): uvx irail-mcp, auth none, read
   - community (GillesVdSpiegel): https://github.com/GillesVdSpiegel/nmbs-mcp, auth none, read
 - IRM/KMI (Weather)
   - community (kthys): uvx irm-kmi-mcp, auth none, read
+- Jira and Confluence (Project management)
+  - official (Atlassian): https://mcp.atlassian.com/v2/mcp, auth oauth, read-write
 - Juportal (Legal (case law))
   - guide: https://mcp.vandam.ai/guides/juportal.md
+- Katana Cloud Inventory (Inventory and manufacturing (MRP))
+  - official (Katana): https://mcp.katanamrp.com, auth oauth, read-write
 - KBO / BCE Open Data (Company register)
   - VANDAM server, 11 tools, run it yourself: https://mcp.vandam.ai/packages/kbo/AGENTS.md
+- Klaviyo (Email and SMS marketing)
+  - official (Klaviyo): https://mcp.klaviyo.com/mcp, auth oauth-cimd, read-write
 - Lansweeper (IT asset management)
   - official (Lansweeper-public): npx -y @lansweeper-public/mcp-server-lansweeper, auth api-key, read
   - official (Lansweeper): https://mcp.lansweeper.com/mcp, auth oauth-dcr, read
 - LawgiSkill (Legal (case law))
   - official (Online Solution Attorney SRL (LawgiSkill)): https://connect.lawgi.tech/mcp, auth oauth-dcr, read
+- lemlist (Sales outreach)
+  - official (lemlist): https://app.lemlist.com/mcp, auth oauth-dcr, read-write
 - LibreJustice (Legal (case law))
   - official (librejustice): https://librejustice.fr/mcp, auth oauth-dcr, read
 - Lightspeed Restaurant (Restaurant POS)
   - VANDAM server, 18 tools, hosted read-only at https://mcp.vandam.ai/lightspeed/mcp (send X-Lightspeed-Access-Token): https://mcp.vandam.ai/packages/lightspeed/AGENTS.md
   - community (BusyBee3333): https://github.com/BusyBee3333/lightspeed-mcp-2026-complete, auth other, read-write
+- Linear (Project management)
+  - official (Linear): https://mcp.linear.app/mcp, auth oauth-dcr, read-write
+- LinkedIn (Recruiting)
+  - community (stickerdaniel): uvx mcp-server-linkedin@latest, auth other, read-write
+- LinkedIn Ads (Advertising)
+  - community (danielpopamd): npm install, auth oauth, read-write
+- Lusha (Sales prospecting)
+  - official (Lusha): https://mcp.lusha.com/mcp, auth oauth, read-write
 - Luzmo (Embedded analytics)
   - official (Luzmo): https://api.luzmo.com/0.1.0/mcp, auth api-key, read-write
+- Magento / Adobe Commerce (E-commerce platform)
+  - community (brideo): Install as a Magento 2 module; run locally with bin/magento mcp:serve or expose https://<store>/mcp, auth oauth-dcr, read
+- Mailchimp (Email marketing)
+  - official (Mailchimp): https://mcp.mailchimp.com/mcp, auth oauth, read-write
+- MailerLite (Email marketing)
+  - official (MailerLite): https://mcp.mailerlite.com/mcp, auth oauth, read-write
+- Make (Automation)
+  - official (Make): https://mcp.make.com/v2, auth oauth, read-write
+- Meta Ads (Advertising)
+  - official (Meta): https://mcp.facebook.com/ads, auth oauth, read-write
+- Mews (Hotel property management (PMS))
+  - community (tjg37): git clone https://github.com/tjg37/mews-mcp-server && npm install, auth api-key, read-write
+- Microsoft 365 (Office and collaboration)
+  - official (Microsoft): https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview, auth oauth, read-write
+- Microsoft Azure (Cloud hosting)
+  - official (Microsoft): https://github.com/microsoft/mcp, auth other, read-write
+- Microsoft Dynamics 365 Sales (CRM)
+  - official (Microsoft): https://agent365.svc.cloud.microsoft/mcp/environments/<EnvironmentID>/servers/msdyn_SalesMCPServer, auth oauth, read-write
+- Miro (Whiteboards)
+  - official (Miro): https://mcp.miro.com/, auth oauth-dcr, read-write
 - Mollie (Payments)
   - official (Mollie): https://mcp.mollie.com/mcp, auth oauth-cimd, read-write
   - community (hreinberger): https://github.com/hreinberger/mollie-mcp, auth api-key, read
   - guide: https://mcp.vandam.ai/guides/mollie.md
+- monday.com (Project management)
+  - official (monday.com): https://mcp.monday.com/mcp, auth oauth, read-write
+- Moneybird (Accounting (small businesses))
+  - community (vanderheijden86): npx moneybird-mcp-server, auth api-key, read-write
+- n8n (Automation)
+  - official (n8n): https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/, auth oauth, read-write
 - NBB Central Balance Sheet Office (Company data)
   - VANDAM server, 13 tools, hosted read-only at https://mcp.vandam.ai/nbb-cbso/mcp: https://mcp.vandam.ai/packages/nbb-cbso/AGENTS.md
 - NBB.Stat SDMX statistical API (Statistics)
   - community (lacausecrypto): uvx mcp-nbb, auth none, read
+- Netlify (Web hosting)
+  - official (Netlify): npx -y @netlify/mcp, auth other, read-write
+- Notion (Knowledge base)
+  - official (Notion): https://mcp.notion.com/mcp, auth oauth, read-write
 - Octopus (Accounting)
   - VANDAM server, 21 tools, hosted read-only at https://mcp.vandam.ai/octopus/mcp (send X-Octopus-Software-House-Uuid, X-Octopus-User, X-Octopus-Password): https://mcp.vandam.ai/packages/octopus/AGENTS.md
 - Odoo (ERP)
@@ -188,8 +387,19 @@ Official servers are listed first; community servers are third-party code.
   - VANDAM server, 26 tools, hosted read-only at https://mcp.vandam.ai/officient/mcp (send X-Officient-Access-Token): https://mcp.vandam.ai/packages/officient/AGENTS.md
   - community (bitterpanda63): https://github.com/bitterpanda63/officient-mcp-server, auth other, read
   - community (dhrpieterjan): https://github.com/dhrpieterjan/officient-mcp, auth api-key, read-write
+- Okta (Identity)
+  - official (Okta): https://github.com/okta/okta-mcp-server, auth oauth, read-write
 - OpenRegistry (Company register)
   - official (sophymarine): https://openregistry.sophymarine.com/mcp, auth oauth-dcr, read
+- OpenStreetMap (Maps and geodata)
+  - community (cyanheads): https://openstreetmap.caseyjhand.com/mcp, auth none, read
+  - community (jagan-shanmugam): https://github.com/jagan-shanmugam/open-streetmap-mcp, auth none, read
+- OVHcloud (Cloud hosting)
+  - official (OVHcloud): https://mcp.eu.ovhcloud.com/mcp, auth oauth, read-write
+- Paddle Billing (Payments (subscriptions, merchant of record))
+  - official (Paddle): https://mcp.paddle.com/mcp, auth oauth, read-write
+- PayPal (Payments)
+  - official (PayPal): https://mcp.paypal.com/mcp, auth other, read-write
 - Peliqan (Unified API)
   - official (Peliqan-io): pip install mcp-server-peliqan, auth api-key, read-write
   - official (Peliqan): https://mcp.peliqan.io/mcp, auth oauth-dcr, read-write
@@ -198,72 +408,158 @@ Official servers are listed first; community servers are third-party code.
   - community (Helger-IT): https://github.com/Helger-IT/phoss-peppol-mcp, auth none, read
   - community (pipeworx-io): https://gateway.pipeworx.io/mcp, auth none, read
   - guide: https://mcp.vandam.ai/guides/peppol.md
+- Personio (HR)
+  - official (Personio): https://app.personio.com/mcp, auth oauth, read-write
+- Pipedrive (CRM)
+  - official (Pipedrive): https://www.pipedrive.com/en/features/mcp-server, auth oauth, read-write
 - Planday (Staff planning and time registration)
   - official (Planday): https://public-mcp-server.prod-westeurope.planday.cloud/mcp, auth oauth, read-write
+- Pleo (Spend management and expenses)
+  - official (Pleo): https://mcp.pleo.io/mcp, auth oauth, read-write
 - Ponto (Bank data (PSD2))
   - VANDAM server, 23 tools, hosted read-only at https://mcp.vandam.ai/ponto/mcp (send X-Ponto-Client-Id, X-Ponto-Client-Secret): https://mcp.vandam.ai/packages/ponto/AGENTS.md
+- PostNL (Shipping / carrier)
+  - community (BartWaardenburg): npx postnl-mcp, auth api-key, read-write
+- PrestaShop (E-commerce platform)
+  - official (PrestaShop): Install the PrestaShop MCP Server module from the PrestaShop Marketplace (addons.prestashop.com), auth oauth, read-write
 - Prezly (PR and newsroom)
   - official (Prezly): https://mcp.prezly.com/mcp, auth api-key, read-write
 - ProcLogic (Public procurement)
   - official (eludum (KoseLogic)): https://api.proclogic.be/mcp, auth oauth, read
+- Productive.io (Agency management)
+  - official (Productive): https://mcp.productive.io/mcp, auth oauth, read-write
+- Qargo TMS (Transport management (logistics))
+  - official (Qargo): https://mcp.qargo.com/mcp, auth oauth, read-write
 - Qonto (Banking)
   - official (qonto): https://github.com/qonto/qonto-mcp-server, auth api-key, read
   - official (Qonto): https://mcp.qonto.com/mcp, auth oauth-dcr, read-write
   - community (alexey-pelykh): npx qontoctl mcp, auth other, read-write
 - RecycleApp.be (Reference)
   - community (Factnetize): https://github.com/Factnetize/recycleapp-afvalkalender-mcp, auth none, read
+- Remote (HR)
+  - official (Remote Technology Services): https://mcp.remote.com/mcp, auth oauth-dcr, read-write
 - Revolut Business (Banking)
   - community (fingentic): https://github.com/fingentic/revolut-mcp, auth api-key, read-write
   - community (firasmosbehi): https://github.com/firasmosbehi/revolut-mcp, auth api-key, read
   - community (samaxbytez): https://github.com/samaxbytez/revolut-mcp, auth api-key, read-write
   - community (Trozz): https://github.com/Trozz/mcp-revolut-business, auth oauth, read-write
+- Ringover (Telephony)
+  - official (Ringover): https://www.ringover.com/mcp, auth oauth, read-write
+- Rippling (HR)
+  - official (Rippling): https://developer.rippling.com/documentation/rippling-platform/rippling-mcp/overview, auth oauth, read-write
 - Robaws (Contractor ERP)
   - official (Robaws): https://mcp.robaws.com/mcp, auth oauth-cimd, read-write
   - guide: https://mcp.vandam.ai/guides/robaws.md
 - Salesflare (CRM)
   - official (Salesflare): https://mcp.salesflare.com/mcp, auth oauth-dcr, read-write
+- Salesforce (CRM)
+  - official (Salesforce): https://api.salesforce.com/platform/mcp/v1/platform/headless, auth oauth, read-write
 - SBC International Belgian company lookup (Company register)
   - official (SBC International): https://mcp.sbc-international.eu/mcp, auth none, read
 - SD Worx (Payroll)
   - community (StackOne): https://api.stackone.com/mcp, auth api-key, read-write
+- Semrush (SEO)
+  - official (Semrush): https://mcp.semrush.com/v2/mcp, auth oauth, read
 - Sendcloud (Shipping)
   - official (Sendcloud): https://mcp.sendcloud.com/mcp, auth oauth-cimd, read-write
   - guide: https://mcp.vandam.ai/guides/sendcloud.md
+- Sentry (Error monitoring)
+  - official (Sentry): https://mcp.sentry.dev/mcp, auth oauth, read-write
+- SettleMint (Blockchain platform (developer tools))
+  - official (SettleMint): npx -y @settlemint/sdk-mcp@latest --path=<project folder> --pat=<personal access token>, auth api-key, read-write
+- Shippo (Shipping)
+  - official (Shippo): https://mcp.shippo.com, auth oauth, read-write
+- ShipStation (Shipping)
+  - official (ShipStation): git clone https://github.com/shipstation/mcp-shipstation-api && npm install && npm start, auth api-key, read-write
+- Shopify (E-commerce platform)
+  - official (Shopify): npx -y @shopify/dev-mcp@latest, auth none, read
+  - community (GeLi2001): npx shopify-mcp --clientId <id> --clientSecret <secret> --domain <shop>.myshopify.com, auth other, read-write
+- Shopware (E-commerce platform)
+  - official (Shopware): Built into Shopware 6 core at /api/_mcp; optional extension: composer require swag/mcp-merchant-tools, auth oauth, read-write
 - Showpad (Sales enablement)
   - official (Showpad): https://mcp.showpad.com/mcp/v1, auth oauth, read-write
 - Silverfin (Accounting firm platform)
   - VANDAM server, 25 tools, hosted read-only at https://mcp.vandam.ai/silverfin/mcp (send X-Silverfin-Access-Token, X-Silverfin-Firm-Id): https://mcp.vandam.ai/packages/silverfin/AGENTS.md
-- Smartschool (Education)
+- Slack (Team chat)
+  - official (Slack): https://mcp.slack.com/mcp, auth oauth, read-write
+- Smartschool (Education (school platform))
+  - community (AbriantoLabs): npx -y @abrianto/smartschool-mcp, auth api-key, read-write
   - community (MauroDruwel): uvx smartschool-mcp, auth other, read
   - community (yvanvds): https://github.com/yvanvds/smartschool-mcp, auth other, read-write
 - SNCB/NMBS (via iRail), STIB/MIVB and De Lijn (Public transport)
   - community (sebasvermeir-sys): https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP, auth other, read
+- Soda Cloud (Data quality)
+  - official (Soda): https://cloud.soda.io/mcp, auth oauth, read-write
+- Spendesk (Spend management and expenses)
+  - official (Spendesk): https://public-api.spendesk.com/v1/mcp, auth oauth, read-write
+- Spott (Recruitment (ATS and CRM))
+  - official (Spott): https://mcp.spott.io/mcp, auth oauth, read-write
 - Stadiq (Public transport)
   - official (snenenenenenene (Okapi Works)): https://stadiq.app/api/mcp, auth none, read
+- Statbel (Statistics)
+  - community (Pipeworx): https://gateway.pipeworx.io/statbel-be/mcp, auth none, read
 - Stripe (Payments)
   - official (Stripe): https://mcp.stripe.com, auth oauth-dcr, read-write
 - Strobbo (Staff planning and time registration)
   - VANDAM server, 19 tools, hosted read-only at https://mcp.vandam.ai/strobbo/mcp (send X-Strobbo-Api-Key): https://mcp.vandam.ai/packages/strobbo/AGENTS.md
+- SumUp (Payments (card terminals))
+  - official (SumUp): https://mcp.sumup.com/mcp, auth oauth, read-write
+- Supabase (Databases)
+  - official (Supabase): https://mcp.supabase.com/mcp, auth oauth, read-write
+- Tally (Forms and surveys)
+  - official (Tally): https://api.tally.so/mcp, auth oauth, read-write
 - Teamleader Focus (CRM)
   - VANDAM server, 27 tools, hosted read-only at https://mcp.vandam.ai/teamleader/mcp (send X-Teamleader-Access-Token): https://mcp.vandam.ai/packages/teamleader/AGENTS.md
   - community (boostuagency): npx -y boostu-teamleader-mcp, auth other, read-write
   - community (artik0din): https://github.com/artik0din/mcp-teamleader, auth other, read-write
   - community (tailormade-eu): npx -y @tailormade/teamleader-focus-mcp, auth other, read-write
   - community (Weichie-com): npx teamleader-mcp, auth other, read-write
+- Teamtailor (Recruiting)
+  - official (Teamtailor): https://mcp.teamtailor.com/mcp, auth oauth, read-write
+- Teamwork.com (Project management)
+  - official (Teamwork.com): https://mcp.ai.teamwork.com, auth oauth, read-write
+- Tellent Recruitee (Recruiting)
+  - community (appunite): https://github.com/appunite/recruitee-mcp-server, auth api-key, read
+- Toggl Track and Toggl Plan (Time tracking)
+  - official (Toggl): https://app.eu.toggl.com/mcp, auth oauth, read-write
+- Trello (Project management)
+  - community (delorenj): npx -y @delorenj/mcp-server-trello, auth api-key, read-write
 - Trengo (Customer service)
   - official (Trengo): https://mcp.trengo.com/mcp, auth oauth-dcr, read-write
 - Twikey (Payments (SEPA direct debit))
   - VANDAM server, 22 tools, hosted read-only at https://mcp.vandam.ai/twikey/mcp (send X-Twikey-Api-Key): https://mcp.vandam.ai/packages/twikey/AGENTS.md
+- Twilio (Messaging and voice)
+  - official (Twilio Labs): npx -y @twilio-alpha/mcp, auth api-key, read-write
+- Typeform (Forms and surveys)
+  - official (Typeform): https://api.typeform.com/mcp, auth oauth, read-write
+- UPS (Shipping / carrier)
+  - official (UPS-API): uvx --from git+https://github.com/UPS-API/ups-mcp ups-mcp, auth api-key, read
 - VDAB open data (Labour market (Flanders))
   - VANDAM server, 9 tools, hosted read-only at https://mcp.vandam.ai/vdab/mcp: https://mcp.vandam.ai/packages/vdab/AGENTS.md
   - community (AliberkYilmaz): https://github.com/AliberkYilmaz/vdab-mcp-studio, auth none, read
+- Vercel (Web hosting)
+  - official (Vercel): https://mcp.vercel.com, auth oauth-cimd, read-write
+- VIES (VAT validation)
+  - community (Jazib-but): https://github.com/Jazib-but/check-vat-vies-mcp-Jazib, auth none, read
 - Vlaamse Codex (Legislation)
   - VANDAM server, 18 tools, hosted read-only at https://mcp.vandam.ai/vlaamse-codex/mcp: https://mcp.vandam.ai/packages/vlaamse-codex/AGENTS.md
+- Webflow (Website builder)
+  - official (Webflow): https://mcp.webflow.com/mcp, auth oauth, read-write
+- WhatsApp Business Platform (Messaging)
+  - official (Meta): https://mcp.facebook.com/whatsapp_business_tools, auth oauth, read-write
 - WinBooks on Web (Accounting)
   - VANDAM server, 21 tools, hosted read-only at https://mcp.vandam.ai/winbooks/mcp (send X-Winbooks-Api-Host, X-Winbooks-Email, X-Winbooks-Exchange-Token): https://mcp.vandam.ai/packages/winbooks/AGENTS.md
 - Wise (Banking)
   - official (Wise): https://mcp.wise.com/mcp, auth oauth-cimd, read
   - community (Szotasz): https://github.com/Szotasz/wise-mcp, auth api-key, read-write
+- Wix (Website builder / e-commerce)
+  - official (Wix): https://mcp.wix.com/mcp, auth oauth, read-write
+- WooCommerce (E-commerce platform)
+  - official (WooCommerce): Install the WordPress MCP Adapter plugin on the store, or connect the store to WordPress.com and use the WordPress connector, auth other, read-write
+- Workable (Recruiting)
+  - official (Workable): https://mcp.workable.com/mcp, auth oauth-dcr, read-write
+- Workday (HR)
+  - official (Workday): https://us.agent.workday.com/mcp, auth oauth, read-write
 - Worldline Connect (Payments)
   - official (Worldline): pip install mcp-proxy, auth oauth, read-write
 - Yuki (Accounting)
@@ -272,6 +568,14 @@ Official servers are listed first; community servers are third-party code.
   - community (Dytto-ai): https://github.com/Dytto-ai/yuki-mcp, auth api-key, read-write
   - community (MnrAlci): https://github.com/MnrAlci/fiscai-yuki-api-connector, auth api-key, read
   - community (WYRE-AI): https://github.com/WYRE-AI/yuki-mcp, auth api-key, read-write
+- Zapier (Automation)
+  - official (Zapier): https://mcp.zapier.com/api/v1/connect, auth oauth, read-write
+- Zendesk (Customer support)
+  - community (reminia): uv venv && uv pip install -e ., auth oauth, read-write
+- Zoho CRM (CRM)
+  - official (Zoho): https://www.zoho.com/crm/developer/docs/mcp/overview.html, auth oauth, read-write
+- Zoom (Video meetings)
+  - official (Zoom): https://mcp.zoom.us/mcp/zoom/streamable, auth oauth, read-write
 
 ## Optional
 - [Hosting on mcp.vandam.ai](https://github.com/henddwin/belgian-mcp/tree/main/hosted): public data open at /<slug>/mcp, own credentials as X-<VAR> headers, nothing stored

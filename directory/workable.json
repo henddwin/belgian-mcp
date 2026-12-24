@@ -1,0 +1,27 @@
+{
+  "slug": "workable",
+  "name": "Workable MCP server",
+  "software": "Workable",
+  "vendor": "Workable",
+  "category": "Recruiting",
+  "kind": "official",
+  "maintainer": "Workable",
+  "endpoint": "https://mcp.workable.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://workable.readme.io/reference/workable-mcp-server",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 94,
+  "license": null,
+  "belgian_relevance": "Workable is an applicant tracking and HR tool that Belgian SMEs use to post jobs and manage candidates.",
+  "summary": "An agent can manage jobs, candidates, offers and requisitions and read employees, departments, time off and performance reviews, including actions such as creating candidates and approving offers.",
+  "verified_on": "2026-12-24",
+  "source": "https://workable.readme.io/reference/workable-mcp-server",
+  "unverified": [
+    "Workable's blog says the server is included on all plans; the developer page does not mention plans."
+  ]
+}

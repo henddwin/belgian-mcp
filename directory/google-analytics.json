@@ -1,0 +1,30 @@
+{
+  "slug": "google-analytics",
+  "name": "Google Analytics MCP server",
+  "software": "Google Analytics",
+  "vendor": "Google",
+  "category": "Web analytics",
+  "kind": "official",
+  "maintainer": "Google",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "pipx run analytics-mcp",
+  "repo": "https://github.com/googleanalytics/google-analytics-mcp",
+  "docs": "https://github.com/googleanalytics/google-analytics-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Google Analytics is the website analytics tool on most Belgian business websites.",
+  "summary": "An agent can run Google Analytics reports and realtime queries and read account and property info through the Admin and Data APIs; write tools such as creating property annotations need the edit scope.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/googleanalytics/google-analytics-mcp",
+  "unverified": [
+    "Runs locally (stdio) with Application Default Credentials or as a multi-tenant HTTP server with OAuth; there is no Google-hosted endpoint.",
+    "The exact pipx command was not read; the PyPI package is analytics-mcp.",
+    "Tool count was not counted."
+  ]
+}

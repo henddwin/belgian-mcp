@@ -1,0 +1,29 @@
+{
+  "slug": "trello-delorenj",
+  "name": "delorenj Trello MCP server",
+  "software": "Trello",
+  "vendor": "Atlassian",
+  "category": "Project management",
+  "kind": "community",
+  "maintainer": "delorenj",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @delorenj/mcp-server-trello",
+  "repo": "https://github.com/delorenj/mcp-server-trello",
+  "docs": "https://github.com/delorenj/mcp-server-trello",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Trello is a simple kanban board used by many Belgian small teams and associations.",
+  "summary": "An agent can read Trello boards and cards and create, update, reorder and archive lists and cards.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/delorenj/mcp-server-trello",
+  "unverified": [
+    "The README mentions 57 tools; not counted.",
+    "Needs a Trello API key and token.",
+    "No official Trello MCP server was found."
+  ]
+}

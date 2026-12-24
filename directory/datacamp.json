@@ -1,0 +1,30 @@
+{
+  "slug": "datacamp",
+  "name": "DataCamp MCP server",
+  "software": "DataCamp",
+  "vendor": "DataCamp",
+  "category": "Learning (data and AI skills)",
+  "kind": "official",
+  "maintainer": "DataCamp",
+  "endpoint": "https://mcp.datacamp.com/v1/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://mcp-docs.datacamp.com/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "DataCamp was started in Belgium and still runs an office in Leuven (DataCamp Belgium BV, Martelarenlaan 38, Kessel-Lo), and Belgian companies use it to train staff in data and AI skills.",
+  "summary": "An agent can search the DataCamp catalog, learning resources and certifications without signing in, and after sign-in read the user's profile and manage B2B groups, teams, members and assignments.",
+  "verified_on": "2026-12-24",
+  "source": "https://mcp-docs.datacamp.com/",
+  "unverified": [
+    "The docs do not label each tool as read or write; read-write is inferred from the Groups tools that manage members and assignments.",
+    "Clients other than ChatGPT and Claude use a personal bearer token from https://www.datacamp.com/api/jwt/token instead of OAuth.",
+    "The docs do not give a tool count.",
+    "The Belgian founding is reported by De Tijd via secondary sources; the Leuven office is on https://www.datacamp.com/about."
+  ]
+}

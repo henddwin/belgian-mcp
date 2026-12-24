@@ -1,0 +1,28 @@
+{
+  "slug": "dropbox",
+  "name": "Dropbox MCP server",
+  "software": "Dropbox",
+  "vendor": "Dropbox",
+  "category": "File storage",
+  "kind": "official",
+  "maintainer": "Dropbox",
+  "endpoint": "https://mcp.dropbox.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Dropbox is used by Belgian creative firms, accountants and small offices to store and share files.",
+  "summary": "An agent can browse, search and read files, create folders and text files, copy, move, delete and restore files, and create shared links and file requests.",
+  "verified_on": "2026-12-24",
+  "source": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+  "unverified": [
+    "The article says the server is in beta; which parts are GA is unclear.",
+    "DCR only works for trusted clients; others need their own Dropbox app."
+  ]
+}

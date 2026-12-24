@@ -1,0 +1,29 @@
+{
+  "slug": "moneybird-vanderheijden86",
+  "name": "vanderheijden86 Moneybird MCP server",
+  "software": "Moneybird",
+  "vendor": "Moneybird",
+  "category": "Accounting (small businesses)",
+  "kind": "community",
+  "maintainer": "vanderheijden86",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx moneybird-mcp-server",
+  "repo": "https://github.com/vanderheijden86/moneybird-mcp-server",
+  "docs": "https://github.com/vanderheijden86/moneybird-mcp-server",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Moneybird has a Belgian version (moneybird.be) with Belgian VAT returns, Peppol, Belgian bank links and Bancontact payments.",
+  "summary": "An agent can list, filter, create and update contacts, read sales invoices, financial accounts and payments, manage products, projects and time entries, and make custom Moneybird API requests.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/vanderheijden86/moneybird-mcp-server",
+  "unverified": [
+    "Moneybird has no official MCP server that we could find.",
+    "The README does not say whether it works with Belgian administrations specifically.",
+    "30 stars; last push 11 October 2026."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "adyen",
+  "name": "Adyen MCP server",
+  "software": "Adyen",
+  "vendor": "Adyen",
+  "category": "Payments",
+  "kind": "official",
+  "maintainer": "Adyen",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @adyen/mcp --env=TEST",
+  "repo": "https://github.com/adyen/adyen-mcp",
+  "docs": "https://docs.adyen.com/development-resources/mcp-server/",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Adyen is a Dutch payment platform that larger merchants in Belgium and the rest of Europe use for online and in-store payments.",
+  "summary": "An agent can call Adyen's Checkout and Management APIs, such as creating payment links and sessions or listing webhooks, through a locally run server limited to the roles of its API key.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/adyen/adyen-mcp",
+  "unverified": [
+    "The docs page does not label it beta, but the repo mentions an alpha section and more APIs being added.",
+    "Access depends on the roles given to the webservice user; no tool count is stated.",
+    "Live use needs a live URL prefix."
+  ]
+}

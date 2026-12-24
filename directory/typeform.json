@@ -1,0 +1,29 @@
+{
+  "slug": "typeform",
+  "name": "Typeform MCP server",
+  "software": "Typeform",
+  "vendor": "Typeform",
+  "category": "Forms and surveys",
+  "kind": "official",
+  "maintainer": "Typeform",
+  "endpoint": "https://api.typeform.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.typeform.com/developers/get-started/mcp/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Typeform is an online form and survey tool that Belgian businesses use for lead forms, surveys and sign-ups.",
+  "summary": "An agent can build and edit forms, pages, themes and automations, manage contacts, read and analyse responses, and read research studies.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.typeform.com/developers/get-started/mcp/",
+  "unverified": [
+    "EU-hosted accounts use https://api.eu.typeform.com/mcp or https://api.typeform.eu/mcp (from the registry entry).",
+    "Streamable HTTP only; OAuth 2.0, with hosted connectors identifying via a client metadata document.",
+    "The page links a beta feedback survey; tool count is not stated."
+  ]
+}

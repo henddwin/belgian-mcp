@@ -1,0 +1,27 @@
+{
+  "slug": "factorial-t4dhg",
+  "name": "mcp-factorial",
+  "software": "Factorial",
+  "vendor": "Factorial",
+  "category": "HR",
+  "kind": "community",
+  "maintainer": "t4dhg",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @t4dhg/mcp-factorial",
+  "repo": "https://github.com/t4dhg/mcp-factorial",
+  "docs": "https://github.com/t4dhg/mcp-factorial",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 14,
+  "license": "MIT",
+  "belgian_relevance": "Factorial is an HR tool for time tracking, leave and employee records that Belgian SMEs use next to their social secretariat.",
+  "summary": "An agent can work with Factorial employees, teams, time off, attendance, projects, recruiting and read-only payroll data through 14 grouped tools, and write actions such as approvals are logged and need confirmation.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/t4dhg/mcp-factorial",
+  "unverified": [
+    "The README also supports a user login so actions are recorded under the user instead of the company API key."
+  ]
+}

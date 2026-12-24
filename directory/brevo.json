@@ -1,0 +1,29 @@
+{
+  "slug": "brevo",
+  "name": "Brevo MCP server",
+  "software": "Brevo",
+  "vendor": "Brevo",
+  "category": "Email and SMS marketing",
+  "kind": "official",
+  "maintainer": "Brevo",
+  "endpoint": "https://mcp.brevo.com/v1/brevo/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.brevo.com/docs/mcp-protocol",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Brevo (formerly Sendinblue) is an EU-based email, SMS and WhatsApp marketing tool that many Belgian SMEs use for newsletters and transactional mail.",
+  "summary": "An agent can manage contacts, deals, companies, email, SMS and WhatsApp campaigns, senders, domains, webhooks and processes, through one combined endpoint or 27 module endpoints.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.brevo.com/docs/mcp-protocol.md",
+  "unverified": [
+    "The MCP key grants full read and write access; Claude Desktop and ChatGPT can sign in with OAuth 2.1 with PKCE instead.",
+    "Tool count is not stated.",
+    "A separate read-only docs server exists at developers.brevo.com/_mcp/server (from search results, not opened)."
+  ]
+}

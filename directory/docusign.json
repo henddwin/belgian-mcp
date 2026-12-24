@@ -1,0 +1,29 @@
+{
+  "slug": "docusign",
+  "name": "Docusign MCP server",
+  "software": "Docusign eSignature",
+  "vendor": "Docusign",
+  "category": "E-signature",
+  "kind": "official",
+  "maintainer": "Docusign",
+  "endpoint": "https://mcp.docusign.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.docusign.com/platform/mcp-server/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Docusign is one of the e-signature services Belgian companies use to sign contracts, HR documents and sales agreements.",
+  "summary": "An agent can prepare and send envelopes from templates or uploaded documents, track envelope and recipient status, start or pause Workflow Builder and CLM workflows and query agreements by provision, acting only as the signed-in user.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.docusign.com/blog/docusign-mcp-server-general-availability",
+  "unverified": [
+    "A demo endpoint https://mcp-d.docusign.com/mcp exists for developer accounts.",
+    "Auth runs through the customer's own Docusign Integration Key and OAuth flow; the transport is not named.",
+    "No tool count is published on the pages opened."
+  ]
+}

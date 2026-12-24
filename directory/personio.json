@@ -1,0 +1,29 @@
+{
+  "slug": "personio",
+  "name": "Personio MCP server",
+  "software": "Personio",
+  "vendor": "Personio",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "Personio",
+  "endpoint": "https://app.personio.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.personio.com/product/personio-mcp-server/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Personio is an HR platform for employee records, absences and onboarding used by Belgian SMEs and scale-ups.",
+  "summary": "An agent can read Personio data within the signed-in user's existing permissions and start a few Personio workflows, such as a time-off request that goes through the normal approval flow.",
+  "verified_on": "2026-12-24",
+  "source": "https://app.personio.com/.well-known/oauth-protected-resource/mcp",
+  "unverified": [
+    "Personio's product and support pages refused automated access today (HTTP 429 and 403); the open beta for Core Pro customers, the streamable HTTP transport and the write actions come from search snippets of those pages.",
+    "The endpoint itself was confirmed today: it answers 401 with OAuth metadata naming login.personio.com and the scope mcp:access.",
+    "No tool count is published."
+  ]
+}

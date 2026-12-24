@@ -1,0 +1,29 @@
+{
+  "slug": "booking-com",
+  "name": "Booking.com MCP server",
+  "software": "Booking.com",
+  "vendor": "Booking.com",
+  "category": "Travel and accommodation",
+  "kind": "official",
+  "maintainer": "Booking.com",
+  "endpoint": "https://demandapi-mcp.booking.com/v1/sp/mcp/",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.booking.com/mcp-server/docs/get-started",
+  "auth": "api-key",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Booking.com is the largest booking channel for Belgian hotels and B&Bs, and Belgian travel businesses can become Booking.com affiliate partners.",
+  "summary": "An approved Booking.com affiliate's agent can run accommodation searches by destination, dates, occupancy and price; the tools depend on what is enabled for the account.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.booking.com/mcp-server/docs/get-started",
+  "unverified": [
+    "Only for partners with an affiliate ID and Demand API key, sent as x-booking-affiliate-id and x-booking-authorization headers.",
+    "The docs do not say whether any tool can create or change bookings; access is recorded as read.",
+    "It is a demand-side (travel search) server, not a tool for hotels to manage their listing."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "eurostat-cyanheads",
+  "name": "eurostat-mcp-server",
+  "software": "Eurostat",
+  "vendor": "European Commission (Eurostat)",
+  "category": "Statistics",
+  "kind": "community",
+  "maintainer": "cyanheads",
+  "endpoint": "https://eurostat.caseyjhand.com/mcp",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npx -y @cyanheads/eurostat-mcp-server",
+  "repo": "https://github.com/cyanheads/eurostat-mcp-server",
+  "docs": "https://github.com/cyanheads/eurostat-mcp-server",
+  "auth": "none",
+  "access": "read",
+  "tools": 6,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Eurostat publishes EU statistics that Belgian businesses use to compare Belgium with other member states and NUTS regions.",
+  "summary": "An agent can search the Eurostat catalogue, inspect dataset dimensions, query slices of a dataset including Comext trade data and download whole datasets for read-only SQL.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/cyanheads/eurostat-mcp-server",
+  "unverified": [
+    "The README says 6 tools, up to 9 with the dataframe canvas.",
+    "The public hosted endpoint is run by the maintainer, not by Eurostat.",
+    "No official Eurostat MCP server was found."
+  ]
+}

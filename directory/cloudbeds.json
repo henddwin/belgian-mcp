@@ -1,0 +1,29 @@
+{
+  "slug": "cloudbeds",
+  "name": "Cloudbeds Developers MCP server",
+  "software": "Cloudbeds",
+  "vendor": "Cloudbeds",
+  "category": "Hotel property management (PMS)",
+  "kind": "official",
+  "maintainer": "Cloudbeds",
+  "endpoint": "https://developers.cloudbeds.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.cloudbeds.com/docs/build-with-llms",
+  "auth": "other",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Cloudbeds is a cloud PMS and channel manager used by small hotels, hostels and B&Bs, including in Belgium.",
+  "summary": "An agent can discover Cloudbeds API endpoints, search the developer documentation and generate integration code for building a Cloudbeds integration.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.cloudbeds.com/docs/build-with-llms",
+  "unverified": [
+    "The page does not say whether the server makes live calls to Cloudbeds property data; it reads as a developer documentation server.",
+    "No auth method is stated on the page; auth is recorded as other.",
+    "Belgian use is not confirmed on a primary source."
+  ]
+}

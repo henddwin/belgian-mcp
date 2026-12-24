@@ -1,0 +1,29 @@
+{
+  "slug": "greenhouse",
+  "name": "Greenhouse MCP server",
+  "software": "Greenhouse",
+  "vendor": "Greenhouse",
+  "category": "Recruiting",
+  "kind": "official",
+  "maintainer": "Greenhouse Software",
+  "endpoint": "https://mcp.greenhouse.io/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://support.greenhouse.io/hc/en-us/articles/53944054829083-Greenhouse-MCP-security-FAQ",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 159,
+  "license": null,
+  "belgian_relevance": "Greenhouse is an applicant tracking system used by Belgian scale-ups and international employers hiring in Belgium.",
+  "summary": "An agent can search and update candidates, applications, jobs, interviews, scorecards and offers through a subset of the Harvest v3 API; Site Admins choose read or write per category and DELETE endpoints are blocked.",
+  "verified_on": "2026-12-24",
+  "source": "https://claude.com/connectors/greenhouse",
+  "unverified": [
+    "The tool count of 159 comes from the Claude connector directory.",
+    "Greenhouse's FAQ names mcp.us.greenhouse.io as the US host; the Claude directory lists https://mcp.greenhouse.io/mcp.",
+    "The transport is not named."
+  ]
+}

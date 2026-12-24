@@ -1,0 +1,31 @@
+{
+  "slug": "paypal",
+  "name": "PayPal MCP server",
+  "software": "PayPal",
+  "vendor": "PayPal",
+  "category": "Payments",
+  "kind": "official",
+  "maintainer": "PayPal",
+  "endpoint": "https://mcp.paypal.com/mcp",
+  "transport": [
+    "streamable-http",
+    "sse",
+    "stdio"
+  ],
+  "install": "npx -y @paypal/mcp --tools=all",
+  "repo": "https://github.com/paypal/paypal-mcp-server",
+  "docs": "https://developer.paypal.com/docsai/developer/tools/ai/mcp-quickstart",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "PayPal is a payment method that many Belgian webshops and freelancers accept next to Bancontact and cards.",
+  "summary": "An agent can work with PayPal services such as listing and creating invoices through a hosted server or a local npx server, in sandbox or production.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.paypal.com/docsai/developer/tools/ai/mcp-quickstart",
+  "unverified": [
+    "The quickstart sends a PayPal client ID and secret as a bearer token and also describes a PayPal login and consent step; the exact auth model is not spelled out.",
+    "The tool list lives in a separate catalogue and no count is given.",
+    "The local repo was last pushed in October 2025."
+  ]
+}

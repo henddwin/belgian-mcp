@@ -1,0 +1,30 @@
+{
+  "slug": "qargo",
+  "name": "Qargo MCP server",
+  "software": "Qargo TMS",
+  "vendor": "Qargo",
+  "category": "Transport management (logistics)",
+  "kind": "official",
+  "maintainer": "Qargo",
+  "endpoint": "https://mcp.qargo.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://help.qargo.com/en/articles/799560-integrations-connect-an-ai-assistant-to-qargo-over-mcp-walkthrough",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Qargo is a transport management system built by a scale-up with offices in Ghent, London and Chicago, and Belgian road hauliers use it to plan trips and invoice transport orders.",
+  "summary": "An agent can read and, if a Super admin grants read and write access per user, create, update and delete orders, trips and other tenant records; the first change to a production tenant in a session needs a browser approval.",
+  "verified_on": "2026-12-24",
+  "source": "https://help.qargo.com/en/articles/799560-integrations-connect-an-ai-assistant-to-qargo-over-mcp-walkthrough",
+  "unverified": [
+    "Needs the paid Qargo Intelligence add-on and external API access on the tenant; MCP is disabled per user by default.",
+    "The help article says remote HTTP; streamable HTTP is assumed.",
+    "Reporting and tenant configuration are out of scope; the article does not give a tool count.",
+    "Some company databases list London as the formal headquarters; the careers page names Ghent, London and Chicago offices."
+  ]
+}

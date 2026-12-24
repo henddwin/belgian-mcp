@@ -1,0 +1,29 @@
+{
+  "slug": "shopify-geli2001",
+  "name": "GeLi2001 Shopify MCP server",
+  "software": "Shopify",
+  "vendor": "Shopify",
+  "category": "E-commerce platform",
+  "kind": "community",
+  "maintainer": "GeLi2001",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx shopify-mcp --clientId <id> --clientSecret <secret> --domain <shop>.myshopify.com",
+  "repo": "https://github.com/GeLi2001/shopify-mcp",
+  "docs": "https://github.com/GeLi2001/shopify-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Shopify is one of the most used webshop platforms among Belgian online retailers and D2C brands.",
+  "summary": "An agent can create, read, update and delete products, variants and customers, look up, cancel, refund and fulfil orders, set inventory and manage metafields and tags through the Shopify Admin GraphQL API.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/GeLi2001/shopify-mcp",
+  "unverified": [
+    "Uses Dev Dashboard OAuth client credentials or a legacy shpat_ access token.",
+    "The README groups about 31 tools by area; the exact total was not counted.",
+    "Transport not named; it runs as a local npx command, which implies stdio."
+  ]
+}

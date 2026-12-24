@@ -1,0 +1,30 @@
+{
+  "slug": "bricscad-psalmustrack",
+  "name": "lambdacad-mcp",
+  "software": "BricsCAD",
+  "vendor": "Bricsys",
+  "category": "CAD and BIM",
+  "kind": "community",
+  "maintainer": "Psalmustrack",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "git clone https://github.com/Psalmustrack/lambdacad-mcp && cd lambdacad-mcp && ./install.sh",
+  "repo": "https://github.com/Psalmustrack/lambdacad-mcp",
+  "docs": "https://github.com/Psalmustrack/lambdacad-mcp/blob/main/docs/TOOLS.md",
+  "auth": "none",
+  "access": "read-write",
+  "tools": 128,
+  "license": "Apache-2.0",
+  "belgian_relevance": "BricsCAD is DWG CAD and BIM software from Bricsys, headquartered in Ghent, Belgium (Bellevue 5/201), and Belgian architects and engineering firms use it as an AutoCAD alternative.",
+  "summary": "An agent can draw and dimension 2D drawings, model and check 3D solids, build sheets at a set scale, export DWG, DXF, PDF and STL, and run AutoLISP in BricsCAD on Linux.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Psalmustrack/lambdacad-mcp",
+  "unverified": [
+    "Linux only; needs xdotool and installs an AutoLISP bridge into BricsCAD's on_doc_load.lsp.",
+    "The tool count of 128 comes from the README badge and server.json description; a compact mode exposes 14.",
+    "The transport is not named; it runs as a local Python process, which implies stdio.",
+    "Not affiliated with Bricsys."
+  ]
+}

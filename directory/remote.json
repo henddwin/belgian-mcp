@@ -1,0 +1,28 @@
+{
+  "slug": "remote",
+  "name": "Remote MCP server",
+  "software": "Remote",
+  "vendor": "Remote",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "Remote Technology Services",
+  "endpoint": "https://mcp.remote.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.remote.com/docs/introduction-to-remote-mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 51,
+  "license": null,
+  "belgian_relevance": "Belgian companies use Remote as an employer of record to hire and pay staff and contractors in other countries.",
+  "summary": "An agent can read employees, contracts, payroll runs and payslips, time off, expenses, contractor invoices and org structure, and employees can use self-service write tools on their own data.",
+  "verified_on": "2026-12-24",
+  "source": "https://claude.com/connectors/remote-com",
+  "unverified": [
+    "The tool count of 51 comes from the Claude connector directory, not from Remote's own docs.",
+    "Remote's docs name OAuth 2.0 with PKCE and say other clients need Dynamic Client Registration over streamable HTTP."
+  ]
+}

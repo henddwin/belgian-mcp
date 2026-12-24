@@ -1,0 +1,29 @@
+{
+  "slug": "toggl",
+  "name": "Toggl MCP server",
+  "software": "Toggl Track and Toggl Plan",
+  "vendor": "Toggl",
+  "category": "Time tracking",
+  "kind": "official",
+  "maintainer": "Toggl",
+  "endpoint": "https://app.eu.toggl.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.toggl.com/toggl-mcp-and-cli",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Toggl Track is a time tracker used by Belgian freelancers and agencies, and offers EU data hosting.",
+  "summary": "An agent can read plans, capacity and reports, and create or edit tasks, projects, time entries and timesheets, with a confirmation step on each change.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.toggl.com/toggl-mcp-and-cli",
+  "unverified": [
+    "The EU endpoint is shown; US-hosted organisations use https://app.toggl.com/mcp.",
+    "An npm package @togglhq/mcp (stdio) is in the official MCP registry; it was not tested.",
+    "The page says it is available on all plans, including free."
+  ]
+}

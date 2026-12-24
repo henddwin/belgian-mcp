@@ -1,0 +1,30 @@
+{
+  "slug": "smartschool-abriantolabs",
+  "name": "Abrianto Smartschool MCP Server",
+  "software": "Smartschool",
+  "vendor": "Smartbit",
+  "category": "Education (school platform)",
+  "kind": "community",
+  "maintainer": "AbriantoLabs",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @abrianto/smartschool-mcp",
+  "repo": "https://github.com/AbriantoLabs/smartschool-mcp",
+  "docs": "https://github.com/AbriantoLabs/smartschool-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Smartschool is made by Smartbit in Oudsbergen, Belgium, and is the school platform most Flemish schools use for courses, planning, grades and messages.",
+  "summary": "An agent can call the school's Smartschool V3 webservices API, with every available method exposed as a tool, and destructive operations are off unless the school turns them on.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/AbriantoLabs/smartschool-mcp",
+  "unverified": [
+    "Unlike the pupil-side Smartschool servers, this one uses the school's admin webservices endpoint and access code.",
+    "Tools are discovered dynamically from the Smartschool SDK, so there is no fixed tool count.",
+    "No stars and last push in September 2026; npm package version 0.1.0.",
+    "The transport is not named; it runs as a local npx command, which implies stdio."
+  ]
+}

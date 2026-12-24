@@ -1,0 +1,30 @@
+{
+  "slug": "campaign-monitor-kanopi",
+  "name": "Kanopi Campaign Monitor MCP server",
+  "software": "Campaign Monitor",
+  "vendor": "Marigold",
+  "category": "Email marketing",
+  "kind": "community",
+  "maintainer": "kanopi",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx @kanopi/campaign-monitor-mcp",
+  "repo": "https://github.com/kanopi/campaign-monitor-mcp",
+  "docs": "https://github.com/kanopi/campaign-monitor-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 117,
+  "license": "MIT",
+  "belgian_relevance": "Campaign Monitor is an email marketing tool that some Belgian agencies use to send newsletters for multiple clients.",
+  "summary": "An agent can use the full Campaign Monitor (createsend) v3.3 API, such as managing clients, lists, subscribers, segments, templates and campaigns.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/kanopi/campaign-monitor-mcp",
+  "unverified": [
+    "The README says 117 tools across 9 categories.",
+    "OAuth 2.0 is an optional alternative to the API key.",
+    "No official Campaign Monitor MCP server was found.",
+    "The exact npx package arguments were not read in full."
+  ]
+}

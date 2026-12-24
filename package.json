@@ -13,6 +13,6 @@
   "scripts": {
     "build": "npm run build --workspaces --if-present",
     "test": "npm test --workspaces --if-present",
-    "catalogue": "node scripts/catalogue.mjs"
+    "catalogue": "node scripts/check-directory.mjs && node scripts/catalogue.mjs"
   }
 }

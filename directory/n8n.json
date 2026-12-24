@@ -1,0 +1,29 @@
+{
+  "slug": "n8n",
+  "name": "n8n instance-level MCP server",
+  "software": "n8n",
+  "vendor": "n8n",
+  "category": "Automation",
+  "kind": "official",
+  "maintainer": "n8n",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "n8n is a workflow automation tool that Belgian companies often self-host for data control.",
+  "summary": "An agent can search and run workflows enabled for MCP and, from n8n 2.13.0, create and edit workflows and data tables.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/",
+  "unverified": [
+    "The endpoint is per instance and ends in /mcp-server/http.",
+    "An owner or admin must enable MCP access; API keys are also accepted.",
+    "The transport is described as HTTP; streamable HTTP is assumed."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "soda",
+  "name": "Soda MCP",
+  "software": "Soda Cloud",
+  "vendor": "Soda",
+  "category": "Data quality",
+  "kind": "official",
+  "maintainer": "Soda",
+  "endpoint": "https://cloud.soda.io/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "claude mcp add --transport http --scope user soda-mcp https://cloud.soda.io/mcp",
+  "repo": null,
+  "docs": "https://docs.soda.io/soda-mcp/soda-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Soda is a data quality company based in Brussels, and data teams at Belgian companies use it to test and monitor their datasets.",
+  "summary": "An agent can inspect datasets, checks, contracts, monitors, scans and incidents in Soda Cloud, create or update contracts and monitors, trigger scans and manage users and roles, within the user's own permissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.soda.io/soda-mcp/connect-remotely.md",
+  "unverified": [
+    "Only for Soda v4 users; the US region uses https://cloud.us.soda.io/mcp.",
+    "The local version runs as stdio from Soda's private PyPI with API keys; secret and runner tools only work locally.",
+    "Soda's product page says more than 70 tools, but the docs page does not give a count.",
+    "The remote transport is named HTTP in the docs; streamable HTTP is assumed.",
+    "The Brussels base is from tech.eu (2021), not from a Soda page."
+  ]
+}

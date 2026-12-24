@@ -1,0 +1,29 @@
+{
+  "slug": "azure",
+  "name": "Azure MCP Server",
+  "software": "Microsoft Azure",
+  "vendor": "Microsoft",
+  "category": "Cloud hosting",
+  "kind": "official",
+  "maintainer": "Microsoft",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/microsoft/mcp",
+  "docs": "https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server#readme",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Azure is the cloud platform many Belgian companies already on Microsoft 365 use for hosting, databases and identity.",
+  "summary": "An agent can work with Azure services from one local server, listing and managing resources in the subscriptions the signed-in user can reach.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/microsoft/mcp",
+  "unverified": [
+    "The README lists it as a local server installed through the VS Code extension; other install commands were not checked.",
+    "Authentication uses the local Azure login; the exact methods were not read.",
+    "Read-write access is assumed from 'connection between AI agents and Azure services'; not confirmed per tool."
+  ]
+}

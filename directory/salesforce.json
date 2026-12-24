@@ -1,0 +1,30 @@
+{
+  "slug": "salesforce",
+  "name": "Salesforce Hosted MCP Servers",
+  "software": "Salesforce",
+  "vendor": "Salesforce",
+  "category": "CRM",
+  "kind": "official",
+  "maintainer": "Salesforce",
+  "endpoint": "https://api.salesforce.com/platform/mcp/v1/platform/headless",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/forcedotcom/mcp-hosted",
+  "docs": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Salesforce is the CRM used by many larger Belgian companies and their sales and service teams.",
+  "summary": "An agent can work with Salesforce org data, APIs and Flows through hosted MCP servers that an admin enables in Setup, with authentication through an External Client App.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/forcedotcom/mcp-hosted",
+  "unverified": [
+    "The endpoint comes from a search summary of the developer guide, which returned HTTP 403 when opened; the GitHub README only says the servers are generally available.",
+    "The licence is the GitHub repository's (documentation and wiki), not the hosted servers'.",
+    "Billing via Flex Credits and the Enterprise Edition requirement are not confirmed on an opened page.",
+    "Read-write access depends on which servers and APIs the admin enables."
+  ]
+}

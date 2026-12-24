@@ -1,0 +1,28 @@
+{
+  "slug": "netlify",
+  "name": "Netlify MCP server",
+  "software": "Netlify",
+  "vendor": "Netlify",
+  "category": "Web hosting",
+  "kind": "official",
+  "maintainer": "Netlify",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @netlify/mcp",
+  "repo": "https://github.com/netlify/netlify-mcp",
+  "docs": "https://github.com/netlify/netlify-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Netlify hosts websites for Belgian agencies and freelancers.",
+  "summary": "An agent can create, deploy and manage Netlify projects and resources through the Netlify API and CLI.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/netlify/netlify-mcp",
+  "unverified": [
+    "The repo has no licence field on GitHub.",
+    "Authentication goes through the Netlify CLI login or a token; not read in detail."
+  ]
+}

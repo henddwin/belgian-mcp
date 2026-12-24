@@ -1,0 +1,28 @@
+{
+  "slug": "hetzner-lazyants",
+  "name": "lazyants Hetzner MCP server",
+  "software": "Hetzner Cloud",
+  "vendor": "Hetzner",
+  "category": "Cloud hosting",
+  "kind": "community",
+  "maintainer": "lazyants",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @lazyants/hetzner-mcp-server",
+  "repo": "https://github.com/lazyants/hetzner-mcp-server",
+  "docs": "https://github.com/lazyants/hetzner-mcp-server",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Hetzner is a low-cost German cloud and server host used by Belgian developers and agencies for EU hosting.",
+  "summary": "An agent can manage Hetzner Cloud resources and Storage Boxes with an API token, optionally loading one resource group at a time.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/lazyants/hetzner-mcp-server",
+  "unverified": [
+    "GitHub reports the licence as NOASSERTION.",
+    "Small project (12 stars) but committed this week."
+  ]
+}

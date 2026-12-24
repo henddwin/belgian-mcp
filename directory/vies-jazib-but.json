@@ -1,0 +1,30 @@
+{
+  "slug": "vies-jazib-but",
+  "name": "VAT Validation API & MCP Server",
+  "software": "VIES",
+  "vendor": "European Commission",
+  "category": "VAT validation",
+  "kind": "community",
+  "maintainer": "Jazib-but",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/Jazib-but/check-vat-vies-mcp-Jazib",
+  "docs": "https://github.com/Jazib-but/check-vat-vies-mcp-Jazib",
+  "auth": "none",
+  "access": "read",
+  "tools": 4,
+  "license": "MIT",
+  "belgian_relevance": "Belgian companies must check the EU VAT number of business customers in VIES before invoicing intra-community supplies without VAT.",
+  "summary": "An agent can check an EU VAT number against the official VIES service, check VIES availability per member state and list EU member states.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Jazib-but/check-vat-vies-mcp-Jazib",
+  "unverified": [
+    "The repository has 1 star and its last push was in September 2025.",
+    "The 4 tools are counted from src/index.ts; one of them targets the VIES test service.",
+    "The README links to github.com/jazib/check-vat-vies-mcp, which is not this repository's path.",
+    "No official VIES MCP server was found."
+  ]
+}

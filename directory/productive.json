@@ -1,0 +1,29 @@
+{
+  "slug": "productive",
+  "name": "Productive MCP server",
+  "software": "Productive.io",
+  "vendor": "Productive",
+  "category": "Agency management",
+  "kind": "official",
+  "maintainer": "Productive",
+  "endpoint": "https://mcp.productive.io/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://help.productive.io/en/articles/14817386-mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Productive is agency management software used by Belgian creative and digital agencies for projects, time, budgets and invoices.",
+  "summary": "An agent can look up projects, deals and invoices, create and update projects, tasks and time entries, run timers, edit docs and delete records.",
+  "verified_on": "2026-12-24",
+  "source": "https://help.productive.io/en/articles/14817386-mcp-server",
+  "unverified": [
+    "The transport is not named; the endpoint answers with an OAuth Bearer challenge.",
+    "A sandbox server at https://mcp-sandbox.productive.io uses separate data.",
+    "A search snippet mentions the Ultimate plan; the article itself did not show a plan limit."
+  ]
+}

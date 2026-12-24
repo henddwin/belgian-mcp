@@ -1,0 +1,29 @@
+{
+  "slug": "rippling",
+  "name": "Rippling MCP server",
+  "software": "Rippling",
+  "vendor": "Rippling",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "Rippling",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.rippling.com/documentation/rippling-platform/rippling-mcp/overview",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 1,
+  "license": null,
+  "belgian_relevance": "Rippling sells HR, IT and payroll software to international companies, including employers with staff in Belgium.",
+  "summary": "An agent gets one code tool that runs 31 Rippling functions, such as requesting time off and creating draft hires and custom records, limited to what the signed-in employee's role allows.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.rippling.com/blog/building-mcp-server.md",
+  "unverified": [
+    "The remote server URL is shown inside Rippling (My IT / MCP Gateway) and is not public.",
+    "It needs an active Rippling AI subscription and an admin access assignment.",
+    "The transport and the exact auth flow are not named; the user signs in with the Rippling account."
+  ]
+}

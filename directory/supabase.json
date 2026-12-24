@@ -1,0 +1,27 @@
+{
+  "slug": "supabase",
+  "name": "Supabase MCP server",
+  "software": "Supabase",
+  "vendor": "Supabase",
+  "category": "Databases",
+  "kind": "official",
+  "maintainer": "Supabase",
+  "endpoint": "https://mcp.supabase.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/supabase/mcp",
+  "docs": "https://github.com/supabase/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Supabase is a Postgres backend used by Belgian start-ups and agencies building web and mobile apps.",
+  "summary": "An agent can manage Supabase projects, run SQL, apply migrations and read docs; it can be limited to one project and to read-only.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/supabase/mcp",
+  "unverified": [
+    "The auth method for the hosted server was not read in detail."
+  ]
+}

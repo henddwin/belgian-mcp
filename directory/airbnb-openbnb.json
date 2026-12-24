@@ -1,0 +1,29 @@
+{
+  "slug": "airbnb-openbnb",
+  "name": "OpenBnB Airbnb MCP server",
+  "software": "Airbnb",
+  "vendor": "Airbnb",
+  "category": "Travel and accommodation",
+  "kind": "community",
+  "maintainer": "openbnb-org",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @openbnb/mcp-server-airbnb",
+  "repo": "https://github.com/openbnb-org/mcp-server-airbnb",
+  "docs": "https://github.com/openbnb-org/mcp-server-airbnb",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Belgian holiday-home and short-stay hosts list on Airbnb, and Belgian businesses book stays through it.",
+  "summary": "An agent can search Airbnb listings by location, dates, guests and price and fetch listing details; it cannot manage a host account or make bookings.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/openbnb-org/mcp-server-airbnb",
+  "unverified": [
+    "Unofficial and not affiliated with Airbnb; it reads public listing pages.",
+    "Searches without a placeId send the location to Photon or Nominatim for geocoding.",
+    "No official Airbnb MCP server was found."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "paddle",
+  "name": "Paddle MCP server",
+  "software": "Paddle Billing",
+  "vendor": "Paddle",
+  "category": "Payments (subscriptions, merchant of record)",
+  "kind": "official",
+  "maintainer": "Paddle",
+  "endpoint": "https://mcp.paddle.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.paddle.com/sdks/ai/paddle-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 4,
+  "license": null,
+  "belgian_relevance": "Paddle acts as merchant of record for software companies, which lets Belgian SaaS makers sell abroad without handling foreign VAT themselves.",
+  "summary": "An agent can query and manage Paddle Billing pricing, subscriptions, payments, revenue reports and webhooks through search and execute tools, and show metrics charts; a sandbox server is at https://sandbox-mcp.paddle.com/mcp.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.paddle.com/sdks/ai/paddle-mcp",
+  "unverified": [
+    "Live also accepts an API key as a bearer token; sandbox only accepts API keys.",
+    "The server does not gate destructive operations; an OAuth connection starts read-only until write access is granted in Paddle.",
+    "The old local repo PaddleHQ/paddle-mcp-server is deprecated."
+  ]
+}

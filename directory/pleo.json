@@ -1,0 +1,29 @@
+{
+  "slug": "pleo",
+  "name": "Pleo MCP server",
+  "software": "Pleo",
+  "vendor": "Pleo",
+  "category": "Spend management and expenses",
+  "kind": "official",
+  "maintainer": "Pleo",
+  "endpoint": "https://mcp.pleo.io/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.pleo.io/docs/current/pleo-mcp/get-started/pleo-mcp-overview",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Pleo runs a Belgian site (pleo.io/nl-be) and sells company cards and expense handling to Belgian businesses.",
+  "summary": "An agent can search expenses, find ones missing details, complete them with categories, tags, receipts and notes, act on expenses awaiting review and add them to the export queue; it cannot make payments.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.pleo.io/docs/current/pleo-mcp/how-tos/installation/custom-mcp.md",
+  "unverified": [
+    "A company admin must enable MCP access first; the agent inherits the user's Pleo permissions.",
+    "No tool count is published; three named tools are pleo_list_companies, pleo_get_guide and pleo_get_guide_topic.",
+    "The docs do not say whether dynamic client registration is supported."
+  ]
+}

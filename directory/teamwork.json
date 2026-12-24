@@ -1,0 +1,28 @@
+{
+  "slug": "teamwork",
+  "name": "Teamwork.com MCP server",
+  "software": "Teamwork.com",
+  "vendor": "Teamwork.com",
+  "category": "Project management",
+  "kind": "official",
+  "maintainer": "Teamwork.com",
+  "endpoint": "https://mcp.ai.teamwork.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://support.teamwork.com/projects/TeamworkAI/use-ai-assistants-teamwork-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Teamwork.com is project management software used by Belgian client-service agencies.",
+  "summary": "An agent can read and create or update projects, tasks, tickets, documentation and time in Teamwork.com, Teamwork Desk and Teamwork Spaces.",
+  "verified_on": "2026-12-24",
+  "source": "https://support.teamwork.com/projects/TeamworkAI/use-ai-assistants-teamwork-mcp",
+  "unverified": [
+    "The help page says more than 80 tools; no exact count.",
+    "The GitHub repo teamwork/mcp that directories link to returned 404 today."
+  ]
+}

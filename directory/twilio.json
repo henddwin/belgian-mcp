@@ -1,0 +1,30 @@
+{
+  "slug": "twilio",
+  "name": "Twilio MCP server (Twilio Alpha)",
+  "software": "Twilio",
+  "vendor": "Twilio",
+  "category": "Messaging and voice",
+  "kind": "official",
+  "maintainer": "Twilio Labs",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @twilio-alpha/mcp",
+  "repo": "https://github.com/twilio-labs/mcp",
+  "docs": "https://github.com/twilio-labs/mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Twilio is the SMS, voice and WhatsApp API that Belgian software companies use to send notifications and build call flows.",
+  "summary": "An agent can call Twilio's public APIs as tools, with the account SID and API key, and limit which services are exposed.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/twilio-labs/mcp",
+  "unverified": [
+    "Alpha product from the vendor's labs organisation.",
+    "GitHub reports MIT but the README says ISC.",
+    "Twilio also hosts a read-only Docs MCP server at https://mcp.twilio.com/docs (public beta, no auth) that searches API documentation only.",
+    "The exact npx arguments were not read in full."
+  ]
+}

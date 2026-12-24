@@ -1,0 +1,29 @@
+{
+  "slug": "intercom",
+  "name": "Intercom MCP server",
+  "software": "Intercom",
+  "vendor": "Intercom",
+  "category": "Customer support",
+  "kind": "official",
+  "maintainer": "Intercom",
+  "endpoint": "https://mcp.intercom.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/intercom/intercom-mcp-server",
+  "docs": "https://developers.intercom.com/docs/guides/mcp",
+  "auth": "oauth",
+  "access": "read",
+  "tools": 19,
+  "license": null,
+  "belgian_relevance": "Intercom is a customer messaging and support platform used by Belgian software companies and webshops.",
+  "summary": "An agent can search and fetch conversations, contacts and companies; EU-hosted workspaces use https://mcp.eu.intercom.com/mcp.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.intercom.com/docs/guides/mcp.md",
+  "unverified": [
+    "The docs list 19 tools; OAuth connections can also get Fin Operator tools, which may write.",
+    "A bearer token is an alternative to OAuth.",
+    "The GitHub repo holds documentation, not server code."
+  ]
+}

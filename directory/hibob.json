@@ -1,0 +1,30 @@
+{
+  "slug": "hibob",
+  "name": "Bob MCP server",
+  "software": "HiBob (Bob)",
+  "vendor": "HiBob",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "HiBob",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://apidocs.hibob.com/docs/hibob-mcp-server.md",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "HiBob's Bob is an HR platform used by mid-sized and international companies with Belgian staff for employee records, time off and tasks.",
+  "summary": "An agent can read and update employee data, manage time-off records and handle tasks in Bob, on behalf of the signed-in user and within that user's permissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://apidocs.hibob.com/changelog/developer-docs-update-bob-mcp-server-now-uses-oauth",
+  "unverified": [
+    "The endpoint URL is only in the Bob Help Center article 'Manage Bob MCP', which refused automated access today.",
+    "HiBob calls it a hosted MCP server; the transport is not named.",
+    "Legacy service-user tokens are deprecated; new service-user connections are blocked since 9 November 2026.",
+    "The rollout is gradual; no tool count is published."
+  ]
+}

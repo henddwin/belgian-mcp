@@ -1,0 +1,31 @@
+{
+  "slug": "mews-tjg37",
+  "name": "tjg37 Mews MCP server",
+  "software": "Mews",
+  "vendor": "Mews",
+  "category": "Hotel property management (PMS)",
+  "kind": "community",
+  "maintainer": "tjg37",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "git clone https://github.com/tjg37/mews-mcp-server && npm install",
+  "repo": "https://github.com/tjg37/mews-mcp-server",
+  "docs": "https://github.com/tjg37/mews-mcp-server",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 22,
+  "license": "MIT",
+  "belgian_relevance": "Mews is a cloud hotel PMS used by Belgian hotels and hotel groups.",
+  "summary": "An agent can list, create, update and cancel reservations, manage customers and companies, read rooms, rates, bills and payments and create tasks in Mews through the Connector API.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/tjg37/mews-mcp-server",
+  "unverified": [
+    "Needs a Mews ClientToken (integration partner) and a per-property AccessToken.",
+    "Tool count is from the README tables.",
+    "New project with no stars; last push November 2026.",
+    "Belgian use of Mews is not confirmed on a primary source.",
+    "No official Mews MCP server was found."
+  ]
+}

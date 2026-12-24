@@ -1,0 +1,27 @@
+{
+  "slug": "vercel",
+  "name": "Vercel MCP",
+  "software": "Vercel",
+  "vendor": "Vercel",
+  "category": "Web hosting",
+  "kind": "official",
+  "maintainer": "Vercel",
+  "endpoint": "https://mcp.vercel.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "npx -y add-mcp https://mcp.vercel.com -g",
+  "repo": null,
+  "docs": "https://vercel.com/docs/mcp/vercel-mcp",
+  "auth": "oauth-cimd",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Vercel hosts websites and web apps for many Belgian agencies and start-ups.",
+  "summary": "An agent can search Vercel docs, manage projects and deployments, read deployment logs and query Web Analytics.",
+  "verified_on": "2026-12-24",
+  "source": "https://vercel.com/docs/mcp/vercel-mcp",
+  "unverified": [
+    "Only CIMD clients or clients reviewed by Vercel can connect."
+  ]
+}

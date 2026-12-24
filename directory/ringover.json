@@ -1,0 +1,28 @@
+{
+  "slug": "ringover",
+  "name": "Ringover MCP",
+  "software": "Ringover",
+  "vendor": "Ringover",
+  "category": "Telephony",
+  "kind": "official",
+  "maintainer": "Ringover",
+  "endpoint": null,
+  "transport": [],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.ringover.com/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Ringover is a French cloud phone system that Belgian SMEs and call teams use.",
+  "summary": "An agent can find calls, summarise meetings and analyse team activity from Ringover and Empower data, and within the user's permissions create campaigns, webhooks or tags and delete webhooks or Empower calls.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.ringover.com/mcp",
+  "unverified": [
+    "The server URL is per account, copied from Settings > Developer in Ringover.",
+    "Transport is not stated; sign-in authorizes access, which implies OAuth.",
+    "Empower MCP is read-only; whether it is included in all plans is inconsistent between language versions of the page.",
+    "Tool count is not stated."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "shipstation",
+  "name": "ShipStation API MCP server",
+  "software": "ShipStation",
+  "vendor": "ShipStation (Auctane)",
+  "category": "Shipping",
+  "kind": "official",
+  "maintainer": "ShipStation",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "git clone https://github.com/shipstation/mcp-shipstation-api && npm install && npm start",
+  "repo": "https://github.com/shipstation/mcp-shipstation-api",
+  "docs": "https://github.com/shipstation/mcp-shipstation-api",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "ShipStation is a shipping and order tool used by some European webshops, including in the Benelux, to print labels across carriers.",
+  "summary": "An agent can create and cancel shipments, buy and void labels, compare rates, track packages, update inventory and manage batches and manifests through ShipStation API v2.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/shipstation/mcp-shipstation-api",
+  "unverified": [
+    "Published under the verified GitHub organisation shipstation; no separate vendor docs page was found.",
+    "The repo has no licence file.",
+    "Belgian use is not confirmed on a primary source.",
+    "The transport is not named; it runs as a local Node process, which implies stdio."
+  ]
+}

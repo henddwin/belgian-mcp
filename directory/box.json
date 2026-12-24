@@ -1,0 +1,29 @@
+{
+  "slug": "box",
+  "name": "Box MCP server",
+  "software": "Box",
+  "vendor": "Box",
+  "category": "File storage",
+  "kind": "official",
+  "maintainer": "Box",
+  "endpoint": "https://mcp.box.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.box.com/guides/box-mcp/remote/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Box is used by larger Belgian companies for managed content storage and sharing.",
+  "summary": "An agent can work with files and folders the user can access in Box, use Box AI and Doc Gen, within the configured scopes.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.box.com/guides/box-mcp/remote/",
+  "unverified": [
+    "The transport is not named on the page.",
+    "Doc Gen scope needs an Enterprise Advanced licence.",
+    "The older community repo box-community/mcp-server-box is archived."
+  ]
+}

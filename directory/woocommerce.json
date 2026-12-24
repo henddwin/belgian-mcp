@@ -1,0 +1,32 @@
+{
+  "slug": "woocommerce",
+  "name": "WooCommerce MCP (Abilities via WordPress MCP Adapter)",
+  "software": "WooCommerce",
+  "vendor": "WooCommerce (Automattic)",
+  "category": "E-commerce platform",
+  "kind": "official",
+  "maintainer": "WooCommerce",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "Install the WordPress MCP Adapter plugin on the store, or connect the store to WordPress.com and use the WordPress connector",
+  "repo": "https://github.com/WordPress/mcp-adapter",
+  "docs": "https://developer.woocommerce.com/docs/features/mcp/",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "GPL-2.0",
+  "belgian_relevance": "WooCommerce on WordPress runs a large share of small Belgian webshops.",
+  "summary": "An agent can discover and run WooCommerce store abilities, such as working with products and orders, under the permissions of the WordPress user it connects as.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.woocommerce.com/docs/features/mcp/",
+  "unverified": [
+    "Marked Developer Preview; APIs and integration patterns may change.",
+    "Remote connections via the MCP Adapter use a WordPress Application Password; the WordPress.com route uses a WordPress.com sign-in.",
+    "The local route uses WP-CLI (stdio) and the remote route HTTPS; the exact endpoint path is not given on the page.",
+    "The licence shown is that of the WordPress/mcp-adapter repo.",
+    "The page does not give a tool count or a read/write split."
+  ]
+}

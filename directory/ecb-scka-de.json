@@ -1,0 +1,29 @@
+{
+  "slug": "ecb-scka-de",
+  "name": "ecb-mcp",
+  "software": "ECB Data Portal",
+  "vendor": "European Central Bank",
+  "category": "Statistics",
+  "kind": "community",
+  "maintainer": "scka-de",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y ecb-mcp",
+  "repo": "https://github.com/scka-de/ecb-mcp",
+  "docs": "https://github.com/scka-de/ecb-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Belgium uses the euro, so ECB exchange rates, policy rates and inflation series feed Belgian invoicing, treasury and pricing work.",
+  "summary": "An agent can fetch ECB exchange rates, interest rates, yield curves, inflation and money supply, and explore the structure of any ECB dataset through the SDMX API without an API key.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/scka-de/ecb-mcp",
+  "unverified": [
+    "The tool count was not confirmed.",
+    "The last push was in March 2026.",
+    "No official ECB MCP server was found."
+  ]
+}

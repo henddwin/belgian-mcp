@@ -1,0 +1,30 @@
+{
+  "slug": "copper-hasankhadra",
+  "name": "hasankhadra Copper MCP server",
+  "software": "Copper",
+  "vendor": "Copper",
+  "category": "CRM",
+  "kind": "community",
+  "maintainer": "hasankhadra",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npm install && npm run build",
+  "repo": "https://github.com/hasankhadra/copper-mcp",
+  "docs": "https://github.com/hasankhadra/copper-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 7,
+  "license": "MIT",
+  "belgian_relevance": "Copper is a CRM built for Google Workspace that some Belgian SMEs using Gmail choose.",
+  "summary": "An agent can search and read Copper people, companies, opportunities and leads, create follow-up tasks and append activities; it cannot change existing record fields.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/hasankhadra/copper-mcp",
+  "unverified": [
+    "The README describes seven tools, six read-only; the tool count was taken from that text.",
+    "The repo has no stars yet.",
+    "No official Copper MCP server was found.",
+    "The transport is not named in the excerpt read; local Node server implies stdio."
+  ]
+}

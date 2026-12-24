@@ -1,0 +1,30 @@
+{
+  "slug": "data-europa-pipeworx",
+  "name": "data.europa.eu MCP (Pipeworx)",
+  "software": "data.europa.eu",
+  "vendor": "Publications Office of the European Union",
+  "category": "Open data",
+  "kind": "community",
+  "maintainer": "Pipeworx",
+  "endpoint": "https://gateway.pipeworx.io/data-europa/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/pipeworx-io/mcp-data-europa",
+  "docs": "https://github.com/pipeworx-io/mcp-data-europa",
+  "auth": "none",
+  "access": "read",
+  "tools": 5,
+  "license": "MIT",
+  "belgian_relevance": "data.europa.eu aggregates open datasets from EU institutions and all member states, including Belgian federal and regional portals.",
+  "summary": "An agent can search data.europa.eu datasets, read a single dataset record and list publishing organizations, themes and tags.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/pipeworx-io/mcp-data-europa",
+  "unverified": [
+    "The endpoint also lists about 30 shared Pipeworx meta-tools next to the 5 portal tools.",
+    "Pipeworx calls it unofficial.",
+    "No official data.europa.eu MCP server was found."
+  ]
+}

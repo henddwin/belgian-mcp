@@ -1,0 +1,31 @@
+{
+  "slug": "spott",
+  "name": "Spott MCP server",
+  "software": "Spott",
+  "vendor": "Spott",
+  "category": "Recruitment (ATS and CRM)",
+  "kind": "official",
+  "maintainer": "Spott",
+  "endpoint": "https://mcp.spott.io/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.spott.io/docs/developers/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Spott is an applicant tracking system and CRM for recruitment agencies, built by a company based in Leuven, Belgium.",
+  "summary": "An agent can search and update candidates, contacts, companies and jobs, move or reject applications, log interviews, calls and notes, send emails and calendar invites, read call transcripts, attachments and dashboards, and delete applications or tasks after showing a preview.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.spott.io/docs/developers/mcp.md",
+  "unverified": [
+    "Each user signs in with OAuth and needs a separate role permission under Settings, Security, or every call returns MCP_ACCESS_DENIED.",
+    "The docs do not give a tool count and say the tool set grows over time.",
+    "Finding and merging duplicate candidates is not available through MCP.",
+    "The transport is not named; a remote URL with OAuth implies streamable HTTP.",
+    "The Leuven base is from Staffing Industry Analysts (September 2026), not from a Spott page."
+  ]
+}

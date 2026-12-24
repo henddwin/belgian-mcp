@@ -1,0 +1,29 @@
+{
+  "slug": "invoice-ninja-halviclabs",
+  "name": "Halvic Labs Invoice Ninja MCP server",
+  "software": "Invoice Ninja",
+  "vendor": "Invoice Ninja",
+  "category": "Invoicing",
+  "kind": "community",
+  "maintainer": "halviclabs",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npx @halviclabs/invoiceninja-mcp",
+  "repo": "https://github.com/halviclabs/invoiceninja-mcp",
+  "docs": "https://github.com/halviclabs/invoiceninja-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Invoice Ninja is open-source invoicing software that lists Belgium among its supported Peppol countries, which matters since Belgian B2B e-invoicing became mandatory on 1 January 2026.",
+  "summary": "An agent can read Invoice Ninja records and, only when writes are switched on, create clients, invoices, quotes, payments, expenses, projects and tasks, log time and invoice tasks; a safe mode leaves out sending and payment actions.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/halviclabs/invoiceninja-mcp",
+  "unverified": [
+    "Auth to Invoice Ninja is assumed to be an API token; the README excerpt does not show it.",
+    "Zero stars; last push 21 December 2026."
+  ]
+}

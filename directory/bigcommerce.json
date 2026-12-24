@@ -1,0 +1,30 @@
+{
+  "slug": "bigcommerce",
+  "name": "BigCommerce MCP servers",
+  "software": "BigCommerce",
+  "vendor": "BigCommerce",
+  "category": "E-commerce platform",
+  "kind": "official",
+  "maintainer": "BigCommerce",
+  "endpoint": "https://api.bigcommerce.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.bigcommerce.com/developer/api-reference/mcp/overview",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "BigCommerce is used by a small number of larger Belgian and European B2C and B2B webshops.",
+  "summary": "An agent can update products and prices, set inventory, create promotions, refund orders and read store details through the Store Management MCP, within the scopes set per user.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.bigcommerce.com/developer/api-reference/mcp/overview",
+  "unverified": [
+    "The Store Management MCP is in early access and uses OAuth 2.1 with PKCE.",
+    "There is also a generally available per-storefront Storefront MCP (catalog, cart, checkout) and a Docs MCP, not covered here.",
+    "The docs do not name the transport.",
+    "Belgian use is not confirmed on a primary source."
+  ]
+}

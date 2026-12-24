@@ -1,0 +1,31 @@
+{
+  "slug": "prestashop",
+  "name": "PrestaShop MCP Server",
+  "software": "PrestaShop",
+  "vendor": "PrestaShop",
+  "category": "E-commerce platform",
+  "kind": "official",
+  "maintainer": "PrestaShop",
+  "endpoint": null,
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "Install the PrestaShop MCP Server module from the PrestaShop Marketplace (addons.prestashop.com)",
+  "repo": null,
+  "docs": "https://prestashop.com/docs/mcp-server/getting-started/introduction",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "PrestaShop is a widely used open-source webshop platform in French-speaking Belgium and across the Benelux.",
+  "summary": "An agent can list, search, create and update products, product images, orders, order statuses and customers, with a Viewer (read-only) or Editor role set per member.",
+  "verified_on": "2026-12-24",
+  "source": "https://prestashop.com/docs/mcp-server/getting-started/setup",
+  "unverified": [
+    "The docs do not name the publisher explicitly; they are hosted on prestashop.com and the module depends on PrestaShop Account and EventBus.",
+    "Connection modes are listed as HTTP or STDIO; the exact endpoint is shown per shop in the module.",
+    "OAuth 2.0 is the auth mode; a per-member bearer token is an alternative for clients without OAuth.",
+    "Price and licence are not stated."
+  ]
+}

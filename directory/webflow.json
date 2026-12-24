@@ -1,0 +1,31 @@
+{
+  "slug": "webflow",
+  "name": "Webflow MCP server",
+  "software": "Webflow",
+  "vendor": "Webflow",
+  "category": "Website builder",
+  "kind": "official",
+  "maintainer": "Webflow",
+  "endpoint": "https://mcp.webflow.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.webflow.com/mcp/reference/getting-started",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Webflow is used by Belgian agencies and start-ups to build and run marketing sites.",
+  "summary": "An agent can create and edit elements, components, styles, variables, pages, assets and CMS content on sites the user authorises, within that user's Webflow role.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.webflow.com/mcp/reference/how-it-works",
+  "unverified": [
+    "EU-hosted workspaces use https://mcp.eu.webflow.com/mcp.",
+    "The docs do not name the transport; streamable-http is assumed from the /mcp URL.",
+    "The old open-source repo github.com/webflow/mcp-server is archived.",
+    "Designer tools need the MCP Bridge App and an open Designer session.",
+    "No tool count is published."
+  ]
+}

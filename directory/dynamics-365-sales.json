@@ -1,0 +1,30 @@
+{
+  "slug": "dynamics-365-sales",
+  "name": "Dynamics 365 Sales MCP Server",
+  "software": "Microsoft Dynamics 365 Sales",
+  "vendor": "Microsoft",
+  "category": "CRM",
+  "kind": "official",
+  "maintainer": "Microsoft",
+  "endpoint": "https://agent365.svc.cloud.microsoft/mcp/environments/<EnvironmentID>/servers/msdyn_SalesMCPServer",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://learn.microsoft.com/en-us/dynamics365/sales/connect-agents-to-model-context-protocol",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Microsoft Dynamics 365 is the CRM and ERP suite that many mid-sized and larger Belgian companies already run next to Microsoft 365.",
+  "summary": "An agent can use Sales Qualification Agent, Sales Opportunity Agent and Copilot in Dynamics 365 Sales tools, such as listing recently updated leads; record CRUD needs the separate Dataverse MCP server at https://<OrgURL>/api/mcp.",
+  "verified_on": "2026-12-24",
+  "source": "https://learn.microsoft.com/en-us/dynamics365/sales/connect-agents-to-model-context-protocol",
+  "unverified": [
+    "The page says the type is HTTP; streamable HTTP is assumed.",
+    "Auth is Microsoft Entra sign-in through the client; the method is not named on the page.",
+    "Requires admin rights in Dynamics 365 Sales and Copilot Studio and Copilot Studio credits; Claude Desktop is not supported.",
+    "Preview status according to the connector reference title."
+  ]
+}

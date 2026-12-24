@@ -1,0 +1,30 @@
+{
+  "slug": "aikido-lasergoat",
+  "name": "Aikido MCP Server (lasergoat)",
+  "software": "Aikido Security",
+  "vendor": "Aikido Security",
+  "category": "Security (code scanning)",
+  "kind": "community",
+  "maintainer": "lasergoat",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "git clone https://github.com/lasergoat/aikido-mcp.git && cd aikido-mcp && npm install && npm run build",
+  "repo": "https://github.com/lasergoat/aikido-mcp",
+  "docs": "https://github.com/lasergoat/aikido-mcp",
+  "auth": "api-key",
+  "access": "read",
+  "tools": 6,
+  "license": null,
+  "belgian_relevance": "Aikido Security was founded in Belgium and has its European headquarters in Ghent; development teams use it to scan code, dependencies and cloud setups for vulnerabilities.",
+  "summary": "An agent can list and search the repositories Aikido monitors, fetch security issues filtered by severity and type, and read issue details, issue groups and remediation guidance.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/lasergoat/aikido-mcp",
+  "unverified": [
+    "Uses an Aikido REST API client ID and secret with basics:read and issues:read scopes.",
+    "The repo has no licence file, no stars and its last push was in February 2026.",
+    "The transport is not named; it runs as a local Node process, which implies stdio.",
+    "Belgian origin and the Ghent European HQ (Keizer Karelstraat 15) are from https://www.aikido.dev/about."
+  ]
+}

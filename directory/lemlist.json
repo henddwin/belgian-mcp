@@ -1,0 +1,29 @@
+{
+  "slug": "lemlist",
+  "name": "lemlist MCP server",
+  "software": "lemlist",
+  "vendor": "lemlist",
+  "category": "Sales outreach",
+  "kind": "official",
+  "maintainer": "lemlist",
+  "endpoint": "https://app.lemlist.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "claude mcp add --transport http lm https://app.lemlist.com/mcp",
+  "repo": null,
+  "docs": "https://developer.lemlist.com/mcp/setup",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "lemlist is a European cold email and outreach tool that Belgian sales teams and agencies use for prospecting campaigns.",
+  "summary": "An agent can manage lemlist campaigns, search leads and analyse campaign performance for the selected lemlist team.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.lemlist.com/mcp/setup.md",
+  "unverified": [
+    "OAuth uses client registration and PKCE via mcp-remote; an API key header is the alternative.",
+    "Do not put 'lemlist' in the client server name or OAuth registration fails.",
+    "Tool count is not stated."
+  ]
+}

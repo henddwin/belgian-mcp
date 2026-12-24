@@ -1,0 +1,31 @@
+{
+  "slug": "recruitee-appunite",
+  "name": "Recruitee MCP server",
+  "software": "Tellent Recruitee",
+  "vendor": "Tellent",
+  "category": "Recruiting",
+  "kind": "community",
+  "maintainer": "appunite",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/appunite/recruitee-mcp-server",
+  "docs": "https://github.com/appunite/recruitee-mcp-server",
+  "auth": "api-key",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Recruitee, now part of Tellent, is an applicant tracking system used by Belgian SMEs and agencies.",
+  "summary": "An agent can search, filter and summarize Recruitee candidates and recruitment data through tools and prompt templates.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/appunite/recruitee-mcp-server",
+  "unverified": [
+    "The repository has no licence file and its last push was in August 2025.",
+    "Access is described as search, filtering and reporting; write tools were not confirmed.",
+    "The remote mode uses a bearer token (MCP_BEARER_TOKEN); the Recruitee credential setup was not checked.",
+    "No official Tellent Recruitee MCP server was found."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "freshdesk",
+  "name": "Freshworks MCP server for Freshdesk",
+  "software": "Freshdesk",
+  "vendor": "Freshworks",
+  "category": "Customer support",
+  "kind": "official",
+  "maintainer": "Freshworks",
+  "endpoint": "https://<subdomain>.freshdesk.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://support.freshdesk.com/support/solutions/articles/50000012670",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Freshdesk is a helpdesk and ticketing tool that Belgian SMEs use for customer support by email, chat and phone.",
+  "summary": "An agent can work with Freshdesk tickets and other helpdesk data through public API tools, such as creating tickets, using the account's own subdomain endpoint.",
+  "verified_on": "2026-12-24",
+  "source": "https://support.freshdesk.com/support/solutions/articles/50000012670",
+  "unverified": [
+    "Authentication is by API key in the Authorization header; custom domains are not supported.",
+    "Generally available with plan-based MCP action allowances; exact plans and the tool list were not read.",
+    "Transport is HTTP per the Claude Code command."
+  ]
+}

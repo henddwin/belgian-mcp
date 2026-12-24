@@ -1,0 +1,29 @@
+{
+  "slug": "meta-ads",
+  "name": "Meta Ads MCP server",
+  "software": "Meta Ads (Facebook and Instagram)",
+  "vendor": "Meta",
+  "category": "Advertising",
+  "kind": "official",
+  "maintainer": "Meta",
+  "endpoint": "https://mcp.facebook.com/ads",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Meta Ads is where most Belgian SMEs and webshops buy Facebook and Instagram advertising.",
+  "summary": "An agent can pull ads reporting and insights and create and edit campaigns, ad sets and ads in the user's ad accounts.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-get-started",
+  "unverified": [
+    "Auth is OAuth via Facebook Login for Business, or a user or Employee-role system user access token; tokens need ads_mcp_management plus ads_read or ads_management.",
+    "Transport is HTTP per the Claude Code command.",
+    "Tool count and beta status are not stated."
+  ]
+}

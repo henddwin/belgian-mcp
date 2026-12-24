@@ -1,0 +1,30 @@
+{
+  "slug": "lusha",
+  "name": "Lusha MCP server",
+  "software": "Lusha",
+  "vendor": "Lusha",
+  "category": "Sales prospecting",
+  "kind": "official",
+  "maintainer": "Lusha",
+  "endpoint": "https://mcp.lusha.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/lusha-oss/lusha-mcp-plugin",
+  "docs": "https://github.com/lusha-oss/lusha-mcp-plugin",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Lusha is a B2B contact and company data provider that Belgian sales teams use to find phone numbers and emails of prospects.",
+  "summary": "An agent can search and enrich contacts and companies, get buying signals and lookalikes, score accounts and build Workspace tables; it does not send messages or run sequences.",
+  "verified_on": "2026-12-24",
+  "source": "https://registry.modelcontextprotocol.io/v0/servers?search=lusha",
+  "unverified": [
+    "Lusha's llms.txt gives the endpoint as https://mcp.lusha.com while the registry entry uses /mcp.",
+    "The MIT licence covers the plugin repository (skills and client manifests), not the hosted server.",
+    "Access is marked read-write because it builds Workspace tables; it is mostly read.",
+    "Tool count is not stated."
+  ]
+}

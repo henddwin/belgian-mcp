@@ -1,0 +1,30 @@
+{
+  "slug": "spendesk",
+  "name": "Spendesk MCP server",
+  "software": "Spendesk",
+  "vendor": "Spendesk",
+  "category": "Spend management and expenses",
+  "kind": "official",
+  "maintainer": "Spendesk",
+  "endpoint": "https://public-api.spendesk.com/v1/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://helpcenter.spendesk.com/en/articles/15052814-ask-your-spendesk-data-with-ai-mcp-getting-started-guide",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Spendesk is a certified Peppol access point in Belgium and sells spend management to Belgian companies.",
+  "summary": "An agent can read Spendesk spend data such as wallet summaries and, when an admin enables them, use a limited set of beta write tools; creating or approving expenses and managing users are not included.",
+  "verified_on": "2026-12-24",
+  "source": "https://helpcenter.spendesk.com/en/articles/15052814-ask-your-spendesk-data-with-ai-mcp-getting-started-guide",
+  "unverified": [
+    "Claude and ChatGPT need an OAuth client ID and secret created by a Spendesk admin; some clients register themselves.",
+    "mcp.spendesk.com says 68 tools; the help article gives no count.",
+    "Write tools are in beta; read tools are free for 2026 and pricing may change.",
+    "The transport is not named."
+  ]
+}

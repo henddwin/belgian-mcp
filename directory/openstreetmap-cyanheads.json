@@ -1,0 +1,29 @@
+{
+  "slug": "openstreetmap-cyanheads",
+  "name": "openstreetmap-mcp-server",
+  "software": "OpenStreetMap",
+  "vendor": "OpenStreetMap Foundation",
+  "category": "Maps and geodata",
+  "kind": "community",
+  "maintainer": "cyanheads",
+  "endpoint": "https://openstreetmap.caseyjhand.com/mcp",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npx -y @cyanheads/openstreetmap-mcp-server",
+  "repo": "https://github.com/cyanheads/openstreetmap-mcp-server",
+  "docs": "https://github.com/cyanheads/openstreetmap-mcp-server",
+  "auth": "none",
+  "access": "read",
+  "tools": 6,
+  "license": "Apache-2.0",
+  "belgian_relevance": "OpenStreetMap is the open map of Belgian addresses, roads and points of interest that many Belgian apps and logistics tools build on.",
+  "summary": "An agent can geocode and reverse geocode addresses through Nominatim and run Overpass queries, including raw Overpass QL, to find features near or inside a place.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/cyanheads/openstreetmap-mcp-server",
+  "unverified": [
+    "The public hosted endpoint is run by the maintainer; heavy use should point to self-hosted Nominatim and Overpass instances.",
+    "No official OpenStreetMap MCP server was found."
+  ]
+}

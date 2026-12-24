@@ -1,0 +1,29 @@
+{
+  "slug": "gorgias",
+  "name": "Gorgias MCP",
+  "software": "Gorgias",
+  "vendor": "Gorgias",
+  "category": "Customer support",
+  "kind": "official",
+  "maintainer": "Gorgias",
+  "endpoint": "https://mcp.gorgias.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-gorgias-6310546",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Gorgias is a helpdesk built for e-commerce that Belgian Shopify webshops use for customer service.",
+  "summary": "An agent can read and analyse tickets, audit the helpdesk setup, configure the AI Agent and update settings in the user's Gorgias workspace.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-gorgias-6310546",
+  "unverified": [
+    "Open beta per the Gorgias updates post; some writes (macro edits, AI Agent config) were gated during the beta.",
+    "Included on any Helpdesk plan at no extra cost per the updates post.",
+    "Tool count is not stated."
+  ]
+}

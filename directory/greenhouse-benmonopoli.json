@@ -1,0 +1,28 @@
+{
+  "slug": "greenhouse-benmonopoli",
+  "name": "open-greenhouse-mcp",
+  "software": "Greenhouse",
+  "vendor": "Greenhouse",
+  "category": "Recruiting",
+  "kind": "community",
+  "maintainer": "benmonopoli",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "pip install open-greenhouse-mcp",
+  "repo": "https://github.com/benmonopoli/open-greenhouse-mcp",
+  "docs": "https://github.com/benmonopoli/open-greenhouse-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Greenhouse is an applicant tracking system used by Belgian scale-ups and international employers hiring in Belgium.",
+  "summary": "An agent can use Greenhouse Harvest v3 tools plus recruiter workflow tools for pipeline views, screening and bulk actions, with a read-only profile as the recommended start.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/benmonopoli/open-greenhouse-mcp",
+  "unverified": [
+    "The tool count depends on the profile: the README lists 104 tools for read-only and 128 for recruiter.",
+    "It uses Harvest v3 OAuth client credentials created in Greenhouse's Dev Center."
+  ]
+}

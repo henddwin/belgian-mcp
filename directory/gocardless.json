@@ -1,0 +1,29 @@
+{
+  "slug": "gocardless",
+  "name": "GoCardless MCP server",
+  "software": "GoCardless",
+  "vendor": "GoCardless",
+  "category": "Payments (direct debit)",
+  "kind": "official",
+  "maintainer": "GoCardless",
+  "endpoint": "https://mcp.gocardless.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.gocardless.com/developer-tools/mcp/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "GoCardless lets businesses based in Belgium collect recurring SEPA direct debits (domiciliëringen) from customers.",
+  "summary": "An agent can look up payments, customers and payouts and, with full access chosen at sign-in, create payments, retry failed collections, issue refunds and cancel mandates, in Sandbox or Live.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.gocardless.com/developer-tools/mcp/",
+  "unverified": [
+    "The registry lists the endpoint as https://mcp.gocardless.com/mcp and a repo github.com/gocardless/gc-mcp that returns 404.",
+    "The docs say browser sign-in; they do not name OAuth explicitly or give a tool count.",
+    "A GoCardless page says the company is now part of Mollie."
+  ]
+}

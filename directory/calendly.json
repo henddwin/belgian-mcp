@@ -1,0 +1,29 @@
+{
+  "slug": "calendly",
+  "name": "Calendly MCP server",
+  "software": "Calendly",
+  "vendor": "Calendly",
+  "category": "Scheduling",
+  "kind": "official",
+  "maintainer": "Calendly",
+  "endpoint": "https://mcp.calendly.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.calendly.com/calendly-mcp-server",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Calendly is a meeting booking tool that Belgian consultants, sales teams and service businesses use.",
+  "summary": "An agent can work with Calendly scheduling, availability and organization data, such as listing event types and booking meetings, through the Calendly API v2.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.calendly.com/calendly-mcp-server",
+  "unverified": [
+    "OAuth 2.1 with PKCE and DCR only; personal access tokens and console-issued credentials are not supported.",
+    "Self-hosting is not supported.",
+    "Tool count is not stated on the excerpt read (search results said about 36 to 40)."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "google-calendar",
+  "name": "Google Calendar MCP server",
+  "software": "Google Calendar",
+  "vendor": "Google",
+  "category": "Office and collaboration",
+  "kind": "official",
+  "maintainer": "Google",
+  "endpoint": "https://calendarmcp.googleapis.com/mcp/v1",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Google Workspace is the main alternative to Microsoft 365 for Belgian start-ups and small firms.",
+  "summary": "An agent can read and create calendar events in the signed-in user's Google Calendar, within the OAuth scopes granted.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+  "unverified": [
+    "Needs a Google Cloud project with the MCP service and the product API enabled, and a user-delegated OAuth client marked for AI agents.",
+    "A fallback endpoint ending in /mcp/v1self exists for hosts without elicitation.",
+    "The tool list and count were not read; the summary is based on the scopes described on the setup page."
+  ]
+}

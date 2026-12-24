@@ -1,0 +1,28 @@
+{
+  "slug": "mailerlite",
+  "name": "MailerLite MCP server",
+  "software": "MailerLite",
+  "vendor": "MailerLite",
+  "category": "Email marketing",
+  "kind": "official",
+  "maintainer": "MailerLite",
+  "endpoint": "https://mcp.mailerlite.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.mailerlite.com/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 99,
+  "license": null,
+  "belgian_relevance": "MailerLite is an EU-based newsletter tool with a free plan that Belgian small businesses and creators use.",
+  "summary": "An agent can manage subscribers, groups, campaigns, automations, forms, e-commerce data and more across 19 tool categories.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.mailerlite.com/mcp",
+  "unverified": [
+    "The page lists 99 tools and server v4.38.2; it does not label tools as read or write.",
+    "Auth is OAuth per the ChatGPT and Claude setup steps; the page does not describe it in general."
+  ]
+}

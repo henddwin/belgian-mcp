@@ -1,0 +1,29 @@
+{
+  "slug": "ovhcloud",
+  "name": "OVHcloud MCP server",
+  "software": "OVHcloud",
+  "vendor": "OVHcloud",
+  "category": "Cloud hosting",
+  "kind": "official",
+  "maintainer": "OVHcloud",
+  "endpoint": "https://mcp.eu.ovhcloud.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://labs.ovhcloud.com/en/mcp-server/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "OVHcloud is a European cloud and hosting provider that many Belgian SMEs pick for domains, VPS and EU data residency.",
+  "summary": "An agent can manage OVHcloud services, infrastructure and the account, with the user's consent and IAM permissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://labs.ovhcloud.com/en/mcp-server/",
+  "unverified": [
+    "CA and US endpoints exist (mcp.ca / mcp.us.ovhcloud.com).",
+    "Some regional product pages still label it beta; the Labs page says GA since 1 May 2026.",
+    "How write access is scoped is not described."
+  ]
+}

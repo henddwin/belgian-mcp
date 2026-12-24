@@ -1,0 +1,30 @@
+{
+  "slug": "google-ads",
+  "name": "Google Ads MCP server",
+  "software": "Google Ads",
+  "vendor": "Google",
+  "category": "Advertising",
+  "kind": "official",
+  "maintainer": "Google",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "pipx run --spec \"google-ads-mcp==X.Y.Z\" google-ads-mcp",
+  "repo": "https://github.com/googleads/google-ads-mcp",
+  "docs": "https://github.com/googleads/google-ads-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Google Ads is where most Belgian businesses buy search and YouTube advertising.",
+  "summary": "An agent can query and manage Google Ads accounts through the Google Ads API, with tool calls logged for auditing.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/googleads/google-ads-mcp",
+  "unverified": [
+    "Runs locally over stdio with Application Default Credentials or over streamable HTTP with a FastMCP OAuth proxy; there is no Google-hosted endpoint.",
+    "Needs a Google Cloud project with the Google Ads API and a developer token (not confirmed in the excerpt read).",
+    "Tool count was not counted."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "sumup",
+  "name": "SumUp MCP server",
+  "software": "SumUp",
+  "vendor": "SumUp",
+  "category": "Payments (card terminals)",
+  "kind": "official",
+  "maintainer": "SumUp",
+  "endpoint": "https://mcp.sumup.com/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "npx @sumup/mcp",
+  "repo": "https://github.com/sumup/sumup-agent-toolkit",
+  "docs": "https://github.com/sumup/sumup-agent-toolkit",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "SumUp sells card terminals to small Belgian shops and traders and accepts Bancontact on them.",
+  "summary": "An agent can explore a SumUp account's payments, customers and payouts and call SumUp APIs after an OAuth sign-in; a separate docs server at https://mcp.sumup.com/docs/mcp searches the developer documentation without sign-in.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/sumup/sumup-agent-toolkit",
+  "unverified": [
+    "The registry entry (io.github.sumup/mcp) describes a local npm package that uses a SUMUP_API_KEY; the README describes the hosted OAuth endpoint. Which is current for production is not stated.",
+    "The older sumup/sumup-mcp repo is archived.",
+    "Read-write is inferred from 'call SumUp APIs'; no tool count is given."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "bricscad-alesdev88",
+  "name": "BricsCAD MCP",
+  "software": "BricsCAD",
+  "vendor": "Bricsys",
+  "category": "CAD and BIM",
+  "kind": "community",
+  "maintainer": "alesdev88",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "uvx bricscad-mcp",
+  "repo": "https://github.com/alesdev88/bricscad-mcp",
+  "docs": "https://github.com/alesdev88/bricscad-mcp",
+  "auth": "none",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "BricsCAD is DWG CAD and BIM software from Bricsys, headquartered in Ghent, Belgium (Bellevue 5/201), and Belgian architects and engineering firms use it as an AutoCAD alternative.",
+  "summary": "An agent can open, read and audit DWG or DXF drawings in a local BricsCAD, draw and edit entities, read and set block attributes and drawing properties, plot to PDF, export DXF, run batch jobs and run LISP.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/alesdev88/bricscad-mcp",
+  "unverified": [
+    "Talks to BricsCAD through a local LISP listener; tested on macOS (V26.1.6 Lite) and Windows (V25 Lite), Linux is experimental.",
+    "Plot, export and batch tools have only passed real tests on macOS.",
+    "The README lists the tools but gives no total count.",
+    "The transport is not named; it runs as a local uvx command or .mcpb bundle, which implies stdio.",
+    "Not affiliated with Bricsys."
+  ]
+}

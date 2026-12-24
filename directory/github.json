@@ -1,0 +1,28 @@
+{
+  "slug": "github",
+  "name": "GitHub MCP Server",
+  "software": "GitHub",
+  "vendor": "GitHub",
+  "category": "Code hosting",
+  "kind": "official",
+  "maintainer": "GitHub",
+  "endpoint": "https://api.githubcopilot.com/mcp/",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+  "repo": "https://github.com/github/github-mcp-server",
+  "docs": "https://github.com/github/github-mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "GitHub hosts the code of most Belgian software companies and agencies.",
+  "summary": "An agent can read and manage repositories, issues, pull requests, Actions and code security data; a read-only mode is available.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/github/github-mcp-server",
+  "unverified": [
+    "The local server uses a personal access token."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "harvest",
+  "name": "Harvest MCP server",
+  "software": "Harvest",
+  "vendor": "Harvest",
+  "category": "Time tracking",
+  "kind": "official",
+  "maintainer": "Harvest",
+  "endpoint": "https://api.harvestapp.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://support.getharvest.com/hc/en-us/articles/46293697226381-Harvest-MCP",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Harvest is a time tracking and invoicing tool used by Belgian agencies and consultants.",
+  "summary": "An agent can read and log time entries and other Harvest data within the user's existing permissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://api.harvestapp.com/.well-known/oauth-protected-resource/mcp",
+  "unverified": [
+    "The support article blocks automated reads; the endpoint is confirmed by its live OAuth metadata (authorization server id.getharvest.com).",
+    "Capabilities come from a search summary of the support article, not a direct read.",
+    "The transport is assumed from the 'claude mcp add --transport http' setup."
+  ]
+}

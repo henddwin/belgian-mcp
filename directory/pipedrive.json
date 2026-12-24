@@ -1,0 +1,29 @@
+{
+  "slug": "pipedrive",
+  "name": "Pipedrive MCP server",
+  "software": "Pipedrive",
+  "vendor": "Pipedrive",
+  "category": "CRM",
+  "kind": "official",
+  "maintainer": "Pipedrive",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.pipedrive.com/en/features/mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Pipedrive is a sales CRM that Belgian SMEs and sales teams use to manage leads, deals and pipelines.",
+  "summary": "An agent can query deals, contacts, organizations and leads and create or update deals, contacts and activities, limited to what the connected Pipedrive user can view or edit.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.pipedrive.com/en/features/mcp-server",
+  "unverified": [
+    "The product page does not show the server URL; a third-party guide gives https://mcp.pipedrive.ai/mcp, which was not confirmed on a Pipedrive page.",
+    "Transport and tool count are not stated.",
+    "Available on all plans subject to token limits, per the product page."
+  ]
+}

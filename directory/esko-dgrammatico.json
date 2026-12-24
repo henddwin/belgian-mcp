@@ -1,0 +1,30 @@
+{
+  "slug": "esko-dgrammatico",
+  "name": "esko-mcp WebCenter server",
+  "software": "Esko WebCenter",
+  "vendor": "Esko",
+  "category": "Packaging and label workflow",
+  "kind": "community",
+  "maintainer": "dgrammatico",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "Download esko-webcenter-<version>.mcpb from the GitHub releases and install it in Claude Desktop under Settings, Extensions, Advanced settings.",
+  "repo": "https://github.com/dgrammatico/esko-mcp",
+  "docs": "https://github.com/dgrammatico/esko-mcp/blob/main/docs/INSTALL-WebCenter.md",
+  "auth": "other",
+  "access": "read",
+  "tools": 15,
+  "license": null,
+  "belgian_relevance": "Esko is packaging and label software from Gent, Belgium (Esko Software BV, Raymonde de Larochelaan 13), used by Belgian printers, converters and brand owners to manage artwork and approvals.",
+  "summary": "An agent can search WebCenter projects and documents, read ArtiosCAD designs, attributes, document history, approvals and to-do lists, look up users and groups, and download files or thumbnails.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/dgrammatico/esko-mcp",
+  "unverified": [
+    "Logs in with a WebCenter username and password stored in the system keychain; SSO needs an instance ID.",
+    "The tool count of 15 comes from webcenter/manifest.json in the repo; the manifest marks the package UNLICENSED and the repo has no licence file.",
+    "The transport is not named; it runs as a local Node extension, which implies stdio. The README also mentions a container image and a remote bundle.",
+    "Small project with 1 star; not affiliated with Esko."
+  ]
+}

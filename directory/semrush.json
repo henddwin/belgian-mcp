@@ -1,0 +1,29 @@
+{
+  "slug": "semrush",
+  "name": "Semrush MCP",
+  "software": "Semrush",
+  "vendor": "Semrush",
+  "category": "SEO",
+  "kind": "official",
+  "maintainer": "Semrush",
+  "endpoint": "https://mcp.semrush.com/v2/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.semrush.com/api/introduction/semrush-mcp",
+  "auth": "oauth",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Semrush is an SEO and competitor research tool that Belgian marketing agencies and in-house teams use.",
+  "summary": "An agent can pull Semrush SEO, keyword, backlink and traffic data from the user's subscription; requests use the same API units as direct API calls.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.semrush.com/api/v4/semrush-mcp/server-setup/",
+  "unverified": [
+    "OAuth is the default; an API key in 'Authorization: Apikey <key>' is the alternative.",
+    "Needs an eligible subscription; no extra MCP fee.",
+    "Access is assumed read-only; the opened pages do not state it."
+  ]
+}

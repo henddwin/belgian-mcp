@@ -1,0 +1,30 @@
+{
+  "slug": "zendesk-reminia",
+  "name": "reminia Zendesk MCP server",
+  "software": "Zendesk",
+  "vendor": "Zendesk",
+  "category": "Customer support",
+  "kind": "community",
+  "maintainer": "reminia",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "uv venv && uv pip install -e .",
+  "repo": "https://github.com/reminia/zendesk-mcp-server",
+  "docs": "https://github.com/reminia/zendesk-mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Zendesk is a helpdesk and ticketing tool that Belgian companies of all sizes use for customer service.",
+  "summary": "An agent can retrieve and manage Zendesk tickets and comments and read Help Center content, using each operator's own Zendesk OAuth authorization.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/reminia/zendesk-mcp-server",
+  "unverified": [
+    "No official general-purpose Zendesk MCP server was found on a Zendesk page.",
+    "The transport is not named in the excerpt read; it runs as a local Python package, which implies stdio.",
+    "API token authentication still works but is deprecated.",
+    "Tool count was not counted."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "miro",
+  "name": "Miro MCP server",
+  "software": "Miro",
+  "vendor": "Miro",
+  "category": "Whiteboards",
+  "kind": "official",
+  "maintainer": "Miro",
+  "endpoint": "https://mcp.miro.com/",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/miroapp/miro-ai",
+  "docs": "https://developers.miro.com/docs/miro-mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Miro is the online whiteboard Belgian teams use for workshops, planning and diagrams.",
+  "summary": "An agent can summarise and search boards, build boards, generate diagrams and act on comments, within the user's board permissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.miro.com/docs/connecting-to-miro-mcp",
+  "unverified": [
+    "Transport streamable-http is taken from the official MCP registry entry, not the Miro docs.",
+    "The server is team-specific: the user picks one Miro team during OAuth."
+  ]
+}

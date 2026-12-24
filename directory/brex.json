@@ -1,0 +1,29 @@
+{
+  "slug": "brex",
+  "name": "Brex MCP server",
+  "software": "Brex",
+  "vendor": "Brex",
+  "category": "Spend management and corporate cards",
+  "kind": "official",
+  "maintainer": "Brex",
+  "endpoint": "https://api.brex.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.brex.com/docs/mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 115,
+  "license": null,
+  "belgian_relevance": "Brex holds an EU payment institution licence and lists Belgium among the European countries where it offers local cards and payments.",
+  "summary": "An agent can read and manage Brex expenses, cards and limits, team, banking, bill pay, accounting and travel data (68 read and 47 write tools); card numbers and CVVs are not exposed.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.brex.com/docs/mcp",
+  "unverified": [
+    "In beta; an admin must accept the Developer API agreement and enable 'Brex in AI assistants'.",
+    "An admin API token can be used instead of OAuth.",
+    "Some tools need Bill Pay or Brex Travel, which not every account has, and whether these work for Belgian entities is not stated."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "digitalocean",
+  "name": "DigitalOcean MCP server",
+  "software": "DigitalOcean",
+  "vendor": "DigitalOcean",
+  "category": "Cloud hosting",
+  "kind": "official",
+  "maintainer": "DigitalOcean",
+  "endpoint": "https://mcp.digitalocean.com/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "npx @digitalocean/mcp --services apps,databases",
+  "repo": "https://github.com/digitalocean-labs/mcp-digitalocean",
+  "docs": "https://github.com/digitalocean-labs/mcp-digitalocean",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "DigitalOcean is a simple cloud host used by Belgian developers and small agencies, with an Amsterdam region.",
+  "summary": "An agent can manage apps, droplets, databases, volumes and other DigitalOcean resources.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/digitalocean-labs/mcp-digitalocean",
+  "unverified": [
+    "A personal access token works for local installs."
+  ]
+}

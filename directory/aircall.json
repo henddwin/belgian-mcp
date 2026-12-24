@@ -1,0 +1,29 @@
+{
+  "slug": "aircall",
+  "name": "Aircall MCP server",
+  "software": "Aircall",
+  "vendor": "Aircall",
+  "category": "Telephony",
+  "kind": "official",
+  "maintainer": "Aircall",
+  "endpoint": "https://mcp.aircall.io/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.aircall.io/docs/aircall-mcp-server-overview",
+  "auth": "oauth",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Aircall is a cloud phone system that Belgian sales and support teams use, with Belgian numbers and CRM integrations.",
+  "summary": "An agent can read calls from the last six months, transcriptions, summaries, sentiment, scorecards, users, teams, lines, tags and contacts; it cannot place calls or change data.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.aircall.io/docs/aircall-mcp-server-overview.md",
+  "unverified": [
+    "Transport is not named; clients need remote servers with OAuth sign-in.",
+    "Conversation intelligence needs the Aircall AI add-on; scorecards need AI Assist Pro.",
+    "Tool count is on a separate tools page that was not opened."
+  ]
+}

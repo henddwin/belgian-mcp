@@ -1,0 +1,28 @@
+{
+  "slug": "zapier",
+  "name": "Zapier MCP",
+  "software": "Zapier",
+  "vendor": "Zapier",
+  "category": "Automation",
+  "kind": "official",
+  "maintainer": "Zapier",
+  "endpoint": "https://mcp.zapier.com/api/v1/connect",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/zapier/mcp",
+  "docs": "https://docs.zapier.com/mcp/home",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Zapier is the most common no-code automation tool for connecting the SaaS apps Belgian SMEs use.",
+  "summary": "An agent can run actions in thousands of connected apps through Zapier, such as sending messages, creating tasks and updating records.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.zapier.com/mcp/home",
+  "unverified": [
+    "The endpoint is taken from the install links in the zapier/mcp README; the docs give it per client.",
+    "Tool calls are free for a limited time; priced actions use plan tasks."
+  ]
+}

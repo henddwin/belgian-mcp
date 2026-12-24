@@ -1,0 +1,29 @@
+{
+  "slug": "ebay",
+  "name": "eBay API MCP server",
+  "software": "eBay",
+  "vendor": "eBay",
+  "category": "Marketplace / e-commerce",
+  "kind": "official",
+  "maintainer": "eBay",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @ebay/npm-public-api-mcp",
+  "repo": "https://github.com/eBay/npm-public-api-mcp",
+  "docs": "https://github.com/eBay/npm-public-api-mcp",
+  "auth": "api-key",
+  "access": "read",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Belgian resellers and collectors sell abroad through eBay's European marketplaces.",
+  "summary": "An agent can discover and call eBay REST and GraphQL APIs in production with read-only GET requests and queries, using an application or user token.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/eBay/npm-public-api-mcp",
+  "unverified": [
+    "Needs EBAY_CLIENT_ID and EBAY_CLIENT_SECRET; user mode also needs a refresh token.",
+    "Sandbox is not supported in this release.",
+    "No tool count is given in the README."
+  ]
+}

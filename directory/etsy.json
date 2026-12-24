@@ -1,0 +1,29 @@
+{
+  "slug": "etsy",
+  "name": "Etsy Dev MCP server",
+  "software": "Etsy",
+  "vendor": "Etsy",
+  "category": "Marketplace / e-commerce",
+  "kind": "official",
+  "maintainer": "Etsy",
+  "endpoint": "https://mcp.api.etsycloud.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.etsy.com/documentation/mcp_server/devmcpserver",
+  "auth": "other",
+  "access": "read",
+  "tools": 7,
+  "license": null,
+  "belgian_relevance": "Belgian makers and small craft businesses sell handmade and vintage goods through Etsy.",
+  "summary": "An agent can look up Etsy Open API v3 endpoints, schemas, scopes and guides to help build an Etsy integration; it does not call the Etsy API or touch shop data.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.etsy.com/documentation/mcp_server/devmcpserver",
+  "unverified": [
+    "The page says five tools but lists seven.",
+    "The page does not say how the MCP server itself is authenticated; auth is recorded as other.",
+    "The config uses type http, assumed to be streamable HTTP."
+  ]
+}

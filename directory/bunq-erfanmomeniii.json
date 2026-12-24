@@ -1,0 +1,28 @@
+{
+  "slug": "bunq-erfanmomeniii",
+  "name": "ErfanMomeniii bunq MCP server",
+  "software": "bunq",
+  "vendor": "bunq",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "ErfanMomeniii",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx bunq-mcp-server --api-key=YOUR_BUNQ_API_KEY",
+  "repo": "https://github.com/ErfanMomeniii/bunq-mcp",
+  "docs": "https://github.com/ErfanMomeniii/bunq-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 14,
+  "license": "MIT",
+  "belgian_relevance": "bunq offers online business accounts to Belgian companies and freelancers through its Belgian site.",
+  "summary": "An agent can read the bunq user, accounts, payments, card transactions, events and payment requests, and can send payments, create draft payments for approval in the app and send payment requests.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/ErfanMomeniii/bunq-mcp",
+  "unverified": [
+    "The tool count of 14 is counted from the README tables (11 read, 3 write).",
+    "Two stars; last push 6 June 2026."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "linkedin-ads-danielpopamd",
+  "name": "danielpopamd LinkedIn Ads MCP server",
+  "software": "LinkedIn Ads",
+  "vendor": "LinkedIn",
+  "category": "Advertising",
+  "kind": "community",
+  "maintainer": "danielpopamd",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npm install",
+  "repo": "https://github.com/danielpopamd/linkedin-ads-mcp",
+  "docs": "https://github.com/danielpopamd/linkedin-ads-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 25,
+  "license": "MIT",
+  "belgian_relevance": "LinkedIn is the main B2B social network in Belgium, and B2B companies use LinkedIn Ads to reach decision makers.",
+  "summary": "An agent can read ad accounts, campaigns, creatives, audiences, conversions and analytics and create, update or delete campaigns after a one-time LinkedIn OAuth setup.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/danielpopamd/linkedin-ads-mcp",
+  "unverified": [
+    "The README says 25 tools.",
+    "Needs a LinkedIn developer app with Marketing API access.",
+    "No official LinkedIn MCP server was found.",
+    "The transport is not named in the excerpt read; local Node server implies stdio."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "slack",
+  "name": "Slack MCP server",
+  "software": "Slack",
+  "vendor": "Salesforce (Slack)",
+  "category": "Team chat",
+  "kind": "official",
+  "maintainer": "Slack",
+  "endpoint": "https://mcp.slack.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.slack.dev/ai/slack-mcp-server/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Slack is a common team chat tool in Belgian tech companies, agencies and scale-ups.",
+  "summary": "An agent can search and read messages, channels, files and canvases, and send or schedule messages, create canvases and lists, add reactions and upload files as the signed-in user.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.slack.dev/ai/slack-mcp-server/",
+  "unverified": [
+    "Only Slack Marketplace apps and internal apps can connect; DCR and SSE are not supported.",
+    "Workspace admins may have to approve MCP client apps.",
+    "No total tool count is given; the rate-limit table lists 30 tool types."
+  ]
+}

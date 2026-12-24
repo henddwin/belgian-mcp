@@ -1,0 +1,27 @@
+{
+  "slug": "bunq-docs",
+  "name": "bunq documentation MCP server",
+  "software": "bunq",
+  "vendor": "bunq",
+  "category": "Banking (API documentation)",
+  "kind": "official",
+  "maintainer": "bunq",
+  "endpoint": "https://doc.bunq.com/~gitbook/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://doc.bunq.com/getting-started/tools/documents-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "bunq offers online business accounts to Belgian companies and freelancers through its Belgian site.",
+  "summary": "An agent can search bunq's official API documentation for endpoints, authentication and error codes while building a bunq integration; it does not touch any account.",
+  "verified_on": "2026-12-24",
+  "source": "https://doc.bunq.com/getting-started/tools/documents-mcp",
+  "unverified": [
+    "The page does not state the auth or transport; the GitBook-hosted endpoint is assumed to need no sign-in and use HTTP."
+  ]
+}

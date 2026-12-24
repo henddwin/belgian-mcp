@@ -1,0 +1,29 @@
+{
+  "slug": "aws",
+  "name": "AWS MCP Server",
+  "software": "Amazon Web Services",
+  "vendor": "Amazon Web Services",
+  "category": "Cloud hosting",
+  "kind": "official",
+  "maintainer": "AWS",
+  "endpoint": "https://aws-mcp.us-east-1.api.aws/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "uvx mcp-proxy-for-aws@latest https://aws-mcp.us-east-1.api.aws/mcp",
+  "repo": "https://github.com/awslabs/mcp",
+  "docs": "https://docs.aws.amazon.com/aws-mcp/latest/userguide/what-is-mcp-server.html",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "AWS is a major cloud provider for Belgian companies, with EU regions such as Frankfurt and Paris.",
+  "summary": "An agent can call AWS APIs across services and read AWS documentation, with IAM permissions and CloudTrail logging.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/awslabs/mcp",
+  "unverified": [
+    "The README marks it as in preview.",
+    "Auth uses IAM credentials through the mcp-proxy-for-aws helper; exact flow not read.",
+    "awslabs/mcp also hosts many specialised local servers, several now deprecated."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "asana",
+  "name": "Asana MCP server",
+  "software": "Asana",
+  "vendor": "Asana",
+  "category": "Project management",
+  "kind": "official",
+  "maintainer": "Asana",
+  "endpoint": "https://mcp.asana.com/v2/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.asana.com/docs/using-asanas-mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Asana is a project and task tool used by Belgian marketing teams, agencies and SMEs.",
+  "summary": "An agent can read Asana data and create and manage tasks and projects as the signed-in user.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.asana.com/docs/using-asanas-mcp-server",
+  "unverified": [
+    "Some clients need a client ID and secret from the integration guide.",
+    "The beta SSE endpoint was deprecated with a shutdown date of 05/11/2026."
+  ]
+}

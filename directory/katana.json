@@ -1,0 +1,30 @@
+{
+  "slug": "katana",
+  "name": "Katana MCP server",
+  "software": "Katana Cloud Inventory",
+  "vendor": "Katana",
+  "category": "Inventory and manufacturing (MRP)",
+  "kind": "official",
+  "maintainer": "Katana",
+  "endpoint": "https://mcp.katanamrp.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://katanamrp.com/mcp/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Katana is cloud inventory and production software used by small manufacturers and D2C brands that sell through Shopify and WooCommerce, including in Belgium.",
+  "summary": "An agent can check stock and low-stock items, look up orders and open purchase orders, and create or update sales, purchase and manufacturing orders, stock transfers, adjustments and BOMs after the user confirms; it cannot delete.",
+  "verified_on": "2026-12-24",
+  "source": "https://katanamrp.com/mcp/",
+  "unverified": [
+    "The page says users sign in with their Katana account; the OAuth variant is not stated.",
+    "The transport is not named; streamable-http is assumed for a hosted URL.",
+    "Non-owner users need the 'Access to MCP' permission.",
+    "Belgian use is not confirmed on a primary source."
+  ]
+}

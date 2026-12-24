@@ -1,0 +1,28 @@
+{
+  "slug": "okta",
+  "name": "Okta MCP server",
+  "software": "Okta",
+  "vendor": "Okta",
+  "category": "Identity",
+  "kind": "official",
+  "maintainer": "Okta",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/okta/okta-mcp-server",
+  "docs": "https://github.com/okta/okta-mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Okta is the identity provider used by larger Belgian companies for single sign-on.",
+  "summary": "An agent can list, create, update and deactivate users and manage groups and other objects in an Okta tenant; tools load based on the OAuth scopes granted.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/okta/okta-mcp-server",
+  "unverified": [
+    "Install is from a git clone or a Docker image; the exact command was not copied.",
+    "Write tools depend on the granted OKTA_SCOPES."
+  ]
+}

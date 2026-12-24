@@ -1,0 +1,28 @@
+{
+  "slug": "factorial",
+  "name": "Factorial MCP server",
+  "software": "Factorial",
+  "vendor": "Factorial",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "Factorial",
+  "endpoint": "https://mcp.factorialhr.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://apidoc.factorialhr.com/docs/mcp-server",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Factorial is an HR tool for time tracking, leave and employee records that Belgian SMEs use next to their social secretariat.",
+  "summary": "An agent can clock in and out, view and create tasks, view leave and request time off and look up colleagues, with the permissions of the signed-in Factorial user.",
+  "verified_on": "2026-12-24",
+  "source": "https://apidoc.factorialhr.com/docs/mcp-server",
+  "unverified": [
+    "No tool count is published.",
+    "Use by Belgian companies is not stated on Factorial's page."
+  ]
+}

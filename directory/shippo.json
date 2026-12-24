@@ -1,0 +1,31 @@
+{
+  "slug": "shippo",
+  "name": "Shippo MCP server",
+  "software": "Shippo",
+  "vendor": "Shippo",
+  "category": "Shipping",
+  "kind": "official",
+  "maintainer": "Shippo",
+  "endpoint": "https://mcp.shippo.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/goshippo/ai",
+  "docs": "https://docs.goshippo.com/guides/mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Shippo is a multi-carrier shipping tool that some Belgian webshops shipping to the US and UK use for labels and rates.",
+  "summary": "An agent can compare carrier rates, buy shipping labels, track parcels, validate addresses, handle customs data and process batches on the user's Shippo account.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.goshippo.com/guides/mcp-server",
+  "unverified": [
+    "Belgian use is not confirmed on a primary source.",
+    "Streamable HTTP is stated in the goshippo/ai README, not on the docs page.",
+    "The MIT licence applies to the goshippo/ai skills repo, not to the hosted server.",
+    "An older docs page describes a local npx @shippo/shippo-mcp setup with an API key.",
+    "No tool count is published."
+  ]
+}

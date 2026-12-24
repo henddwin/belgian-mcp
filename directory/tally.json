@@ -1,0 +1,30 @@
+{
+  "slug": "tally",
+  "name": "Tally MCP server",
+  "software": "Tally",
+  "vendor": "Tally",
+  "category": "Forms and surveys",
+  "kind": "official",
+  "maintainer": "Tally",
+  "endpoint": "https://api.tally.so/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "claude mcp add tally --transport http https://api.tally.so/mcp",
+  "repo": null,
+  "docs": "https://developers.tally.so/api-reference/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Tally is a European form builder with a generous free plan that Belgian small businesses and associations use.",
+  "summary": "An agent can create forms from a description, edit and publish live forms, list and filter forms, and retrieve and analyse submissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.tally.so/api-reference/mcp.md",
+  "unverified": [
+    "In beta and subject to change.",
+    "OAuth recommended; an API key in the Authorization header is the alternative.",
+    "The docs mention deleting forms and submissions while a search summary of Tally's FAQ says it cannot delete; not resolved.",
+    "Tool count is not stated."
+  ]
+}

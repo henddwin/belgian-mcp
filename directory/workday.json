@@ -1,0 +1,29 @@
+{
+  "slug": "workday",
+  "name": "Workday MCP server",
+  "software": "Workday",
+  "vendor": "Workday",
+  "category": "HR",
+  "kind": "official",
+  "maintainer": "Workday",
+  "endpoint": "https://us.agent.workday.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://doc.workday.com/admin-guide/en-us/workday-ai/agents/external-agents/connect-an-external-agent-with-workday-mcp.html",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Large employers in Belgium run HR, payroll and finance on Workday, often next to a local social secretariat.",
+  "summary": "A registered external agent can call the agent-ready Workday tools that the tenant has registered, using an Agent System User token through Workday's regional Agent Gateway.",
+  "verified_on": "2026-12-24",
+  "source": "https://doc.workday.com/admin-guide/en-us/workday-ai/agents/external-agents/connect-an-external-agent-with-workday-mcp.html",
+  "unverified": [
+    "Workday says this is for Extend Professional customers only; MSA customers enable it through Innovation Services.",
+    "The US endpoint is the documented example; other regions use https://{agentGatewayRegionEndpoint}/{tenantName}/mcp. An EU region URL was not confirmed.",
+    "Read or write depends on the tools registered in the tenant; the transport is described as JSON-RPC over HTTP POST."
+  ]
+}

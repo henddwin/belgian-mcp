@@ -1,0 +1,29 @@
+{
+  "slug": "help-scout",
+  "name": "Help Scout MCP",
+  "software": "Help Scout",
+  "vendor": "Help Scout",
+  "category": "Customer support",
+  "kind": "official",
+  "maintainer": "Help Scout",
+  "endpoint": "https://mcp.helpscout.net/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Help Scout is a shared inbox and help centre tool used by Belgian SMEs for email customer support.",
+  "summary": "An agent can search and summarise conversations, customers, mailbox data, reports (Plus or Pro) and Docs content with the connecting user's permissions; it cannot create, send, edit or delete data.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports",
+  "unverified": [
+    "Requires a plan with API access (Standard, Plus or Pro); Docs tools need a Docs API key.",
+    "The connector registers itself, which implies DCR.",
+    "Accounts from the beta may have different (write) behaviour, per the article's Limitations section (not read)."
+  ]
+}

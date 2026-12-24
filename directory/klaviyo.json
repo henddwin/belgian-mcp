@@ -1,0 +1,29 @@
+{
+  "slug": "klaviyo",
+  "name": "Klaviyo MCP server",
+  "software": "Klaviyo",
+  "vendor": "Klaviyo",
+  "category": "Email and SMS marketing",
+  "kind": "official",
+  "maintainer": "Klaviyo",
+  "endpoint": "https://mcp.klaviyo.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "uvx klaviyo-mcp-server@latest",
+  "repo": null,
+  "docs": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+  "auth": "oauth-cimd",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Klaviyo is the email and SMS marketing platform that many Belgian webshops on Shopify and WooCommerce use.",
+  "summary": "An agent can work with Klaviyo account data such as profiles, lists, segments, campaigns, flows and reporting; adding read-only=true to the URL disables all write tools.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server.md",
+  "unverified": [
+    "OAuth supports CIMD (recommended) and DCR; the local server uses a private API key.",
+    "The remote server needs an Owner, Admin, Manager or custom role with Integrations permission; an Admin approves the app first.",
+    "Tool count and licence are not stated; the list of data areas is inferred from the tools page title, not opened."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "hootsuite",
+  "name": "Hootsuite MCP servers",
+  "software": "Hootsuite",
+  "vendor": "Hootsuite",
+  "category": "Social media management",
+  "kind": "official",
+  "maintainer": "Hootsuite",
+  "endpoint": "https://mcp.hootsuite.com/perch",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.hootsuite.com/integrations/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Hootsuite is a social media management tool that Belgian marketing teams and agencies use to plan posts and handle social inboxes.",
+  "summary": "An agent can plan and draft posts (Perch), triage the social inbox (Nest), and get listening insights (Lumen, Parliament) from the user's Hootsuite account.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.hootsuite.com/integrations/mcp",
+  "unverified": [
+    "There are four servers: mcp.hootsuite.com/perch, /nest, /lumen and /parliament; only Perch is used as the endpoint here.",
+    "Transport and auth are not named; sign-in with a Hootsuite account implies OAuth.",
+    "Write access is inferred from post planning; tool counts are not stated.",
+    "Transport confirmed by probing the endpoint on 2026-12-24: a POST returns 401 with MCP OAuth protected-resource metadata."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "crisp",
+  "name": "Crisp MCP Server",
+  "software": "Crisp",
+  "vendor": "Crisp",
+  "category": "Customer support",
+  "kind": "official",
+  "maintainer": "Crisp",
+  "endpoint": "https://api.crisp.chat/mcp/",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.crisp.chat/guides/mcp-server/",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Crisp is a French live chat and shared inbox tool that Belgian webshops and SMEs put on their websites.",
+  "summary": "An agent can read Crisp workspace data and perform actions such as managing the inbox, changing conversation state, sending messages and updating the CRM.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.crisp.chat/guides/mcp-server/quickstart/",
+  "unverified": [
+    "Uses a Crisp MCP server token as Bearer header or ?token= parameter; some listed apps connect without a token.",
+    "The docs navigation labels it 'MCP Server (Beta)'.",
+    "Tool count is not stated."
+  ]
+}

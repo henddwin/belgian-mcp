@@ -1,0 +1,30 @@
+{
+  "slug": "akeneo",
+  "name": "Akeneo MCP server",
+  "software": "Akeneo PIM",
+  "vendor": "Akeneo",
+  "category": "Product information management (PIM)",
+  "kind": "official",
+  "maintainer": "Akeneo",
+  "endpoint": "https://server.mcp.akeneo.cloud/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://api.akeneo.com/mcp/getting-started.html",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Akeneo PIM is used by Belgian manufacturers, wholesalers and retailers to manage product data for webshops and marketplaces.",
+  "summary": "An agent can retrieve products, families and attributes from an Akeneo PIM SaaS instance and, if the API user is allowed to, edit product data.",
+  "verified_on": "2026-12-24",
+  "source": "https://api.akeneo.com/mcp/getting-started.html",
+  "unverified": [
+    "Credentials are sent as X-Akeneo-API-URL, X-Akeneo-Client-ID, X-Akeneo-Client-Secret, X-Akeneo-Username and X-Akeneo-Password headers.",
+    "Availability depends on the Akeneo package; other Akeneo pages called it invitation-only.",
+    "Belgian use is not confirmed on a primary source.",
+    "No tool count is given on the getting-started page."
+  ]
+}

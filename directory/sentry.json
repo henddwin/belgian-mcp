@@ -1,0 +1,30 @@
+{
+  "slug": "sentry",
+  "name": "Sentry MCP server",
+  "software": "Sentry",
+  "vendor": "Sentry",
+  "category": "Error monitoring",
+  "kind": "official",
+  "maintainer": "Sentry",
+  "endpoint": "https://mcp.sentry.dev/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "npx @sentry/mcp-server",
+  "repo": "https://github.com/getsentry/toolkit",
+  "docs": "https://github.com/getsentry/toolkit",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Sentry is the error tracking tool used by many Belgian software teams.",
+  "summary": "An agent can search and read issues, events and projects in Sentry and help triage errors.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/getsentry/toolkit",
+  "unverified": [
+    "The old getsentry/sentry-mcp repo now redirects to getsentry/toolkit.",
+    "GitHub reports the licence as NOASSERTION.",
+    "Write actions were not confirmed tool by tool."
+  ]
+}

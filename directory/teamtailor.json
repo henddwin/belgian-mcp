@@ -1,0 +1,28 @@
+{
+  "slug": "teamtailor",
+  "name": "Teamtailor MCP server",
+  "software": "Teamtailor",
+  "vendor": "Teamtailor",
+  "category": "Recruiting",
+  "kind": "official",
+  "maintainer": "Teamtailor",
+  "endpoint": "https://mcp.teamtailor.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://support.teamtailor.com/en/articles/15842409-connect-an-ai-assistant-to-teamtailor-using-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 49,
+  "license": null,
+  "belgian_relevance": "Teamtailor is an applicant tracking system and career-site builder used by many Belgian employers.",
+  "summary": "An agent can read jobs, candidates, applications, scorecards, meetings and transcripts, create candidates, move applications between stages, add comments, tags and todos, and remove job questions or tags.",
+  "verified_on": "2026-12-24",
+  "source": "https://support.teamtailor.com/en/articles/15842409-connect-an-ai-assistant-to-teamtailor-using-mcp",
+  "unverified": [
+    "A Company Admin must turn MCP on as an add-on; every role gets read access by default.",
+    "The transport is not named."
+  ]
+}

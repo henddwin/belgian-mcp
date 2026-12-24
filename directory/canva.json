@@ -1,0 +1,28 @@
+{
+  "slug": "canva",
+  "name": "Canva MCP server",
+  "software": "Canva",
+  "vendor": "Canva",
+  "category": "Design",
+  "kind": "official",
+  "maintainer": "Canva",
+  "endpoint": "https://mcp.canva.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.canva.dev/docs/mcp/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Canva is the design tool many Belgian SMEs and marketing teams use for social posts, flyers and presentations.",
+  "summary": "An agent can search, create, edit and export designs, upload assets, manage folders and comment.",
+  "verified_on": "2026-12-24",
+  "source": "https://mcp.canva.com/.well-known/oauth-protected-resource/mcp",
+  "unverified": [
+    "The endpoint and transport come from the official MCP registry and the server's OAuth metadata; Canva's help page for setup returned 403.",
+    "Plan restrictions were not found."
+  ]
+}

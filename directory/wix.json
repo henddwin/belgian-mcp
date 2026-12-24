@@ -1,0 +1,30 @@
+{
+  "slug": "wix",
+  "name": "Wix MCP server",
+  "software": "Wix",
+  "vendor": "Wix",
+  "category": "Website builder / e-commerce",
+  "kind": "official",
+  "maintainer": "Wix",
+  "endpoint": "https://mcp.wix.com/mcp",
+  "transport": [
+    "streamable-http",
+    "sse"
+  ],
+  "install": null,
+  "repo": "https://github.com/wix/wix-mcp",
+  "docs": "https://dev.wix.com/docs/api-reference/articles/ai-tools/wix-mcp/about-the-wix-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Wix is a common website and small webshop builder for Belgian freelancers, shops and restaurants.",
+  "summary": "An agent can search Wix documentation, write Wix code, run REST API calls on the user's sites, create sites from templates, publish them and upload media.",
+  "verified_on": "2026-12-24",
+  "source": "https://dev.wix.com/docs/api-reference/articles/ai-tools/wix-mcp/about-the-wix-mcp",
+  "unverified": [
+    "By default the agent signs in to the Wix account; an API key plus wix-account-id header is the alternative.",
+    "The docs list type http or sse; the OAuth variant (DCR or CIMD) is not stated.",
+    "No tool count; the public repo holds only a README and has no licence file."
+  ]
+}

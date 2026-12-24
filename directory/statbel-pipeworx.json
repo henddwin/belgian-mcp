@@ -1,0 +1,31 @@
+{
+  "slug": "statbel-pipeworx",
+  "name": "Statbel MCP (Pipeworx)",
+  "software": "Statbel (be.STAT)",
+  "vendor": "Statbel",
+  "category": "Statistics",
+  "kind": "community",
+  "maintainer": "Pipeworx",
+  "endpoint": "https://gateway.pipeworx.io/statbel-be/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/pipeworx-io/mcp-statbel-be",
+  "docs": "https://github.com/pipeworx-io/mcp-statbel-be",
+  "auth": "none",
+  "access": "read",
+  "tools": 4,
+  "license": "MIT",
+  "belgian_relevance": "Statbel is the Belgian statistical office, and its be.STAT tables on prices, population, real estate and businesses are the reference figures for Belgium.",
+  "summary": "An agent can list and search Statbel be.STAT views and datasets and read their multilingual metadata.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/pipeworx-io/mcp-statbel-be",
+  "unverified": [
+    "The endpoint also lists about 30 shared Pipeworx meta-tools next to the 4 Statbel tools.",
+    "Pipeworx calls it unofficial; the npm package is a local stdio bridge to the hosted gateway.",
+    "The tools return view and dataset metadata; fetching the figures themselves was not confirmed.",
+    "No official Statbel MCP server was found."
+  ]
+}

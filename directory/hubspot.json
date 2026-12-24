@@ -1,0 +1,29 @@
+{
+  "slug": "hubspot",
+  "name": "HubSpot remote MCP server",
+  "software": "HubSpot",
+  "vendor": "HubSpot",
+  "category": "CRM",
+  "kind": "official",
+  "maintainer": "HubSpot",
+  "endpoint": "https://mcp.hubspot.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.hubspot.com/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "HubSpot is a CRM, marketing and sales platform that many Belgian SMEs and agencies use for contacts, deals and email marketing.",
+  "summary": "An agent can search and read CRM records, conversations, analytics and users, and create or update records, activities, marketing content, pipelines, properties and segments within the signed-in user's HubSpot permissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.hubspot.com/mcp",
+  "unverified": [
+    "The page names the transport only as a 'hosted endpoint'; streamable HTTP is assumed.",
+    "OAuth with PKCE via an MCP connector created in HubSpot (client ID and secret); DCR is not mentioned.",
+    "No tool count is given; properties marked as Sensitive Data are excluded."
+  ]
+}

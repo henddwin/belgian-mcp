@@ -1,0 +1,28 @@
+{
+  "slug": "bitwarden",
+  "name": "Bitwarden MCP server",
+  "software": "Bitwarden",
+  "vendor": "Bitwarden",
+  "category": "Password management",
+  "kind": "official",
+  "maintainer": "Bitwarden",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @bitwarden/mcp-server",
+  "repo": "https://github.com/bitwarden/mcp-server",
+  "docs": "https://github.com/bitwarden/mcp-server",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "GPL-3.0",
+  "belgian_relevance": "Bitwarden is an open-source password manager used by Belgian SMEs and IT providers.",
+  "summary": "An agent can read, create, change and delete vault items and run organisation admin tasks through the Bitwarden CLI.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/bitwarden/mcp-server",
+  "unverified": [
+    "Needs the Bitwarden CLI and a session token (BW_SESSION).",
+    "The README warns that it can expose vault contents to the AI."
+  ]
+}

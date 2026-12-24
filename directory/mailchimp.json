@@ -1,0 +1,28 @@
+{
+  "slug": "mailchimp",
+  "name": "Mailchimp MCP server",
+  "software": "Mailchimp",
+  "vendor": "Intuit Mailchimp",
+  "category": "Email marketing",
+  "kind": "official",
+  "maintainer": "Mailchimp",
+  "endpoint": "https://mcp.mailchimp.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://mailchimp.com/developer/mcp/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Mailchimp is one of the most used newsletter and email marketing tools among Belgian small businesses and associations.",
+  "summary": "An agent can read campaign performance, audiences, contacts and connected store data, and with Write and Send turned on at sign-in, draft, schedule and send campaigns after a preview and confirmation.",
+  "verified_on": "2026-12-24",
+  "source": "https://mailchimp.com/developer/mcp/guides/connect.md",
+  "unverified": [
+    "Read is on by default; Write and Send must be granted at sign-in and are capped by the user's Mailchimp role.",
+    "Tool count is not stated on the opened pages."
+  ]
+}

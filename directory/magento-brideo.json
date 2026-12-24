@@ -1,0 +1,30 @@
+{
+  "slug": "magento-brideo",
+  "name": "brideo Magento MCP connector",
+  "software": "Magento / Adobe Commerce",
+  "vendor": "Adobe",
+  "category": "E-commerce platform",
+  "kind": "community",
+  "maintainer": "brideo",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "Install as a Magento 2 module; run locally with bin/magento mcp:serve or expose https://<store>/mcp",
+  "repo": "https://github.com/brideo/magento-mcp",
+  "docs": "https://github.com/brideo/magento-mcp",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Magento (Adobe Commerce) runs many of the larger Belgian webshops and B2B portals.",
+  "summary": "An agent can run read-only GraphQL queries on products, categories, customers and orders in a Magento 2 store, locally or as a remote connector.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/brideo/magento-mcp",
+  "unverified": [
+    "The HTTP transport uses OAuth 2.1 with DCR and PKCE; stdio needs no auth.",
+    "Small project (2 stars); last push September 2026.",
+    "No official Adobe MCP server for Commerce was found."
+  ]
+}

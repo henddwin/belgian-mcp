@@ -1,0 +1,30 @@
+{
+  "slug": "settlemint",
+  "name": "SettleMint SDK MCP server",
+  "software": "SettleMint",
+  "vendor": "SettleMint",
+  "category": "Blockchain platform (developer tools)",
+  "kind": "official",
+  "maintainer": "SettleMint",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @settlemint/sdk-mcp@latest --path=<project folder> --pat=<personal access token>",
+  "repo": "https://github.com/settlemint/sdk",
+  "docs": "https://github.com/settlemint/sdk/blob/main/sdk/mcp/README.md",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "FSL-1.1-MIT",
+  "belgian_relevance": "SettleMint is a blockchain development platform established in 2016 in Leuven, Belgium, according to the EU CORDIS project record.",
+  "summary": "An agent can work with the SettleMint platform and a deployed use case from an AI editor, such as reading blockchain and smart contract state and helping with project setup.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.npmjs.com/package/@settlemint/sdk-mcp",
+  "unverified": [
+    "The README describes capabilities in general terms and does not list the tools; a third-party page claims 55 tools.",
+    "Read-write is based on the README saying the agent can trigger transactions and update records.",
+    "The transport is not named; it runs as a local npx command, which implies stdio.",
+    "SettleMint also documents a separate Block Explorer MCP based on Blockscout, not covered here."
+  ]
+}

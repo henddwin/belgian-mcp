@@ -1,0 +1,29 @@
+{
+  "slug": "atlassian",
+  "name": "Atlassian Rovo MCP server",
+  "software": "Jira and Confluence",
+  "vendor": "Atlassian",
+  "category": "Project management",
+  "kind": "official",
+  "maintainer": "Atlassian",
+  "endpoint": "https://mcp.atlassian.com/v2/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/atlassian/atlassian-mcp-server",
+  "docs": "https://support.atlassian.com/security-and-access-policies/docs/understand-atlassian-rovo-mcp-server/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Jira and Confluence are the standard issue tracker and wiki in Belgian software teams and IT departments.",
+  "summary": "An agent can search, read, create and update Jira issues and Confluence pages, and reach Jira Service Management, Bitbucket, Compass and Loom data the user can access.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/atlassian/atlassian-mcp-server",
+  "unverified": [
+    "The README badge says OAuth 2.1 or API token; API token setup was not read.",
+    "Older v1 endpoints (/v1/sse, /v1/mcp) are still mentioned in the README.",
+    "Write actions per product were not confirmed tool by tool."
+  ]
+}

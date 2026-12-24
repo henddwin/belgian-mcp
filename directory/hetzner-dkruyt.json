@@ -1,0 +1,29 @@
+{
+  "slug": "hetzner-dkruyt",
+  "name": "dkruyt Hetzner Cloud MCP server",
+  "software": "Hetzner Cloud",
+  "vendor": "Hetzner",
+  "category": "Cloud hosting",
+  "kind": "community",
+  "maintainer": "dkruyt",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "pip install git+https://github.com/dkruyt/mcp-hetzner.git",
+  "repo": "https://github.com/dkruyt/mcp-hetzner",
+  "docs": "https://github.com/dkruyt/mcp-hetzner",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Hetzner is a low-cost German cloud and server host used by Belgian developers and agencies for EU hosting.",
+  "summary": "An agent can manage Hetzner Cloud resources through structured functions, using an HCLOUD_TOKEN API token.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/dkruyt/mcp-hetzner",
+  "unverified": [
+    "Last commit April 2025.",
+    "Individual tools were not checked.",
+    "No official Hetzner MCP server was found."
+  ]
+}

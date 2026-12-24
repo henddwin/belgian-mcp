@@ -1,0 +1,28 @@
+{
+  "slug": "google-cloud",
+  "name": "gcloud MCP server",
+  "software": "Google Cloud",
+  "vendor": "Google",
+  "category": "Cloud hosting",
+  "kind": "official",
+  "maintainer": "Google",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @google-cloud/gcloud-mcp",
+  "repo": "https://github.com/googleapis/gcloud-mcp",
+  "docs": "https://github.com/googleapis/gcloud-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Google Cloud runs a data centre region in Belgium (St. Ghislain) and is used by Belgian companies for hosting and data.",
+  "summary": "An agent can run gcloud CLI commands against the user's Google Cloud projects.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/googleapis/gcloud-mcp",
+  "unverified": [
+    "Uses the local gcloud login.",
+    "Google also offers managed remote MCP servers for some Cloud products; not checked."
+  ]
+}

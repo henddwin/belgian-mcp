@@ -1,0 +1,29 @@
+{
+  "slug": "apollo",
+  "name": "Apollo MCP",
+  "software": "Apollo.io",
+  "vendor": "Apollo.io",
+  "category": "Sales prospecting",
+  "kind": "official",
+  "maintainer": "Apollo.io",
+  "endpoint": "https://mcp.apollo.io/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "claude mcp add --transport http apollo https://mcp.apollo.io/mcp",
+  "repo": "https://github.com/apolloio/apollo-mcp-plugin",
+  "docs": "https://docs.apollo.io/docs/apollo-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Apollo.io is a B2B contact database and outreach tool that Belgian sales teams use to find and contact prospects.",
+  "summary": "An agent can find prospects, research companies, enrich contacts and manage outreach such as sequences through the user's Apollo account, using credits for actions like enrichment.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.apollo.io/docs/apollo-mcp.md",
+  "unverified": [
+    "Works on all plans including free; headless clients use a master API key in the X-Api-Key header.",
+    "Apollo prohibits model training with Apollo MCP.",
+    "Tool count and the plugin repo's licence were not checked."
+  ]
+}

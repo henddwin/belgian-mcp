@@ -1,0 +1,29 @@
+{
+  "slug": "zoom",
+  "name": "Zoom MCP server",
+  "software": "Zoom",
+  "vendor": "Zoom",
+  "category": "Video meetings",
+  "kind": "official",
+  "maintainer": "Zoom",
+  "endpoint": "https://mcp.zoom.us/mcp/zoom/streamable",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.zoom.us/docs/mcp/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Zoom is a common video meeting tool in Belgian companies next to Microsoft Teams.",
+  "summary": "An agent can work with Zoom Workplace data such as meetings, chat, calendar, clips, whiteboards and Docs, within the scopes granted.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.zoom.us/docs/mcp/",
+  "unverified": [
+    "Needs a manually registered General OAuth app; DCR and CIMD are not supported.",
+    "Needs a Zoom account with admin or developer rights and licences for the products used.",
+    "Which tools are read or write was not confirmed."
+  ]
+}

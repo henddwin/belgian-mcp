@@ -1,0 +1,28 @@
+{
+  "slug": "clickup",
+  "name": "ClickUp MCP server",
+  "software": "ClickUp",
+  "vendor": "ClickUp",
+  "category": "Project management",
+  "kind": "official",
+  "maintainer": "ClickUp",
+  "endpoint": "https://mcp.clickup.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+  "auth": "oauth-cimd",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "ClickUp is a task and project tool used by Belgian agencies and small teams.",
+  "summary": "An agent can create and update tasks, log time and post comments and chat messages; there are no delete tools.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+  "unverified": [
+    "Dynamic client registration is also supported; personal API keys are not.",
+    "Without the Everything AI add-on, calls are capped per person per 24 hours (100 on Free Forever up to 25,000 on Enterprise Plus)."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "postnl-bartwaardenburg",
+  "name": "BartWaardenburg PostNL MCP server",
+  "software": "PostNL",
+  "vendor": "PostNL",
+  "category": "Shipping / carrier",
+  "kind": "community",
+  "maintainer": "BartWaardenburg",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx postnl-mcp",
+  "repo": "https://github.com/BartWaardenburg/postnl-mcp",
+  "docs": "https://github.com/BartWaardenburg/postnl-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 7,
+  "license": "MIT",
+  "belgian_relevance": "PostNL delivers parcels in Belgium and many Belgian webshops ship with it alongside bpost.",
+  "summary": "An agent can create PostNL shipments, generate barcodes, track parcels, calculate delivery dates and find pickup locations.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/BartWaardenburg/postnl-mcp",
+  "unverified": [
+    "Needs POSTNL_API_KEY, POSTNL_CUSTOMER_CODE and POSTNL_CUSTOMER_NUMBER.",
+    "No stars yet; last push November 2026.",
+    "No official PostNL MCP server was found."
+  ]
+}
