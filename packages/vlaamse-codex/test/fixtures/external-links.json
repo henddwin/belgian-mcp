@@ -1,0 +1,14 @@
+{
+ "TotaalAantal": 1,
+ "ResultatenLijst": [
+  {
+   "Href": "https://www.const-court.be/public/n/2099/2099-001n.pdf",
+   "Type": "Grondwettelijk hof",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001/ExterneLinks/9900001"
+   },
+   "Id": 9900001
+  }
+ ]
+}

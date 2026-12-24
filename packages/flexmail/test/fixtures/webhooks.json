@@ -1,0 +1,18 @@
+{
+  "_embedded": {
+    "item": [
+      {
+        "id": "0b3f7a52-1c1d-4e5f-9a6b-2d3c4e5f6a7b",
+        "event_name": "contact.created",
+        "target_url": "https://example.org/webhook-receiver",
+        "verification_token": "4b57fg1ck4i2",
+        "enabled": true,
+        "_links": {
+          "self": {
+            "href": "/webhooks/0b3f7a52-1c1d-4e5f-9a6b-2d3c4e5f6a7b"
+          }
+        }
+      }
+    ]
+  }
+}

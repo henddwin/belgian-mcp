@@ -1,0 +1,44 @@
+{
+  "name": "@belgian-mcp/bpost",
+  "version": "0.1.0",
+  "description": "MCP server for bpost parcels: Shipping Manager orders and labels, Track & Trace, pick-up points and address validation. Read-only by default. stdio and streamable HTTP.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/http.js",
+  "bin": {
+    "belgian-mcp-bpost": "dist/stdio.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "AGENTS.md",
+    "mcp.json",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": ["mcp", "model-context-protocol", "bpost", "shipping", "parcels", "belgium"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/http.js",
+    "start:stdio": "node dist/stdio.js",
+    "dev": "tsx src/http.ts",
+    "dev:stdio": "tsx src/stdio.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.1.0",
+    "fast-xml-parser": "^5.3.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

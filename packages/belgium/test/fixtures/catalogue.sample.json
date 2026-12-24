@@ -1,0 +1,17 @@
+{
+ "generatedAt": "2026-12-24T00:00:00.000Z",
+ "entries": [
+  { "slug": "yuki", "name": "Yuki", "category": "Accounting", "site": "https://www.yuki.be", "status": "server",
+    "auth": "API key (webservice access key)", "summary": "Read a company's Yuki bookkeeping.",
+    "tools": [{ "name": "yuki_list_open_receivables", "summary": "Unpaid sales invoices.", "write": false }],
+    "path": "packages/yuki" },
+  { "slug": "teamleader", "name": "Teamleader", "category": "CRM, quotes, invoicing", "status": "server",
+    "auth": "OAuth 2.0", "summary": "Read deals, quotes and invoices.", "package": "@belgian-mcp/teamleader",
+    "docs": "https://developer.focus.teamleader.eu/docs/api",
+    "tools": [{ "name": "teamleader_list_deals", "summary": "Deals.", "write": false },
+              { "name": "teamleader_create_note", "summary": "Writes: a note.", "write": true }],
+    "path": "packages/teamleader" },
+  { "slug": "peppol", "name": "Peppol e-invoicing", "category": "E-invoicing", "status": "guide",
+    "auth": "Via an access point", "summary": "Send and receive structured invoices.", "tools": [], "path": "guides/peppol.md" }
+ ]
+}

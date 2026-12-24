@@ -1,0 +1,27 @@
+{
+  "slug": "bancontact-payconiq",
+  "name": "Bancontact Payconiq (Bancontact Pro)",
+  "category": "Payments",
+  "site": "https://www.bancontact.com/en/professional/what-is-bancontact-pro",
+  "status": "server",
+  "auth": "API key per product (Bearer); payouts and refunds need signed requests (JWS, ES256)",
+  "summary": "Check whether a customer paid by Bancontact QR code, total what came in per day, reconcile payouts with the bank statement and build invoice QR links; optionally create, cancel and refund payments.",
+  "tools": [
+    { "name": "bancontact_payconiq_get_connection_status", "summary": "Tests the key and shows environment, merchant, and whether writes and signed requests are set up. Use first.", "write": false },
+    { "name": "bancontact_payconiq_get_payment", "summary": "One payment: status, amount, reference, payer first name and masked IBAN, QR and deeplink.", "write": false },
+    { "name": "bancontact_payconiq_search_payments", "summary": "One page of payments, newest first, filtered by period, status and reference.", "write": false },
+    { "name": "bancontact_payconiq_summarize_payments", "summary": "Totals for a period: count and amount per status, amount collected, breakdown per Belgian day.", "write": false },
+    { "name": "bancontact_payconiq_check_reference_paid", "summary": "Whether an invoice or order reference has a succeeded payment, with every attempt.", "write": false },
+    { "name": "bancontact_payconiq_get_refund_iban", "summary": "The payer's full IBAN for a manual refund by bank transfer. Moves no money.", "write": false },
+    { "name": "bancontact_payconiq_build_qr_link", "summary": "Builds the payment link and QR image link for an invoice, receipt or top-up. No API call.", "write": false },
+    { "name": "bancontact_payconiq_list_payouts", "summary": "Payouts to the merchant's bank account on one date, with totals. Needs signed requests (JWS signing unverified against the live API).", "write": false },
+    { "name": "bancontact_payconiq_list_payout_payments", "summary": "The payments inside a payout or a date range of up to 30 days. Needs signed requests (JWS signing unverified against the live API).", "write": false },
+    { "name": "bancontact_payconiq_list_payout_refunds", "summary": "The refunds deducted from a payout or in a date range. Needs signed requests (JWS signing unverified against the live API).", "write": false },
+    { "name": "bancontact_payconiq_get_refund", "summary": "Status and amount of one refund. Needs signed requests (JWS signing unverified against the live API).", "write": false },
+    { "name": "bancontact_payconiq_create_payment", "summary": "Create a payment request and get its QR code and deeplink.", "write": true },
+    { "name": "bancontact_payconiq_create_pos_payment", "summary": "Send an amount to a static QR sticker at one till.", "write": true },
+    { "name": "bancontact_payconiq_cancel_payment", "summary": "Cancel a payment request that is still pending.", "write": true },
+    { "name": "bancontact_payconiq_acknowledge_payment", "summary": "Accept a payment waiting for merchant acknowledgement (void flow).", "write": true },
+    { "name": "bancontact_payconiq_create_refund", "summary": "Send money back for a succeeded payment. Needs signed requests (JWS signing unverified against the live API).", "write": true }
+  ]
+}

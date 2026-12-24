@@ -1,0 +1,7 @@
+{
+  "Entries": [
+    { "id": 4692115, "contractId": 3408156, "ct": 3764, "subscriptionId": 230863, "mndtId": "EXAMPLE-AI3I", "amount": 623.0, "msg": "Bike", "place": null, "ref": "F7B2F7F3910D4B139AE2A3D7C20677E4", "date": "2024-08-27T08:26:19Z", "final": true, "state": "PAID", "bkdate": "2024-08-23", "lastupdate": "2024-08-23T08:40:01Z", "collection": 51014 },
+    { "id": 4692116, "contractId": 3408152, "ct": 3764, "subscriptionId": 230858, "mndtId": "EXAMPLE-AGPWU", "amount": 849.0, "msg": "Gloves", "place": null, "ref": "079D43896FA44CEC809222C54402B66C", "date": "2024-08-27T08:26:19Z", "final": true, "state": "PAID", "bkdate": "2024-08-23", "lastupdate": "2024-08-23T08:40:01Z", "collection": 51014 }
+  ],
+  "_links": { "self": "/creditor/transaction/query?fromId=4692115", "next": "/creditor/transaction/query?fromId=4692119" }
+}

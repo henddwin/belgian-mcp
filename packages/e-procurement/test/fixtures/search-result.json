@@ -1,0 +1,26 @@
+{
+ "notices": [
+  {
+   "publication-number": "100003-2026",
+   "notice-title": { "nld": "België – Liftonderhoud – Onderhoud van de liften in de stedelijke gebouwen" },
+   "title-proc": { "nld": "Onderhoud van de liften in de stedelijke gebouwen" },
+   "notice-type": "can-standard",
+   "form-type": "result",
+   "procedure-type": "open",
+   "contract-nature": ["services", "services"],
+   "publication-date": "2026-12-01+01:00",
+   "buyer-name": { "nld": ["Stad Voorbeeld"] },
+   "buyer-city": { "mul": ["Voorbeeld"] },
+   "classification-cpv": ["50750000", "50750000"],
+   "main-classification-proc": ["50750000"],
+   "place-of-performance": ["BE211", "BEL"],
+   "winner-name": { "nld": ["Voorbeeld Liften NV", "Voorbeeld Liften NV", "Demo Techniek BV"] },
+   "total-value": 480000,
+   "total-value-cur": ["EUR"],
+   "links": { "html": { "NLD": "https://ted.europa.eu/nl/notice/-/detail/100003-2026" } }
+  }
+ ],
+ "totalNoticeCount": 1,
+ "iterationNextToken": null,
+ "timedOut": false
+}

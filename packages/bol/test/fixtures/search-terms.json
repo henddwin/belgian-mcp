@@ -1,0 +1,36 @@
+{
+ "searchTerms": {
+  "searchTerm": "book",
+  "type": "count",
+  "total": 100,
+  "countries": [
+   {
+    "countryCode": "NL",
+    "value": 100
+   }
+  ],
+  "periods": [
+   {
+    "period": {
+     "day": "19",
+     "week": "41",
+     "month": "11",
+     "year": "2020"
+    },
+    "total": 100,
+    "countries": [
+     {
+      "countryCode": "NL",
+      "value": 100
+     }
+    ]
+   }
+  ],
+  "relatedSearchTerms": [
+   {
+    "total": 100,
+    "searchTerm": "book"
+   }
+  ]
+ }
+}

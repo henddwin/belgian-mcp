@@ -1,0 +1,127 @@
+{
+ "_source": "https://opendata.fluvius.be/api/explore/v2.1/swagger.json (OpenAPI 3.0.3, Explore API v2.1), fetched 24 December 2026. GET paths and their query parameter names.",
+ "server": "https://opendata.fluvius.be/api/explore/v2.1",
+ "operations": {
+  "/catalog/datasets": [
+   "exclude",
+   "group_by",
+   "include_app_metas",
+   "include_links",
+   "lang",
+   "limit",
+   "offset",
+   "order_by",
+   "refine",
+   "select",
+   "timezone",
+   "where"
+  ],
+  "/catalog/exports": [],
+  "/catalog/exports/{format}": [
+   "exclude",
+   "group_by",
+   "lang",
+   "limit",
+   "offset",
+   "order_by",
+   "refine",
+   "select",
+   "timezone",
+   "where"
+  ],
+  "/catalog/exports/csv": [
+   "delimiter",
+   "list_separator",
+   "quote_all",
+   "with_bom"
+  ],
+  "/catalog/exports/dcat{dcat_ap_format}": [
+   "include_exports",
+   "use_labels_in_exports"
+  ],
+  "/catalog/facets": [
+   "exclude",
+   "facet",
+   "refine",
+   "timezone",
+   "where"
+  ],
+  "/catalog/datasets/{dataset_id}/records": [
+   "exclude",
+   "group_by",
+   "include_app_metas",
+   "include_links",
+   "lang",
+   "limit",
+   "offset",
+   "order_by",
+   "refine",
+   "select",
+   "timezone",
+   "where"
+  ],
+  "/catalog/datasets/{dataset_id}/exports": [],
+  "/catalog/datasets/{dataset_id}/exports/{format}": [
+   "compressed",
+   "epsg",
+   "exclude",
+   "group_by",
+   "lang",
+   "limit",
+   "order_by",
+   "refine",
+   "select",
+   "timezone",
+   "use_labels",
+   "where"
+  ],
+  "/catalog/datasets/{dataset_id}/exports/csv": [
+   "delimiter",
+   "list_separator",
+   "quote_all",
+   "with_bom"
+  ],
+  "/catalog/datasets/{dataset_id}/exports/parquet": [
+   "parquet_compression"
+  ],
+  "/catalog/datasets/{dataset_id}/exports/gpx": [
+   "description_field_list",
+   "name_field",
+   "use_extension"
+  ],
+  "/catalog/datasets/{dataset_id}": [
+   "include_app_metas",
+   "include_links",
+   "lang",
+   "select",
+   "timezone"
+  ],
+  "/catalog/datasets/{dataset_id}/facets": [
+   "exclude",
+   "facet",
+   "lang",
+   "refine",
+   "timezone",
+   "where"
+  ],
+  "/catalog/datasets/{dataset_id}/attachments": [],
+  "/catalog/datasets/{dataset_id}/records/{record_id}": [
+   "lang",
+   "select",
+   "timezone"
+  ]
+ },
+ "examples": {
+  "bad_request": {
+   "message": "ODSQL query is malformed: invalid_function() Clause(s) containing the error(s): select.",
+   "error_code": "ODSQLError"
+  },
+  "quota": {
+   "errorcode": 10002,
+   "reset_time": "2021-01-26T00:00:00Z",
+   "limit_time_unit": "day",
+   "call_limit": 10000,
+   "error": "Too many requests on the domain. Please contact the domain administrator."
+  }
+ }
+}

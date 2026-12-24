@@ -1,0 +1,48 @@
+{
+ "/zoek/haltes/{zoekArgument}": {
+  "aantalHits": 320,
+  "haltes": [
+   {
+    "entiteitnummer": "3",
+    "haltenummer": "306938",
+    "omschrijving": "Butsel Kerk",
+    "omschrijvingLang": "Boutersem Butsel Kerk",
+    "gemeentenummer": 57,
+    "omschrijvingGemeente": "Leuven",
+    "districtCode": "GRI",
+    "geoCoordinaat": "50.98145261213046,4.823559183763914",
+    "halteToegankelijkheden": "VISUELE_BEPERKING",
+    "hoofdHalte": true,
+    "taal": "N",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/zoek/lijnrichtingen/{zoekArgument}": {
+  "aantalHits": 6,
+  "lijnrichtingen": [
+   {
+    "lijnNummerPubliek": "335",
+    "entiteitnummer": "3",
+    "lijnnummer": "335",
+    "richting": "HEEN",
+    "omschrijving": "Leuven - Aarschot",
+    "bestemming": "LEUVEN GASTHUISB.",
+    "kleurVoorGrond": "#FFFFFF",
+    "kleurAchterGrond": "#991199",
+    "kleurAchterGrondRand": "#991199",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "size": 1,
+  "totalPages": 1,
+  "totalElements": 1,
+  "number": 0,
+  "payouts": [
+    {
+      "payoutId": "683241784f1c9078aa33d499",
+      "merchantId": "62da9e5e8f5e0426fa2cf1b7",
+      "bulkId": "NONE",
+      "iban": "BE68539007547034",
+      "payoutStatus": "SUCCEEDED",
+      "payoutDate": "2026-12-15T05:00:00.000Z",
+      "payoutCurrency": "EUR",
+      "totalPayments": 2,
+      "totalRefunds": 1,
+      "totalPaymentAmount": 2100,
+      "totalRefundAmount": 500,
+      "payoutAmount": 1600
+    }
+  ]
+}

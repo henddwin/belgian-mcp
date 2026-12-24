@@ -1,0 +1,28 @@
+{
+  "documentAttachments": [
+    {
+      "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+      "documentId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+      "filename": "doc-1.pdf",
+      "description": "attachment for document DOC-1",
+      "retentionTime": "2129-01-14 19:58:47 +0000",
+      "status": "AWAITING_UPLOAD",
+      "fileSize": 1024,
+      "fileType": "pdf",
+      "contentType": "application/pdf",
+      "uploadUrl": "https://storage.googleapis.com/this-bucket/this-object?X-Goog-Algorithm=",
+      "tags": [
+        "tag1",
+        "tag2"
+      ],
+      "metadata": {
+        "virus": "hidden"
+      },
+      "createdAt": "2024-06-11 10:15:00 +0000",
+      "updatedAt": "2024-06-11 12:45:00 +0000"
+    }
+  ],
+  "totalElements": 1,
+  "currentPage": 0,
+  "pageSize": 20
+}

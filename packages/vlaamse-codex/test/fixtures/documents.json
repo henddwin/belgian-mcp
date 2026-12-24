@@ -1,0 +1,27 @@
+{
+ "TotaalAantal": 2,
+ "ResultatenLijst": [
+  {
+   "Opschrift": "houdende de Voorbeeldcodex",
+   "Datum": "2013-12-13T00:00:00",
+   "WetgevingDocumentType": "Decreet",
+   "HeeftInhoud": true,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001"
+   },
+   "Id": 9000001
+  },
+  {
+   "Opschrift": "tot benoeming van fictieve leden van een voorbeeldraad",
+   "Datum": "2013-12-13T00:00:00",
+   "WetgevingDocumentType": "Ministerieel besluit",
+   "HeeftInhoud": true,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000020"
+   },
+   "Id": 9000020
+  }
+ ]
+}

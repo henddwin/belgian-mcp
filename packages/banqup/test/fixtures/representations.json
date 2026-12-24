@@ -1,0 +1,21 @@
+{
+  "document_representations": [
+    {
+      "id": "0ca2797b-6365-4bf2-a490-247075e3cede",
+      "documentId": "00000001-0000-0000-0000-000000000001",
+      "retentionTime": "2023-10-04 14:20:31 +0000",
+      "type": "legal_xml",
+      "filename": "legal_xml.xml",
+      "contentType": "application/xml",
+      "size": 20,
+      "main": false,
+      "metadata": {
+        "virus": "hidden"
+      },
+      "original": false,
+      "uploadUrl": "http://path/to/file.xml",
+      "createdAt": "2023-10-04 14:20:31 +0000",
+      "updatedAt": "2023-10-04 14:20:31 +0000"
+    }
+  ]
+}

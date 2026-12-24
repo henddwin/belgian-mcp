@@ -1,0 +1,118 @@
+{
+  "slug": "winbooks",
+  "name": "WinBooks on Web",
+  "category": "Accounting",
+  "site": "https://www.winbooks.be",
+  "status": "server",
+  "package": "@belgian-mcp/winbooks",
+  "auth": "Exchange token (OAuth2-style): a licence admin grants access under Control Panel > Company > External applications; the token is traded for a bearer access token",
+  "summary": "Find customers and suppliers, read the chart of accounts, journals, periods, journal entries, account and party transactions, open items (unverified filter) and invoicing documents in a WinBooks on Web folder; optionally create customers.",
+  "docs": "https://help-winbooks.atlassian.net/wiki/spaces/DEV/pages/3211271/WinBooks+on+Web+Rest+API",
+  "tools": [
+    {
+      "name": "winbooks_check_connection",
+      "summary": "Check that the exchange token works and the folder is reachable.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_customers",
+      "summary": "Find customers by code or part of the name.",
+      "write": false
+    },
+    {
+      "name": "winbooks_get_customer",
+      "summary": "One customer with addresses, contacts and bank accounts.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_suppliers",
+      "summary": "Find suppliers by code or part of the name.",
+      "write": false
+    },
+    {
+      "name": "winbooks_get_supplier",
+      "summary": "One supplier with addresses, contacts and bank accounts.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_gl_accounts",
+      "summary": "General ledger accounts, optionally by code prefix.",
+      "write": false
+    },
+    {
+      "name": "winbooks_get_gl_account",
+      "summary": "One general ledger account by code.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_journals",
+      "summary": "Accounting journals with code, name and type.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_book_periods",
+      "summary": "Book periods (months) with dates and closing state.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_vat_codes",
+      "summary": "VAT codes of the folder.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_entries",
+      "summary": "Journal entries (document headers) by journal, date or number.",
+      "write": false
+    },
+    {
+      "name": "winbooks_get_entry",
+      "summary": "One journal entry with all its lines.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_account_transactions",
+      "summary": "Lines booked on one general ledger account in a period.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_party_transactions",
+      "summary": "Lines booked on the central account of one customer or supplier.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_open_items",
+      "summary": "Unmatched customer or supplier lines with days overdue and totals per party (filter unverified).",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_documents",
+      "summary": "Invoicing documents (orders, invoices, credit notes) by party, journal or date.",
+      "write": false
+    },
+    {
+      "name": "winbooks_get_document",
+      "summary": "One invoicing document with lines and addresses.",
+      "write": false
+    },
+    {
+      "name": "winbooks_list_items",
+      "summary": "Articles of the invoicing module.",
+      "write": false
+    },
+    {
+      "name": "winbooks_get_record",
+      "summary": "Any object of the WinBooks object model by code or id.",
+      "write": false
+    },
+    {
+      "name": "winbooks_query_records",
+      "summary": "Search any object type with conditions, joins, selected properties and ordering.",
+      "write": false
+    },
+    {
+      "name": "winbooks_create_customer",
+      "summary": "Create a customer with its third party and one address.",
+      "write": true
+    }
+  ]
+}

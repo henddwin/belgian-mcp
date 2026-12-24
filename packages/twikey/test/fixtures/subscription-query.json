@@ -1,0 +1,1 @@
+{ "Subscriptions": [ { "id": 10, "state": "active", "amount": 12.0, "message": "Message for customer", "ref": "MyRef", "plan": 0, "runs": 0, "stopAfter": 5, "start": "2022-10-29", "last": "2022-11-29", "next": "2022-12-01", "recurrence": "1m", "mndtId": "PLOPSAABO3" } ] }

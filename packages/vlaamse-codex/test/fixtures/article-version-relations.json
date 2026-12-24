@@ -1,0 +1,28 @@
+{
+ "TotaalAantal": 1,
+ "ResultatenLijst": [
+  {
+   "WetgevingArtikelVersieId": 9400901,
+   "WetgevingArtikelId": 9300901,
+   "WetgevingDocumentId": 9000901,
+   "Opschrift": "houdende bepalingen tot begeleiding van de voorbeeldbegroting",
+   "Datum": "2019-12-20T00:00:00",
+   "BSDatum": "2019-12-31T00:00:00",
+   "BSPagina": "103775",
+   "RelatieType": "Gewijzigd bij",
+   "RelatieTypeId": 1,
+   "WetgevingDocumentType": "Decreet",
+   "ArtikelNummer": "3.",
+   "StartDatum": "0001-01-01T00:00:00",
+   "EindDatum": "0001-01-01T00:00:00",
+   "StartDatumConditie": "SpecifiedDate",
+   "EindDatumConditie": "SpecifiedDate",
+   "Geerfd": true,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelversie/9400003/ArtikelversieRelaties/9600001"
+   },
+   "Id": 9600001
+  }
+ ]
+}

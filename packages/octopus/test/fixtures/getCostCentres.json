@@ -1,0 +1,22 @@
+[
+ {
+  "costCentreKey": {
+   "id": 1
+  },
+  "description": {
+   "description_NL": "Winkel",
+   "description_FR": "Magasin"
+  },
+  "closed": false
+ },
+ {
+  "costCentreKey": {
+   "id": 2
+  },
+  "description": {
+   "description_NL": "Atelier",
+   "description_FR": "Atelier"
+  },
+  "closed": true
+ }
+]

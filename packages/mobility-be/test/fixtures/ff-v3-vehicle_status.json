@@ -1,0 +1,29 @@
+{
+ "last_updated": "2026-12-24T09:04:02Z",
+ "ttl": 60,
+ "version": "3.0",
+ "data": {
+  "vehicles": [
+   {
+    "vehicle_id": "rotated-1",
+    "lat": 50.846,
+    "lon": 4.3548,
+    "is_reserved": false,
+    "is_disabled": false,
+    "vehicle_type_id": "vt-1",
+    "current_range_meters": 36600,
+    "current_fuel_percent": 0.67
+   },
+   {
+    "vehicle_id": "rotated-2",
+    "lat": 50.8462,
+    "lon": 4.353,
+    "is_reserved": false,
+    "is_disabled": true,
+    "vehicle_type_id": "vt-1",
+    "current_range_meters": 1000,
+    "current_fuel_percent": 0.03
+   }
+  ]
+ }
+}

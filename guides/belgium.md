@@ -1,27 +1,36 @@
 # Belgian business basics
 
 What every agent needs before it touches Belgian accounting, invoicing or HR data. Each fact links its source.
+The checks below (enterprise, VAT, IBAN, OGM and national numbers, CODA files, holidays, postcodes) are available as
+keyless tools in the [belgium server](../packages/belgium).
 Where a source was secondary or could not be checked, the line says **unverified**.
 
 ## Enterprise number and VAT number
 
 - Every company and sole trader has a 10-digit **enterprise number** (ondernemingsnummer / numéro d'entreprise) in the
-  Crossroads Bank for Enterprises (KBO/BCE). It starts with 0 or 1; numbers starting with 1 are issued since 2019
-  ([jaarrekening.be](https://jaarrekening.be/en/tools/check-vat-number)). Written `0123.456.749`.
+  Crossroads Bank for Enterprises (KBO/BCE). It starts with 0 or 1; establishment unit numbers are also 10 digits and
+  start with 2 to 8 ([vlaanderen.be](https://www.vlaanderen.be/intern/beleid-en-regelgeving/de-vlaamse-overheid-in-de-kruispuntbank-van-ondernemingen-kbo)).
+  Written `0123.456.749`, establishment units `2.123.456.789`
+  ([KBO Open Data cookbook](https://economie.fgov.be/sites/default/files/Files/Entreprises/BCE/Cookbook-BCE-Open-Data.pdf)).
+  That numbers starting with 1 are issued since 2019 comes from a secondary source
+  ([jaarrekening.be](https://jaarrekening.be/en/tools/check-vat-number)): **unverified**.
 - The **VAT number** is the same digits with `BE` in front: `BE0123456749` (12 characters)
-  ([Oracle localization docs](https://docs.oracle.com/en/cloud/saas/financials/24b/faitx/belgium.html)).
+  ([Oracle localization docs](https://docs.oracle.com/en/cloud/saas/financials/24b/faitx/belgium.html), a secondary
+  source: **unverified** on a government page).
 - **Checksum:** the last two digits = `97 - (first 8 digits mod 97)`
   ([Microsoft Dynamics NAV docs](https://msdn.microsoft.com/en-us/library/JJ966151(v=NAV.70)),
   [python-stdnum `be/vat.py`](https://sources.debian.org/src/python-stdnum/2.1-3/stdnum/be/vat.py)).
-  Strip `BE`, dots, spaces first. Nine-digit legacy numbers get a leading 0.
+  Strip `BE`, dots, spaces first. Nine-digit legacy numbers get a leading 0. Both sources are secondary and no FPS
+  Economy page stating the rule could be found: **unverified**.
 - Normalise before comparing: systems store `0123456749`, `0123.456.749`, `BE 0123.456.749` and `BE0123456749` for the
   same company.
 - Look a number up in KBO: see [kbo.md](kbo.md).
 
 ## Chart of accounts (PCMN / MAR)
 
-Belgian bookkeeping follows the minimum standard chart of accounts (MAR in Dutch, PCMN in French), set by the Royal
-Decree of 21 October 2018 ([CBN/CNC](https://www.cnc-cbn.be/fr/node/2250/multilingual-comparison/nl-fr-en)). Classes:
+Belgian bookkeeping follows the minimum standard chart of accounts (MAR in Dutch, PCMN in French)
+([CBN/CNC](https://www.cnc-cbn.be/fr/node/2250/multilingual-comparison/nl-fr-en)). That it is set by the Royal Decree
+of 21 October 2018 is **unverified** (the CBN page does not name the decree). Classes:
 
 | Class | Meaning |
 |---|---|
@@ -44,10 +53,12 @@ Profit = class 7 minus class 6. Software adds sub-accounts (e.g. `604000`), but 
 - Returns: **monthly is the general rule**. Quarterly is allowed if yearly turnover is ≤ €2,500,000 excl. VAT
   (€250,000 for energy, phones, computers, some vehicles), and not if you must file monthly intra-EU listings
   ([FPS Finance, periodic return](https://finance.belgium.be/en/enterprises/vat/declaration/periodic-return)).
-- Filing is electronic via **Intervat** (same source). Monthly returns are due the 20th of the next month; quarterly the
-  25th after the quarter (same source, table for 2026). Since 2026 the summer holiday extension no longer applies.
-- Small businesses under the exemption scheme (turnover ≤ €25,000) do not charge VAT but are still in scope of
-  e-invoicing ([einvoice.belgium.be FAQ](https://einvoice.belgium.be/en/FAQ/general-questions-b2b)).
+- Filing is electronic via **Intervat** (same source). The same page's 2026 table gives the June 2026 return as due on
+  20 July and the second-quarter return on 25 July; for other periods it refers to the VAT calendar. Since 2026 the
+  summer holiday arrangement no longer applies (same source).
+- Small businesses under the exemption scheme (turnover ≤ €25,000) are still in scope of e-invoicing
+  ([einvoice.belgium.be FAQ](https://einvoice.belgium.be/en/FAQ/general-questions-b2b)). That they do not charge VAT
+  is not stated on that page: **unverified**.
 
 ## Peppol e-invoicing mandate
 
@@ -77,13 +88,14 @@ Since the Companies and Associations Code (WVV/CSA, in force 1 May 2019) the mai
 - **VOF / SNC** and **CommV / SComm**: general and limited partnership.
 - **VZW / ASBL**: non-profit association.
 
-Old forms were converted automatically on 1 January 2024
-([FPS Economy](https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises)). Old names still appear in
-historical data.
+Both sources are law firm notes, not the Code itself. Old forms were converted automatically on 1 January 2024:
+**unverified** (the [FPS Economy CBE page](https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises)
+does not say so). Old names still appear in historical data.
 
 ## Fiscal year and annual accounts
 
-- The financial year does not have to follow the calendar year; deadlines run from the closing date.
+- The financial year does not have to follow the calendar year (**unverified**); the NBB deadlines below run from the
+  closing date.
 - The general meeting approves the accounts within 6 months of year end; filing at the National Bank (Central Balance
   Sheet Office) follows within 30 days of approval and at the latest 7 months after year end
   ([NBB](https://nbb.be/en/when-file)).
@@ -91,7 +103,11 @@ historical data.
 
 ## Payroll
 
-Most employers do not run payroll themselves. A **recognised social secretariat** acts as their mandatary towards social security (RSZ/ONSS), files Dimona (hires) and the quarterly DmfA
+A **recognised social secretariat** is one of the two kinds of mandatary an employer can use towards social security
+(RSZ/ONSS). It is a non-profit association recognised by the Minister of Social Affairs and has the exclusive right to
+collect the contributions of its affiliated employers
 ([socialsecurity.be](https://www.socialsecurity.be/employer/instructions/dmfa/nl/latest/instructions/employers/mandataries/socialserviceproviders.html)).
-So payroll data usually lives at the secretariat, not in the HR tool or the accounting package; the accounting package
-gets a monthly payroll journal.
+That most employers use one, and that it files Dimona (hires) and the quarterly DmfA for them, is common practice but
+**unverified** on that page.
+So payroll data usually lives at the secretariat, not in the HR tool or the accounting package, and the accounting
+package gets a payroll journal from it: **unverified**, a practical rule of thumb without a primary source.

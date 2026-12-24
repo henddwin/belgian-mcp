@@ -1,0 +1,88 @@
+{
+  "slug": "clearfacts",
+  "name": "ClearFacts",
+  "category": "Accounting",
+  "site": "https://www.clearfacts.be",
+  "status": "server",
+  "package": "@belgian-mcp/clearfacts",
+  "auth": "Personal access token (created under profile > Integrations), or OpenID Connect authorization code with rotating refresh tokens",
+  "summary": "List the administrations an accountant's ClearFacts platform gives you access to, read their journals, customers, archive categories and monthly document statistics, check an uploaded document, and optionally upload invoices and archive files.",
+  "docs": "https://developer.clearfacts.be/",
+  "tools": [
+    {
+      "name": "clearfacts_get_current_user",
+      "summary": "Who the token belongs to. Use to check the connection.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_get_accountant",
+      "summary": "The accounting firm behind this ClearFacts platform: name, company number, email, address.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_list_administrations",
+      "summary": "Administrations (client companies) the user can access, optionally filtered by name, number or account manager.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_get_administration",
+      "summary": "One administration with address, account manager and the email addresses that deliver documents to its inbox.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_list_journals",
+      "summary": "Journals (dagboeken) of an administration with type, credit-note flag, default flag and last document number.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_list_customers",
+      "summary": "Customers of an administration (id, name, company number, email, phone, address), optionally filtered by name or number.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_get_document",
+      "summary": "One uploaded document by id: date, comment, file name, pages, and for invoices the type and payment state.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_list_archive_categories",
+      "summary": "Archive categories of an administration, for the various archive and the permanent archive.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_get_company_statistics",
+      "summary": "Monthly counts per administration: documents processed, or invoices recognised automatically (AIR).",
+      "write": false
+    },
+    {
+      "name": "clearfacts_list_associates",
+      "summary": "Staff of the accounting firm on ClearFacts: name, email, role, active, groups.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_list_associate_groups",
+      "summary": "Associate groups (teams) of the accounting firm with id, name and group email.",
+      "write": false
+    },
+    {
+      "name": "clearfacts_upload_document",
+      "summary": "Upload a purchase invoice, sales invoice or various document to the inbox of an administration.",
+      "write": true
+    },
+    {
+      "name": "clearfacts_upload_archive_file",
+      "summary": "Upload a file straight into the various or permanent archive of an administration, under a category.",
+      "write": true
+    },
+    {
+      "name": "clearfacts_add_associate",
+      "summary": "Create a staff login at the accounting firm (sends an activation email by default).",
+      "write": true
+    },
+    {
+      "name": "clearfacts_edit_associate",
+      "summary": "Change a staff login at the accounting firm: name, email, role, language, groups, active.",
+      "write": true
+    }
+  ]
+}

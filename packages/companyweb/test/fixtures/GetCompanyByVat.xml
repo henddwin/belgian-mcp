@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body>
+<!-- Synthetic sample shaped after CompanyResponseV2_0 in the public V2.0 WSDL. Company, people and numbers are invented. -->
+<GetCompanyByVatResponse xmlns="ALaCarte"><GetCompanyByVatResult>
+<StatusCode>0</StatusCode><StatusMessage>OK</StatusMessage>
+<CompanyResponse>
+ <PreferredLanguages><IsEnabled>true</IsEnabled><Value><UsesDutch>true</UsesDutch><UsesFrench>false</UsesFrench><UsesGerman>false</UsesGerman><LanguageString>NL</LanguageString></Value></PreferredLanguages>
+ <CountryCode><IsEnabled>true</IsEnabled><Value>be</Value></CountryCode>
+ <RegistrationNumber><IsEnabled>true</IsEnabled><Value>0123456749</Value></RegistrationNumber>
+ <VatNumber><IsEnabled>true</IsEnabled><Value>0123456749</Value></VatNumber>
+ <VatEnabled><IsEnabled>true</IsEnabled><Value>true</Value></VatEnabled>
+ <RsinNumber><IsEnabled>false</IsEnabled></RsinNumber>
+ <IsInFollowUp><IsEnabled>true</IsEnabled><Value>false</Value></IsInFollowUp>
+ <FollowUpReference><IsEnabled>true</IsEnabled><Value /></FollowUpReference>
+ <CompanyName><IsEnabled>true</IsEnabled><Value>Voorbeeld Bakkerij</Value></CompanyName>
+ <CompanyNameAndForm><IsEnabled>true</IsEnabled><Value>Voorbeeld Bakkerij BV</Value></CompanyNameAndForm>
+ <CommercialName><IsEnabled>true</IsEnabled><Value>Bakkerij Voorbeeld</Value></CommercialName>
+ <ShortName><IsEnabled>true</IsEnabled><Value /></ShortName>
+ <LegalForm><IsEnabled>true</IsEnabled><Value><Abbreviation>BV</Abbreviation><Code>610</Code></Value></LegalForm>
+ <DirectMarketingIndicator><IsEnabled>true</IsEnabled><Value><DirectMarketingOptOut>false</DirectMarketingOptOut><Description>No opt-out</Description></Value></DirectMarketingIndicator>
+ <Address><IsEnabled>true</IsEnabled><Value><Street>Voorbeeldstraat</Street><HouseNumber>1</HouseNumber><Box /><HouseNumberAndBox>1</HouseNumberAndBox><PostalCode>9000</PostalCode><City>Gent</City><Country>Belgium</Country><CountryCode>be</CountryCode><Line1>Voorbeeldstraat 1</Line1><Line2>9000 Gent</Line2><Line3 /><BeStAddId>0</BeStAddId></Value></Address>
+ <TelephoneNumber><IsEnabled>true</IsEnabled><Value>+32 9 000 00 00</Value></TelephoneNumber>
+ <TelephoneNumberAll><IsEnabled>true</IsEnabled><Value><string>+32 9 000 00 00</string></Value></TelephoneNumberAll>
+ <EmailAddress><IsEnabled>true</IsEnabled><Value>info@example.be</Value></EmailAddress>
+ <EmailAddressAll><IsEnabled>true</IsEnabled><Value><string>info@example.be</string></Value></EmailAddressAll>
+ <Website><IsEnabled>true</IsEnabled><Value>https://www.example.be</Value></Website>
+ <WebsiteAll><IsEnabled>true</IsEnabled><Value><string>https://www.example.be</string></Value></WebsiteAll>
+ <CompanyStatus><IsEnabled>true</IsEnabled><Value><Code>0</Code><Info>Active</Info></Value></CompanyStatus>
+ <StartDate><IsEnabled>true</IsEnabled><Value>20150301</Value></StartDate>
+ <EndDate><IsEnabled>true</IsEnabled><Value>0</Value></EndDate>
+ <Score><IsEnabled>true</IsEnabled><Value><Info>Healthy</Info><ScoreImage>https://www.example.com/score.png</ScoreImage><ScoreAsInt>3</ScoreAsInt><ScoreAsDecimal>3.5</ScoreAsDecimal></Value></Score>
+ <CreditLimit><IsEnabled>true</IsEnabled><Value><Limit>25000</Limit><Code>1</Code><Info>Advised credit limit</Info></Value></CreditLimit>
+ <PaymentExperience><IsEnabled>false</IsEnabled></PaymentExperience>
+ <WarningsOverview><IsEnabled>true</IsEnabled><Value><Warnings><string>Negative equity in the last annual accounts</string></Warnings><Url>https://www.example.com/warnings</Url></Value></WarningsOverview>
+ <CurrentManagement><IsEnabled>true</IsEnabled><Value><Management><Management><FunctionCode>10</FunctionCode><FunctionDescription>Director</FunctionDescription><StartDate>20150301</StartDate><EndDate>0</EndDate><PersonName>Jan Voorbeeld</PersonName><Person><Lastname>Voorbeeld</Lastname><Firstname>Jan</Firstname></Person><Type>Person</Type><AmountOfActiveMandates>2</AmountOfActiveMandates><AmountOfPastMandates>1</AmountOfPastMandates></Management></Management><Url>https://www.example.com/management</Url></Value></CurrentManagement>
+ <ExternalManagement><IsEnabled>true</IsEnabled><Value><Management /><Url /></Value></ExternalManagement>
+ <MainActivity><IsEnabled>true</IsEnabled><Value><Source>NACEBEL 2008</Source><Code>10711</Code><Description>Industrial bread making</Description><IsMainCategory>true</IsMainCategory></Value></MainActivity>
+ <Activities><IsEnabled>true</IsEnabled><Value><Activity><Source>NACEBEL 2008</Source><Code>10711</Code><Description>Industrial bread making</Description><IsMainCategory>true</IsMainCategory></Activity></Value></Activities>
+ <Establishments><IsEnabled>true</IsEnabled><Value><Establishment><EstablishmentNumber>2000000001</EstablishmentNumber><Name>Winkel Gent</Name><Address><Street>Voorbeeldstraat</Street><HouseNumber>1</HouseNumber><PostalCode>9000</PostalCode><City>Gent</City><CountryCode>BE</CountryCode></Address><Activities><IsEnabled>true</IsEnabled><Value><Activity><Source>NACEBEL 2008</Source><Code>47241</Code><Description>Retail sale of bread</Description><IsMainCategory>false</IsMainCategory></Activity></Value></Activities><StartDate>20150301</StartDate></Establishment></Value></Establishments>
+ <JointCommitees><IsEnabled>true</IsEnabled><Value><JointCommitee><Code>118</Code><Description>Food industry</Description></JointCommitee></Value></JointCommitees>
+ <SocialSecurityInformation><IsEnabled>true</IsEnabled><Value><RegistrationId>000000000</RegistrationId></Value></SocialSecurityInformation>
+ <ParentCompanies><IsEnabled>true</IsEnabled><Value><Participation><RegistrationNumber>0987654394</RegistrationNumber><VatNumber>0987654394</VatNumber><Name>Voorbeeld Holding</Name><CountryCode>BE</CountryCode><NumberOfShares>100</NumberOfShares><SharesPercentage>100</SharesPercentage><Subsidiaries /></Participation></Value></ParentCompanies>
+ <SubsidiaryCompanies><IsEnabled>true</IsEnabled><Value /></SubsidiaryCompanies>
+ <SocialSecuritySummons><IsEnabled>true</IsEnabled><Value /></SocialSecuritySummons>
+ <JudicialAgreements><IsEnabled>true</IsEnabled><Value /></JudicialAgreements>
+ <Curators><IsEnabled>true</IsEnabled><Value /></Curators>
+ <BankruptcyOpen><IsEnabled>true</IsEnabled><Value xsi:nil="true" /></BankruptcyOpen>
+ <BankruptcyClose><IsEnabled>true</IsEnabled><Value xsi:nil="true" /></BankruptcyClose>
+ <DetailUrl><IsEnabled>true</IsEnabled><Value>https://www.example.com/detail</Value></DetailUrl>
+ <ReportUrl><IsEnabled>true</IsEnabled><Value>https://www.example.com/report</Value></ReportUrl>
+ <CustomReportUrl><IsEnabled>false</IsEnabled></CustomReportUrl>
+ <BalanceUrl><IsEnabled>true</IsEnabled><Value>https://www.example.com/balance</Value></BalanceUrl>
+ <Publications><IsEnabled>true</IsEnabled><Value><Publication><Id>1</Id><Type>Appointment</Type><PublicationDate>20230115</PublicationDate><Title>Ontslagen - Benoemingen</Title><Language>NL</Language><PdfNumber>23000001</PdfNumber><Url>https://www.example.com/pub/1.pdf</Url></Publication><Publication><Id>2</Id><Type>Address</Type><PublicationDate>20240610</PublicationDate><Title>Maatschappelijke zetel</Title><Language>NL</Language><PdfNumber>24000002</PdfNumber><Url>https://www.example.com/pub/2.pdf</Url></Publication></Value></Publications>
+ <Balances><IsEnabled>true</IsEnabled><Value><Balance><FiscalYear>2023</FiscalYear><FromDate>20230101</FromDate><ToDate>20231231</ToDate><DepositDate>20240620</DepositDate><Currency>EUR</Currency><BalanceType>Abbreviated</BalanceType><BalanceData><BalanceData><Key>Equity</Key><Value>-12000</Value></BalanceData><BalanceData><Key>GrossMargin</Key><Value>350000</Value></BalanceData></BalanceData></Balance><Balance><FiscalYear>2024</FiscalYear><FromDate>20240101</FromDate><ToDate>20241231</ToDate><DepositDate>20250615</DepositDate><Currency>EUR</Currency><BalanceType>Abbreviated</BalanceType><BalanceData><BalanceData><Key>Equity</Key><Value>8000</Value></BalanceData></BalanceData></Balance></Value></Balances>
+ <DeclarationsOfLiability><IsEnabled>false</IsEnabled></DeclarationsOfLiability>
+ <KycLinkedEntities><IsEnabled>true</IsEnabled><Value><Root><Vat>123456749</Vat><Name>Voorbeeld Bakkerij</Name><LegalForm><Abbreviation>BV</Abbreviation><Code>610</Code></LegalForm><LinkType>Root</LinkType><SharesPercentage><IsAvailable>false</IsAvailable><Value>0</Value></SharesPercentage><SharesDate><IsAvailable>false</IsAvailable><Value>0</Value></SharesDate></Root><LinkedCompanies><KycLinkedCompany><Vat>987654394</Vat><Name>Voorbeeld Holding</Name><LegalForm><Abbreviation>NV</Abbreviation><Code>014</Code></LegalForm><LinkType>Shareholder</LinkType><SharesPercentage><IsAvailable>true</IsAvailable><Value>100</Value></SharesPercentage><SharesDate><IsAvailable>true</IsAvailable><Value>20200101</Value></SharesDate></KycLinkedCompany></LinkedCompanies><LinkedPersons><KycLinkedPerson><Chain><KycLink><Vat>123456749</Vat></KycLink><KycLink><Vat>987654394</Vat></KycLink></Chain><Firstname>Jan</Firstname><Lastname>Voorbeeld</Lastname><IsDuplicatePath>false</IsDuplicatePath></KycLinkedPerson></LinkedPersons></Value></KycLinkedEntities>
+ <KycReportUrl><IsEnabled>true</IsEnabled><Value>https://www.example.com/kyc</Value></KycReportUrl>
+ <Peppol><IsEnabled>true</IsEnabled><Value><PeppolBusinessCard><ParticipantId><Scheme>iso6523-actorid-upis</Scheme><Value>0208:0123456749</Value></ParticipantId><RegistrationDate>20250901</RegistrationDate><DocumentTypes><PeppolDocumentType><Id><Scheme>busdox-docid-qns</Scheme><Value>urn:example:invoice</Value></Id><DisplayName>Peppol BIS Billing UBL Invoice V3</DisplayName><IsDeprecated>false</IsDeprecated></PeppolDocumentType></DocumentTypes></PeppolBusinessCard></Value></Peppol>
+ <LeiRecords><IsEnabled>true</IsEnabled><Value /></LeiRecords>
+ <CustomValues><IsEnabled>false</IsEnabled></CustomValues>
+ <Radar><IsEnabled>false</IsEnabled></Radar>
+</CompanyResponse>
+</GetCompanyByVatResult></GetCompanyByVatResponse>
+</soap:Body></soap:Envelope>

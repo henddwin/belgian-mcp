@@ -1,0 +1,73 @@
+{
+ "modified": [
+  {
+   "accountAmountKey": {
+    "bookyearPeriodKey": {
+     "bookyearKey": {
+      "id": 2026
+     },
+     "bookyearPeriodNr": 10
+    },
+    "accountKey": {
+     "bookyearKey": {
+      "id": 2026
+     },
+     "id": 700000
+    }
+   },
+   "balance": -18250.0
+  },
+  {
+   "accountAmountKey": {
+    "bookyearPeriodKey": {
+     "bookyearKey": {
+      "id": 2026
+     },
+     "bookyearPeriodNr": 11
+    },
+    "accountKey": {
+     "bookyearKey": {
+      "id": 2026
+     },
+     "id": 700000
+    }
+   },
+   "balance": -20110.5
+  },
+  {
+   "accountAmountKey": {
+    "bookyearPeriodKey": {
+     "bookyearKey": {
+      "id": 2026
+     },
+     "bookyearPeriodNr": 11
+    },
+    "accountKey": {
+     "bookyearKey": {
+      "id": 2026
+     },
+     "id": 613200
+    }
+   },
+   "balance": 450.0
+  },
+  {
+   "accountAmountKey": {
+    "bookyearPeriodKey": {
+     "bookyearKey": {
+      "id": 2025
+     },
+     "bookyearPeriodNr": 12
+    },
+    "accountKey": {
+     "bookyearKey": {
+      "id": 2025
+     },
+     "id": 700000
+    }
+   },
+   "balance": -15800.0
+  }
+ ],
+ "deleted": []
+}

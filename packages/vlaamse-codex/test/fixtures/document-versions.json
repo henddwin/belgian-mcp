@@ -1,0 +1,17 @@
+{
+ "TotaalAantal": 1,
+ "ResultatenLijst": [
+  {
+   "StartDatum": null,
+   "EindDatum": null,
+   "StartDatumConditie": "SpecifiedDate",
+   "EindDatumConditie": "SpecifiedDate",
+   "WetgevingDocumentId": 9000001,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocumentVersie/9700001"
+   },
+   "Id": 9700001
+  }
+ ]
+}

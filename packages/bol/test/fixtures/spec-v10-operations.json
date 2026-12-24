@@ -1,0 +1,403 @@
+{
+ "source": "https://api.bol.com/retailer/public/apispec/Retailer%20API%20-%20v10",
+ "version": "10.x",
+ "operations": {
+  "POST /retailer/commission": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/commission/{ean}": {
+   "query": [
+    "condition",
+    "unit-price"
+   ],
+   "required": [
+    "unit-price"
+   ]
+  },
+  "POST /retailer/commissions": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/insights/offer": {
+   "query": [
+    "offer-id",
+    "period",
+    "number-of-periods",
+    "name"
+   ],
+   "required": [
+    "offer-id",
+    "period",
+    "number-of-periods",
+    "name"
+   ]
+  },
+  "GET /retailer/insights/performance/indicator": {
+   "query": [
+    "name",
+    "year",
+    "week"
+   ],
+   "required": [
+    "name",
+    "year",
+    "week"
+   ]
+  },
+  "GET /retailer/insights/product-ranks": {
+   "query": [
+    "ean",
+    "date",
+    "type",
+    "page"
+   ],
+   "required": [
+    "ean",
+    "date"
+   ]
+  },
+  "GET /retailer/insights/sales-forecast": {
+   "query": [
+    "offer-id",
+    "weeks-ahead"
+   ],
+   "required": [
+    "offer-id",
+    "weeks-ahead"
+   ]
+  },
+  "GET /retailer/insights/search-terms": {
+   "query": [
+    "search-term",
+    "period",
+    "number-of-periods",
+    "related-search-terms"
+   ],
+   "required": [
+    "search-term",
+    "period",
+    "number-of-periods"
+   ]
+  },
+  "GET /retailer/inventory": {
+   "query": [
+    "page",
+    "quantity",
+    "stock",
+    "state",
+    "query"
+   ],
+   "required": []
+  },
+  "GET /retailer/invoices": {
+   "query": [
+    "period-start-date",
+    "period-end-date"
+   ],
+   "required": []
+  },
+  "GET /retailer/invoices/{invoice-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/invoices/{invoice-id}/specification": {
+   "query": [
+    "page"
+   ],
+   "required": []
+  },
+  "POST /retailer/offers": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/offers/export": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/offers/export/{report-id}": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/offers/unpublished": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/offers/unpublished/{report-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/offers/{offer-id}": {
+   "query": [],
+   "required": []
+  },
+  "PUT /retailer/offers/{offer-id}": {
+   "query": [],
+   "required": []
+  },
+  "DELETE /retailer/offers/{offer-id}": {
+   "query": [],
+   "required": []
+  },
+  "PUT /retailer/offers/{offer-id}/price": {
+   "query": [],
+   "required": []
+  },
+  "PUT /retailer/offers/{offer-id}/stock": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/orders": {
+   "query": [
+    "page",
+    "fulfilment-method",
+    "status",
+    "change-interval-minute",
+    "latest-change-date",
+    "vvb-only"
+   ],
+   "required": []
+  },
+  "PUT /retailer/orders/cancellation": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/orders/{order-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/products/categories": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/products/list": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/products/list-filters": {
+   "query": [
+    "country-code",
+    "search-term",
+    "category-id",
+    "productListFiltersRequest"
+   ],
+   "required": [
+    "productListFiltersRequest"
+   ]
+  },
+  "GET /retailer/products/{ean}/assets": {
+   "query": [
+    "usage"
+   ],
+   "required": []
+  },
+  "GET /retailer/products/{ean}/offers": {
+   "query": [
+    "page",
+    "country-code",
+    "best-offer-only",
+    "condition",
+    "include-refurbished-conditions"
+   ],
+   "required": []
+  },
+  "GET /retailer/products/{ean}/placement": {
+   "query": [
+    "country-code"
+   ],
+   "required": []
+  },
+  "GET /retailer/products/{ean}/price-star-boundaries": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/products/{ean}/product-ids": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/products/{ean}/ratings": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/replenishments": {
+   "query": [
+    "reference",
+    "ean",
+    "start-date",
+    "end-date",
+    "state",
+    "page"
+   ],
+   "required": []
+  },
+  "POST /retailer/replenishments": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/replenishments/delivery-dates": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/replenishments/pickup-time-slots": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/replenishments/product-destinations": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/replenishments/product-destinations/{product-destinations-id}": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/replenishments/product-labels": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/replenishments/{replenishment-id}": {
+   "query": [],
+   "required": []
+  },
+  "PUT /retailer/replenishments/{replenishment-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/replenishments/{replenishment-id}/load-carrier-labels": {
+   "query": [
+    "label-type"
+   ],
+   "required": []
+  },
+  "GET /retailer/replenishments/{replenishment-id}/pick-list": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/retailers/{retailer-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/returns": {
+   "query": [
+    "page",
+    "handled",
+    "fulfilment-method"
+   ],
+   "required": []
+  },
+  "POST /retailer/returns": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/returns/{return-id}": {
+   "query": [],
+   "required": []
+  },
+  "PUT /retailer/returns/{rma-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/shipments": {
+   "query": [
+    "page",
+    "fulfilment-method",
+    "order-id"
+   ],
+   "required": []
+  },
+  "POST /retailer/shipments": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/shipments/invoices/requests": {
+   "query": [
+    "shipment-id",
+    "page",
+    "state"
+   ],
+   "required": []
+  },
+  "POST /retailer/shipments/invoices/{shipment-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/shipments/{shipment-id}": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/shipping-labels": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/shipping-labels/delivery-options": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/shipping-labels/{shipping-label-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/subscriptions": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/subscriptions": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/subscriptions/signature-keys": {
+   "query": [],
+   "required": []
+  },
+  "POST /retailer/subscriptions/test/{subscription-id}": {
+   "query": [],
+   "required": []
+  },
+  "GET /retailer/subscriptions/{subscription-id}": {
+   "query": [],
+   "required": []
+  },
+  "PUT /retailer/subscriptions/{subscription-id}": {
+   "query": [],
+   "required": []
+  },
+  "DELETE /retailer/subscriptions/{subscription-id}": {
+   "query": [],
+   "required": []
+  },
+  "PUT /retailer/transports/{transport-id}": {
+   "query": [],
+   "required": []
+  }
+ },
+ "requestBodies": {
+  "create-shipment": {
+   "required": [
+    "orderItems"
+   ],
+   "properties": [
+    "orderItems",
+    "shipmentReference",
+    "shippingLabelId",
+    "transport"
+   ]
+  },
+  "cancel-order-item": {
+   "required": [
+    "orderItems"
+   ],
+   "properties": [
+    "orderItems"
+   ]
+  },
+  "handle-return": {
+   "required": [
+    "handlingResult",
+    "quantityReturned"
+   ],
+   "properties": [
+    "handlingResult",
+    "quantityReturned"
+   ]
+  }
+ }
+}

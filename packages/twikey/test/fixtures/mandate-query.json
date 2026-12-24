@@ -1,0 +1,7 @@
+{
+  "Contracts": [
+    { "id": 3291639, "type": "CORE", "state": "SIGNED", "suspended": false, "pdfAvailable": true, "mandateNumber": "MNDT123", "contractNumber": "General Terms", "ct": 2223, "signDate": "2024-03-01", "iban": "BE21798857497403", "bic": "GKCCBEBB", "attributes": { "vehicle": null, "km": null } },
+    { "id": 3291538, "type": "CORE", "state": "SIGNED", "suspended": true, "pdfAvailable": true, "mandateNumber": "MNDT456", "contractNumber": "General Terms", "ct": 2223, "signDate": "2024-03-01", "iban": "BE21798857497403", "bic": "GKCCBEBB", "attributes": { "vehicle": "Sedan", "km": "12000" } }
+  ],
+  "_links": { "self": "/creditor/mandate/query?page=0" }
+}

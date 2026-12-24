@@ -1,0 +1,21 @@
+{
+  "slug": "mobility-be",
+  "name": "Belgian mobility and calendar data",
+  "category": "Reference",
+  "site": "https://openholidaysapi.org",
+  "status": "server",
+  "auth": "None (public keyless sources: OpenHolidays API, operators' GBFS feeds, Stad Gent open data)",
+  "summary": "Belgian legal and school holidays per community, working-day counts, live shared bikes, scooters and cars from the operators' GBFS feeds, and live Ghent car park and bike parking occupancy.",
+  "tools": [
+    { "name": "mobility_be_list_public_holidays", "summary": "Public holidays in a year or range, each flagged as one of the ten legal paid holidays, with weekday.", "write": false },
+    { "name": "mobility_be_list_school_holidays", "summary": "School holiday periods for the Flemish, French and/or German-speaking community.", "write": false },
+    { "name": "mobility_be_check_date", "summary": "For one date: weekday, legal holiday or not, and which communities have school holidays.", "write": false },
+    { "name": "mobility_be_count_working_days", "summary": "Working days between two dates minus the legal holidays, with weekend holidays listed apart.", "write": false },
+    { "name": "mobility_be_list_shared_mobility_systems", "summary": "The Belgian bike-share, scooter and car-share systems this server reads, with their ids.", "write": false },
+    { "name": "mobility_be_find_stations", "summary": "Bike-share stations near a point or by name with live bikes per type and free docks.", "write": false },
+    { "name": "mobility_be_get_station", "summary": "Live status of one bike-share station.", "write": false },
+    { "name": "mobility_be_find_vehicles", "summary": "Rentable scooters, bikes or cars of one operator near a point, with range and battery.", "write": false },
+    { "name": "mobility_be_list_ghent_car_parks", "summary": "Ghent car parks with live free spaces, opening state and address.", "write": false },
+    { "name": "mobility_be_list_ghent_bike_parkings", "summary": "Live free places in Ghent's monitored bike parkings.", "write": false }
+  ]
+}

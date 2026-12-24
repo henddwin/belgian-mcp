@@ -1,0 +1,1909 @@
+{
+ "_note": "Responses recorded from the public, keyless Fluvius open data API (opendata.fluvius.be, Explore API v2.1) on 24 December 2026. Aggregated open data under the Fluvius open data licence; no customer data. Keyed by request URL.",
+ "responses": {
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets?where=search%28%22laadpunten%22%29&limit=100&offset=0&order_by=dataset_id": {
+   "status": 200,
+   "body": {
+    "total_count": 1,
+    "results": [
+     {
+      "visibility": "domain",
+      "fields": [
+       {
+        "name": "counter",
+        "description": null,
+        "annotations": {},
+        "label": "Counter",
+        "type": "int",
+        "label_nl": "Counter",
+        "label_en": "Counter",
+        "description_nl": null,
+        "description_en": null
+       },
+       {
+        "name": "jaartal_indienstname",
+        "description": "Het jaar wanneer het laadpunt in werking treed.",
+        "annotations": {
+         "facet": true,
+         "facetsort": "-count",
+         "sortable": true
+        },
+        "label": "Jaartal Indienstname",
+        "type": "text",
+        "label_nl": "Jaartal Indienstname",
+        "label_en": "Jaartal Indienstname",
+        "description_nl": "Het jaar wanneer het laadpunt in werking treed.",
+        "description_en": "Het jaar wanneer het laadpunt in werking treed."
+       },
+       {
+        "name": "postcode",
+        "description": "Postcode van het adres waarop de laadpaal geplaatst is.\t\t\t\t\t\n",
+        "annotations": {
+         "facetsort": "-count",
+         "sortable": true
+        },
+        "label": "Postcode",
+        "type": "text",
+        "label_nl": "Postcode",
+        "label_en": "Postcode",
+        "description_nl": "Postcode van het adres waarop de laadpaal geplaatst is.\t\t\t\t\t\n",
+        "description_en": "Postcode van het adres waarop de laadpaal geplaatst is.\t\t\t\t\t\n"
+       },
+       {
+        "name": "vermogen_kva",
+        "description": "Het geïnstalleerd vermogen is het maximaal vermogen dat het geïnstalleerd laadpunt kan leveren (in kVA)\t\t\t\t\t\n",
+        "annotations": {},
+        "label": "Geïnstalleerd productievermogen (kVA)",
+        "type": "double",
+        "label_nl": "Geïnstalleerd productievermogen (kVA)",
+        "label_en": "Geïnstalleerd productievermogen (kVA)",
+        "description_nl": "Het geïnstalleerd vermogen is het maximaal vermogen dat het geïnstalleerd laadpunt kan leveren (in kVA)\t\t\t\t\t\n",
+        "description_en": "Het geïnstalleerd vermogen is het maximaal vermogen dat het geïnstalleerd laadpunt kan leveren (in kVA)\t\t\t\t\t\n"
+       },
+       {
+        "name": "spanningsniveau_aansluiting",
+        "description": "Is het spanningsniveau van het net waarop de laadpaal is aangesloten. Laagspanningsnet (LS) bevat alle leiding(en) en installaties met een nominale spanning tot en met 1000 V. Middenspanningsnet (MS) bevat alle elektriciteitsleiding(en) en hulpmiddelen die zich op een elektriciteitsnet bevinden met een spanning vanaf 1000 volt tot en met 30000 volt.\t",
+        "annotations": {
+         "facet": true
+        },
+        "label": "Spanningsniveau aansluiting",
+        "type": "text",
+        "label_nl": "Spanningsniveau aansluiting",
+        "label_en": "Spanningsniveau aansluiting",
+        "description_nl": "Is het spanningsniveau van het net waarop de laadpaal is aangesloten. Laagspanningsnet (LS) bevat alle leiding(en) en installaties met een nominale spanning tot en met 1000 V. Middenspanningsnet (MS) bevat alle elektriciteitsleiding(en) en hulpmiddelen die zich op een elektriciteitsnet bevinden met een spanning vanaf 1000 volt tot en met 30000 volt.\t",
+        "description_en": "Is het spanningsniveau van het net waarop de laadpaal is aangesloten. Laagspanningsnet (LS) bevat alle leiding(en) en installaties met een nominale spanning tot en met 1000 V. Middenspanningsnet (MS) bevat alle elektriciteitsleiding(en) en hulpmiddelen die zich op een elektriciteitsnet bevinden met een spanning vanaf 1000 volt tot en met 30000 volt.\t"
+       }
+      ],
+      "dataset_id": "1_21-aangemelde-oplaadpunten-voor-ev",
+      "dataset_uid": "da_79nb4x",
+      "has_records": true,
+      "features": [
+       "analyze"
+      ],
+      "attachments": [
+       {
+        "id": "1_21_aangemelde_private_oplaadpunten_voor_elektrische_voertuigen_legende_20250307_xlsx",
+        "title": "1.21 Aangemelde private oplaadpunten voor elektrische voertuigen Legende 20250307.xlsx",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_21-aangemelde-oplaadpunten-voor-ev/attachments/1_21_aangemelde_private_oplaadpunten_voor_elektrische_voertuigen_legende_20250307_xlsx"
+       }
+      ],
+      "alternative_exports": [],
+      "data_visible": true,
+      "metas": {
+       "default": {
+        "title": "Aangemelde private laadpunten voor elektrische voertuigen",
+        "title_nl": "Aangemelde private laadpunten voor elektrische voertuigen",
+        "title_en": "Registered private charging points for electric vehicles",
+        "description": "<p>Deze dataset bevat alle aangemelde private laadpunten voor elektrische voertuigen. Per installatie vind je het jaar van indienstname, het vermogen, op welk spanningsniveau het laadpunt is aangesloten en de postcode<span style=\"font-size: 0.875rem;\">.</span><br></p><p style=\"font-family: sans-serif;\"><i style=\"font-weight: 700;\">Disclaimer:</i></p><p style=\"font-family: sans-serif;\"><i style=\"font-family: inherit; font-size: 0.875rem;\"><span style=\"font-size: 11pt; font-family: Calibri, sans-serif;\">Fluvius spant zich in om volledige en actuele informatie aan te bieden. Niettemin kan Fluvius niet garanderen dat alle weergegeven informatie en data volledig of correct is. De informatie en data kunnen onvolledig zijn en fouten, vergissingen of omissies bevatten. Fluvius rapporteert enkel de laadpunten die in haar systemen gekend zijn, zonder de bedoeling te hebben om een volledig overzicht te geven van alle (publieke) laadfaciliteiten.</span></i><i><span style=\"font-size: 0.875rem;\">  </span></i></p>",
+        "description_nl": "<p>Deze dataset bevat alle aangemelde private laadpunten voor elektrische voertuigen. Per installatie vind je het jaar van indienstname, het vermogen, op welk spanningsniveau het laadpunt is aangesloten en de postcode<span style=\"font-size: 0.875rem;\">.</span><br></p><p style=\"font-family: sans-serif;\"><i style=\"font-weight: 700;\">Disclaimer:</i></p><p style=\"font-family: sans-serif;\"><i style=\"font-family: inherit; font-size: 0.875rem;\"><span style=\"font-size: 11pt; font-family: Calibri, sans-serif;\">Fluvius spant zich in om volledige en actuele informatie aan te bieden. Niettemin kan Fluvius niet garanderen dat alle weergegeven informatie en data volledig of correct is. De informatie en data kunnen onvolledig zijn en fouten, vergissingen of omissies bevatten. Fluvius rapporteert enkel de laadpunten die in haar systemen gekend zijn, zonder de bedoeling te hebben om een volledig overzicht te geven van alle (publieke) laadfaciliteiten.</span></i><i><span style=\"font-size: 0.875rem;\">  </span></i></p>",
+        "description_en": "<p>This dataset contains all registered private charging points for electric vehicles. For each installation you can find the year of commissioning, the capacity, the voltage level at which the charging point is connected, and the postal code<span style=\"font-size: 0.875rem;\">.</span><br></p><p style=\"font-family: sans-serif;\"><i style=\"font-weight: 700;\">Disclaimer:</i></p><p style=\"font-family: sans-serif;\"><i style=\"font-family: inherit; font-size: 0.875rem;\"><span style=\"font-size: 11pt; font-family: Calibri, sans-serif;\">Fluvius strives to provide complete and up-to-date information. Nevertheless, Fluvius cannot guarantee that all information and data shown is complete or correct. The information and data may be incomplete and may contain errors, mistakes or omissions. Fluvius only reports the charging points that are known in its systems, without intending to provide a complete overview of all (public) charging facilities.</span></i><i><span style=\"font-size: 0.875rem;\">  </span></i></p>",
+        "theme": [
+         "Energietransitie: adoptie van nieuwe technologieën"
+        ],
+        "theme_nl": [
+         "Energietransitie: adoptie van nieuwe technologieën"
+        ],
+        "theme_en": [
+         "Energietransitie: adoptie van nieuwe technologieën"
+        ],
+        "keyword": [
+         "Laadpunt",
+         "Elektriciteit"
+        ],
+        "keyword_nl": [
+         "Laadpunt",
+         "Elektriciteit"
+        ],
+        "keyword_en": [
+         "Laadpunt",
+         "Elektriciteit"
+        ],
+        "license": "Open data license - FLUVIUS",
+        "license_nl": "Open data license - FLUVIUS",
+        "license_en": "Open data license - FLUVIUS",
+        "license_url": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_nl": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_en": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "language": "nl",
+        "modified": "2026-12-24T05:02:33.136000+00:00",
+        "publisher": "Dataroom Fluvius",
+        "publisher_nl": "Dataroom Fluvius",
+        "publisher_en": "Dataroom Fluvius",
+        "references": null,
+        "attributions": null,
+        "update_frequency": "QUARTERLY",
+        "bbox": null,
+        "data_processed": "2026-12-24T05:02:33.136000+00:00",
+        "federated": false,
+        "geographic_reference": [
+         "be_40_02000"
+        ],
+        "geographic_reference_auto": false,
+        "geometry_types": null,
+        "metadata_languages": [
+         "nl",
+         "en"
+        ],
+        "metadata_processed": "2026-12-24T05:02:33.225000+00:00",
+        "modified_updates_on_data_change": true,
+        "modified_updates_on_metadata_change": true,
+        "parent_domain": null,
+        "records_count": 107200,
+        "shared_catalog": null,
+        "source_dataset": null,
+        "source_domain": null,
+        "source_domain_address": null,
+        "source_domain_title": null,
+        "territory": [
+         "Région flamande"
+        ],
+        "timezone": "Europe/Brussels"
+       },
+       "dcat": {
+        "created": "2022-05-24",
+        "issued": "2022-05-24",
+        "creator": "FLUVIUS cvba",
+        "creator_uri": null,
+        "contributor": "DATABEHEER - DATAROOM",
+        "contact_name": null,
+        "contact_email": "datavragen@fluvius.be",
+        "accrualperiodicity": "quarterly",
+        "spatial": null,
+        "temporal": null,
+        "granularity": null,
+        "dataquality": null,
+        "publisher_type": null,
+        "publisher_uri": null,
+        "conforms_to": null,
+        "temporal_coverage_start": null,
+        "temporal_coverage_end": null,
+        "accessRights": null,
+        "relation": null
+       },
+       "extra-context": {
+        "ai_context": null
+       }
+      }
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets?where=theme%3D%22Energiedelen%22&limit=100&offset=0&order_by=dataset_id": {
+   "status": 200,
+   "body": {
+    "total_count": 3,
+    "results": [
+     {
+      "visibility": "domain",
+      "fields": [
+       {
+        "name": "periode",
+        "description": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n",
+        "annotations": {},
+        "label": "Periode",
+        "type": "date",
+        "label_nl": "Periode",
+        "label_en": "Periode",
+        "description_nl": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n",
+        "description_en": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n"
+       },
+       {
+        "name": "peildatum",
+        "description": "Datum die gebruikt wordt om de situatie van de masterdata van de toegangspunten te bepalen.\nDit is de laatste dag van de maand waarover gerapporteerd wordt.\n",
+        "annotations": {},
+        "label": "PeilDatum",
+        "type": "date",
+        "label_nl": "PeilDatum",
+        "label_en": "PeilDatum",
+        "description_nl": "Datum die gebruikt wordt om de situatie van de masterdata van de toegangspunten te bepalen.\nDit is de laatste dag van de maand waarover gerapporteerd wordt.\n",
+        "description_en": "Datum die gebruikt wordt om de situatie van de masterdata van de toegangspunten te bepalen.\nDit is de laatste dag van de maand waarover gerapporteerd wordt.\n"
+       },
+       {
+        "name": "trekkingsdatum",
+        "description": "Datum waarop de open dataset werd samengesteld.\n",
+        "annotations": {},
+        "label": "Trekkingsdatum",
+        "type": "date",
+        "label_nl": "Trekkingsdatum",
+        "label_en": "Trekkingsdatum",
+        "description_nl": "Datum waarop de open dataset werd samengesteld.\n",
+        "description_en": "Datum waarop de open dataset werd samengesteld.\n"
+       },
+       {
+        "name": "groep_type",
+        "description": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n",
+        "annotations": {},
+        "label": "Groep_type",
+        "type": "text",
+        "label_nl": "Groep_type",
+        "label_en": "Groep_type",
+        "description_nl": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n",
+        "description_en": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n"
+       },
+       {
+        "name": "groep_commercialisatietype",
+        "description": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n",
+        "annotations": {},
+        "label": "Groep_commercialisatietype",
+        "type": "text",
+        "label_nl": "Groep_commercialisatietype",
+        "label_en": "Groep_commercialisatietype",
+        "description_nl": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n",
+        "description_en": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n"
+       },
+       {
+        "name": "aantal_actieve_groepen_energiedelen",
+        "description": "Aantal groepen actief of het grondgebied van de postcode op peildatum\nGezien groepen niet gebonden zijn aan gemeentegrenzen zullen groepen met deelnemers in verschillende postcodes, bij elke postcode waar deelnemers zijn geteld worden.\n",
+        "annotations": {},
+        "label": "Aantal_actieve_groepen_energiedelen",
+        "type": "int",
+        "label_nl": "Aantal_actieve_groepen_energiedelen",
+        "label_en": "Aantal_actieve_groepen_energiedelen",
+        "description_nl": "Aantal groepen actief of het grondgebied van de postcode op peildatum\nGezien groepen niet gebonden zijn aan gemeentegrenzen zullen groepen met deelnemers in verschillende postcodes, bij elke postcode waar deelnemers zijn geteld worden.\n",
+        "description_en": "Aantal groepen actief of het grondgebied van de postcode op peildatum\nGezien groepen niet gebonden zijn aan gemeentegrenzen zullen groepen met deelnemers in verschillende postcodes, bij elke postcode waar deelnemers zijn geteld worden.\n"
+       },
+       {
+        "name": "aantal_actief_deelnemende_toegangspunten",
+        "description": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n",
+        "annotations": {},
+        "label": "Aantal_actief_deelnemende_toegangspunten",
+        "type": "int",
+        "label_nl": "Aantal_actief_deelnemende_toegangspunten",
+        "label_en": "Aantal_actief_deelnemende_toegangspunten",
+        "description_nl": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n",
+        "description_en": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n"
+       },
+       {
+        "name": "aantal_actief_deelnemende_toegangspunten_injectie",
+        "description": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n\n",
+        "annotations": {},
+        "label": "Aantal_actief_deelnemende_toegangspunten_injectie",
+        "type": "int",
+        "label_nl": "Aantal_actief_deelnemende_toegangspunten_injectie",
+        "label_en": "Aantal_actief_deelnemende_toegangspunten_injectie",
+        "description_nl": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n\n",
+        "description_en": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n\n"
+       },
+       {
+        "name": "vermogen_lp_installaties",
+        "description": "Gesommeerd vermogen van de lokale productie installaties van actief deelnemende toegangspunten injectie.\n",
+        "annotations": {},
+        "label": "Vermogen_LP_installaties",
+        "type": "double",
+        "label_nl": "Vermogen_LP_installaties",
+        "label_en": "Vermogen_LP_installaties",
+        "description_nl": "Gesommeerd vermogen van de lokale productie installaties van actief deelnemende toegangspunten injectie.\n",
+        "description_en": "Gesommeerd vermogen van de lokale productie installaties van actief deelnemende toegangspunten injectie.\n"
+       },
+       {
+        "name": "vermogen_lp_installaties_eenheid",
+        "description": "Eenheid van de lokale productie installaties is kVA\n",
+        "annotations": {},
+        "label": "Vermogen_LP_installaties_eenheid",
+        "type": "text",
+        "label_nl": "Vermogen_LP_installaties_eenheid",
+        "label_en": "Vermogen_LP_installaties_eenheid",
+        "description_nl": "Eenheid van de lokale productie installaties is kVA\n",
+        "description_en": "Eenheid van de lokale productie installaties is kVA\n"
+       }
+      ],
+      "dataset_id": "energiedelen-in-vlaanderen",
+      "dataset_uid": "da_mcj1hk",
+      "has_records": true,
+      "features": [
+       "analyze",
+       "timeserie"
+      ],
+      "attachments": [
+       {
+        "id": "legende_aantal_groepen_en_deelnemers_voor_energiedelen_op_vlaams_niveau_xlsx",
+        "title": "Legende Aantal groepen en deelnemers voor energiedelen op vlaams niveau.xlsx",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/energiedelen-in-vlaanderen/attachments/legende_aantal_groepen_en_deelnemers_voor_energiedelen_op_vlaams_niveau_xlsx"
+       }
+      ],
+      "alternative_exports": [],
+      "data_visible": true,
+      "metas": {
+       "default": {
+        "title": "Energiedelen in Vlaanderen",
+        "title_nl": "Energiedelen in Vlaanderen",
+        "title_en": "Energy sharing in Flanders",
+        "description": "<p>Dataset rond aantal actieve groepen energiedelen en deelnemers in Vlaanderen</p>",
+        "description_nl": "<p>Dataset rond aantal actieve groepen energiedelen en deelnemers in Vlaanderen</p>",
+        "description_en": "<p>Dataset on the number of active energy-sharing groups and participants in Flanders</p>",
+        "theme": [
+         "Energiedelen"
+        ],
+        "theme_nl": [
+         "Energiedelen"
+        ],
+        "theme_en": [
+         "Energiedelen"
+        ],
+        "keyword": [
+         "Energiedelen"
+        ],
+        "keyword_nl": [
+         "Energiedelen"
+        ],
+        "keyword_en": [
+         "Energiedelen"
+        ],
+        "license": "Open data license - FLUVIUS",
+        "license_nl": "Open data license - FLUVIUS",
+        "license_en": "Open data license - FLUVIUS",
+        "license_url": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_nl": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_en": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "language": "nl",
+        "modified": "2026-12-24T05:01:41.743000+00:00",
+        "publisher": "Dataroom Fluvius",
+        "publisher_nl": "Dataroom Fluvius",
+        "publisher_en": "Dataroom Fluvius",
+        "references": null,
+        "attributions": null,
+        "update_frequency": "MONTHLY",
+        "bbox": null,
+        "data_processed": "2026-12-24T05:01:41.743000+00:00",
+        "federated": false,
+        "geographic_reference": [
+         "be_40_02000"
+        ],
+        "geographic_reference_auto": false,
+        "geometry_types": null,
+        "metadata_languages": [
+         "nl",
+         "en"
+        ],
+        "metadata_processed": "2026-12-24T05:01:41.830000+00:00",
+        "modified_updates_on_data_change": true,
+        "modified_updates_on_metadata_change": true,
+        "parent_domain": null,
+        "records_count": 147,
+        "shared_catalog": null,
+        "source_dataset": null,
+        "source_domain": null,
+        "source_domain_address": null,
+        "source_domain_title": null,
+        "territory": [
+         "Région flamande"
+        ],
+        "timezone": null
+       },
+       "dcat": {
+        "created": null,
+        "issued": null,
+        "creator": null,
+        "creator_uri": null,
+        "contributor": null,
+        "contact_name": null,
+        "contact_email": null,
+        "accrualperiodicity": "monthly",
+        "spatial": null,
+        "temporal": null,
+        "granularity": null,
+        "dataquality": null,
+        "publisher_type": null,
+        "publisher_uri": null,
+        "conforms_to": null,
+        "temporal_coverage_start": null,
+        "temporal_coverage_end": null,
+        "accessRights": null,
+        "relation": null
+       },
+       "extra-context": {
+        "ai_context": null
+       }
+      }
+     },
+     {
+      "visibility": "domain",
+      "fields": [
+       {
+        "name": "periode",
+        "description": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n",
+        "annotations": {},
+        "label": "Periode",
+        "type": "date",
+        "label_nl": "Periode",
+        "label_en": "Periode",
+        "description_nl": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n",
+        "description_en": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n"
+       },
+       {
+        "name": "peildatum",
+        "description": "Datum die gebruikt wordt om de situatie van de masterdata van de toegangspunten te bepalen.\nDit is de laatste dag van de maand waarover gerapporteerd wordt.\n",
+        "annotations": {},
+        "label": "PeilDatum",
+        "type": "date",
+        "label_nl": "PeilDatum",
+        "label_en": "PeilDatum",
+        "description_nl": "Datum die gebruikt wordt om de situatie van de masterdata van de toegangspunten te bepalen.\nDit is de laatste dag van de maand waarover gerapporteerd wordt.\n",
+        "description_en": "Datum die gebruikt wordt om de situatie van de masterdata van de toegangspunten te bepalen.\nDit is de laatste dag van de maand waarover gerapporteerd wordt.\n"
+       },
+       {
+        "name": "trekkingsdatum",
+        "description": "Datum waarop de open dataset werd samengesteld.\n",
+        "annotations": {},
+        "label": "Trekkingsdatum",
+        "type": "date",
+        "label_nl": "Trekkingsdatum",
+        "label_en": "Trekkingsdatum",
+        "description_nl": "Datum waarop de open dataset werd samengesteld.\n",
+        "description_en": "Datum waarop de open dataset werd samengesteld.\n"
+       },
+       {
+        "name": "groep_type",
+        "description": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n",
+        "annotations": {},
+        "label": "Groep_type",
+        "type": "text",
+        "label_nl": "Groep_type",
+        "label_en": "Groep_type",
+        "description_nl": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n",
+        "description_en": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n"
+       },
+       {
+        "name": "groep_commercialisatietype",
+        "description": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n",
+        "annotations": {},
+        "label": "Groep_commercialisatietype",
+        "type": "text",
+        "label_nl": "Groep_commercialisatietype",
+        "label_en": "Groep_commercialisatietype",
+        "description_nl": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n",
+        "description_en": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n"
+       },
+       {
+        "name": "postcode",
+        "description": "De specifieke postcode die hoort bij het leveringsadres. Dit helpt bij het nauwkeurig identificeren van de locatie voor de levering van goederen of diensten.\n",
+        "annotations": {},
+        "label": "Postcode",
+        "type": "text",
+        "label_nl": "Postcode",
+        "label_en": "Postcode",
+        "description_nl": "De specifieke postcode die hoort bij het leveringsadres. Dit helpt bij het nauwkeurig identificeren van de locatie voor de levering van goederen of diensten.\n",
+        "description_en": "De specifieke postcode die hoort bij het leveringsadres. Dit helpt bij het nauwkeurig identificeren van de locatie voor de levering van goederen of diensten.\n"
+       },
+       {
+        "name": "gemeente",
+        "description": "De gemeente waarin het leveringsadres zich bevindt. Dit is de administratieve eenheid die verantwoordelijk is voor de locatie waar de goederen of diensten worden afgeleverd.\n",
+        "annotations": {},
+        "label": "Gemeente",
+        "type": "text",
+        "label_nl": "Gemeente",
+        "label_en": "Gemeente",
+        "description_nl": "De gemeente waarin het leveringsadres zich bevindt. Dit is de administratieve eenheid die verantwoordelijk is voor de locatie waar de goederen of diensten worden afgeleverd.\n",
+        "description_en": "De gemeente waarin het leveringsadres zich bevindt. Dit is de administratieve eenheid die verantwoordelijk is voor de locatie waar de goederen of diensten worden afgeleverd.\n"
+       },
+       {
+        "name": "aantal_actieve_groepen_energiedelen",
+        "description": "Aantal groepen actief of het grondgebied van de postcode op peildatum\nGezien groepen niet gebonden zijn aan gemeentegrenzen zullen groepen met deelnemers in verschillende postcodes, bij elke postcode waar deelnemers zijn geteld worden.\n",
+        "annotations": {},
+        "label": "Aantal_actieve_groepen_energiedelen",
+        "type": "int",
+        "label_nl": "Aantal_actieve_groepen_energiedelen",
+        "label_en": "Aantal_actieve_groepen_energiedelen",
+        "description_nl": "Aantal groepen actief of het grondgebied van de postcode op peildatum\nGezien groepen niet gebonden zijn aan gemeentegrenzen zullen groepen met deelnemers in verschillende postcodes, bij elke postcode waar deelnemers zijn geteld worden.\n",
+        "description_en": "Aantal groepen actief of het grondgebied van de postcode op peildatum\nGezien groepen niet gebonden zijn aan gemeentegrenzen zullen groepen met deelnemers in verschillende postcodes, bij elke postcode waar deelnemers zijn geteld worden.\n"
+       },
+       {
+        "name": "aantal_actief_deelnemende_toegangspunten",
+        "description": "Aantal toegangspunten dat deelneemt aan een groep op peildatum.\n",
+        "annotations": {},
+        "label": "Aantal_actief_deelnemende_toegangspunten",
+        "type": "int",
+        "label_nl": "Aantal_actief_deelnemende_toegangspunten",
+        "label_en": "Aantal_actief_deelnemende_toegangspunten",
+        "description_nl": "Aantal toegangspunten dat deelneemt aan een groep op peildatum.\n",
+        "description_en": "Aantal toegangspunten dat deelneemt aan een groep op peildatum.\n"
+       },
+       {
+        "name": "aantal_actief_deelnemende_toegangspunten_injectie",
+        "description": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n",
+        "annotations": {},
+        "label": "Aantal_actief_deelnemende_toegangspunten_injectie",
+        "type": "int",
+        "label_nl": "Aantal_actief_deelnemende_toegangspunten_injectie",
+        "label_en": "Aantal_actief_deelnemende_toegangspunten_injectie",
+        "description_nl": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n",
+        "description_en": "Aantal toegangspunten dat deelneemt aan een groep met aan groep deelnemende lokale productie installatie op peildatum.\n"
+       },
+       {
+        "name": "vermogen_lp_installaties",
+        "description": "Gesommeerd vermogen van de lokale productie installaties van actief deelnemende toegangspunten injectie.\n",
+        "annotations": {},
+        "label": "Vermogen_LP_installaties",
+        "type": "double",
+        "label_nl": "Vermogen_LP_installaties",
+        "label_en": "Vermogen_LP_installaties",
+        "description_nl": "Gesommeerd vermogen van de lokale productie installaties van actief deelnemende toegangspunten injectie.\n",
+        "description_en": "Gesommeerd vermogen van de lokale productie installaties van actief deelnemende toegangspunten injectie.\n"
+       },
+       {
+        "name": "vermogen_lp_installaties_eenheid",
+        "description": "Eenheid van de lokale productie installaties is kVA\n",
+        "annotations": {},
+        "label": "Vermogen_LP_installaties_eenheid",
+        "type": "text",
+        "label_nl": "Vermogen_LP_installaties_eenheid",
+        "label_en": "Vermogen_LP_installaties_eenheid",
+        "description_nl": "Eenheid van de lokale productie installaties is kVA\n",
+        "description_en": "Eenheid van de lokale productie installaties is kVA\n"
+       }
+      ],
+      "dataset_id": "energiedelen-in-vlaanderen-per-gemeente",
+      "dataset_uid": "da_l8hf6j",
+      "has_records": true,
+      "features": [
+       "analyze",
+       "timeserie"
+      ],
+      "attachments": [
+       {
+        "id": "legende_aantal_groepen_en_deelnemers_voor_energiedelen_op_gemeente_niveau_xlsx",
+        "title": "Legende Aantal groepen en deelnemers voor energiedelen op gemeente niveau.xlsx",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/energiedelen-in-vlaanderen-per-gemeente/attachments/legende_aantal_groepen_en_deelnemers_voor_energiedelen_op_gemeente_niveau_xlsx"
+       }
+      ],
+      "alternative_exports": [],
+      "data_visible": true,
+      "metas": {
+       "default": {
+        "title": "Energiedelen in Vlaanderen per gemeente",
+        "title_nl": "Energiedelen in Vlaanderen per gemeente",
+        "title_en": "Energy sharing in Flanders per municipality",
+        "description": "Dataset rond aantal actieve groepen energiedelen en deelnemers in Vlaanderen tot op postcode niveau.",
+        "description_nl": "Dataset rond aantal actieve groepen energiedelen en deelnemers in Vlaanderen tot op postcode niveau.",
+        "description_en": "Dataset on the number of active energy-sharing groups and participants in Flanders, down to postal code level.",
+        "theme": [
+         "Energiedelen"
+        ],
+        "theme_nl": [
+         "Energiedelen"
+        ],
+        "theme_en": [
+         "Energiedelen"
+        ],
+        "keyword": [
+         "Energiedelen"
+        ],
+        "keyword_nl": [
+         "Energiedelen"
+        ],
+        "keyword_en": [
+         "Energiedelen"
+        ],
+        "license": "Open data license - FLUVIUS",
+        "license_nl": "Open data license - FLUVIUS",
+        "license_en": "Open data license - FLUVIUS",
+        "license_url": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_nl": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_en": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "language": "nl",
+        "modified": "2026-12-24T05:02:08.161000+00:00",
+        "publisher": "Dataroom Fluvius",
+        "publisher_nl": "Dataroom Fluvius",
+        "publisher_en": "Dataroom Fluvius",
+        "references": null,
+        "attributions": null,
+        "update_frequency": "MONTHLY",
+        "bbox": null,
+        "data_processed": "2026-12-24T05:02:08.161000+00:00",
+        "federated": false,
+        "geographic_reference": [
+         "be_40_02000"
+        ],
+        "geographic_reference_auto": false,
+        "geometry_types": null,
+        "metadata_languages": [
+         "nl",
+         "en"
+        ],
+        "metadata_processed": "2026-12-24T05:02:08.253000+00:00",
+        "modified_updates_on_data_change": true,
+        "modified_updates_on_metadata_change": true,
+        "parent_domain": null,
+        "records_count": 27730,
+        "shared_catalog": null,
+        "source_dataset": null,
+        "source_domain": null,
+        "source_domain_address": null,
+        "source_domain_title": null,
+        "territory": [
+         "Région flamande"
+        ],
+        "timezone": null
+       },
+       "dcat": {
+        "created": null,
+        "issued": null,
+        "creator": null,
+        "creator_uri": null,
+        "contributor": null,
+        "contact_name": null,
+        "contact_email": null,
+        "accrualperiodicity": "monthly",
+        "spatial": null,
+        "temporal": null,
+        "granularity": null,
+        "dataquality": null,
+        "publisher_type": null,
+        "publisher_uri": null,
+        "conforms_to": null,
+        "temporal_coverage_start": null,
+        "temporal_coverage_end": null,
+        "accessRights": null,
+        "relation": null
+       },
+       "extra-context": {
+        "ai_context": null
+       }
+      }
+     },
+     {
+      "visibility": "domain",
+      "fields": [
+       {
+        "name": "periode",
+        "description": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n",
+        "annotations": {},
+        "label": "Periode",
+        "type": "date",
+        "label_nl": "Periode",
+        "label_en": "Periode",
+        "description_nl": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n",
+        "description_en": "De afgebakende tijdsduur waarop de resultaten betrekking hebben.  Voor energiedelen is gekozen om een tijdsspanne van een maand te nemen beginnende op de eerste dag van de maand en eindigend op de laatste dag van de maand. \n"
+       },
+       {
+        "name": "trekkingsdatum",
+        "description": "Datum waarop de open dataset werd samengesteld.\n",
+        "annotations": {},
+        "label": "Trekkingsdatum",
+        "type": "date",
+        "label_nl": "Trekkingsdatum",
+        "label_en": "Trekkingsdatum",
+        "description_nl": "Datum waarop de open dataset werd samengesteld.\n",
+        "description_en": "Datum waarop de open dataset werd samengesteld.\n"
+       },
+       {
+        "name": "groep_type",
+        "description": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n",
+        "annotations": {},
+        "label": "Groep_type",
+        "type": "text",
+        "label_nl": "Groep_type",
+        "label_en": "Groep_type",
+        "description_nl": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n",
+        "description_en": "P2P = Persoon-aan-persoonverkoop\nMPP = Meervoudige persoon-aan-persoonverkoop\n1NU = Energiedelen met jezelf\nAPP = Energiedelen in 1 gebouw\nREC = Hernieuwbare energiegemeenschap\nCEC = Energiegemeenschap van burgers \n"
+       },
+       {
+        "name": "groep_commercialisatietype",
+        "description": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n",
+        "annotations": {},
+        "label": "Groep_commercialisatietype",
+        "type": "text",
+        "label_nl": "Groep_commercialisatietype",
+        "label_en": "Groep_commercialisatietype",
+        "description_nl": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n",
+        "description_en": "Informatie zal enkel aanwezig zijn voor groepen van het type APP.\nMogelijke waarden bij APP zijn :\nSELLING: geïnjecteerde energie wordt verkocht aan deelnemende afnemers.\nSHARING: geproduceerde energie wordt gedeeld met deelnemende afnemers (zonder vergoeding).\nBij overige groep types zal deze informatie niet ingevuld zijn.\n"
+       },
+       {
+        "name": "postcode",
+        "description": "De specifieke postcode die hoort bij het leveringsadres. Dit helpt bij het nauwkeurig identificeren van de locatie voor de levering van goederen of diensten.\n",
+        "annotations": {},
+        "label": "Postcode",
+        "type": "int",
+        "label_nl": "Postcode",
+        "label_en": "Postcode",
+        "description_nl": "De specifieke postcode die hoort bij het leveringsadres. Dit helpt bij het nauwkeurig identificeren van de locatie voor de levering van goederen of diensten.\n",
+        "description_en": "De specifieke postcode die hoort bij het leveringsadres. Dit helpt bij het nauwkeurig identificeren van de locatie voor de levering van goederen of diensten.\n"
+       },
+       {
+        "name": "gemeente",
+        "description": "De gemeente waarin het leveringsadres zich bevindt. Dit is de administratieve eenheid die verantwoordelijk is voor de locatie waar de goederen of diensten worden afgeleverd.\n",
+        "annotations": {},
+        "label": "Gemeente",
+        "type": "text",
+        "label_nl": "Gemeente",
+        "label_en": "Gemeente",
+        "description_nl": "De gemeente waarin het leveringsadres zich bevindt. Dit is de administratieve eenheid die verantwoordelijk is voor de locatie waar de goederen of diensten worden afgeleverd.\n",
+        "description_en": "De gemeente waarin het leveringsadres zich bevindt. Dit is de administratieve eenheid die verantwoordelijk is voor de locatie waar de goederen of diensten worden afgeleverd.\n"
+       },
+       {
+        "name": "aantal_actief_deelnemende_toegangspunten",
+        "description": "Aantal toegangspunten dat deelneemt aan een groep op peildatum.\n",
+        "annotations": {},
+        "label": "Aantal_actief_deelnemende_toegangspunten",
+        "type": "int",
+        "label_nl": "Aantal_actief_deelnemende_toegangspunten",
+        "label_en": "Aantal_actief_deelnemende_toegangspunten",
+        "description_nl": "Aantal toegangspunten dat deelneemt aan een groep op peildatum.\n",
+        "description_en": "Aantal toegangspunten dat deelneemt aan een groep op peildatum.\n"
+       },
+       {
+        "name": "volume_gedeelde_injectie",
+        "description": "Som van het volume dat gebruikt word om het injectie volume te corrigeren van deelnemers met een producentrol in de groep. \nvolume dat binnen de groep werd gedeeld/verkocht.",
+        "annotations": {},
+        "label": "Volume_gedeelde_injectie",
+        "type": "double",
+        "label_nl": "Volume_gedeelde_injectie",
+        "label_en": "Volume_gedeelde_injectie",
+        "description_nl": "Som van het volume dat gebruikt word om het injectie volume te corrigeren van deelnemers met een producentrol in de groep. \nvolume dat binnen de groep werd gedeeld/verkocht.",
+        "description_en": "Som van het volume dat gebruikt word om het injectie volume te corrigeren van deelnemers met een producentrol in de groep. \nvolume dat binnen de groep werd gedeeld/verkocht."
+       },
+       {
+        "name": "volume_restinjectie",
+        "description": "Som van het volume van de restinjectie\nVolume dat binnen de groepen werd geïnjecteerd, maar dat niet werd gedeeld/verkocht binnen de groepen.\n",
+        "annotations": {},
+        "label": "Volume_restinjectie",
+        "type": "double",
+        "label_nl": "Volume_restinjectie",
+        "label_en": "Volume_restinjectie",
+        "description_nl": "Som van het volume van de restinjectie\nVolume dat binnen de groepen werd geïnjecteerd, maar dat niet werd gedeeld/verkocht binnen de groepen.\n",
+        "description_en": "Som van het volume van de restinjectie\nVolume dat binnen de groepen werd geïnjecteerd, maar dat niet werd gedeeld/verkocht binnen de groepen.\n"
+       },
+       {
+        "name": "volume_gedeelde_afname",
+        "description": "Som van het volume dat gebruikt wordt om het afname volume te corrigeren van deelnemers met een consument rol in de groep\nVolume dat binnen de groep werd gedeeld/verkocht.\n",
+        "annotations": {},
+        "label": "Volume_gedeelde_afname",
+        "type": "double",
+        "label_nl": "Volume_gedeelde_afname",
+        "label_en": "Volume_gedeelde_afname",
+        "description_nl": "Som van het volume dat gebruikt wordt om het afname volume te corrigeren van deelnemers met een consument rol in de groep\nVolume dat binnen de groep werd gedeeld/verkocht.\n",
+        "description_en": "Som van het volume dat gebruikt wordt om het afname volume te corrigeren van deelnemers met een consument rol in de groep\nVolume dat binnen de groep werd gedeeld/verkocht.\n"
+       },
+       {
+        "name": "volume_eenheid",
+        "description": "Eenheid van de lokale productie installaties is kVA.\n",
+        "annotations": {},
+        "label": "Volume_eenheid",
+        "type": "text",
+        "label_nl": "Volume_eenheid",
+        "label_en": "Volume_eenheid",
+        "description_nl": "Eenheid van de lokale productie installaties is kVA.\n",
+        "description_en": "Eenheid van de lokale productie installaties is kVA.\n"
+       }
+      ],
+      "dataset_id": "gedeelde-volumes-energiedelen",
+      "dataset_uid": "da_w737xf",
+      "has_records": true,
+      "features": [
+       "analyze",
+       "timeserie"
+      ],
+      "attachments": [
+       {
+        "id": "legende_hoeveelheid_gedeeld_volume_energiedelen_op_gemeente_niveau_xlsx",
+        "title": "Legende Hoeveelheid gedeeld volume energiedelen op gemeente niveau.xlsx",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/gedeelde-volumes-energiedelen/attachments/legende_hoeveelheid_gedeeld_volume_energiedelen_op_gemeente_niveau_xlsx"
+       }
+      ],
+      "alternative_exports": [],
+      "data_visible": true,
+      "metas": {
+       "default": {
+        "title": "Gedeelde volumes energiedelen",
+        "title_nl": "Gedeelde volumes energiedelen",
+        "title_en": "Shared volumes - energy sharing",
+        "description": "<p>Deze dataset bevat de hoeveelheid gedeelde energie in kader van groepen energiedelen tot op postcode niveau. </p><div><br></div>",
+        "description_nl": "<p>Deze dataset bevat de hoeveelheid gedeelde energie in kader van groepen energiedelen tot op postcode niveau. </p><div><br></div>",
+        "description_en": "<p>This dataset contains the amount of shared energy within energy-sharing groups, down to postal code level. </p><div><br></div>",
+        "theme": [
+         "Energiedelen"
+        ],
+        "theme_nl": [
+         "Energiedelen"
+        ],
+        "theme_en": [
+         "Energiedelen"
+        ],
+        "keyword": [
+         "Energiedelen"
+        ],
+        "keyword_nl": [
+         "Energiedelen"
+        ],
+        "keyword_en": [
+         "Energiedelen"
+        ],
+        "license": "Open data license - FLUVIUS",
+        "license_nl": "Open data license - FLUVIUS",
+        "license_en": "Open data license - FLUVIUS",
+        "license_url": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_nl": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "license_url_en": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+        "language": "nl",
+        "modified": "2026-12-24T05:01:58.478000+00:00",
+        "publisher": "Dataroom Fluvius",
+        "publisher_nl": "Dataroom Fluvius",
+        "publisher_en": "Dataroom Fluvius",
+        "references": null,
+        "attributions": null,
+        "update_frequency": "MONTHLY",
+        "bbox": null,
+        "data_processed": "2026-12-24T05:01:58.478000+00:00",
+        "federated": false,
+        "geographic_reference": [
+         "be_40_02000"
+        ],
+        "geographic_reference_auto": false,
+        "geometry_types": null,
+        "metadata_languages": [
+         "nl",
+         "en"
+        ],
+        "metadata_processed": "2026-12-24T05:01:58.551000+00:00",
+        "modified_updates_on_data_change": true,
+        "modified_updates_on_metadata_change": true,
+        "parent_domain": null,
+        "records_count": 30420,
+        "shared_catalog": null,
+        "source_dataset": null,
+        "source_domain": null,
+        "source_domain_address": null,
+        "source_domain_title": null,
+        "territory": [
+         "Région flamande"
+        ],
+        "timezone": null
+       },
+       "dcat": {
+        "created": null,
+        "issued": null,
+        "creator": null,
+        "creator_uri": null,
+        "contributor": null,
+        "contact_name": null,
+        "contact_email": null,
+        "accrualperiodicity": "monthly",
+        "spatial": null,
+        "temporal": null,
+        "granularity": null,
+        "dataquality": null,
+        "publisher_type": null,
+        "publisher_uri": null,
+        "conforms_to": null,
+        "temporal_coverage_start": null,
+        "temporal_coverage_end": null,
+        "accessRights": null,
+        "relation": null
+       },
+       "extra-context": {
+        "ai_context": null
+       }
+      }
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_21-aangemelde-oplaadpunten-voor-ev": {
+   "status": 200,
+   "body": {
+    "visibility": "domain",
+    "fields": [
+     {
+      "name": "counter",
+      "description": null,
+      "annotations": {},
+      "label": "Counter",
+      "type": "int",
+      "label_nl": "Counter",
+      "label_en": "Counter",
+      "description_nl": null,
+      "description_en": null
+     },
+     {
+      "name": "jaartal_indienstname",
+      "description": "Het jaar wanneer het laadpunt in werking treed.",
+      "annotations": {
+       "facet": true,
+       "facetsort": "-count",
+       "sortable": true
+      },
+      "label": "Jaartal Indienstname",
+      "type": "text",
+      "label_nl": "Jaartal Indienstname",
+      "label_en": "Jaartal Indienstname",
+      "description_nl": "Het jaar wanneer het laadpunt in werking treed.",
+      "description_en": "Het jaar wanneer het laadpunt in werking treed."
+     },
+     {
+      "name": "postcode",
+      "description": "Postcode van het adres waarop de laadpaal geplaatst is.\t\t\t\t\t\n",
+      "annotations": {
+       "facetsort": "-count",
+       "sortable": true
+      },
+      "label": "Postcode",
+      "type": "text",
+      "label_nl": "Postcode",
+      "label_en": "Postcode",
+      "description_nl": "Postcode van het adres waarop de laadpaal geplaatst is.\t\t\t\t\t\n",
+      "description_en": "Postcode van het adres waarop de laadpaal geplaatst is.\t\t\t\t\t\n"
+     },
+     {
+      "name": "vermogen_kva",
+      "description": "Het geïnstalleerd vermogen is het maximaal vermogen dat het geïnstalleerd laadpunt kan leveren (in kVA)\t\t\t\t\t\n",
+      "annotations": {},
+      "label": "Geïnstalleerd productievermogen (kVA)",
+      "type": "double",
+      "label_nl": "Geïnstalleerd productievermogen (kVA)",
+      "label_en": "Geïnstalleerd productievermogen (kVA)",
+      "description_nl": "Het geïnstalleerd vermogen is het maximaal vermogen dat het geïnstalleerd laadpunt kan leveren (in kVA)\t\t\t\t\t\n",
+      "description_en": "Het geïnstalleerd vermogen is het maximaal vermogen dat het geïnstalleerd laadpunt kan leveren (in kVA)\t\t\t\t\t\n"
+     },
+     {
+      "name": "spanningsniveau_aansluiting",
+      "description": "Is het spanningsniveau van het net waarop de laadpaal is aangesloten. Laagspanningsnet (LS) bevat alle leiding(en) en installaties met een nominale spanning tot en met 1000 V. Middenspanningsnet (MS) bevat alle elektriciteitsleiding(en) en hulpmiddelen die zich op een elektriciteitsnet bevinden met een spanning vanaf 1000 volt tot en met 30000 volt.\t",
+      "annotations": {
+       "facet": true
+      },
+      "label": "Spanningsniveau aansluiting",
+      "type": "text",
+      "label_nl": "Spanningsniveau aansluiting",
+      "label_en": "Spanningsniveau aansluiting",
+      "description_nl": "Is het spanningsniveau van het net waarop de laadpaal is aangesloten. Laagspanningsnet (LS) bevat alle leiding(en) en installaties met een nominale spanning tot en met 1000 V. Middenspanningsnet (MS) bevat alle elektriciteitsleiding(en) en hulpmiddelen die zich op een elektriciteitsnet bevinden met een spanning vanaf 1000 volt tot en met 30000 volt.\t",
+      "description_en": "Is het spanningsniveau van het net waarop de laadpaal is aangesloten. Laagspanningsnet (LS) bevat alle leiding(en) en installaties met een nominale spanning tot en met 1000 V. Middenspanningsnet (MS) bevat alle elektriciteitsleiding(en) en hulpmiddelen die zich op een elektriciteitsnet bevinden met een spanning vanaf 1000 volt tot en met 30000 volt.\t"
+     }
+    ],
+    "dataset_id": "1_21-aangemelde-oplaadpunten-voor-ev",
+    "dataset_uid": "da_79nb4x",
+    "has_records": true,
+    "features": [
+     "analyze"
+    ],
+    "attachments": [
+     {
+      "id": "1_21_aangemelde_private_oplaadpunten_voor_elektrische_voertuigen_legende_20250307_xlsx",
+      "title": "1.21 Aangemelde private oplaadpunten voor elektrische voertuigen Legende 20250307.xlsx",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_21-aangemelde-oplaadpunten-voor-ev/attachments/1_21_aangemelde_private_oplaadpunten_voor_elektrische_voertuigen_legende_20250307_xlsx"
+     }
+    ],
+    "alternative_exports": [],
+    "data_visible": true,
+    "metas": {
+     "default": {
+      "title": "Aangemelde private laadpunten voor elektrische voertuigen",
+      "title_nl": "Aangemelde private laadpunten voor elektrische voertuigen",
+      "title_en": "Registered private charging points for electric vehicles",
+      "description": "<p>Deze dataset bevat alle aangemelde private laadpunten voor elektrische voertuigen. Per installatie vind je het jaar van indienstname, het vermogen, op welk spanningsniveau het laadpunt is aangesloten en de postcode<span style=\"font-size: 0.875rem;\">.</span><br></p><p style=\"font-family: sans-serif;\"><i style=\"font-weight: 700;\">Disclaimer:</i></p><p style=\"font-family: sans-serif;\"><i style=\"font-family: inherit; font-size: 0.875rem;\"><span style=\"font-size: 11pt; font-family: Calibri, sans-serif;\">Fluvius spant zich in om volledige en actuele informatie aan te bieden. Niettemin kan Fluvius niet garanderen dat alle weergegeven informatie en data volledig of correct is. De informatie en data kunnen onvolledig zijn en fouten, vergissingen of omissies bevatten. Fluvius rapporteert enkel de laadpunten die in haar systemen gekend zijn, zonder de bedoeling te hebben om een volledig overzicht te geven van alle (publieke) laadfaciliteiten.</span></i><i><span style=\"font-size: 0.875rem;\">  </span></i></p>",
+      "description_nl": "<p>Deze dataset bevat alle aangemelde private laadpunten voor elektrische voertuigen. Per installatie vind je het jaar van indienstname, het vermogen, op welk spanningsniveau het laadpunt is aangesloten en de postcode<span style=\"font-size: 0.875rem;\">.</span><br></p><p style=\"font-family: sans-serif;\"><i style=\"font-weight: 700;\">Disclaimer:</i></p><p style=\"font-family: sans-serif;\"><i style=\"font-family: inherit; font-size: 0.875rem;\"><span style=\"font-size: 11pt; font-family: Calibri, sans-serif;\">Fluvius spant zich in om volledige en actuele informatie aan te bieden. Niettemin kan Fluvius niet garanderen dat alle weergegeven informatie en data volledig of correct is. De informatie en data kunnen onvolledig zijn en fouten, vergissingen of omissies bevatten. Fluvius rapporteert enkel de laadpunten die in haar systemen gekend zijn, zonder de bedoeling te hebben om een volledig overzicht te geven van alle (publieke) laadfaciliteiten.</span></i><i><span style=\"font-size: 0.875rem;\">  </span></i></p>",
+      "description_en": "<p>This dataset contains all registered private charging points for electric vehicles. For each installation you can find the year of commissioning, the capacity, the voltage level at which the charging point is connected, and the postal code<span style=\"font-size: 0.875rem;\">.</span><br></p><p style=\"font-family: sans-serif;\"><i style=\"font-weight: 700;\">Disclaimer:</i></p><p style=\"font-family: sans-serif;\"><i style=\"font-family: inherit; font-size: 0.875rem;\"><span style=\"font-size: 11pt; font-family: Calibri, sans-serif;\">Fluvius strives to provide complete and up-to-date information. Nevertheless, Fluvius cannot guarantee that all information and data shown is complete or correct. The information and data may be incomplete and may contain errors, mistakes or omissions. Fluvius only reports the charging points that are known in its systems, without intending to provide a complete overview of all (public) charging facilities.</span></i><i><span style=\"font-size: 0.875rem;\">  </span></i></p>",
+      "theme": [
+       "Energietransitie: adoptie van nieuwe technologieën"
+      ],
+      "theme_nl": [
+       "Energietransitie: adoptie van nieuwe technologieën"
+      ],
+      "theme_en": [
+       "Energietransitie: adoptie van nieuwe technologieën"
+      ],
+      "keyword": [
+       "Laadpunt",
+       "Elektriciteit"
+      ],
+      "keyword_nl": [
+       "Laadpunt",
+       "Elektriciteit"
+      ],
+      "keyword_en": [
+       "Laadpunt",
+       "Elektriciteit"
+      ],
+      "license": "Open data license - FLUVIUS",
+      "license_nl": "Open data license - FLUVIUS",
+      "license_en": "Open data license - FLUVIUS",
+      "license_url": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+      "license_url_nl": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+      "license_url_en": "https://opendata.fluvius.be/p/licentieopendatafluvius",
+      "language": "nl",
+      "modified": "2026-12-24T05:02:33.136000+00:00",
+      "publisher": "Dataroom Fluvius",
+      "publisher_nl": "Dataroom Fluvius",
+      "publisher_en": "Dataroom Fluvius",
+      "references": null,
+      "attributions": null,
+      "update_frequency": "QUARTERLY",
+      "bbox": null,
+      "data_processed": "2026-12-24T05:02:33.136000+00:00",
+      "federated": false,
+      "geographic_reference": [
+       "be_40_02000"
+      ],
+      "geographic_reference_auto": false,
+      "geometry_types": null,
+      "metadata_languages": [
+       "nl",
+       "en"
+      ],
+      "metadata_processed": "2026-12-24T05:02:33.225000+00:00",
+      "modified_updates_on_data_change": true,
+      "modified_updates_on_metadata_change": true,
+      "parent_domain": null,
+      "records_count": 107200,
+      "shared_catalog": null,
+      "source_dataset": null,
+      "source_domain": null,
+      "source_domain_address": null,
+      "source_domain_title": null,
+      "territory": [
+       "Région flamande"
+      ],
+      "timezone": "Europe/Brussels"
+     },
+     "dcat": {
+      "created": "2022-05-24",
+      "issued": "2022-05-24",
+      "creator": "FLUVIUS cvba",
+      "creator_uri": null,
+      "contributor": "DATABEHEER - DATAROOM",
+      "contact_name": null,
+      "contact_email": "datavragen@fluvius.be",
+      "accrualperiodicity": "quarterly",
+      "spatial": null,
+      "temporal": null,
+      "granularity": null,
+      "dataquality": null,
+      "publisher_type": null,
+      "publisher_uri": null,
+      "conforms_to": null,
+      "temporal_coverage_start": null,
+      "temporal_coverage_end": null,
+      "accessRights": null,
+      "relation": null
+     },
+     "extra-context": {
+      "ai_context": null
+     }
+    }
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_33-lp-open-data-fluvius/records?where=hoofdgemeente%3D%22GENT%22&limit=3&offset=0": {
+   "status": 200,
+   "body": {
+    "total_count": 9,
+    "results": [
+     {
+      "peildatum": "2026-11",
+      "dnb": "FLUVIUS IMEWO",
+      "hoofdgemeente": "GENT",
+      "technologie": "BIOMASSA (GEEN WKK)",
+      "aantalinstallaties": 2,
+      "geinstalleerdvermogen_kva": 26644.0
+     },
+     {
+      "peildatum": "2026-11",
+      "dnb": "FLUVIUS IMEWO",
+      "hoofdgemeente": "GENT",
+      "technologie": "BRANDSTOFCEL",
+      "aantalinstallaties": 6,
+      "geinstalleerdvermogen_kva": 18.25
+     },
+     {
+      "peildatum": "2026-11",
+      "dnb": "FLUVIUS IMEWO",
+      "hoofdgemeente": "GENT",
+      "technologie": "NOODGROEP TYPE2",
+      "aantalinstallaties": 12,
+      "geinstalleerdvermogen_kva": 24100.0
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/doesnotexist/records?limit=20&offset=0": {
+   "status": 404,
+   "body": {
+    "error_code": "NotFoundResource",
+    "message": "The requested dataset doesnotexist does not exist."
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_33-lp-open-data-fluvius/records?select=bogus_fn%28x%29&limit=20&offset=0": {
+   "status": 400,
+   "body": {
+    "error_code": "ODSQLSyntaxError",
+    "message": "ODSQL syntax exception: unexpected ( at position 8 in bogus_fn(x). Clause(s) containing the error(s): select."
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_01-verbruiksgegevens-op-nace-sectorniveau000/facets?facet=sector&facet=energie": {
+   "status": 200,
+   "body": {
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_01-verbruiksgegevens-op-nace-sectorniveau000/facets"
+     },
+     {
+      "rel": "dataset",
+      "href": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_01-verbruiksgegevens-op-nace-sectorniveau000"
+     }
+    ],
+    "facets": [
+     {
+      "name": "sector",
+      "facets": [
+       {
+        "name": "Tertiaire sector",
+        "count": 39768,
+        "state": "displayed",
+        "value": "Tertiaire sector"
+       },
+       {
+        "name": "Industrie",
+        "count": 28949,
+        "state": "displayed",
+        "value": "Industrie"
+       },
+       {
+        "name": "Transport",
+        "count": 8731,
+        "state": "displayed",
+        "value": "Transport"
+       },
+       {
+        "name": "Landbouw, bosbouw en visserij",
+        "count": 7472,
+        "state": "displayed",
+        "value": "Landbouw, bosbouw en visserij"
+       },
+       {
+        "name": "Huishoudens",
+        "count": 7422,
+        "state": "displayed",
+        "value": "Huishoudens"
+       },
+       {
+        "name": "Energiesector",
+        "count": 6420,
+        "state": "displayed",
+        "value": "Energiesector"
+       },
+       {
+        "name": "Empty/onbekend",
+        "count": 4781,
+        "state": "displayed",
+        "value": "Empty/onbekend"
+       },
+       {
+        "name": "Openbare verlichting",
+        "count": 2396,
+        "state": "displayed",
+        "value": "Openbare verlichting"
+       }
+      ]
+     },
+     {
+      "name": "energie",
+      "facets": [
+       {
+        "name": "Elektriciteit",
+        "count": 69825,
+        "state": "displayed",
+        "value": "Elektriciteit"
+       },
+       {
+        "name": "Gas",
+        "count": 36114,
+        "state": "displayed",
+        "value": "Gas"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments": {
+   "status": 200,
+   "body": {
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments"
+     }
+    ],
+    "attachments": [
+     {
+      "href": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments/p6269_1_50_dmk_sample_elek_2024_deel_1_zip",
+      "metas": {
+       "id": "p6269_1_50_dmk_sample_elek_2024_deel_1_zip",
+       "title": "P6269_1_50_DMK_Sample_Elek_2024_Deel_1.zip",
+       "mimetype": "application/zip",
+       "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments/p6269_1_50_dmk_sample_elek_2024_deel_1_zip"
+      }
+     },
+     {
+      "href": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments/p6269_1_50_dmk_sample_elek_2024_deel_2_zip",
+      "metas": {
+       "id": "p6269_1_50_dmk_sample_elek_2024_deel_2_zip",
+       "title": "P6269_1_50_DMK_Sample_Elek_2024_Deel_2.zip",
+       "mimetype": "application/zip",
+       "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments/p6269_1_50_dmk_sample_elek_2024_deel_2_zip"
+      }
+     },
+     {
+      "href": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments/1_50_aanleveirng_dmk_elek_fluvius_legende_25200929_xlsx",
+      "metas": {
+       "id": "1_50_aanleveirng_dmk_elek_fluvius_legende_25200929_xlsx",
+       "title": "1.50 Aanleveirng DMK Elek Fluvius Legende 25200929.xlsx",
+       "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+       "url": "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_50-verbruiksprofielen-dm-elek-kwartierwaarden-voor-een-volledig-jaar/attachments/1_50_aanleveirng_dmk_elek_fluvius_legende_25200929_xlsx"
+      }
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_23-dnb-per-gemeente-en-per-sector/records?where=code%3D%229000%22&limit=50&order_by=code": {
+   "status": 200,
+   "body": {
+    "total_count": 1,
+    "results": [
+     {
+      "code": "9000",
+      "community": "Gent",
+      "dnbelectricity": "Fluvius Imewo",
+      "dnbgas": "Fluvius Imewo",
+      "gastype": "H",
+      "gastype_fluvius": "H"
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_01-verbruiksgegevens-op-nace-sectorniveau000/records?select=verbruiksjaar&where=hoofdgemeente%3D%22GENT%22&order_by=verbruiksjaar+desc&limit=1": {
+   "status": 200,
+   "body": {
+    "total_count": 570,
+    "results": [
+     {
+      "verbruiksjaar": "2025"
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_01-verbruiksgegevens-op-nace-sectorniveau000/records?select=energie%2C+richting%2C+sector%2C+sum%28afname%29+as+afname%2C+sum%28injectie%29+as+injectie%2C+sum%28aantal_toegangspunten%29+as+access_points&where=hoofdgemeente%3D%22GENT%22+and+verbruiksjaar%3Ddate%272025%27&group_by=energie%2C+richting%2C+sector&order_by=energie%2C+richting%2C+sector&limit=1000": {
+   "status": 200,
+   "body": {
+    "total_count": 27,
+    "results": [
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Empty/onbekend",
+      "afname": 22821284.87,
+      "injectie": 0.0,
+      "access_points": 8154
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Energiesector",
+      "afname": 6178325.91,
+      "injectie": 0.0,
+      "access_points": 67
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Huishoudens",
+      "afname": 231070248.97,
+      "injectie": 0.0,
+      "access_points": 101660
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Industrie",
+      "afname": 379239049.93,
+      "injectie": 0.0,
+      "access_points": 2709
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Landbouw, bosbouw en visserij",
+      "afname": 1244771.5,
+      "injectie": 0.0,
+      "access_points": 181
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Openbare verlichting",
+      "afname": 9691191.83,
+      "injectie": 0.0,
+      "access_points": 4
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Tertiaire sector",
+      "afname": 665808465.79,
+      "injectie": 0.0,
+      "access_points": 19765
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Afname",
+      "sector": "Transport",
+      "afname": 14806482.389999999,
+      "injectie": 0.0,
+      "access_points": 160
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Gecombineerd",
+      "sector": "Energiesector",
+      "afname": 3651.3,
+      "injectie": 5728.22,
+      "access_points": 2
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Gecombineerd",
+      "sector": "Huishoudens",
+      "afname": 60988447.02,
+      "injectie": 41704309.57,
+      "access_points": 22890
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Gecombineerd",
+      "sector": "Industrie",
+      "afname": 2276629.31,
+      "injectie": 1078827.1500000001,
+      "access_points": 414
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Gecombineerd",
+      "sector": "Landbouw, bosbouw en visserij",
+      "afname": 390568.24,
+      "injectie": 104835.27,
+      "access_points": 32
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Gecombineerd",
+      "sector": "Tertiaire sector",
+      "afname": 15088376.72,
+      "injectie": 4957873.03,
+      "access_points": 1944
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Gecombineerd",
+      "sector": "Transport",
+      "afname": 58708.85,
+      "injectie": 59564.66,
+      "access_points": 17
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Injectie",
+      "sector": "Energiesector",
+      "afname": 0.0,
+      "injectie": 336371141.63,
+      "access_points": 446
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Injectie",
+      "sector": "Huishoudens",
+      "afname": 0.0,
+      "injectie": 33821.01,
+      "access_points": 10
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Injectie",
+      "sector": "Industrie",
+      "afname": 0.0,
+      "injectie": 25188684.770000003,
+      "access_points": 86
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Injectie",
+      "sector": "Tertiaire sector",
+      "afname": 0.0,
+      "injectie": 46019986.31,
+      "access_points": 333
+     },
+     {
+      "energie": "Elektriciteit",
+      "richting": "Injectie",
+      "sector": "Transport",
+      "afname": 0.0,
+      "injectie": 326646.34,
+      "access_points": 10
+     },
+     {
+      "energie": "Gas",
+      "richting": "Afname",
+      "sector": "Empty/onbekend",
+      "afname": 72378420.36,
+      "injectie": 0.0,
+      "access_points": 4349
+     },
+     {
+      "energie": "Gas",
+      "richting": "Afname",
+      "sector": "Energiesector",
+      "afname": 10308163.65,
+      "injectie": 0.0,
+      "access_points": 3
+     },
+     {
+      "energie": "Gas",
+      "richting": "Afname",
+      "sector": "Huishoudens",
+      "afname": 982365723.37,
+      "injectie": 0.0,
+      "access_points": 95050
+     },
+     {
+      "energie": "Gas",
+      "richting": "Afname",
+      "sector": "Industrie",
+      "afname": 319399012.29,
+      "injectie": 0.0,
+      "access_points": 1487
+     },
+     {
+      "energie": "Gas",
+      "richting": "Afname",
+      "sector": "Landbouw, bosbouw en visserij",
+      "afname": 2180433.86,
+      "injectie": 0.0,
+      "access_points": 61
+     },
+     {
+      "energie": "Gas",
+      "richting": "Afname",
+      "sector": "Tertiaire sector",
+      "afname": 733929794.29,
+      "injectie": 0.0,
+      "access_points": 12074
+     },
+     {
+      "energie": "Gas",
+      "richting": "Afname",
+      "sector": "Transport",
+      "afname": 7056113.68,
+      "injectie": 0.0,
+      "access_points": 78
+     },
+     {
+      "energie": "Gas",
+      "richting": "Injectie",
+      "sector": "Tertiaire sector",
+      "afname": 0.0,
+      "injectie": 5272605.1,
+      "access_points": 1
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_03-verbruiksgegevens-op-straatniveau/records?where=hoofdgemeente%3D%22GENT%22+and+search%28straat%2C+%22veldstraat%22%29+and+verbruiksjaar%3Ddate%272024%27+and+%28energie%3D%22Gas%22+or+energie%3D%22Aardgas%22%29&order_by=verbruiksjaar+desc%2C+straat%2C+energie%2C+richting&limit=100": {
+   "status": 200,
+   "body": {
+    "total_count": 2,
+    "results": [
+     {
+      "verbruiksjaar": "2024",
+      "hoofdgemeente": "GENT",
+      "energie": "Aardgas",
+      "richting": "Afname",
+      "straat": "OUDE VELDSTRAAT",
+      "aantal_toegangspunten": 24,
+      "afname_kwh": 256052.93,
+      "injectie_kwh": 0.0
+     },
+     {
+      "verbruiksjaar": "2024",
+      "hoofdgemeente": "GENT",
+      "energie": "Aardgas",
+      "richting": "Afname",
+      "straat": "VELDSTRAAT",
+      "aantal_toegangspunten": 46,
+      "afname_kwh": 2060212.16,
+      "injectie_kwh": 0.0
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_33-lp-open-data-fluvius/records?select=peildatum&where=hoofdgemeente%3D%22GENT%22&order_by=peildatum+desc&limit=1": {
+   "status": 200,
+   "body": {
+    "total_count": 9,
+    "results": [
+     {
+      "peildatum": "2026-11"
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_33-lp-open-data-fluvius/records?select=technologie%2C+sum%28aantalinstallaties%29+as+installations%2C+sum%28geinstalleerdvermogen_kva%29+as+kva&where=hoofdgemeente%3D%22GENT%22+and+peildatum%3Ddate%272026-11%27&group_by=technologie&order_by=kva+desc&limit=100": {
+   "status": 200,
+   "body": {
+    "total_count": 9,
+    "results": [
+     {
+      "technologie": "ZONNE-ENERGIE",
+      "installations": 31753,
+      "kva": 240160.42
+     },
+     {
+      "technologie": "WINDENERGIE",
+      "installations": 26,
+      "kva": 111254.0
+     },
+     {
+      "technologie": "WKK AARDGAS",
+      "installations": 40,
+      "kva": 64019.28
+     },
+     {
+      "technologie": "BIOMASSA (GEEN WKK)",
+      "installations": 2,
+      "kva": 26644.0
+     },
+     {
+      "technologie": "NOODGROEP TYPE2",
+      "installations": 12,
+      "kva": 24100.0
+     },
+     {
+      "technologie": "DIESEL (GEEN WKK)",
+      "installations": 4,
+      "kva": 11650.0
+     },
+     {
+      "technologie": "NOODGROEP TYPE1",
+      "installations": 1,
+      "kva": 800.0
+     },
+     {
+      "technologie": "WKK BIOMASSA/BIOGAS",
+      "installations": 2,
+      "kva": 70.0
+     },
+     {
+      "technologie": "BRANDSTOFCEL",
+      "installations": 6,
+      "kva": 18.25
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_20-lijst-van-decentrale-productie-installaties-gekoppeld-aan-het-distributiene/records?select=type%2C+count%28*%29+as+installations%2C+sum%28geinstalleerd_productievermogen_kva%29+as+kva%2C+sum%28geinstalleerd_productievermogen_m3n_h%29+as+m3n_h&where=postcode%3D%229000%22&group_by=type&order_by=installations+desc&limit=200": {
+   "status": 200,
+   "body": {
+    "total_count": 9,
+    "results": [
+     {
+      "type": "Photovoltaic - Photovoltaic",
+      "installations": 10269,
+      "kva": 76285.776,
+      "m3n_h": 0
+     },
+     {
+      "type": "WKK Aardgas",
+      "installations": 26,
+      "kva": 50592.5,
+      "m3n_h": 0
+     },
+     {
+      "type": "Plug & Play PV",
+      "installations": 21,
+      "kva": 16.33,
+      "m3n_h": 0
+     },
+     {
+      "type": "Windenergie",
+      "installations": 13,
+      "kva": 45701.0,
+      "m3n_h": 0
+     },
+     {
+      "type": "Noodgroep (type II)",
+      "installations": 10,
+      "kva": 17100.0,
+      "m3n_h": 0
+     },
+     {
+      "type": "Brandstofcel",
+      "installations": 4,
+      "kva": 9.5,
+      "m3n_h": 0
+     },
+     {
+      "type": "Diesel (geen WKK)",
+      "installations": 4,
+      "kva": 11650.0,
+      "m3n_h": 0
+     },
+     {
+      "type": "Biomassa (geen WKK)",
+      "installations": 2,
+      "kva": 26644.0,
+      "m3n_h": 0
+     },
+     {
+      "type": "Noodgroep (type I)",
+      "installations": 1,
+      "kva": 800.0,
+      "m3n_h": 0
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_21-aangemelde-oplaadpunten-voor-ev/records?select=jaartal_indienstname%2C+count%28*%29+as+charge_points%2C+sum%28vermogen_kva%29+as+kva&where=postcode%3D%229000%22&group_by=jaartal_indienstname&order_by=jaartal_indienstname&limit=200": {
+   "status": 200,
+   "body": {
+    "total_count": 10,
+    "results": [
+     {
+      "jaartal_indienstname": "2017",
+      "charge_points": 1,
+      "kva": 22.0
+     },
+     {
+      "jaartal_indienstname": "2018",
+      "charge_points": 4,
+      "kva": 260.4
+     },
+     {
+      "jaartal_indienstname": "2019",
+      "charge_points": 2,
+      "kva": 22.0
+     },
+     {
+      "jaartal_indienstname": "2020",
+      "charge_points": 4,
+      "kva": 66.0
+     },
+     {
+      "jaartal_indienstname": "2021",
+      "charge_points": 18,
+      "kva": 1280.1
+     },
+     {
+      "jaartal_indienstname": "2022",
+      "charge_points": 27,
+      "kva": 426.20000000000005
+     },
+     {
+      "jaartal_indienstname": "2023",
+      "charge_points": 75,
+      "kva": 1467.6
+     },
+     {
+      "jaartal_indienstname": "2024",
+      "charge_points": 110,
+      "kva": 2876.0
+     },
+     {
+      "jaartal_indienstname": "2025",
+      "charge_points": 96,
+      "kva": 1746.7
+     },
+     {
+      "jaartal_indienstname": "2026",
+      "charge_points": 50,
+      "kva": 1170.0
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_22-energieopslagsystemen-gekoppeld-op-distributienet/records?select=type_technologie%2C+count%28*%29+as+systems%2C+sum%28capaciteit_kwh%29+as+kwh%2C+sum%28geinstalleerd_productievermogen_kva%29+as+kva&where=postcode%3D%229000%22&group_by=type_technologie&order_by=systems+desc&limit=50": {
+   "status": 200,
+   "body": {
+    "total_count": 2,
+    "results": [
+     {
+      "type_technologie": "Thuisbatterij",
+      "systems": 1356,
+      "kwh": 10235.92,
+      "kva": 5918.95
+     },
+     {
+      "type_technologie": "Batterij ZHV",
+      "systems": 13,
+      "kwh": 2904.92,
+      "kva": 5398.5
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/energiedelen-in-vlaanderen-per-gemeente/records?select=periode&where=postcode%3D%229000%22&order_by=periode+desc&limit=1": {
+   "status": 200,
+   "body": {
+    "total_count": 129,
+    "results": [
+     {
+      "periode": "2026-09-01"
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/energiedelen-in-vlaanderen-per-gemeente/records?select=groep_type%2C+sum%28aantal_actieve_groepen_energiedelen%29+as+groups%2C+sum%28aantal_actief_deelnemende_toegangspunten%29+as+access_points%2C+sum%28aantal_actief_deelnemende_toegangspunten_injectie%29+as+injecting_access_points%2C+sum%28vermogen_lp_installaties%29+as+kva&where=postcode%3D%229000%22+and+periode%3Ddate%272026-09-01%27&group_by=groep_type&order_by=groep_type&limit=20": {
+   "status": 200,
+   "body": {
+    "total_count": 6,
+    "results": [
+     {
+      "groep_type": "1NU",
+      "groups": 162,
+      "access_points": 237,
+      "injecting_access_points": 84,
+      "kva": 3294.355
+     },
+     {
+      "groep_type": "APP",
+      "groups": 9,
+      "access_points": 42,
+      "injecting_access_points": 7,
+      "kva": 129.5
+     },
+     {
+      "groep_type": "CEC",
+      "groups": 7,
+      "access_points": 8,
+      "injecting_access_points": 3,
+      "kva": 226.91
+     },
+     {
+      "groep_type": "MPP",
+      "groups": 3,
+      "access_points": 6,
+      "injecting_access_points": 4,
+      "kva": 31.0
+     },
+     {
+      "groep_type": "P2P",
+      "groups": 44,
+      "access_points": 51,
+      "injecting_access_points": 17,
+      "kva": 680.25
+     },
+     {
+      "groep_type": "REC",
+      "groups": 9,
+      "access_points": 22,
+      "injecting_access_points": 4,
+      "kva": 67.68
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_17-aantal-actieve-toegangspunten/records?select=rapporteringsmaand&where=leveringsadres_postcode%3D%229000%22&order_by=rapporteringsmaand+desc&limit=1": {
+   "status": 200,
+   "body": {
+    "total_count": 1216,
+    "results": [
+     {
+      "rapporteringsmaand": "2026-11"
+     }
+    ]
+   }
+  },
+  "https://opendata.fluvius.be/api/explore/v2.1/catalog/datasets/1_17-aantal-actieve-toegangspunten/records?select=sector%2C+marktservice_code%2C+markttoegangspunt_mhp_categorie%2C+sum%28aantal_markttoegangspunten%29+as+access_points&where=leveringsadres_postcode%3D%229000%22+and+rapporteringsmaand%3Ddate%272026-11%27&group_by=sector%2C+marktservice_code%2C+markttoegangspunt_mhp_categorie&order_by=sector%2C+marktservice_code%2C+markttoegangspunt_mhp_categorie&limit=200": {
+   "status": 200,
+   "body": {
+    "total_count": 14,
+    "results": [
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_COCOINJ",
+      "markttoegangspunt_mhp_categorie": "Digitaal",
+      "access_points": 8941
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_COCOINJ",
+      "markttoegangspunt_mhp_categorie": "Jaarlijks",
+      "access_points": 64
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_COMPENS",
+      "markttoegangspunt_mhp_categorie": "Jaarlijks",
+      "access_points": 180
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_PURINJE",
+      "markttoegangspunt_mhp_categorie": "Continu",
+      "access_points": 271
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_PURINJE",
+      "markttoegangspunt_mhp_categorie": "Digitaal",
+      "access_points": 2
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Continu",
+      "access_points": 1328
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Digitaal",
+      "access_points": 67817
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Jaarlijks",
+      "access_points": 11766
+     },
+     {
+      "sector": "Elektriciteit",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Maandelijks",
+      "access_points": 24
+     },
+     {
+      "sector": "Gas",
+      "marktservice_code": "S_PURINJE",
+      "markttoegangspunt_mhp_categorie": "Continu",
+      "access_points": 1
+     },
+     {
+      "sector": "Gas",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Continu",
+      "access_points": 14
+     },
+     {
+      "sector": "Gas",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Digitaal",
+      "access_points": 50990
+     },
+     {
+      "sector": "Gas",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Jaarlijks",
+      "access_points": 9994
+     },
+     {
+      "sector": "Gas",
+      "marktservice_code": "S_PUROFFT",
+      "markttoegangspunt_mhp_categorie": "Maandelijks",
+      "access_points": 319
+     }
+    ]
+   }
+  }
+ }
+}

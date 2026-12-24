@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<TaxipostLocator version="1.0" type="TaxipostLocatorInfo">
+  <Copyright>
+     <Txt>&lt;div class="TaxiPostCopyright"&gt;© TaxiPost, Geo6 2026&lt;/div&gt;</Txt>
+  </Copyright>
+  <Query>
+     <Country>BE</Country>
+     <Id>643168</Id>
+     <Type>2</Type>
+     <Language>NL</Language>
+     <IncludeBoxNumber>1</IncludeBoxNumber>
+  </Query>
+  <Poi>
+     <Record>
+       <ID>643168</ID>
+       <Type>2</Type>
+       <OFFICE>LIBRAIRIE MEUDON</OFFICE>
+       <STREET>RIDDER KONINGLAAN</STREET>
+       <NR>57</NR>
+       <BOXNR></BOXNR>
+       <ZIP>1200</ZIP>
+       <CITY>SINT-LAMBRECHTS-WOLUWE</CITY>
+       <Country>BE</Country>
+       <X>153438</X>
+       <Y>170457</Y>
+       <Longitude>4.41756</Longitude>
+       <Latitude>50.84451</Latitude>
+       <Services/>
+       <Attributes/>
+       <Hours>
+          <Monday><AMOpen>07:00</AMOpen><AMClose>21:00</AMClose><PMOpen></PMOpen><PMClose></PMClose></Monday>
+          <Tuesday><AMOpen>07:00</AMOpen><AMClose>21:00</AMClose><PMOpen></PMOpen><PMClose></PMClose></Tuesday>
+          <Wednesday><AMOpen>07:00</AMOpen><AMClose>21:00</AMClose><PMOpen></PMOpen><PMClose></PMClose></Wednesday>
+          <Thursday><AMOpen>07:00</AMOpen><AMClose>21:00</AMClose><PMOpen></PMOpen><PMClose></PMClose></Thursday>
+          <Friday><AMOpen>07:00</AMOpen><AMClose>21:00</AMClose><PMOpen></PMOpen><PMClose></PMClose></Friday>
+          <Saturday><AMOpen>07:00</AMOpen><AMClose>21:00</AMClose><PMOpen></PMOpen><PMClose></PMClose></Saturday>
+          <Sunday><AMOpen>09:00</AMOpen><AMClose>19:00</AMClose><PMOpen></PMOpen><PMClose></PMClose></Sunday>
+        </Hours>
+        <ClosedFrom></ClosedFrom>
+        <ClosedTo></ClosedTo>
+        <NOTE></NOTE>
+     </Record>
+  </Poi>
+</TaxipostLocator>

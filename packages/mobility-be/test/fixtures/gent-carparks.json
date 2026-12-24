@@ -1,0 +1,55 @@
+{
+ "total_count": 2,
+ "results": [
+  {
+   "name": "Testgarage Centrum",
+   "lastupdate": "2026-12-24T10:01:53+01:00",
+   "totalcapacity": 600,
+   "availablecapacity": 423,
+   "occupation": 29,
+   "type": "carPark",
+   "description": "Ondergrondse testgarage",
+   "id": "https://example.org/testgarage-centrum",
+   "openingtimesdescription": "24/7",
+   "isopennow": 1,
+   "temporaryclosed": 0,
+   "operatorinformation": "Testoperator",
+   "freeparking": 0,
+   "urllinkaddress": "https://example.org/testgarage-centrum",
+   "occupancytrend": "unknown",
+   "locationanddimension": "{\"specificAccessInformation\": [\"inrit\"], \"level\": \"0\", \"roadNumber\": \"?\", \"roadName\": \"Teststraat 1\\n9000 Gent\", \"contactDetailsTelephoneNumber\": \"Tel.: 09 000 00 00\", \"coordinatesForDisplay\": {\"latitude\": 51.0571, \"longitude\": 3.7260}}",
+   "location": {
+    "lon": 3.726,
+    "lat": 51.0571
+   },
+   "text": null,
+   "categorie": "parking in LEZ",
+   "dashboard": "True"
+  },
+  {
+   "name": "Testgarage Rand",
+   "lastupdate": "2026-12-24T10:01:53+01:00",
+   "totalcapacity": 200,
+   "availablecapacity": 0,
+   "occupation": 100,
+   "type": "carPark",
+   "description": "Gesloten testgarage",
+   "id": "https://example.org/testgarage-rand",
+   "openingtimesdescription": "07:00-19:00",
+   "isopennow": 0,
+   "temporaryclosed": 1,
+   "operatorinformation": "Testoperator",
+   "freeparking": 1,
+   "urllinkaddress": "https://example.org/testgarage-rand",
+   "occupancytrend": "unknown",
+   "locationanddimension": "not json",
+   "location": {
+    "lon": 3.7,
+    "lat": 51.03
+   },
+   "text": null,
+   "categorie": "P+R",
+   "dashboard": "True"
+  }
+ ]
+}

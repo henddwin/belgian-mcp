@@ -1,0 +1,13 @@
+{
+  "languages": [
+    "nl",
+    "en",
+    "fr"
+  ],
+  "default_language": "en",
+  "_links": {
+    "self": {
+      "href": "/account-contact-languages"
+    }
+  }
+}

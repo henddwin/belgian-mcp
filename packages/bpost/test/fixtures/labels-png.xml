@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<labels xmlns="http://schema.post.be/shm/deepintegration/v5/"
+xmlns:ns2="http://schema.post.be/shm/deepintegration/v5/common"
+xmlns:ns3="http://schema.post.be/shm/deepintegration/v5/national"
+xmlns:ns4="http://schema.post.be/shm/deepintegration/v5/international">
+<label>
+<barcode>323212345659900357662030</barcode>
+<mimeType>image/png</mimeType>
+<bytes>iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==</bytes>
+</label>
+</labels>

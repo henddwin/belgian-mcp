@@ -1,0 +1,21 @@
+{
+ "last_updated": "2026-12-24T09:04:02Z",
+ "ttl": 0,
+ "version": "3.0",
+ "data": {
+  "vehicle_types": [
+   {
+    "vehicle_type_id": "vt-1",
+    "form_factor": "bicycle",
+    "propulsion_type": "electric_assist",
+    "max_range_meters": 50000,
+    "name": [
+     {
+      "text": "BICYCLE",
+      "language": "en"
+     }
+    ]
+   }
+  ]
+ }
+}

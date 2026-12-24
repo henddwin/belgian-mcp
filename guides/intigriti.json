@@ -1,0 +1,10 @@
+{
+  "slug": "intigriti",
+  "name": "Intigriti",
+  "category": "Security (bug bounty)",
+  "site": "https://www.intigriti.com",
+  "status": "guide",
+  "auth": "OAuth 2.0 authorization code (client ID and secret from a company admin); official MCP uses the same with PKCE",
+  "summary": "Read bug bounty programs and vulnerability submissions, and update them with write scope, through Intigriti's official MCP server; the Reward System is not available over MCP and is called through the REST API.",
+  "tools": []
+}

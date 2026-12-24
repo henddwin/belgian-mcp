@@ -1,0 +1,14 @@
+{
+ "type": "https://api.bol.com/problems",
+ "title": "Error validating request. Consult the bol API documentation for more information.",
+ "status": 400,
+ "detail": "Bad request",
+ "host": "Instance-001",
+ "instance": "https://api.bol.com/retailer/offers",
+ "violations": [
+  {
+   "name": "RetailerOffers[0].condition",
+   "reason": "Request contains invalid value(s): 'UNKNOWN'. Allowed values: NEW, AS_NEW, GOOD, REASONABLE, MODERATE."
+  }
+ ]
+}

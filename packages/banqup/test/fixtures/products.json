@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": "08443048-4771-4ad4-91d4-7308cd3b6723",
+      "catalogId": "9e20d8ca-d4ed-4836-83df-5c62cd0245dd",
+      "productDetails": {
+        "itemName": "Product 1",
+        "itemDescription": "Product 1 description",
+        "itemCategory": "GOODS"
+      },
+      "vatDetails": {
+        "vatPercentage": 21
+      },
+      "pricingDetails": {
+        "itemPrice": 120.5,
+        "priceIndicator": "GROSS"
+      },
+      "unit": "H87",
+      "active": true,
+      "notes": "Product 1 notes",
+      "addedDate": "2025-08-21 06:53:03 +0000"
+    },
+    {
+      "id": "f227a6b4-0644-411e-a340-5ef2b3f08250",
+      "catalogId": "e7d1d7a0-938b-44b0-9247-398981a62fb0",
+      "productDetails": {
+        "itemName": "Product 2",
+        "itemDescription": "Product 2 description",
+        "itemCategory": "SERVICE"
+      },
+      "vatDetails": {
+        "vatPercentage": 0
+      },
+      "pricingDetails": {
+        "itemPrice": 47,
+        "priceIndicator": "NET"
+      },
+      "unit": "XPK",
+      "active": false,
+      "notes": "Product 2 notes",
+      "addedDate": "2025-10-17 06:30:41 +0000"
+    }
+  ]
+}

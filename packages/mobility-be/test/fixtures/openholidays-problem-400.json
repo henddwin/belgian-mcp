@@ -1,0 +1,7 @@
+{
+ "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+ "title": "Bad Request",
+ "status": 400,
+ "detail": "The maximum date range is 1095 days.",
+ "traceId": "00-00000000000000000000000000000000-0000000000000000-00"
+}

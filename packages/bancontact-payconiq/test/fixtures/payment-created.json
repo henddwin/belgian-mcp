@@ -1,0 +1,22 @@
+{
+  "paymentId": "5f91483d78a74914bc6f0009",
+  "status": "PENDING",
+  "createdAt": "2026-12-15T10:00:00.000Z",
+  "expiresAt": "2026-12-15T10:02:00.000Z",
+  "description": "Order 42",
+  "reference": "ORDER42",
+  "amount": 1999,
+  "currency": "EUR",
+  "creditor": {
+    "profileId": "5c18cbd1296e9a26d3278518",
+    "merchantId": "62da9e5e8f5e0426fa2cf1b7",
+    "name": "Voorbeeld Bakkerij",
+    "iban": "BE68539007547034"
+  },
+  "_links": {
+    "self": { "href": "https://merchant.api.bancontact.net/v3/payments/5f91483d78a74914bc6f0009" },
+    "deeplink": { "href": "https://pay.bancontact.net/pay/2/5f91483d78a74914bc6f0009" },
+    "qrcode": { "href": "https://qrcodegenerator.api.bancontact.net/qrcode?c=https%3A%2F%2Fpay.bancontact.net%2Fpay%2F2%2F5f91483d78a74914bc6f0009" },
+    "cancel": { "href": "https://merchant.api.bancontact.net/v3/payments/5f91483d78a74914bc6f0009" }
+  }
+}

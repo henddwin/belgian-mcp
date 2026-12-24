@@ -1,0 +1,138 @@
+{
+  "slug": "exact-online",
+  "name": "Exact Online (Belgium)",
+  "category": "Accounting",
+  "site": "https://www.exact.com/be",
+  "status": "server",
+  "package": "@belgian-mcp/exact-online",
+  "auth": "OAuth2 authorization code (own app registration in Exact Online, public https redirect URI; rotating refresh tokens)",
+  "summary": "Read divisions, relations, open receivables and payables with ageing, sales invoices, sales and purchase entries, ledger lines, trial balance per PCMN class, bank entries, items, VAT codes and journals in Exact Online; optionally create a relation or an open sales invoice.",
+  "docs": "https://start.exactonline.be/docs/HlpRestAPIResources.aspx",
+  "tools": [
+    {
+      "name": "exact_online_get_current_user",
+      "write": false,
+      "summary": "Who is logged in, and which division (company) is current. Use to check the connection."
+    },
+    {
+      "name": "exact_online_list_divisions",
+      "write": false,
+      "summary": "The divisions (companies) the logged-in user can reach, with number, name, VAT number and status."
+    },
+    {
+      "name": "exact_online_search_accounts",
+      "write": false,
+      "summary": "Find relations (customers and suppliers) by name, VAT number, code or email."
+    },
+    {
+      "name": "exact_online_get_account",
+      "write": false,
+      "summary": "One relation with all details, optionally with its open receivables and payables."
+    },
+    {
+      "name": "exact_online_list_receivables",
+      "write": false,
+      "summary": "Open customer items (unpaid sales invoices) with days overdue, totals and ageing buckets."
+    },
+    {
+      "name": "exact_online_list_payables",
+      "write": false,
+      "summary": "Open supplier items (unpaid purchase invoices) with days overdue, totals and ageing buckets."
+    },
+    {
+      "name": "exact_online_get_aging",
+      "write": false,
+      "summary": "Outstanding amounts per customer or per supplier, split over Exact's four age groups."
+    },
+    {
+      "name": "exact_online_get_outstanding_overview",
+      "write": false,
+      "summary": "Totals of outstanding and overdue invoices, to receive and to pay, in one call."
+    },
+    {
+      "name": "exact_online_list_sales_invoices",
+      "write": false,
+      "summary": "Sales invoices from the invoicing module by date, status, customer or number."
+    },
+    {
+      "name": "exact_online_get_sales_invoice",
+      "write": false,
+      "summary": "One sales invoice with its lines (items, quantities, prices, VAT)."
+    },
+    {
+      "name": "exact_online_list_sales_entries",
+      "write": false,
+      "summary": "Sales invoices and credit notes as booked in the ledger, by date, customer or status."
+    },
+    {
+      "name": "exact_online_list_purchase_entries",
+      "write": false,
+      "summary": "Purchase invoices and credit notes as booked in the ledger, by date, supplier or status."
+    },
+    {
+      "name": "exact_online_get_entry",
+      "write": false,
+      "summary": "One sales or purchase entry with its ledger lines (G/L account, amount, VAT code)."
+    },
+    {
+      "name": "exact_online_list_gl_accounts",
+      "write": false,
+      "summary": "The chart of accounts (G/L accounts) with code, name, type and VAT code."
+    },
+    {
+      "name": "exact_online_list_transaction_lines",
+      "write": false,
+      "summary": "Ledger lines (all journals) by date or period, G/L account, relation, journal or entry number."
+    },
+    {
+      "name": "exact_online_get_trial_balance",
+      "write": false,
+      "summary": "Debit, credit and balance per G/L account and per PCMN class for a reporting year."
+    },
+    {
+      "name": "exact_online_get_profit_loss_overview",
+      "write": false,
+      "summary": "Revenue, costs and result for the current period and year against the previous year."
+    },
+    {
+      "name": "exact_online_list_bank_entries",
+      "write": false,
+      "summary": "Bank statements booked in Exact: journal, period, opening and closing balance, status."
+    },
+    {
+      "name": "exact_online_list_bank_entry_lines",
+      "write": false,
+      "summary": "Bank statement lines: date, amount, description, linked relation and G/L account."
+    },
+    {
+      "name": "exact_online_search_items",
+      "write": false,
+      "summary": "Find items (products and services) by code or description, with prices, VAT code and stock."
+    },
+    {
+      "name": "exact_online_list_vat_codes",
+      "write": false,
+      "summary": "The VAT codes of the division with description, type and usage flags."
+    },
+    {
+      "name": "exact_online_list_journals",
+      "write": false,
+      "summary": "The journals (sales, purchase, bank, cash, general) with code, type and bank account."
+    },
+    {
+      "name": "exact_online_list_financial_periods",
+      "write": false,
+      "summary": "The financial periods with start and end date, so you know how the fiscal year is cut."
+    },
+    {
+      "name": "exact_online_create_account",
+      "write": true,
+      "summary": "Create a relation (customer and/or supplier)."
+    },
+    {
+      "name": "exact_online_create_sales_invoice",
+      "write": true,
+      "summary": "Create an open sales invoice with item lines for a customer (not printed, sent or booked)."
+    }
+  ]
+}

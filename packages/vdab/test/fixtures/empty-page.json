@@ -1,0 +1,5 @@
+{
+  "_comment": "Synthetic, shaped like a PagedModel in the OpenAPI file with no items.",
+  "_links": {},
+  "page": { "size": 20, "totalElements": 0, "totalPages": 0, "number": 9 }
+}

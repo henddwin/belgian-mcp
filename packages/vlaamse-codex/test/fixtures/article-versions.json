@@ -1,0 +1,44 @@
+{
+ "TotaalAantal": 3,
+ "ResultatenLijst": [
+  {
+   "StartDatum": "2014-01-01T00:00:00",
+   "EindDatum": "2019-12-31T00:00:00",
+   "StartDatumConditie": "SpecifiedDate",
+   "EindDatumConditie": "SpecifiedDate",
+   "ArtikelType": "ART.",
+   "ArtikelNummer": "2.1.4.0.1.",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelVersie/9400001"
+   },
+   "Id": 9400001
+  },
+  {
+   "StartDatum": "2020-01-01T00:00:00",
+   "EindDatum": "2020-12-31T00:00:00",
+   "StartDatumConditie": "SpecifiedDate",
+   "EindDatumConditie": "SpecifiedDate",
+   "ArtikelType": "ART.",
+   "ArtikelNummer": "2.1.4.0.1.",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelVersie/9400003"
+   },
+   "Id": 9400003
+  },
+  {
+   "StartDatum": "2021-01-01T00:00:00",
+   "EindDatum": "2899-12-31T00:00:00",
+   "StartDatumConditie": "SpecifiedDate",
+   "EindDatumConditie": "DateToBeDeterminedByMinister",
+   "ArtikelType": "ART.",
+   "ArtikelNummer": "2.1.4.0.1.",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelVersie/9400004"
+   },
+   "Id": 9400004
+  }
+ ]
+}

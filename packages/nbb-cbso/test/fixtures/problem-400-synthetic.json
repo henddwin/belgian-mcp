@@ -1,0 +1,1 @@
+{ "title": "Bad Request", "status": 400, "path": "/legalEntity/0123456749/references", "timestamp": "2026-12-01 10:00:00", "violations": [ { "field": "year", "messageKey": "year.max", "defaultMessage": "must be less than or equal to the current year" } ] }

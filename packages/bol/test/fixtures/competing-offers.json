@@ -1,0 +1,16 @@
+{
+ "offers": [
+  {
+   "offerId": "228b6d06-2067-4cef-8447-c21d0c233e61",
+   "retailerId": "0",
+   "countryCode": "NL",
+   "bestOffer": true,
+   "price": 41.5,
+   "fulfilmentMethod": "FBB",
+   "condition": "NEW",
+   "ultimateOrderTime": "23:59",
+   "minDeliveryDate": "2022-10-20",
+   "maxDeliveryDate": "2022-10-21"
+  }
+ ]
+}

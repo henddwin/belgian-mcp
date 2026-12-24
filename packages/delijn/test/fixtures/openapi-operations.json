@@ -1,0 +1,163 @@
+{
+ "core": {
+  "server": "https://api.delijn.be/DLKernOpenData/api/v1",
+  "paths": {
+   "/entiteiten": [],
+   "/entiteiten/{entiteitnummer}": [],
+   "/entiteiten/{entiteitnummer}/gemeenten": [],
+   "/gemeenten": [],
+   "/gemeenten/lijst/{gemeenteNummers}/haltes": [
+    "geldigOp"
+   ],
+   "/gemeenten/{gemeenteNummer}": [],
+   "/gemeenten/{gemeenteNummer}/haltes": [
+    "geldigOp"
+   ],
+   "/gemeenten/{gemeenteNummer}/lijnen": [
+    "geldigOp"
+   ],
+   "/haltes": [
+    "geldigOp"
+   ],
+   "/haltes/indebuurt/{latlng}": [
+    "maxAantalHaltes",
+    "radius"
+   ],
+   "/haltes/lijst/{haltesleutels}": [
+    "geldigOp"
+   ],
+   "/haltes/lijst/{haltesleutels}/dienstregelingen": [
+    "datum"
+   ],
+   "/haltes/lijst/{haltesleutels}/lijnrichtingen": [
+    "geldigOp"
+   ],
+   "/haltes/lijst/{haltesleutels}/omleidingen": [
+    "datum"
+   ],
+   "/haltes/lijst/{haltesleutels}/real-time": [
+    "maxAantalDoorkomsten"
+   ],
+   "/haltes/lijst/{haltesleutels}/storingen": [
+    "datum"
+   ],
+   "/haltes/{entiteitnummer}/{haltenummer}/dienstregelingen": [
+    "datum",
+    "inclusiefLaatsteDoorkomst"
+   ],
+   "/haltes/{entiteitnummer}/{haltenummer}/lijnrichtingen": [
+    "geldigOp"
+   ],
+   "/haltes/{entiteitnummer}/{haltenummer}/omleidingen": [
+    "datum"
+   ],
+   "/haltes/{entiteitnummer}/{haltenummer}/real-time": [
+    "maxAantalDoorkomsten"
+   ],
+   "/haltes/{entiteitnummer}/{haltenummer}/storingen": [
+    "datum"
+   ],
+   "/lijnen/lijst/{lijnrichtingsleutels}/omleidingen": [
+    "datum"
+   ],
+   "/lijnen/lijst/{lijnrichtingsleutels}/storingen": [
+    "datum"
+   ],
+   "/lijnen/lijst/{lijnsleutels}": [
+    "geldigOp"
+   ],
+   "/lijnen/lijst/{lijnsleutels}/lijnkleuren": [
+    "geldigOp"
+   ],
+   "/lijnen/lijst/{lijnsleutels}/lijnrichtingen": [
+    "geldigOp"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}": [
+    "geldigOp"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/gemeenten": [
+    "geldigOp"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnkleuren": [
+    "geldigOp"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen": [
+    "geldigOp"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}": [
+    "geldigOp"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/dienstregelingen": [
+    "datum"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/haltes": [
+    "geldigOp"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/omleidingen": [
+    "datum"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/real-time": [],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/rit/{ritnummer}": [
+    "datum"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/storingen": [
+    "datum"
+   ],
+   "/omleidingen": [
+    "eindDatum",
+    "startDatum"
+   ],
+   "/vervoerregios": [],
+   "/vervoerregios/{code}": [],
+   "/entiteiten/{entiteitnummer}/haltes": [
+    "geldigOp"
+   ],
+   "/entiteiten/{entiteitnummer}/lijnen": [
+    "geldigOp"
+   ],
+   "/haltes/{entiteitnummer}/{haltenummer}": [
+    "geldigOp"
+   ],
+   "/lijnen": [
+    "geldigOp"
+   ],
+   "/kleuren": [],
+   "/kleuren/{code}": [],
+   "/berichten": [
+    "eindDatum",
+    "startDatum"
+   ],
+   "/haltes/lijst/{haltesleutels}/berichten": [
+    "eindDatum",
+    "startDatum"
+   ],
+   "/haltes/{entiteitnummer}/{haltenummer}/berichten": [
+    "eindDatum",
+    "startDatum"
+   ],
+   "/lijnen/lijst/{lijnrichtingsleutels}/berichten": [
+    "eindDatum",
+    "startDatum"
+   ],
+   "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/berichten": [
+    "eindDatum",
+    "startDatum"
+   ]
+  }
+ },
+ "search": {
+  "server": "https://api.delijn.be/DLZoekOpenData/v1",
+  "paths": {
+   "/zoek/haltes/{zoekArgument}": [
+    "huidigePositie",
+    "startIndex",
+    "maxAantalHits"
+   ],
+   "/zoek/lijnrichtingen/{zoekArgument}": [
+    "huidigePositie",
+    "startIndex",
+    "maxAantalHits"
+   ]
+  }
+ }
+}

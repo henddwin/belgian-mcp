@@ -1,0 +1,11 @@
+{
+ "inventory": [
+  {
+   "ean": "0000007740404",
+   "bsku": "2950002126612",
+   "gradedStock": 10,
+   "regularStock": 10,
+   "title": "Product Title"
+  }
+ ]
+}

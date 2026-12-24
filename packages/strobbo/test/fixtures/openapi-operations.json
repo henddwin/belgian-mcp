@@ -1,0 +1,790 @@
+{
+ "source": "https://services.strobbo.com/api/documentation (OpenAPI 3.1.0, owr-public-services 1.104.0, read 2026-12-24)",
+ "operations": {
+  "GET /absences": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "status",
+    "holidayTypeShowInPayroll",
+    "holidayTypeExportPayroll",
+    "page",
+    "limit"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "POST /absences/bulk": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "absences",
+    "period"
+   ]
+  },
+  "POST /absences/import": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "absences",
+    "period"
+   ]
+  },
+  "GET /absences/import/{id}": {
+   "query": [],
+   "required": [],
+   "path": [
+    "id"
+   ],
+   "body": null
+  },
+  "GET /additional-availability/employees/{employeeCompanyId}/availabilities": {
+   "query": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "required": [
+    "employeeCompanyId",
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [
+    "employeeCompanyId"
+   ],
+   "body": null
+  },
+  "POST /additional-availability/employees/{employeeCompanyId}/availabilities": {
+   "query": [],
+   "required": [
+    "employeeCompanyId"
+   ],
+   "path": [
+    "employeeCompanyId"
+   ],
+   "body": [
+    "dates",
+    "endTime",
+    "startTime"
+   ]
+  },
+  "PUT /additional-availability/employees/{employeeCompanyId}/availabilities/{availabilityId}": {
+   "query": [],
+   "required": [
+    "employeeCompanyId",
+    "availabilityId"
+   ],
+   "path": [
+    "employeeCompanyId",
+    "availabilityId"
+   ],
+   "body": [
+    "date",
+    "endTime",
+    "startTime"
+   ]
+  },
+  "DELETE /additional-availability/employees/{employeeCompanyId}/availabilities/{availabilityId}": {
+   "query": [],
+   "required": [
+    "employeeCompanyId",
+    "availabilityId"
+   ],
+   "path": [
+    "employeeCompanyId",
+    "availabilityId"
+   ],
+   "body": null
+  },
+  "POST /additional-availability/bulk": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "availabilities",
+    "period"
+   ]
+  },
+  "POST /auto-scheduling/resource-needs/daily": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "businessDate",
+    "needs",
+    "overwrite",
+    "shiftDurationInMinutes"
+   ]
+  },
+  "POST /auto-scheduling/resource-needs/daily-async": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "businessDate",
+    "needs",
+    "overwrite",
+    "shiftDurationInMinutes"
+   ]
+  },
+  "GET /cost-overview": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "page",
+    "limit"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /employees/{employeeCompanyId}/default-availabilities": {
+   "query": [],
+   "required": [
+    "employeeCompanyId"
+   ],
+   "path": [
+    "employeeCompanyId"
+   ],
+   "body": null
+  },
+  "GET /employees/{employeeCompanyId}/workspaces/{externalNumber}/default-availabilities": {
+   "query": [],
+   "required": [
+    "employeeCompanyId",
+    "externalNumber"
+   ],
+   "path": [
+    "employeeCompanyId",
+    "externalNumber"
+   ],
+   "body": null
+  },
+  "PUT /employees/{employeeCompanyId}/workspaces/{externalNumber}/default-availabilities": {
+   "query": [],
+   "required": [
+    "employeeCompanyId",
+    "externalNumber"
+   ],
+   "path": [
+    "employeeCompanyId",
+    "externalNumber"
+   ],
+   "body": [
+    "friday",
+    "monday",
+    "saturday",
+    "sunday",
+    "thursday",
+    "tuesday",
+    "wednesday"
+   ]
+  },
+  "GET /employees/{employeeCompanyId}": {
+   "query": [],
+   "required": [],
+   "path": [
+    "employeeCompanyId"
+   ],
+   "body": null
+  },
+  "GET /employees/{employeeCompanyId}/employments": {
+   "query": [
+    "startDate",
+    "endDate"
+   ],
+   "required": [],
+   "path": [
+    "employeeCompanyId"
+   ],
+   "body": null
+  },
+  "GET /employees": {
+   "query": [
+    "checkUserContext",
+    "includeWorkareas",
+    "modificationDate"
+   ],
+   "required": [],
+   "path": [],
+   "body": null
+  },
+  "POST /employees": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "address",
+    "autoApproveWorktimes",
+    "bic",
+    "contractEndDate",
+    "contractStartDate",
+    "costPerHour",
+    "countryOfBirth",
+    "dateOfBirth",
+    "displayName",
+    "email",
+    "emergencyContactName",
+    "emergencyContactPhone",
+    "employeeNumber",
+    "employmentStartDate",
+    "employmentType",
+    "externalId",
+    "externalNumber",
+    "firstName",
+    "functionTitle",
+    "gender",
+    "highestEducationLevel",
+    "hoursPerWeek",
+    "iban",
+    "isActive",
+    "isFirstEmployer",
+    "isRefugee",
+    "kilometers",
+    "language",
+    "lastName",
+    "maritalStatus",
+    "maritalStatusDate",
+    "mobileNumber",
+    "nationalInsuranceNumber",
+    "nationality",
+    "paygrade",
+    "phoneNumber",
+    "placeOfBirth",
+    "sendMail",
+    "sendSms",
+    "showInDeviationRegister",
+    "spouseBirthDate",
+    "spouseName",
+    "spouseProfession",
+    "statuteId",
+    "transport",
+    "wagePerHour",
+    "workCardEndDate",
+    "workCardNumber",
+    "workspaces"
+   ]
+  },
+  "POST /employees/{employeeCompanyId}/activate": {
+   "query": [],
+   "required": [],
+   "path": [
+    "employeeCompanyId"
+   ],
+   "body": null
+  },
+  "POST /employees/{employeeCompanyId}/deactivate": {
+   "query": [],
+   "required": [],
+   "path": [
+    "employeeCompanyId"
+   ],
+   "body": null
+  },
+  "GET /external-contracts/{contractId}": {
+   "query": [],
+   "required": [
+    "contractId"
+   ],
+   "path": [
+    "contractId"
+   ],
+   "body": null
+  },
+  "POST /external-contracts/{contractId}/feedback": {
+   "query": [],
+   "required": [
+    "contractId"
+   ],
+   "path": [
+    "contractId"
+   ],
+   "body": [
+    "reason",
+    "status"
+   ]
+  },
+  "POST /external-contracts/feedback": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "contracts"
+   ]
+  },
+  "GET /external-contracts": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "workspaceIds[]",
+    "employeeIds[]",
+    "status",
+    "page",
+    "size"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /legal-agreement/addenda": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "status",
+    "page",
+    "size"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /payroll/closures": {
+   "query": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /payroll": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "employeeNumber",
+    "inss"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /planning/open-worktimes": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "workspaceExternalNumber",
+    "workareaExternalId",
+    "workareaExternalNumber",
+    "page",
+    "size"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo",
+    "page",
+    "size"
+   ],
+   "path": [],
+   "body": null
+  },
+  "POST /planning/open-worktimes": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "breakTime",
+    "date",
+    "endTime",
+    "remarks",
+    "requiredAmount",
+    "requiredSkillLevel",
+    "startTime",
+    "userGroupExternalId",
+    "workareaExternalId",
+    "workareaExternalNumber"
+   ]
+  },
+  "DELETE /planning/open-worktimes": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "workspaceExternalNumber",
+    "workareaExternalId",
+    "workareaExternalNumber"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /planning/open-worktimes/{openWorktimeId}": {
+   "query": [],
+   "required": [
+    "openWorktimeId"
+   ],
+   "path": [
+    "openWorktimeId"
+   ],
+   "body": null
+  },
+  "DELETE /planning/open-worktimes/{openWorktimeId}": {
+   "query": [],
+   "required": [
+    "openWorktimeId"
+   ],
+   "path": [
+    "openWorktimeId"
+   ],
+   "body": null
+  },
+  "GET /planning": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "rejected",
+    "confirmed"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /planning/report/actual": {
+   "query": [
+    "from",
+    "to",
+    "workspaces",
+    "workareas",
+    "durationInMinutes",
+    "summarize"
+   ],
+   "required": [
+    "from",
+    "to",
+    "durationInMinutes"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /planning/report/requested": {
+   "query": [
+    "from",
+    "to",
+    "workspaces",
+    "workareas",
+    "durationInMinutes",
+    "summarize"
+   ],
+   "required": [
+    "from",
+    "to",
+    "durationInMinutes"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /planning/report": {
+   "query": [
+    "from",
+    "to",
+    "workspaces",
+    "workareas",
+    "durationInMinutes",
+    "summarize"
+   ],
+   "required": [
+    "from",
+    "to",
+    "durationInMinutes"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /planning/{id}": {
+   "query": [],
+   "required": [
+    "id"
+   ],
+   "path": [
+    "id"
+   ],
+   "body": null
+  },
+  "GET /reporting/planned-vs-clocked": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "language"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /reporting/revenue": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "language"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /reporting/wages": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "language"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /reporting/illness": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "language"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /reporting/payroll": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "language"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /reporting/leave-balance": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "language"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "GET /reporting/hourly-revenue": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "language"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "POST /revenue/daily": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "date",
+    "employeeCosts",
+    "employeeCostsExtra",
+    "employeeCostsPercentage",
+    "foodCosts",
+    "hours",
+    "hoursExtra",
+    "otherCosts",
+    "remarks",
+    "revenue",
+    "totalCostsPercentage",
+    "workspace"
+   ]
+  },
+  "POST /revenue/hourly": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "businessDate",
+    "hourly",
+    "total",
+    "workspace"
+   ]
+  },
+  "GET /statutes": {
+   "query": [
+    "page",
+    "size"
+   ],
+   "required": [],
+   "path": [],
+   "body": null
+  },
+  "GET /statutes/{statuteId}": {
+   "query": [],
+   "required": [
+    "statuteId"
+   ],
+   "path": [
+    "statuteId"
+   ],
+   "body": null
+  },
+  "GET /system": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": null
+  },
+  "POST /terminal/heartbeat": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": null
+  },
+  "POST /terminal/event": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "badgeCode",
+    "mode",
+    "timestamp",
+    "type",
+    "userId"
+   ]
+  },
+  "GET /terminal/todo": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "todo"
+   ]
+  },
+  "GET /clock/registered/{id}": {
+   "query": [],
+   "required": [],
+   "path": [
+    "id"
+   ],
+   "body": null
+  },
+  "GET /clock/registered": {
+   "query": [
+    "dateFrom",
+    "dateTo",
+    "employeeId",
+    "excludeOpen"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "POST /clock": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "nationalInsuranceNumber",
+    "timestamp",
+    "type"
+   ]
+  },
+  "GET /timeclock-aggregation": {
+   "query": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "required": [
+    "dateFrom",
+    "dateTo"
+   ],
+   "path": [],
+   "body": null
+  },
+  "POST /planning-sync/feedback": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "assignments",
+    "externalApi"
+   ]
+  },
+  "POST /webhook/employee-assignments": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": [
+    "assignments",
+    "externalApi"
+   ]
+  },
+  "POST /webhook": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": null
+  },
+  "POST /webhook/{thirdparty}": {
+   "query": [],
+   "required": [],
+   "path": [
+    "thirdparty"
+   ],
+   "body": null
+  },
+  "GET /webhook/{thirdparty}": {
+   "query": [],
+   "required": [],
+   "path": [
+    "thirdparty"
+   ],
+   "body": null
+  },
+  "GET /workspaces": {
+   "query": [],
+   "required": [],
+   "path": [],
+   "body": null
+  }
+ }
+}

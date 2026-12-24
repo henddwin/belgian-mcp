@@ -1,0 +1,32 @@
+{
+  "id": 42,
+  "name": "blog",
+  "language": "nl",
+  "created_at": "2023-07-06T20:20:39+00:00",
+  "fields": [
+    {
+      "id": "email",
+      "required": true,
+      "rank": 1
+    },
+    {
+      "id": "first_name",
+      "required": false,
+      "rank": 2
+    }
+  ],
+  "email_config": {
+    "subject": "Bevestig je inschrijving",
+    "from_name": "Example",
+    "from_email": "foo@bar.com",
+    "reply_to_email": "foo@bar.com"
+  },
+  "interests": [
+    "e8f4143f-edd0-4f0a-8ea9-c674c049fe4f"
+  ],
+  "_links": {
+    "self": {
+      "href": "/opt-in-forms/42"
+    }
+  }
+}

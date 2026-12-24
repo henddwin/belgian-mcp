@@ -1,0 +1,51 @@
+{
+  "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "corporateId": "corporate456",
+  "smallEnterprise": true,
+  "deductionLimitations": [
+    {
+      "limit": 500.0,
+      "startDate": "2024-01-23",
+      "endDate": "2025-01-23"
+    }
+  ],
+  "parentEquityParticipations": [
+    {
+      "percentage": 30.0,
+      "subsidiaryId": "00000001-0000-0000-0000-000000000000",
+      "subsidiaryName": "Sub 1",
+      "startDate": "2024-01-23",
+      "endDate": "2025-01-23"
+    },
+    {
+      "percentage": 30.0,
+      "subsidiaryId": "00000002-0000-0000-0000-000000000000",
+      "subsidiaryName": "Sub 2",
+      "startDate": "2024-01-23",
+      "endDate": "2025-01-23"
+    }
+  ],
+  "addresses": {
+    "main": {
+      "streetName": "Milo Crossroad",
+      "buildingNumber": "7850",
+      "townName": "Kubhaven",
+      "country": "BE"
+    }
+  },
+  "taxRegistration": {
+    "id": "1fa85f24-5717-4562-b3fc-2c963f66afa6",
+    "taxId": "DE44444444",
+    "country": "US",
+    "type": "Corporate",
+    "voluntaryTax": true,
+    "oss": false,
+    "startDate": "2024-01-23",
+    "endDate": "2025-01-23",
+    "vatGroup": {
+      "name": "Retail company 1",
+      "startDate": "2024-01-23",
+      "endDate": "2025-01-23"
+    }
+  }
+}

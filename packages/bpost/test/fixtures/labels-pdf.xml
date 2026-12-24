@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<labels>
+   <label>
+      <barcodeWithReference>
+         <barcode>323299901059912015292030</barcode>
+         <reference>test_barcode_with_reference</reference>
+      </barcodeWithReference>
+      <barcodeWithReference>
+         <barcode>323299901059912015293050</barcode>
+         <reference>test_barcode_with_reference</reference>
+      </barcodeWithReference>
+      <mimeType>application/pdf</mimeType>
+      <bytes>JVBERi0xLjQKJSBzeW50aGV0aWMgdGVzdCBsYWJlbAo=</bytes>
+   </label>
+</labels>

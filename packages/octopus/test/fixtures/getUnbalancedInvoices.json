@@ -1,0 +1,56 @@
+[
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "A1",
+  "documentSequenceNr": 200,
+  "documentDate": "2026-10-05",
+  "expiryDate": "2026-11-04",
+  "amount": 847.0,
+  "currencyCode": "EUR",
+  "relationKey": {
+   "id": 2
+  },
+  "relationName": "Test Meelhandel BV",
+  "comment": "",
+  "reference": "F2026-881",
+  "credit": false
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "A1",
+  "documentSequenceNr": 210,
+  "documentDate": "2026-12-02",
+  "expiryDate": "2027-01-01",
+  "amount": 363.0,
+  "currencyCode": "EUR",
+  "relationKey": {
+   "id": 2
+  },
+  "relationName": "Test Meelhandel BV",
+  "comment": "",
+  "reference": "F2026-960",
+  "credit": false
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "V1",
+  "documentSequenceNr": 301,
+  "documentDate": "2026-01-15",
+  "expiryDate": "2026-02-14",
+  "amount": 1210.0,
+  "currencyCode": "EUR",
+  "relationKey": {
+   "id": 1
+  },
+  "relationName": "Voorbeeld Horeca NV",
+  "comment": "",
+  "reference": "+++090/9337/55493+++",
+  "credit": false
+ }
+]

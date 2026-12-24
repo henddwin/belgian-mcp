@@ -1,0 +1,17 @@
+{
+  "slug": "e-procurement",
+  "name": "Belgian public procurement (TED)",
+  "category": "Public procurement",
+  "site": "https://ted.europa.eu",
+  "status": "server",
+  "auth": "None (public TED Search API v3)",
+  "summary": "Find Belgian calls for tenders and contract awards published on TED: open tenders by CPV, region and keyword, recent notices, who won which contract and for how much, and full notice detail with the publicprocurement.be document links.",
+  "tools": [
+    { "name": "e_procurement_search_notices", "summary": "Search Belgian notices by keyword, CPV, buyer, winner, region (NUTS), notice kind and dates.", "write": false },
+    { "name": "e_procurement_list_open_tenders", "summary": "Calls for tenders from Belgian buyers still open for bids, soonest deadline first.", "write": false },
+    { "name": "e_procurement_list_recent_notices", "summary": "Belgian notices published in the last N days, newest first, optionally by kind, CPV, region or keyword.", "write": false },
+    { "name": "e_procurement_list_awards", "summary": "Contract award notices: winners, awarded value, buyer and CPV, filterable by winner or buyer name.", "write": false },
+    { "name": "e_procurement_get_notice", "summary": "One notice by publication number: lots, values, deadlines, buyer email, winners and all links.", "write": false },
+    { "name": "e_procurement_run_expert_query", "summary": "Run or syntax-check a raw TED expert search query, any country, chosen fields.", "write": false }
+  ]
+}

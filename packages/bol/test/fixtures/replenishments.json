@@ -1,0 +1,19 @@
+{
+ "replenishments": [
+  {
+   "replenishmentId": "2312078154",
+   "reference": "REFERENCE1",
+   "creationDateTime": "2020-09-09T16:44:03+02:00",
+   "lines": [
+    {
+     "ean": "0000007740404"
+    }
+   ],
+   "invalidLines": [
+    {
+     "type": "UNKNOWN_FBB_PRODUCT"
+    }
+   ]
+  }
+ ]
+}

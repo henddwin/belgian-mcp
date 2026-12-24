@@ -1,0 +1,17 @@
+{
+ "ean": "0000007740404",
+ "condition": "NEW",
+ "unitPrice": 59.0,
+ "fixedAmount": 0.99,
+ "percentage": 15,
+ "totalCost": 6.85,
+ "totalCostWithoutReduction": 9.84,
+ "reductions": [
+  {
+   "maximumPrice": 60.0,
+   "costReduction": 2.99,
+   "startDate": "2018-01-01",
+   "endDate": "2018-01-30"
+  }
+ ]
+}

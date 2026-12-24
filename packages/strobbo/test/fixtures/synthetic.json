@@ -1,0 +1,48 @@
+{
+ "_note": "Hand-made, fictional data in the shapes of Strobbo's OpenAPI document (owr-public-services 1.104.0). No real company, person, INSZ or account.",
+ "GET /system": null,
+ "GET /workspaces": { "items": [ { "id": 1, "externalNumber": "WS1", "name": "Brasserie Voorbeeld" }, { "id": 2, "externalNumber": "WS2", "name": "Bar Proef" } ] },
+ "GET /statutes": { "items": [ { "id": 3, "name": { "default": "Student", "nl": "Student", "fr": "Etudiant", "en": "Student" }, "description": "", "linkedContractType": "Student", "hasToSignAllowedAbsence": false, "disabled": false, "defaultWorkhoursPerWeek": 0 } ], "page": { "size": 100, "number": 1, "totalItems": 1, "totalPages": 1 } },
+ "GET /employees": [
+  { "id": 11, "employeeId": 501, "employeeCompanyId": 11, "firstName": "John", "lastName": "Doe", "displayName": "John Doe", "nationalInsuranceNumber": "00000000097", "isActive": true, "birthDate": "1990-08-25", "bankAccountNumber": "BE00 0000 0000 0000", "bic": "TESTBEBB", "email": "john.doe@example.test", "employeeNumber": "100001", "mainWorkspace": { "id": 1, "name": "Brasserie Voorbeeld", "externalNumber": "WS1" }, "function": "Kok", "costPerHour": 22.5, "wagePerHour": 15.1, "hoursPerWeek": 38, "contract": { "startDate": "2026-01-01T00:00:00.000Z", "endDate": null }, "statute": { "id": 1, "description": "Arbeider" }, "workareas": [ { "workspace": "Brasserie Voorbeeld", "workspaceExternalNumber": "WS1", "workArea": "Keuken", "workAreaExternalId": 100, "workAreaExternalNumber": "K" } ], "employmentType": "blueCollarWorker" },
+  { "id": 12, "employeeId": 502, "employeeCompanyId": 12, "firstName": "Jane", "lastName": "Roe", "displayName": "Jane Roe", "nationalInsuranceNumber": "00000000196", "isActive": true, "email": "jane.roe@example.test", "employeeNumber": "100002", "mainWorkspace": { "id": 2, "name": "Bar Proef", "externalNumber": "WS2" }, "function": "Bar", "statute": { "id": 3, "description": "Student" }, "workareas": [], "employmentType": "whiteCollarWorker" },
+  { "id": 13, "employeeId": 503, "employeeCompanyId": 13, "firstName": "Old", "lastName": "Hand", "displayName": "Old Hand", "isActive": false, "employeeNumber": "100003", "mainWorkspace": { "id": 1, "name": "Brasserie Voorbeeld", "externalNumber": "WS1" } }
+ ],
+ "GET /employees/{employeeCompanyId}": { "id": 11, "employeeId": 501, "employeeCompanyId": 11, "firstName": "John", "lastName": "Doe", "nationalInsuranceNumber": "00000000097", "bankAccountNumber": "BE00 0000 0000 0000", "bic": "TESTBEBB", "birthDate": "1990-08-25", "birthPlace": "Lommel", "email": "john.doe@example.test", "sendMail": true },
+ "GET /employees/{employeeCompanyId}/employments": [ { "startDate": "2026-01-01", "endDate": null } ],
+ "GET /planning": [
+  { "id": 9001, "businessDate": "2026-12-05", "time": { "start": "2026-12-05T09:00:00.000Z", "end": "2026-12-05T17:00:00.000Z" }, "breaktimeInMinutes": 30, "employee": { "id": 11, "nationalInsuranceNumber": "00000000097", "employeeNumber": "100001" }, "workspace": "Brasserie Voorbeeld", "workspaceExternalNumber": "WS1", "workArea": "Keuken", "isConfirmed": true, "isRejected": false },
+  { "id": 9002, "businessDate": "2026-12-05", "time": { "start": "2026-12-05T16:00:00.000Z", "end": "2026-12-05T22:00:00.000Z" }, "breaktimeInMinutes": 0, "employee": { "id": 12, "employeeNumber": "100002" }, "workspace": "Bar Proef", "workspaceExternalNumber": "WS2", "workArea": "Bar", "isConfirmed": false, "isRejected": false },
+  { "id": 9003, "businessDate": "2026-12-06", "time": { "start": "2026-12-06T10:00:00.000Z", "end": "2026-12-06T14:00:00.000Z" }, "breaktimeInMinutes": 0, "employee": { "id": 11, "employeeNumber": "100001" }, "workspace": "Brasserie Voorbeeld", "workspaceExternalNumber": "WS1", "workArea": "Keuken", "isConfirmed": true, "isRejected": false }
+ ],
+ "GET /planning/open-worktimes": { "items": [ { "id": 77, "workspaceExternalNumber": "WS1", "workareaExternalId": 100, "workareaExternalNumber": "K", "date": "2026-12-24", "startTime": "17:00", "endTime": "23:00", "breakTime": "00:30", "requiredAmount": 2, "remainingAmount": 1, "status": "AVAILABLE" } ], "page": { "size": 100, "number": 1, "totalItems": 1, "totalPages": 1 } },
+ "GET /planning/report": [
+  { "businessDate": "2026-12-05", "startDatetime": "2026-12-05T11:00:00.000Z", "endDatetime": "2026-12-05T12:00:00.000Z", "amount": { "requested": 4, "actual": 3 }, "workArea": { "id": 5, "name": "Keuken" } },
+  { "businessDate": "2026-12-05", "startDatetime": "2026-12-05T12:00:00.000Z", "endDatetime": "2026-12-05T13:00:00.000Z", "amount": { "requested": 4, "actual": 4 }, "workArea": { "id": 5, "name": "Keuken" } }
+ ],
+ "GET /clock/registered": [
+  { "id": 1, "time": { "start": "2026-12-05T09:00:00.000Z", "end": "2026-12-05T17:00:00.000Z" }, "timeActual": { "start": "2026-12-05T08:57:00.000Z", "end": "2026-12-05T17:02:00.000Z" }, "workedTimeInMinutes": 450, "breakTimeInMinutes": 30, "employee": { "id": 11, "nationalInsuranceNumber": "00000000097", "employeeNumber": "100001" }, "gpsLocationClockIn": "51.0,5.0", "validated": true, "manual": false },
+  { "id": 2, "time": { "start": "2026-12-05T16:00:00.000Z", "end": null }, "timeActual": { "start": "2026-12-05T16:01:00.000Z", "end": null }, "workedTimeInMinutes": 0, "employee": { "id": 12, "employeeNumber": "100002" }, "validated": false, "manual": true }
+ ],
+ "GET /timeclock-aggregation": { "items": [ { "companyId": 1, "companyExternalId": "C1", "payGrade": 1, "statute": 1, "userGroupId": 1, "totalWorkedTimeInMinutes": 600 }, { "companyId": 1, "companyExternalId": "C1", "payGrade": 1, "statute": 3, "userGroupId": 2, "totalWorkedTimeInMinutes": 90 } ] },
+ "GET /absences": [
+  { "id": 41, "employee": { "id": 11, "nationalInsuranceNumber": "00000000097", "employeeNumber": "100001" }, "absenceType": { "name": "Vakantie", "reportingCode": "VAK" }, "date": "2026-12-22", "durationInMinutes": 456, "dayPart": 0, "status": "APPROVED" },
+  { "id": 42, "employee": { "id": 12, "employeeNumber": "100002" }, "absenceType": { "name": "Vakantie", "reportingCode": "VAK" }, "date": "2026-12-23", "durationInMinutes": 228, "dayPart": 1, "status": "REQUESTED" }
+ ],
+ "GET /payroll": [
+  { "employeeNumber": "100001", "inss": "00000000097", "date": "2026-12-05", "amount": 7.5, "wageCode": "1010", "workspaceExternalNumber": "WS1", "workspaceCostCenter": "CC1", "typeDescription": "Gewerkte uren", "statute": "Arbeider" },
+  { "employeeNumber": "100001", "inss": "00000000097", "date": "2026-12-06", "amount": 4, "wageCode": "1010", "workspaceExternalNumber": "WS1" },
+  { "employeeNumber": "100002", "date": "2026-12-05", "amount": 6, "wageCode": "2020", "workspaceExternalNumber": "WS2" }
+ ],
+ "GET /payroll/closures": { "items": [ { "id": 3, "companyId": 1, "companyName": "Voorbeeld BV", "startOn": "2026-11-01", "endOn": "2026-11-30", "closedAt": "2026-12-03T10:00:00.000Z" } ] },
+ "GET /cost-overview": [
+  { "TransDatetime": "2026-12-05T10:00:00.000Z", "HoursWorked": 3.5, "CostAmount": 80.25, "Workspace": { "id": 1, "name": "Brasserie Voorbeeld", "externalNumber": "WS1" } },
+  { "TransDatetime": "2026-12-05T11:00:00.000Z", "HoursWorked": 4, "CostAmount": 90, "Workspace": { "id": 1, "name": "Brasserie Voorbeeld", "externalNumber": "WS1" } },
+  { "TransDatetime": "2026-12-05T18:00:00.000Z", "HoursWorked": 2, "CostAmount": 40, "Workspace": { "id": 2, "name": "Bar Proef", "externalNumber": "WS2" } }
+ ],
+ "GET /reporting/revenue": [ { "workspace": "Brasserie Voorbeeld", "workspaceExternalNumber": "WS1", "date": "2026-12-05", "actualRevenue": 2400, "actualHours": 40, "actualEmployeeCost": 900, "actualEmployeeCostPercentage": 37.5 } ],
+ "GET /reporting/leave-balance": [ { "employeeName": "John Doe", "socialSecurity": "00000000097", "employeeNumber": "100001", "leaveType": "Wettelijk verlof", "actualBalance": 76, "initialBalance": 152 } ],
+ "POST /planning/open-worktimes": { "id": 78 },
+ "DELETE /planning/open-worktimes/{openWorktimeId}": null,
+ "POST /revenue/daily": null
+}

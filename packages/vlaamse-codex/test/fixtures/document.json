@@ -1,0 +1,28 @@
+{
+ "BSDatum": "2013-12-23T00:00:00",
+ "BSPagina": 101516,
+ "StartDatum": "2014-01-01T00:00:00",
+ "EindDatum": null,
+ "StartDatumConditie": "SpecifiedDate",
+ "EindDatumConditie": "SpecifiedDate",
+ "Commentaar": "",
+ "IsFederaal": false,
+ "KbNummer": null,
+ "Numac": 2099000001,
+ "Opmerkingen": [],
+ "MetaData": [
+  {
+   "Rel": "Structuur",
+   "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001/Structuur"
+  }
+ ],
+ "Opschrift": "houdende de Voorbeeldcodex (citeeropschrift: \"Voorbeeldcodex van 13 december 2013\")",
+ "Datum": "2013-12-13T00:00:00",
+ "WetgevingDocumentType": "Decreet",
+ "HeeftInhoud": true,
+ "Link": {
+  "Rel": "self",
+  "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001"
+ },
+ "Id": 9000001
+}

@@ -1,0 +1,1 @@
+{ "_comment": "Shaped like the Error schema of the Evenementen OpenAPI file; message is the documented 403 description.", "code": 403, "message": "Geen toegang. API key vereist." }

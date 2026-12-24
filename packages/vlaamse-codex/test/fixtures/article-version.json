@@ -1,0 +1,16 @@
+{
+ "Tekst": "<p>§ 1. Het tarief van de voorbeeldheffing bedraagt 3,97&nbsp;%.<br>\n<br>\n§ 2. In afwijking van paragraaf 1 bedraagt het tarief 2,54 % voor :<br>\n1°   de eigendommen van een fictieve vereniging;<br>\n2° ...;</p>",
+ "Commentaar": null,
+ "MetaData": [],
+ "StartDatum": "2020-01-01T00:00:00",
+ "EindDatum": "2020-12-31T00:00:00",
+ "StartDatumConditie": "SpecifiedDate",
+ "EindDatumConditie": "SpecifiedDate",
+ "ArtikelType": "ART.",
+ "ArtikelNummer": "2.1.4.0.1.",
+ "Link": {
+  "Rel": "self",
+  "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelVersie/9400003"
+ },
+ "Id": 9400003
+}

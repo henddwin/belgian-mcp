@@ -1,0 +1,79 @@
+{
+ "orderId": "A2K8290LP8",
+ "pickupPoint": true,
+ "orderPlacedDateTime": "2017-02-09T12:39:48+01:00",
+ "shipmentDetails": {
+  "pickupPointName": "Albert Heijn: UTRECHT",
+  "salutation": "MALE",
+  "firstName": "Billie",
+  "surname": "Jansen",
+  "streetName": "Dorpstraat",
+  "houseNumber": "1",
+  "houseNumberExtension": "B",
+  "extraAddressInformation": "Apartment",
+  "zipCode": "1111ZZ",
+  "city": "Utrecht",
+  "countryCode": "NL",
+  "email": "billie@verkopen.bol.com",
+  "company": "bol.com",
+  "deliveryPhoneNumber": "012123456",
+  "language": "nl"
+ },
+ "billingDetails": {
+  "salutation": "MALE",
+  "firstName": "Billie",
+  "surname": "Jansen",
+  "streetName": "Dorpstraat",
+  "houseNumber": "1",
+  "houseNumberExtension": "B",
+  "extraAddressInformation": "Apartment",
+  "zipCode": "1111ZZ",
+  "city": "Utrecht",
+  "countryCode": "NL",
+  "email": "billie@verkopen.bol.com",
+  "company": "bol.com",
+  "vatNumber": "NL999999999B99",
+  "kvkNumber": "99887766",
+  "orderReference": "MijnReferentie"
+ },
+ "orderItems": [
+  {
+   "orderItemId": "2012345678",
+   "cancellationRequest": false,
+   "fulfilment": {
+    "method": "FBR",
+    "distributionParty": "RETAILER",
+    "latestDeliveryDate": "2017-02-10",
+    "exactDeliveryDate": "2017-02-13",
+    "expiryDate": "2017-02-13",
+    "timeFrameType": "REGULAR"
+   },
+   "offer": {
+    "offerId": "6ff736b5-cdd0-4150-8c67-78269ee986f5",
+    "reference": "BOLCOM00123"
+   },
+   "product": {
+    "ean": "0000007740404",
+    "title": "Product Title"
+   },
+   "quantity": 10,
+   "quantityShipped": 10,
+   "quantityCancelled": 0,
+   "unitPrice": 12.99,
+   "totalPrice": 118.91,
+   "discounts": [
+    {
+     "title": "kiscier x + y promotion",
+     "amount": 10.99
+    }
+   ],
+   "commission": 5.18,
+   "additionalServices": [
+    {
+     "serviceType": "PLACEMENT_AND_INSTALLATION"
+    }
+   ],
+   "latestChangedDateTime": "2017-02-09T13:39:48+01:00"
+  }
+ ]
+}

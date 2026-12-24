@@ -1,0 +1,28 @@
+[
+ {
+  "code": "21",
+  "description": "21% binnenland",
+  "type": 2,
+  "basePercentage": 21.0,
+  "defaultSellBookingAccountNr": 700000
+ },
+ {
+  "code": "06",
+  "description": "6% binnenland",
+  "type": 2,
+  "basePercentage": 6.0,
+  "defaultSellBookingAccountNr": 700000
+ },
+ {
+  "code": "D21",
+  "description": "Diensten 21%",
+  "type": 1,
+  "basePercentage": 21.0
+ },
+ {
+  "code": "CC21",
+  "description": "Creditnota verkoop 21%",
+  "type": 4,
+  "basePercentage": 21.0
+ }
+]

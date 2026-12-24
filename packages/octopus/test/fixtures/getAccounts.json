@@ -1,0 +1,122 @@
+[
+ {
+  "accountKey": {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "id": 400000
+  },
+  "description": {
+   "description_NL": "Handelsdebiteuren",
+   "description_FR": "Clients",
+   "description_EN": "",
+   "description_DE": ""
+  },
+  "vatRecupPercentage": 100.0,
+  "fiscProfessionalPercentage": 100.0,
+  "fiscRecupPercentage": 100.0,
+  "purchaseVatCode": "",
+  "salesVatCode": "",
+  "costCentreType": 0
+ },
+ {
+  "accountKey": {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "id": 440000
+  },
+  "description": {
+   "description_NL": "Leveranciers",
+   "description_FR": "Fournisseurs",
+   "description_EN": "",
+   "description_DE": ""
+  },
+  "vatRecupPercentage": 100.0,
+  "fiscProfessionalPercentage": 100.0,
+  "fiscRecupPercentage": 100.0,
+  "purchaseVatCode": "",
+  "salesVatCode": "",
+  "costCentreType": 0
+ },
+ {
+  "accountKey": {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "id": 550000
+  },
+  "description": {
+   "description_NL": "Bank zichtrekening",
+   "description_FR": "Banque compte à vue",
+   "description_EN": "",
+   "description_DE": ""
+  },
+  "vatRecupPercentage": 100.0,
+  "fiscProfessionalPercentage": 100.0,
+  "fiscRecupPercentage": 100.0,
+  "purchaseVatCode": "",
+  "salesVatCode": "",
+  "costCentreType": 0
+ },
+ {
+  "accountKey": {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "id": 604000
+  },
+  "description": {
+   "description_NL": "Aankopen handelsgoederen",
+   "description_FR": "Achats de marchandises",
+   "description_EN": "",
+   "description_DE": ""
+  },
+  "vatRecupPercentage": 100.0,
+  "fiscProfessionalPercentage": 100.0,
+  "fiscRecupPercentage": 100.0,
+  "purchaseVatCode": "21",
+  "salesVatCode": "",
+  "costCentreType": 0
+ },
+ {
+  "accountKey": {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "id": 613200
+  },
+  "description": {
+   "description_NL": "Erelonen boekhouder",
+   "description_FR": "Honoraires comptable",
+   "description_EN": "",
+   "description_DE": ""
+  },
+  "vatRecupPercentage": 100.0,
+  "fiscProfessionalPercentage": 100.0,
+  "fiscRecupPercentage": 100.0,
+  "purchaseVatCode": "21",
+  "salesVatCode": "",
+  "costCentreType": 0
+ },
+ {
+  "accountKey": {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "id": 700000
+  },
+  "description": {
+   "description_NL": "Verkopen",
+   "description_FR": "Ventes",
+   "description_EN": "",
+   "description_DE": ""
+  },
+  "vatRecupPercentage": 100.0,
+  "fiscProfessionalPercentage": 100.0,
+  "fiscRecupPercentage": 100.0,
+  "purchaseVatCode": "",
+  "salesVatCode": "21",
+  "costCentreType": 0
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "slug": "belgium",
+  "name": "Belgium core",
+  "category": "Reference",
+  "site": "https://mcp.vandam.ai",
+  "status": "server",
+  "auth": "None (keyless, offline; HTTP mode needs no access key)",
+  "package": "@belgian-mcp/belgium",
+  "summary": "Check Belgian enterprise, VAT, IBAN, OGM and national numbers, read CODA bank statements, list public holidays, place a postcode in its province and region, and find the right server or guide in this library.",
+  "tools": [
+    { "name": "belgium_validate_kbo_number", "summary": "Check an enterprise or establishment unit number and return its official notation and VAT number (the mod-97 check-digit rule is unverified on a government source).", "write": false },
+    { "name": "belgium_validate_vat_number", "summary": "Check and normalise a Belgian VAT number (BE + enterprise number).", "write": false },
+    { "name": "belgium_generate_ogm", "summary": "Build an OGM/VCS structured communication (+++123/4567/89012+++) from an invoice or customer number.", "write": false },
+    { "name": "belgium_validate_ogm", "summary": "Check an OGM/VCS structured communication.", "write": false },
+    { "name": "belgium_validate_iban", "summary": "Check a Belgian IBAN (ISO 13616) and derive the bank's BIC and name from the NBB list; the Belgian account check digits are unverified.", "write": false },
+    { "name": "belgium_get_bank", "summary": "Find a Belgian bank by bank code, BIC or name in the NBB list.", "write": false },
+    { "name": "belgium_parse_coda", "summary": "Turn a CODA bank statement file into JSON: balances, movements, counterparties, OGM, trailer checks.", "write": false },
+    { "name": "belgium_list_public_holidays", "summary": "The ten legal public holidays for a year, Easter-based ones included.", "write": false },
+    { "name": "belgium_validate_national_number", "summary": "Check a national register or bis number without echoing or storing it.", "write": false },
+    { "name": "belgium_get_postcode", "summary": "Postcode to places, municipality, province and region (bpost list).", "write": false },
+    { "name": "belgium_search_postcodes", "summary": "Find postcodes by place or municipality name.", "write": false },
+    { "name": "belgium_search_software", "summary": "Search this library's servers and guides by software, category or task.", "write": false },
+    { "name": "belgium_get_software", "summary": "One library entry by slug, with its tools, auth and install hint.", "write": false }
+  ]
+}

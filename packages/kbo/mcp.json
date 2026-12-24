@@ -1,0 +1,22 @@
+{
+  "slug": "kbo",
+  "name": "KBO / BCE Open Data (Crossroads Bank for Enterprises)",
+  "category": "Company register",
+  "site": "https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises/services-everyone/public-data-available-reuse/cbe-open-data",
+  "status": "server",
+  "auth": "None at runtime: reads the official Open Data CSV files that the operator downloads after free registration",
+  "summary": "Look up active Belgian enterprises in a local copy of the official KBO Open Data file: by enterprise or VAT number or by name, with legal form, juridical situation, addresses, establishment units, NACE activities with descriptions and contact data.",
+  "tools": [
+    { "name": "kbo_get_dataset_info", "summary": "Which Open Data snapshot is loaded, how old it is, which files are present, and the licence conditions. Use first.", "write": false },
+    { "name": "kbo_get_enterprise", "summary": "One enterprise by enterprise or VAT number: names, status, juridical situation, legal form, start date, address; optionally activities, contacts, establishment units and branches.", "write": false },
+    { "name": "kbo_validate_number", "summary": "Whether a number is well formed, passes the mod-97 check and is in the file as an enterprise or establishment unit.", "write": false },
+    { "name": "kbo_check_enterprises", "summary": "Checks up to 500 numbers at once: found or not, name, juridical situation, legal form and municipality.", "write": false },
+    { "name": "kbo_search_enterprises", "summary": "Finds active enterprises by legal name, commercial name or abbreviation, optionally in one zip code.", "write": false },
+    { "name": "kbo_list_establishments", "summary": "The establishment units of an enterprise with names, start dates and addresses.", "write": false },
+    { "name": "kbo_get_establishment", "summary": "One establishment unit by its number, with contacts, activities and the enterprise it belongs to.", "write": false },
+    { "name": "kbo_list_activities", "summary": "NACE-BEL activity codes of an enterprise or establishment unit with descriptions and main/secondary classification.", "write": false },
+    { "name": "kbo_list_contacts", "summary": "Phone, e-mail and web address in the file for an enterprise or establishment unit.", "write": false },
+    { "name": "kbo_list_branches", "summary": "Belgian branches of a foreign entity with names and addresses.", "write": false },
+    { "name": "kbo_search_codes", "summary": "The code tables of the file: legal forms, juridical situations, NACE codes and more, by code prefix or words.", "write": false }
+  ]
+}

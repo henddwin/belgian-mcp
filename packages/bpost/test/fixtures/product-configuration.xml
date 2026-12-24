@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+ <productConfiguration>
+ <deliveryMethod name="home or office">
+ <product name="bpack Pallet">
+<price price20To30="550" price10To20="550" price5To10="550" price2To5="550" priceLessThan2="50" countryIso2Code="BE" />
+<option price="0" name="Signature" />
+ </product>
+<product name="bpack Easy Retour">
+<price price20To30="550" price10To20="550" price5To10="550" price2To5="550" priceLessThan2="50" countryIso2Code="BE" />
+</product>
+<product name="bpack 24h business">
+<price price20To30="550" price10To20="550" price5To10="550" price2To5="550" priceLessThan2="50" countryIso2Code="BE" />
+</product>
+ <product name="bpack 24h Pro">
+<price price20To30="550" price10To20="550" price5To10="550" price2To5="550" priceLessThan2="50" countryIso2Code="BE" />
+<option price="800" name="Info &quot;Next Day&quot;" />
+<option price="100" name="Saturday" />
+ </product>
+<product name="bpack Bus">
+<price price20To30="550" price10To20="550" price5To10="550" price2To5="550" priceLessThan2="50" countryIso2Code="BE" />
+</product>
+ </deliveryMethod>
+<deliveryMethod name="pick-up point">
+ <product name="bpack@bpost">
+<price price20To30="1000" price10To20="700" price5To10="600" price2To5="500" priceLessThan2="400" countryIso2Code="BE" />
+<option price="0" name="Keep me informed via" />
+ </product>
+</deliveryMethod>
+<deliveryMethod name="Parcel locker">
+<product name="bpack 24/7">
+<price price20To30="400" price10To20="400" price5To10="400" price2To5="400" priceLessThan2="400" countryIso2Code="BE" />
+</product>
+</deliveryMethod>
+ <deliveryMethod name="home or office">
+ <product name="bpack Europe Business">
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="DE" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="FR" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="NL" />
+ </product>
+ <product name="bpack World Business">
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="DE" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="FR" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="NL" />
+ </product>
+ <product name="bpack World Express Pro">
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="DE" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="FR" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="NL" />
+ </product>
+ <product name="bpack World Easy Return">
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="DE" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="FR" />
+<price price20To30="100" price10To20="100" price5To10="100" price2To5="100" priceLessThan2="100" countryIso2Code="NL" />
+ </product>
+ </deliveryMethod>
+ </productConfiguration>

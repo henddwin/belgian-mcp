@@ -1,0 +1,20 @@
+{
+  "slug": "vdab",
+  "name": "VDAB open data",
+  "category": "Labour market (Flanders)",
+  "site": "https://developer.vdab.be/opendata/",
+  "status": "server",
+  "auth": "API key (X-IBM-Client-Id) from a free self-service application on VDAB's open data developer portal",
+  "summary": "Look up the Flemish Competent standard (occupational profiles, competences, skills, knowledge, soft skills, release changes) and upcoming VDAB events; vacancies and trainings need a VDAB partner agreement and are not included.",
+  "tools": [
+    { "name": "vdab_list_competent_releases", "summary": "The Competent release numbers VDAB publishes.", "write": false },
+    { "name": "vdab_get_competent_release", "summary": "One release (or 'current'): number, description, date, previous and next release. Good first call to test the key.", "write": false },
+    { "name": "vdab_search_competent", "summary": "Keyword search over occupations, alternative job titles, competences, skills and more, with ID, type, code and title per hit.", "write": false },
+    { "name": "vdab_get_competent_by_ids", "summary": "Type, code and title for up to 50 Competent IDs at once.", "write": false },
+    { "name": "vdab_list_competent_items", "summary": "One page of a Competent list: occupational profiles, technical competences, skills, knowledge, soft skills, sectors and more.", "write": false },
+    { "name": "vdab_get_competent_item", "summary": "Everything about one Competent item by ID, for example a technical competence with its skill, knowledge items and behavioural indicators.", "write": false },
+    { "name": "vdab_check_competent_usage", "summary": "Whether a competence, skill, knowledge item or other building block is used in any occupational profile.", "write": false },
+    { "name": "vdab_list_competent_changes", "summary": "What was created, updated, deleted or replaced in a release compared with the previous one.", "write": false },
+    { "name": "vdab_list_events", "summary": "Upcoming VDAB events (job fairs, info sessions) per session, filterable by organiser, text, place, date and online.", "write": false }
+  ]
+}

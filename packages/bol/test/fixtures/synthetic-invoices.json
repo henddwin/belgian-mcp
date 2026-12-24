@@ -1,0 +1,6 @@
+{
+ "invoiceListItems": [
+  { "invoiceId": "4500000000001", "issueDate": 1767225600000, "invoiceType": "SALES_INVOICE" }
+ ],
+ "period": "2026-11-01/2026-11-30"
+}

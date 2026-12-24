@@ -1,0 +1,5 @@
+{
+ "errorCode": 401,
+ "errorMessage": "Ongeldige login",
+ "technicalInfo": "Invalid credentials or softwarehouse Uuid provided"
+}

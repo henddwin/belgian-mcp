@@ -1,0 +1,16 @@
+{
+  "spaces": [
+    {
+      "id": "00000001-0000-0000-0000-000000000000",
+      "name": "Invoices space",
+      "type": "BUSINESS",
+      "status": "ACTIVE",
+      "region": "eu",
+      "entityId": "00000002-0000-0000-0000-000000000000",
+      "accessType": "DIRECT"
+    }
+  ],
+  "totalElements": 10,
+  "currentPage": 0,
+  "pageSize": 1
+}

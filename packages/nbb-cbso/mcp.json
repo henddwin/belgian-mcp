@@ -1,0 +1,76 @@
+{
+  "slug": "nbb-cbso",
+  "name": "NBB Central Balance Sheet Office (CBSO)",
+  "category": "Company data",
+  "site": "https://www.nbb.be/en/central-balance-sheet-office",
+  "status": "server",
+  "auth": "API key (free NBB-CBSO-Subscription-Key per product, after a signed subscription form and NBB approval)",
+  "summary": "Read the annual accounts any Belgian company or association filed with the National Bank: filings per enterprise number, headline figures and trends, raw rubrics, directors, shareholders, participations, the PDF, and the daily list of new filings.",
+  "tools": [
+    {
+      "name": "nbb_cbso_list_filings",
+      "summary": "All filings of one enterprise number, newest exercise first, with the latest annual accounts flagged.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_get_filing",
+      "summary": "Reference data of one filing: exercise dates, model, deposit type, name, address, legal form.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_get_key_figures",
+      "summary": "Headline figures (assets, equity, debts, cash, turnover, gross margin, results, staff FTE) for this and the previous year (matching of rubric codes in the JSON unverified against live data).",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_get_figure_history",
+      "summary": "Headline figures for the last N exercises, one row per fiscal year (matching of rubric codes in the JSON unverified against live data).",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_get_rubrics",
+      "summary": "Raw rubric codes and values of one annual account, filterable by code, prefix and period.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_get_company_profile",
+      "summary": "Legal-entity data as filed: name, address, legal form, joint committees, section counts.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_list_administrators",
+      "summary": "Directors with their mandates and the representatives of legal-person directors.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_list_shareholders",
+      "summary": "Reported shareholders with voting rights and percentages.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_list_participations",
+      "summary": "Participating interests in other companies, with percentages and the held company's equity and result.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_get_filing_pdf",
+      "summary": "The published annual account as an embedded PDF (max 10 MB).",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_list_daily_filings",
+      "summary": "Filings published on one past day, filterable by postal code, legal form and model (Extracts key).",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_explain_code",
+      "summary": "Offline lookup of legal form, model, mandate function, joint committee and headline rubric codes.",
+      "write": false
+    },
+    {
+      "name": "nbb_cbso_check_enterprise_number",
+      "summary": "Offline mod-97 check and formatting of a Belgian enterprise or VAT number.",
+      "write": false
+    }
+  ]
+}

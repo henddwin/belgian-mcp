@@ -1,0 +1,86 @@
+{
+ "modifiedBookings": [
+  {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "journalType": 2,
+   "journalNr": 1,
+   "documentSequenceNr": 345,
+   "lineSequenceNr": 1,
+   "bookyearPeriodeNr": 12,
+   "documentDate": "2026-12-01",
+   "expiryDate": "2026-12-31",
+   "currencyCode": "EUR",
+   "exchangeRate": 1.0,
+   "comment": "",
+   "reference": "",
+   "accountKey": 400000,
+   "bookingAmount": 2420.0,
+   "documentAmount": 2420.0,
+   "vatSectionCode": "",
+   "vatRecuperationPercentage": 0.0,
+   "relationKey": {
+    "id": 3
+   }
+  },
+  {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "journalType": 2,
+   "journalNr": 1,
+   "documentSequenceNr": 345,
+   "lineSequenceNr": 2,
+   "bookyearPeriodeNr": 12,
+   "documentDate": "2026-12-01",
+   "expiryDate": "2026-12-31",
+   "currencyCode": "EUR",
+   "exchangeRate": 1.0,
+   "comment": "",
+   "reference": "",
+   "accountKey": 700000,
+   "bookingAmount": -2000.0,
+   "documentAmount": -2000.0,
+   "vatSectionCode": "03",
+   "vatRecuperationPercentage": 0.0,
+   "relationKey": {
+    "id": 3
+   }
+  },
+  {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "journalType": 2,
+   "journalNr": 1,
+   "documentSequenceNr": 345,
+   "lineSequenceNr": 3,
+   "bookyearPeriodeNr": 12,
+   "documentDate": "2026-12-01",
+   "expiryDate": "2026-12-31",
+   "currencyCode": "EUR",
+   "exchangeRate": 1.0,
+   "comment": "",
+   "reference": "",
+   "accountKey": 451000,
+   "bookingAmount": -420.0,
+   "documentAmount": -420.0,
+   "vatSectionCode": "54",
+   "vatRecuperationPercentage": 0.0,
+   "relationKey": {
+    "id": 3
+   }
+  }
+ ],
+ "deletedBookings": [
+  {
+   "bookyearKey": {
+    "id": 2026
+   },
+   "journalType": 2,
+   "journalSequenceNr": 1,
+   "documentSequenceNr": 344
+  }
+ ]
+}

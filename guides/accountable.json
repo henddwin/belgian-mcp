@@ -1,0 +1,10 @@
+{
+  "slug": "accountable",
+  "name": "Accountable",
+  "category": "Accounting (sole traders)",
+  "site": "https://www.accountable.eu",
+  "status": "guide",
+  "auth": "No API key or public API; the official MCP server (beta) uses OAuth sign-in with the user's Accountable login and 2FA",
+  "summary": "How to reach a Belgian sole trader's invoices, expenses, bank transactions and tax deadlines in Accountable through its official MCP server, and why there is no public API to wrap.",
+  "tools": []
+}

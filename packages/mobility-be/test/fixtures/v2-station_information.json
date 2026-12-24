@@ -1,0 +1,30 @@
+{
+ "last_updated": 1798094386,
+ "ttl": 86400,
+ "version": "2.3",
+ "data": {
+  "stations": [
+   {
+    "station_id": "9001",
+    "name": "Teststad Station Noord",
+    "lat": 51.0349,
+    "lon": 3.7097,
+    "capacity": 40
+   },
+   {
+    "station_id": "9002",
+    "name": "Teststad Station Zuid",
+    "lat": 51.0368,
+    "lon": 3.7086,
+    "capacity": 30
+   },
+   {
+    "station_id": "9003",
+    "name": "Verre Halte",
+    "lat": 50.5,
+    "lon": 5.5,
+    "capacity": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "label_translations": {
+    "nl": "Programmeren",
+    "en": "Programming"
+  },
+  "description_translations": {
+    "nl": "Ik wil alles weten over programmeren!",
+    "en": "Let me know everything about programming!"
+  },
+  "_links": {
+    "self": {
+      "href": "/interests/e8f4143f-edd0-4f0a-8ea9-c674c049fe4f/translations"
+    }
+  }
+}

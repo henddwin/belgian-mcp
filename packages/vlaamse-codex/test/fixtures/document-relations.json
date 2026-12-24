@@ -1,0 +1,53 @@
+{
+ "TotaalAantal": 3,
+ "ResultatenLijst": [
+  {
+   "WetgevingDocumentId": 9000010,
+   "Opschrift": "tot oprichting van een fictief agentschap",
+   "Datum": "2020-07-17T00:00:00",
+   "BSDatum": "2020-08-01T00:00:00",
+   "BSPagina": 43044,
+   "RelatieType": "Wijzigt",
+   "RelatieTypeId": 1,
+   "WetgevingDocumentType": "Decreet",
+   "HeeftInhoud": true,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001/DocumentRelaties/9800001"
+   },
+   "Id": 9800001
+  },
+  {
+   "WetgevingDocumentId": 9000011,
+   "Opschrift": "tot wijziging van de Voorbeeldcodex",
+   "Datum": "2020-07-17T00:00:00",
+   "BSDatum": "2020-08-01T00:00:00",
+   "BSPagina": 43044,
+   "RelatieType": "Gewijzigd bij",
+   "RelatieTypeId": 6,
+   "WetgevingDocumentType": "Decreet",
+   "HeeftInhoud": true,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001/DocumentRelaties/9800002"
+   },
+   "Id": 9800002
+  },
+  {
+   "WetgevingDocumentId": 9000012,
+   "Opschrift": "over een fictief verwant onderwerp",
+   "Datum": "2020-07-17T00:00:00",
+   "BSDatum": "2020-08-01T00:00:00",
+   "BSPagina": 43044,
+   "RelatieType": "Zie ook",
+   "RelatieTypeId": 5,
+   "WetgevingDocumentType": "Decreet",
+   "HeeftInhoud": true,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001/DocumentRelaties/9800003"
+   },
+   "Id": 9800003
+  }
+ ]
+}

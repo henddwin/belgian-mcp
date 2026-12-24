@@ -1,0 +1,10 @@
+{
+  "_comment": "Synthetic, shaped like PagedModelEntityModelCompetentDelta in the OpenAPI file.",
+  "_embedded": {
+    "deltaList": [
+      { "source": { "id": "00000000-0000-4000-8000-0000000000a1", "entityType": "OCCUPATIONAL_PROFILE", "mostLikely": null }, "operation": "UPDATE", "replacements": [] },
+      { "source": { "id": "00000000-0000-4000-8000-0000000000a2", "entityType": "SKILL" }, "operation": "REPLACE", "replacements": [ { "id": "00000000-0000-4000-8000-0000000000a3", "entityType": "SKILL", "mostLikely": true } ] }
+    ]
+  },
+  "page": { "size": 20, "totalElements": 2, "totalPages": 1, "number": 0 }
+}

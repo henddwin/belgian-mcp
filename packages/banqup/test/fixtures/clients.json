@@ -1,0 +1,63 @@
+{
+  "clients": [
+    {
+      "id": "69f296a5-fb7e-47d8-a1de-bd528f0038b0",
+      "name": "Client A",
+      "identifiers": {
+        "internalId": "xxxx",
+        "externalId": "yyyy",
+        "cbeNumber": "zzzz",
+        "vat": "1234567890"
+      },
+      "addresses": {
+        "main": {
+          "addressType": "BIZZ",
+          "streetName": "Nitzsche Lodge",
+          "buildingNumber": "80728",
+          "postCode": "3110",
+          "townName": "Fernandahaven",
+          "country": "BE"
+        }
+      },
+      "contacts": [
+        {
+          "id": "1bee5b5c-3c20-4dbf-91c5-1498ac130abc",
+          "firstName": "First",
+          "lastName": "Last",
+          "email": "clienta@example.com",
+          "language": "en"
+        }
+      ],
+      "metadata": {
+        "bankAccounts": [
+          {
+            "iban": "1234567890",
+            "bic": "123"
+          }
+        ],
+        "financialInfo": {
+          "financialPeriod": "YEARLY",
+          "financialEndDate": "2023-12-31"
+        },
+        "registrationCountry": "BE",
+        "department": "TEST",
+        "language": "en"
+      },
+      "spaceExtensions": [
+        {
+          "extensionId": "5eec8595-e610-4185-af45-ebe3752443e3",
+          "namespace": "com.unifiedpost.btx.connectors",
+          "name": "peppol",
+          "status": "ACTIVE",
+          "category": "CONNECTOR",
+          "version": "1.5.0"
+        }
+      ],
+      "status": "DRAFT",
+      "clientSpaceUrl": "https://api.dev.btx.eu.banqup.com/entitystore/v1/directory/entities/00000001-0000-0000-0000-000000000000/spaces/00000001-0000-0000-0000-000000000000"
+    }
+  ],
+  "totalElements": 5,
+  "currentPage": 0,
+  "pageSize": 1
+}

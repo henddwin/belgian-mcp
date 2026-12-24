@@ -1,0 +1,49 @@
+{
+ "last_updated": 1798102981,
+ "ttl": 0,
+ "version": "2.3",
+ "data": {
+  "bikes": [
+   {
+    "bike_id": "rotated-a",
+    "lat": 51.0547,
+    "lon": 3.7178,
+    "is_reserved": false,
+    "is_disabled": false,
+    "vehicle_type_id": "t_scooter",
+    "current_range_meters": 20250,
+    "current_fuel_percent": 0.56,
+    "last_reported": 1798102900
+   },
+   {
+    "bike_id": "rotated-b",
+    "lat": 51.0538,
+    "lon": 3.7188,
+    "is_reserved": false,
+    "is_disabled": false,
+    "vehicle_type_id": "t_bike",
+    "current_range_meters": 5900,
+    "current_fuel_percent": 0.2,
+    "last_reported": 1798102800
+   },
+   {
+    "bike_id": "rotated-c",
+    "lat": 51.054,
+    "lon": 3.7175,
+    "is_reserved": true,
+    "is_disabled": false,
+    "vehicle_type_id": "t_scooter",
+    "current_range_meters": 30000
+   },
+   {
+    "bike_id": "rotated-d",
+    "lat": 51.1,
+    "lon": 3.8,
+    "is_reserved": false,
+    "is_disabled": false,
+    "vehicle_type_id": "t_bike",
+    "current_range_meters": 30000
+   }
+  ]
+ }
+}

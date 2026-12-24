@@ -1,0 +1,9 @@
+{
+  "refundId": "61f1204b4d07487d6ac57842",
+  "paymentId": "5f91483d78a74914bc6f0002",
+  "amount": 500,
+  "currency": "EUR",
+  "status": "PENDING",
+  "description": "refund for Cookie Shop",
+  "creationDate": "2026-12-14T16:00:00.000Z"
+}

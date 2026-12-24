@@ -1,0 +1,59 @@
+{
+ "ReferenceNumber": "2025-90000003",
+ "EnterpriseName": "Voorbeeld Bakkerij BV",
+ "Address": { "Street": "Voorbeeldstraat", "Number": "1", "City": "pcd:m9000", "Country": "cty:mBE" },
+ "LegalForm": { "LegalFormCode": "lgf:m610" },
+ "JointCommittees": [ { "JointCommitteeCode": "jcc:m118" }, { "JointCommittee": "Synthetic free-text committee" } ],
+ "Rubrics": [
+  { "Code": "20/58", "Value": "850000.00", "Period": "N", "DataType": "met:am1", "TypeAmount": "original" },
+  { "Code": "20/58", "Value": "790000.00", "Period": "NM1", "DataType": "met:am1", "TypeAmount": "original" },
+  { "Code": "10/15", "Value": "310000.00", "Period": "N", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "10/15", "Value": "275000.00", "Period": "NM1", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "17/49", "Value": "540000.00", "Period": "N", "DataType": "met:am1", "TypeAmount": "original" },
+  { "Code": "54/58", "Value": "120000.00", "Period": "N", "DataType": "met:am1", "TypeAmount": "original" },
+  { "Code": "9900", "Value": "640000.00", "Period": "N", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "9900", "Value": "600000.00", "Period": "NM1", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "62", "Value": "410000.00", "Period": "N", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "9901", "Value": "52000.00", "Period": "N", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "9904", "Value": "35000.00", "Period": "N", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "9904", "Value": "-12000.00", "Period": "NM1", "DataType": "met:am2", "TypeAmount": "original" },
+  { "Code": "9087", "Value": "8.4", "Period": "N", "DataType": "met:dec1", "TypeAmount": "original" },
+  { "Code": "9087", "Value": "7.9", "Period": "NM1", "DataType": "met:dec1", "TypeAmount": "original" },
+  { "Code": "60/61", "Value": "150000.00", "Period": "N", "DataType": "met:am1", "TypeAmount": "original" }
+ ],
+ "Administrators": {
+  "NaturalPersons": [
+   {
+    "Person": { "FirstName": "Jan", "LastName": "Voorbeeld", "Address": { "City": "pcd:m9000" } },
+    "Profession": "Bakker",
+    "Mandates": [ { "FunctionMandate": "fct:m14", "MandateDates": { "StartDate": "2020-01-01" } } ]
+   }
+  ],
+  "LegalPersons": [
+   {
+    "Entity": { "Name": "Voorbeeld Management BV", "Identifier": "0987654321" },
+    "Mandates": [ { "FunctionMandate": "fct:m13", "MandateDates": { "StartDate": "2021-05-01", "EndDate": "2027-05-01" } } ],
+    "Representatives": [ { "FirstName": "An", "LastName": "Voorbeeld" } ]
+   }
+  ]
+ },
+ "Shareholders": {
+  "EntityShareHolders": [
+   { "Entity": { "Name": "Voorbeeld Management BV", "Identifier": "0987654321" }, "RightsHeld": [ { "Line": "1", "Nature": "Aandelen", "NumberSecuritiesAttached": "180", "Percentage": "90" } ] }
+  ],
+  "IndividualShareHolders": [
+   { "Person": { "FirstName": "Jan", "LastName": "Voorbeeld" }, "RightsHeld": [ { "Line": "1", "Nature": "Aandelen", "NumberSecuritiesAttached": "20", "Percentage": "10" } ] }
+  ]
+ },
+ "ParticipatingInterests": [
+  {
+   "AccountDate": "2024-12-31",
+   "Currency": "EUR",
+   "Entity": { "Name": "Voorbeeld Winkel BV", "Identifier": "0111222333" },
+   "EntityLegalForm": "610",
+   "Equity": "45000",
+   "NetResult": "-3000",
+   "ParticipatingInterestHeld": [ { "Line": "1", "Nature": "Aandelen", "Number": "100", "PercentageDirectlyHeld": "100", "PercentageSubsidiaries": "0" } ]
+  }
+ ]
+}

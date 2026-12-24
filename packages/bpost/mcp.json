@@ -1,0 +1,24 @@
+{
+  "slug": "bpost",
+  "name": "bpost",
+  "category": "Shipping",
+  "site": "https://www.bpost.be",
+  "status": "server",
+  "auth": "Account ID + passphrase (HTTP Basic) for Shipping Manager; separate tracking password and x-api-keys for the other services",
+  "summary": "Look up bpost Shipping Manager orders, track parcels, find pick-up points and parcel lockers, validate Belgian addresses, and (when writes are on) create orders and print labels.",
+  "tools": [
+    { "name": "bpost_get_connection_status", "summary": "Which of the four bpost services are configured and which tools depend on each. Makes no call to bpost.", "write": false },
+    { "name": "bpost_get_order", "summary": "One Shipping Manager order by reference: boxes with status, barcode, product, receiver or pick-up point.", "write": false },
+    { "name": "bpost_get_product_configuration", "summary": "Products the account may ship with, price per weight band and country in euro cents, and enabled options.", "write": false },
+    { "name": "bpost_get_box_label", "summary": "Reprint of the existing label of one printed box, by barcode, as PDF or PNG.", "write": false },
+    { "name": "bpost_track_parcel", "summary": "Scan history, latest status, delivery time and pick-up point for one barcode.", "write": false },
+    { "name": "bpost_build_tracking_link", "summary": "The public bpost tracking link for a barcode and postal code. Makes no call to bpost.", "write": false },
+    { "name": "bpost_explain_status_code", "summary": "Meaning of a Track & Trace status code such as L00 or U01, from the bpost manual.", "write": false },
+    { "name": "bpost_find_pickup_points", "summary": "Nearest post offices, post points, parcel points and parcel lockers with distance and opening hours.", "write": false },
+    { "name": "bpost_get_pickup_point", "summary": "Details and opening hours of one pick-up point or parcel locker by ID.", "write": false },
+    { "name": "bpost_validate_address", "summary": "Check up to 100 Belgian addresses against bpost's delivery-point database and get the corrected form.", "write": false },
+    { "name": "bpost_create_order", "summary": "Create a domestic Shipping Manager order with one or more boxes (home, pick-up point or parcel locker).", "write": true },
+    { "name": "bpost_create_order_labels", "summary": "Print labels for the unprinted boxes of an order; assigns barcodes and sets the boxes to PRINTED.", "write": true },
+    { "name": "bpost_update_order_status", "summary": "Set the unprinted boxes of an order to OPEN, ON-HOLD or CANCELLED.", "write": true }
+  ]
+}

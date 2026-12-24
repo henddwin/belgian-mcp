@@ -1,0 +1,81 @@
+{
+  "type": "business",
+  "id": "00000001-0000-0000-0000-000000000000",
+  "spaceUrl": "https://entity.store/entitystore/v1/directory/entities/entity_1/spaces/space_1",
+  "globalIdentifiers": {
+    "be:vat": "123456789",
+    "fr:siret": "12345678901234",
+    "global:email": [
+      "john@example.com"
+    ],
+    "global:phoneNumber": [
+      "00301234567"
+    ],
+    "nl:kvk": "87654321"
+  },
+  "assignedAccountId": "001",
+  "alias": "UP",
+  "connectionStatus": "CONNECTED",
+  "relationTypes": [
+    "CUSTOMER"
+  ],
+  "addresses": {
+    "main": {
+      "addressType": "BIZZ",
+      "streetName": "Nitzsche Lodge",
+      "buildingNumber": "80728",
+      "postCode": "3110",
+      "townName": "Fernandahaven",
+      "country": "BE"
+    }
+  },
+  "tags": [
+    "favorite",
+    "liked"
+  ],
+  "active": true,
+  "metadata": {
+    "channels": {
+      "main": "delivery_on_platform",
+      "secondary": "email"
+    },
+    "department": "Accounting",
+    "industry": "Agriculture, Forestry And Fishing",
+    "logo": "https://somelinks.com/logo.jpg",
+    "notes": "some notes",
+    "website": "https://mycompanywebsite.com"
+  },
+  "connectors": [
+    {
+      "active": true,
+      "extensionId": "00000001-0001-0000-0000-000000000001",
+      "name": "cross-peppol",
+      "namespace": "com.unifiedpost.btx.connectors",
+      "settings": {
+        "peppolAccessPoint": "access-point",
+        "peppolID": "12345"
+      }
+    }
+  ],
+  "paymentAccounts": [
+    {
+      "id": "0ca2797b-6365-4bf2-a490-247075e3cede",
+      "identifier": "BE19519469892112",
+      "scheme": "IBAN",
+      "country": "BE",
+      "currency": "EUR",
+      "bank": {
+        "identifier": "ABNABE2AIDJ",
+        "scheme": "BIC"
+      },
+      "spaceId": "56079d21-a756-49fb-9286-9859c354aa69",
+      "ownedBySpace": true,
+      "active": true,
+      "ownerName": "UP RO",
+      "isDefault": true
+    }
+  ],
+  "legalName": "Unifiedpost Group",
+  "tradeName": "unifiedpost",
+  "businessType": "ENTERPRISE"
+}

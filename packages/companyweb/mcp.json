@@ -1,0 +1,76 @@
+{
+  "slug": "companyweb",
+  "name": "Companyweb",
+  "category": "Company information",
+  "site": "https://www.companyweb.be",
+  "status": "server",
+  "auth": "Companyweb login and password plus an integrator name and secret issued by Companyweb (daily SHA-1 login hash)",
+  "summary": "Check Belgian customers and suppliers through a Companyweb subscription: identity, health score, credit limit, warnings, annual account figures, directors, group structure, publications, Peppol IDs and changes on the alert list. Operations and fields are checked against the public WSDL; the login hash formula, the date format and the alert confirm behaviour are unverified.",
+  "tools": [
+    {
+      "name": "companyweb_search_companies",
+      "summary": "Find companies by name, optionally narrowed by postal code or city.",
+      "write": false
+    },
+    {
+      "name": "companyweb_get_company",
+      "summary": "Profile of one company by VAT or registration number: identity, address, contact, status, activity, score and credit limit.",
+      "write": false
+    },
+    {
+      "name": "companyweb_get_financial_health",
+      "summary": "Health score, credit limit, payment behaviour, warnings, bankruptcy, reorganisation, RSZ summonses and curators.",
+      "write": false
+    },
+    {
+      "name": "companyweb_get_annual_accounts",
+      "summary": "Key figures of filed annual accounts per fiscal year, newest first.",
+      "write": false
+    },
+    {
+      "name": "companyweb_list_directors",
+      "summary": "Directors and other mandate holders, and mandates the company holds elsewhere.",
+      "write": false
+    },
+    {
+      "name": "companyweb_get_group_structure",
+      "summary": "Parent companies, subsidiaries, declarations of liability and KYC ownership chains.",
+      "write": false
+    },
+    {
+      "name": "companyweb_list_establishments",
+      "summary": "Establishment units, activity codes, joint committees and social security registration.",
+      "write": false
+    },
+    {
+      "name": "companyweb_list_publications",
+      "summary": "Official publications (appointments, address and capital changes), newest first.",
+      "write": false
+    },
+    {
+      "name": "companyweb_get_einvoicing_identifiers",
+      "summary": "Peppol registrations with receivable document types, LEI records and VAT liability.",
+      "write": false
+    },
+    {
+      "name": "companyweb_get_report_links",
+      "summary": "Links to the Companyweb detail page, full report, annual accounts and KYC report.",
+      "write": false
+    },
+    {
+      "name": "companyweb_list_available_sections",
+      "summary": "Which data sections the customer's API package includes. Use first to test the connection.",
+      "write": false
+    },
+    {
+      "name": "companyweb_list_alert_changes",
+      "summary": "Next page of changed companies on the alert list, without confirming them (that this leaves them in place is unverified).",
+      "write": false
+    },
+    {
+      "name": "companyweb_confirm_alert_changes",
+      "summary": "Writes: confirm alert changes as processed and fetch the next page (confirm semantics unverified).",
+      "write": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "last_updated": 1798094386,
+ "ttl": 86400,
+ "version": "2.3",
+ "data": {
+  "vehicle_types": [
+   {
+    "vehicle_type_id": "1",
+    "form_factor": "bicycle",
+    "propulsion_type": "human",
+    "name": "Testfiets"
+   }
+  ]
+ }
+}

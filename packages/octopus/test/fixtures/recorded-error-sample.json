@@ -1,0 +1,5 @@
+{
+ "errorCode": 1,
+ "errorMessage": "WS_ERROR1",
+ "technicalInfo": "This is a sample Error object"
+}

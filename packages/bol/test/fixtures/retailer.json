@@ -1,0 +1,24 @@
+{
+ "retailerId": "1055479",
+ "displayName": "RETAILER123",
+ "companyName": "Fietsentuin",
+ "vatNumber": "NL123456789B01",
+ "kvkNumber": "90005414",
+ "registrationDate": "2015-06-17",
+ "topRetailer": false,
+ "ratingMethod": "THREE_MONTHS",
+ "retailerRating": {
+  "retailerRating": 9.1,
+  "productInformationRating": 9.6,
+  "deliveryTimeRating": 9.4,
+  "shippingRating": 9.4,
+  "serviceRating": 9.4
+ },
+ "retailerReview": {
+  "totalReviewCount": 14,
+  "approvalPercentage": 100,
+  "positiveReviewCount": 13,
+  "neutralReviewCount": 1,
+  "negativeReviewCount": 0
+ }
+}

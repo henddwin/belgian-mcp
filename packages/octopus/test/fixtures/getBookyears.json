@@ -1,0 +1,144 @@
+[
+ {
+  "bookyearKey": {
+   "id": 2025
+  },
+  "bookyearDescription": "Boekjaar 2025",
+  "startDate": "2025-01-01",
+  "endDate": "2025-12-31",
+  "closed": true,
+  "periods": [
+   {
+    "bookyearPeriod": 1,
+    "startDate": "2025-01-01",
+    "endDate": "2025-01-31"
+   },
+   {
+    "bookyearPeriod": 2,
+    "startDate": "2025-02-01",
+    "endDate": "2025-02-28"
+   },
+   {
+    "bookyearPeriod": 3,
+    "startDate": "2025-03-01",
+    "endDate": "2025-03-31"
+   },
+   {
+    "bookyearPeriod": 4,
+    "startDate": "2025-04-01",
+    "endDate": "2025-04-30"
+   },
+   {
+    "bookyearPeriod": 5,
+    "startDate": "2025-05-01",
+    "endDate": "2025-05-31"
+   },
+   {
+    "bookyearPeriod": 6,
+    "startDate": "2025-06-01",
+    "endDate": "2025-06-30"
+   },
+   {
+    "bookyearPeriod": 7,
+    "startDate": "2025-07-01",
+    "endDate": "2025-07-31"
+   },
+   {
+    "bookyearPeriod": 8,
+    "startDate": "2025-08-01",
+    "endDate": "2025-08-31"
+   },
+   {
+    "bookyearPeriod": 9,
+    "startDate": "2025-09-01",
+    "endDate": "2025-09-30"
+   },
+   {
+    "bookyearPeriod": 10,
+    "startDate": "2025-10-01",
+    "endDate": "2025-10-31"
+   },
+   {
+    "bookyearPeriod": 11,
+    "startDate": "2025-11-01",
+    "endDate": "2025-11-30"
+   },
+   {
+    "bookyearPeriod": 12,
+    "startDate": "2025-12-01",
+    "endDate": "2025-12-31"
+   }
+  ]
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "bookyearDescription": "Boekjaar 2026",
+  "startDate": "2026-01-01",
+  "endDate": "2026-12-31",
+  "closed": false,
+  "periods": [
+   {
+    "bookyearPeriod": 1,
+    "startDate": "2026-01-01",
+    "endDate": "2026-01-31"
+   },
+   {
+    "bookyearPeriod": 2,
+    "startDate": "2026-02-01",
+    "endDate": "2026-02-28"
+   },
+   {
+    "bookyearPeriod": 3,
+    "startDate": "2026-03-01",
+    "endDate": "2026-03-31"
+   },
+   {
+    "bookyearPeriod": 4,
+    "startDate": "2026-04-01",
+    "endDate": "2026-04-30"
+   },
+   {
+    "bookyearPeriod": 5,
+    "startDate": "2026-05-01",
+    "endDate": "2026-05-31"
+   },
+   {
+    "bookyearPeriod": 6,
+    "startDate": "2026-06-01",
+    "endDate": "2026-06-30"
+   },
+   {
+    "bookyearPeriod": 7,
+    "startDate": "2026-07-01",
+    "endDate": "2026-07-31"
+   },
+   {
+    "bookyearPeriod": 8,
+    "startDate": "2026-08-01",
+    "endDate": "2026-08-31"
+   },
+   {
+    "bookyearPeriod": 9,
+    "startDate": "2026-09-01",
+    "endDate": "2026-09-30"
+   },
+   {
+    "bookyearPeriod": 10,
+    "startDate": "2026-10-01",
+    "endDate": "2026-10-31"
+   },
+   {
+    "bookyearPeriod": 11,
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30"
+   },
+   {
+    "bookyearPeriod": 12,
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31"
+   }
+  ]
+ }
+]

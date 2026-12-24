@@ -1,0 +1,21 @@
+{
+ "processStatusId": "1234567",
+ "entityId": "987654321",
+ "eventType": "CREATE_SHIPMENT",
+ "description": "Example process status description for processing 987654321.",
+ "status": "SUCCESS",
+ "errorMessage": "Example process status error message.",
+ "createTimestamp": "2018-11-14T09:34:41+01:00",
+ "links": [
+  {
+   "href": "string",
+   "hreflang": "string",
+   "title": "string",
+   "type": "string",
+   "deprecation": "string",
+   "profile": "string",
+   "name": "string",
+   "templated": false
+  }
+ ]
+}

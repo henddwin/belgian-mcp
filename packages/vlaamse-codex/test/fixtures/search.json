@@ -1,0 +1,30 @@
+{
+ "GevondenDocumenten": 2,
+ "GevondenArtikelen": 3,
+ "ResultatenLijst": [
+  {
+   "Id": 9000002,
+   "Datum": "2026-11-13T00:00:00Z",
+   "Opschrift": "Decreet tot wijziging van het voorbeelddecreet over lokale heffingen",
+   "HeeftInhoud": true,
+   "BSDatum": "2026-12-11T00:00:00Z",
+   "Versies": [
+    9500010
+   ]
+  },
+  {
+   "Id": 9000003,
+   "Datum": "2026-12-23T00:00:00Z",
+   "Opschrift": "Besluit van de administrateur-generaal tot voorbeeld van subdelegatie",
+   "HeeftInhoud": true,
+   "BSDatum": "0001-01-01T00:00:00Z",
+   "Versies": [
+    9500020,
+    9500021
+   ]
+  }
+ ],
+ "Skip": 0,
+ "Take": 2,
+ "SearchString": "lokale heffingen"
+}

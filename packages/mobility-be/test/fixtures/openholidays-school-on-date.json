@@ -1,0 +1,23 @@
+[
+ {
+  "id": "00000000-0000-4000-8000-000000000102",
+  "startDate": "2027-02-08",
+  "endDate": "2027-02-14",
+  "type": "School",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Carnival Holidays"
+   }
+  ],
+  "regionalScope": "Regional",
+  "temporalScope": "FullDay",
+  "nationwide": false,
+  "groups": [
+   {
+    "code": "BE-NL",
+    "shortName": "NL"
+   }
+  ]
+ }
+]

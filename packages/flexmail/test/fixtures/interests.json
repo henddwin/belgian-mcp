@@ -1,0 +1,33 @@
+{
+  "total": 2,
+  "limit": 25,
+  "offset": 0,
+  "_embedded": {
+    "item": [
+      {
+        "id": "e8f4143f-edd0-4f0a-8ea9-c674c049fe4f",
+        "name": "Programming",
+        "visibility": "public",
+        "label": "Programming",
+        "description": "Let me know everything about programming!",
+        "_links": {
+          "self": {
+            "href": "/interests/e8f4143f-edd0-4f0a-8ea9-c674c049fe4f"
+          }
+        }
+      },
+      {
+        "id": "0b3f7a52-1c1d-4e5f-9a6b-2d3c4e5f6a7b",
+        "name": "Web Development",
+        "visibility": "private",
+        "label": "Web Development",
+        "description": "Everything about building websites and web applications",
+        "_links": {
+          "self": {
+            "href": "/interests/0b3f7a52-1c1d-4e5f-9a6b-2d3c4e5f6a7b"
+          }
+        }
+      }
+    ]
+  }
+}

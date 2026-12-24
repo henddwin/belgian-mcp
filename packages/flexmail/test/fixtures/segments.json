@@ -1,0 +1,23 @@
+{
+  "_links": {
+    "self": {
+      "href": "/segments"
+    }
+  },
+  "_embedded": {
+    "item": [
+      {
+        "id": "5d0b7b0e-2f41-4a6e-8a63-0e1f3a7c9b11",
+        "name": "Customers Flanders",
+        "number_of_contacts": 1280,
+        "last_campaign_date": "2026-11-20T09:00:00+00:00"
+      },
+      {
+        "id": "9a1c2d3e-4f50-4b6c-8d7e-8f9a0b1c2d3e",
+        "parent_id": "5d0b7b0e-2f41-4a6e-8a63-0e1f3a7c9b11",
+        "name": "Customers Ghent",
+        "number_of_contacts": 214
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "officient",
+  "name": "Officient (Exact Officient)",
+  "category": "HR",
+  "site": "https://www.officient.io",
+  "status": "server",
+  "package": "@belgian-mcp/officient",
+  "auth": "Bearer token: temporary access token from the Officient developer page, or OAuth2 authorization code with your own client app",
+  "summary": "Look up employees, see who is off and how much leave is left, read wages, contracts, assets, company cars, expenses and Dimona declarations in Officient; optionally add people, calendar events and signature requests.",
+  "docs": "https://apidocs.officient.io/reference",
+  "tools": [
+    {
+      "name": "officient_get_account",
+      "write": false,
+      "summary": "The Officient account this server is connected to. Use to check the connection."
+    },
+    {
+      "name": "officient_list_people",
+      "write": false,
+      "summary": "All employees with id, name, work email, role and payroll link."
+    },
+    {
+      "name": "officient_search_people",
+      "write": false,
+      "summary": "Find a person by name, email or national number."
+    },
+    {
+      "name": "officient_get_person",
+      "write": false,
+      "summary": "One person's profile: contact details, team, role, manager, employment dates, custom fields."
+    },
+    {
+      "name": "officient_list_teams",
+      "write": false,
+      "summary": "Teams in the account (id and name)."
+    },
+    {
+      "name": "officient_get_person_calendar",
+      "write": false,
+      "summary": "One person's time off, sick days, overtime and scheduled hours for a year, month or day."
+    },
+    {
+      "name": "officient_list_absences",
+      "write": false,
+      "summary": "Who is off between two dates, across all employees or a chosen set."
+    },
+    {
+      "name": "officient_get_leave_balances",
+      "write": false,
+      "summary": "One person's yearly allowance per leave type, with what is already taken and planned."
+    },
+    {
+      "name": "officient_list_leave_types",
+      "write": false,
+      "summary": "The account's custom event types for a year (holiday, overtime, ...) with ids."
+    },
+    {
+      "name": "officient_list_leave_requests",
+      "write": false,
+      "summary": "Calendar (time off) requests, pending or closed, with the requester."
+    },
+    {
+      "name": "officient_get_leave_request",
+      "write": false,
+      "summary": "One calendar request with its days, durations and outcome per day."
+    },
+    {
+      "name": "officient_get_wage",
+      "write": false,
+      "summary": "One person's current wage and weekly schedule, or the full wage history."
+    },
+    {
+      "name": "officient_list_contracts",
+      "write": false,
+      "summary": "Contract documents in Officient (id, name, owner), optionally for one person."
+    },
+    {
+      "name": "officient_get_contract",
+      "write": false,
+      "summary": "One contract with who signed and when; optionally a 30-second PDF link."
+    },
+    {
+      "name": "officient_list_assets",
+      "write": false,
+      "summary": "Company assets (laptops, phones, keycards) with owner, price, serial number."
+    },
+    {
+      "name": "officient_list_vehicles",
+      "write": false,
+      "summary": "Fleet: cars, motorbikes and bicycles with owner and plate."
+    },
+    {
+      "name": "officient_get_vehicle",
+      "write": false,
+      "summary": "One vehicle by id or plate: fuel, CO2, contract type, catalogue value, yearly cost."
+    },
+    {
+      "name": "officient_list_documents",
+      "write": false,
+      "summary": "Documents filed on a person, asset or vehicle (file name, type, upload date)."
+    },
+    {
+      "name": "officient_list_expenses",
+      "write": false,
+      "summary": "Approved expense claims of a year or month, with totals per person and payout status."
+    },
+    {
+      "name": "officient_list_dimonas",
+      "write": false,
+      "summary": "Belgium: the Dimona declarations of one person (IN, OUT, status, contract dates)."
+    },
+    {
+      "name": "officient_list_people_changes",
+      "write": false,
+      "summary": "Which personal data changed in the last days (at most 7), per person."
+    },
+    {
+      "name": "officient_add_person",
+      "write": true,
+      "summary": "Create a new person (name, emails, phone)."
+    },
+    {
+      "name": "officient_set_person_role",
+      "write": true,
+      "summary": "Set a person's role (function title) from a start date."
+    },
+    {
+      "name": "officient_add_calendar_event",
+      "write": true,
+      "summary": "Add time off, sick days or other events to a person's calendar."
+    },
+    {
+      "name": "officient_delete_calendar_event",
+      "write": true,
+      "summary": "Remove one event (for example a day off) from a person's calendar."
+    },
+    {
+      "name": "officient_request_contract_signature",
+      "write": true,
+      "summary": "Email the signers an invitation to sign an existing contract."
+    }
+  ]
+}

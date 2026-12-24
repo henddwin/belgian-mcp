@@ -1,0 +1,31 @@
+{
+  "balanceOffsets": [
+    {
+      "id": "e4ff010d-e7cd-4247-a71d-86dab3b6c59d",
+      "spaceId": "56079d21-a756-49fb-9286-9859c354aa69",
+      "amount": {
+        "value": "20.25",
+        "currency": "EUR"
+      },
+      "offsetType": "FULL",
+      "aggregationStatus": "AUTO_CONFIRMED",
+      "createdAt": "2023-10-30 15:25:11 +0000",
+      "updatedAt": "2023-10-30 15:25:11 +0000",
+      "documentId": "10000000-0000-0000-0000-000000000000",
+      "metadata": {
+        "rule": "PAYREF_EXACT",
+        "smartLink": "true"
+      },
+      "payment": {
+        "id": "e5352e62-e833-4194-833e-526d3d9318ed",
+        "reference": "Invoice BTX-00129",
+        "status": {
+          "global": "initiated",
+          "paymentProcess": "started"
+        },
+        "endToEndId": "0a2e9932-a660-4354-82a9-b5c0897f5887",
+        "levelOfCertainty": "AUTHORISED"
+      }
+    }
+  ]
+}

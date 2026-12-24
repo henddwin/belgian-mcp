@@ -1,0 +1,22 @@
+{
+ "shipments": [
+  {
+   "shipmentId": "541757635",
+   "shipmentDateTime": "2018-04-17T10:55:37+02:00",
+   "shipmentReference": "BOLCOM001",
+   "order": {
+    "orderId": "4123456789",
+    "orderPlacedDateTime": "2018-04-17T10:55:37+02:00"
+   },
+   "shipmentItems": [
+    {
+     "orderItemId": "1234567891",
+     "ean": "0000007740404"
+    }
+   ],
+   "transport": {
+    "transportId": "312778947"
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "total": 1,
+  "_links": {
+    "self": {
+      "href": "/contacts/42/interest-subscriptions"
+    }
+  },
+  "_embedded": {
+    "item": [
+      {
+        "interest_id": "e8f4143f-edd0-4f0a-8ea9-c674c049fe4f",
+        "_embedded": {
+          "interest": {
+            "id": "e8f4143f-edd0-4f0a-8ea9-c674c049fe4f",
+            "name": "Programming",
+            "visibility": "public",
+            "_links": {
+              "self": {
+                "href": "/interests/e8f4143f-edd0-4f0a-8ea9-c674c049fe4f"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "staatsblad",
+  "name": "Belgisch Staatsblad / Moniteur belge and Justel",
+  "category": "Legal (official gazette, legislation, company publications)",
+  "site": "https://www.ejustice.just.fgov.be",
+  "status": "guide",
+  "auth": "None (public website; no API, and robots.txt disallows all search, ELI, Justel, company publication and PDF paths)",
+  "summary": "Build stable ELI links to Belgian laws (NUMAC copied exactly) and links to a company's publications in the annex by enterprise number; there is no API and robots.txt keeps crawlers out of every content path, so the user opens the pages.",
+  "tools": []
+}

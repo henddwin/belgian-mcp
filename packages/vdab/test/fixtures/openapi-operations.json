@@ -1,0 +1,153 @@
+{
+ "_source": "Derived from the OpenAPI files on https://developer.vdab.be/opendata/ (product 467 Competent 2 v4.0.0, product 469 VDAB evenementen v1.0.0), fetched 2026-12-24. Path templates and query parameter names only.",
+ "competent": {
+  "GET /releases/{releaseNumber}/alternativenames": [
+   "page",
+   "size",
+   "sort",
+   "usedInOccupationalProfiles",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/alternativenames/{id}": [],
+  "GET /releases/{releaseNumber}/alternativenames/{id}/occupationalprofiles/used": [],
+  "GET /releases/{releaseNumber}/areasofinterest": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/areasofinterest/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/areasofinterest/{id}/occupationalprofiles/used": [],
+  "GET /releases/{releaseNumber}/behaviouralindicators": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/behaviouralindicators/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/behaviouralindicators/{id}/occupationalprofiles/used": [],
+  "GET /search": [
+   "searchValue",
+   "releaseNumber",
+   "language",
+   "entityTypes",
+   "page",
+   "size",
+   "sort"
+  ],
+  "GET /search/{ids}": [
+   "releaseNumber",
+   "language",
+   "entityTypes",
+   "page",
+   "size",
+   "sort"
+  ],
+  "GET /releases/{releaseNumber}/deltas": [
+   "page",
+   "size",
+   "sort",
+   "entityType"
+  ],
+  "GET /releases/{releaseNumber}/economicsectors": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/economicsectors/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/economicsectors/{id}/occupationalprofiles/used": [],
+  "GET /releases/{releaseNumber}/knowledges": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/knowledges/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/knowledges/{id}/occupationalprofiles/used": [],
+  "GET /releases/{releaseNumber}/occupationalprofiles": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/occupationalprofiles/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/proofsoflearning": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/proofsoflearning/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/proofsoflearning/{id}/occupationalprofiles/used": [],
+  "GET /releases/{releaseNumber}/regions": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/regions/{id}": [
+   "lang"
+  ],
+  "GET /releases": [
+   "page",
+   "size",
+   "sort"
+  ],
+  "GET /releases/{releaseNumber}": [
+   "showRome3Details"
+  ],
+  "GET /releases/{releaseNumber}/skills": [
+   "page",
+   "size",
+   "sort",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/skills/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/skills/{id}/occupationalprofiles/used": [],
+  "GET /releases/{releaseNumber}/softskills": [
+   "page",
+   "size",
+   "sort",
+   "usedInOccupationalProfiles",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/softskills/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/softskills/{id}/occupationalprofiles/used": [],
+  "GET /releases/{releaseNumber}/technicalcompetences": [
+   "page",
+   "size",
+   "sort",
+   "usedInOccupationalProfiles",
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/technicalcompetences/{id}": [
+   "lang"
+  ],
+  "GET /releases/{releaseNumber}/technicalcompetences/{id}/occupationalprofiles/used": []
+ },
+ "events": {
+  "GET /evenementen": [
+   "company_id",
+   "organisation_id"
+  ]
+ },
+ "competent_server": "https://api.vdab.be/services/opendata/competent/v2",
+ "events_server": "https://api.vdab.be/services/opendata/evenementen/v1"
+}

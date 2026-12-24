@@ -1,0 +1,39 @@
+{
+  "total": 2,
+  "_links": {
+    "self": {
+      "href": "/custom-fields"
+    }
+  },
+  "_embedded": {
+    "item": [
+      {
+        "id": "3f2b1a90-7c6d-4e5f-8a9b-0c1d2e3f4a5b",
+        "type": "free_text",
+        "placeholder": "organisation",
+        "name": "Organisation"
+      },
+      {
+        "id": "6a5b4c3d-2e1f-4a0b-9c8d-7e6f5a4b3c2d",
+        "type": "multiple_choice",
+        "placeholder": "region",
+        "name": "Region",
+        "allows_multiple_values": false,
+        "options": [
+          {
+            "name": "Flanders",
+            "value": "flanders"
+          },
+          {
+            "name": "Wallonia",
+            "value": "wallonia"
+          },
+          {
+            "name": "Brussels",
+            "value": "brussels"
+          }
+        ]
+      }
+    ]
+  }
+}

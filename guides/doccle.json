@@ -1,0 +1,10 @@
+{
+  "slug": "doccle",
+  "name": "Doccle",
+  "category": "Document box (invoices, payslips, registered mail)",
+  "site": "https://doccle.be",
+  "status": "guide",
+  "auth": "No public API. Senders connect through a contract with Doccle sales; users log in with itsme or email in the web and mobile app",
+  "summary": "What Doccle is, how billers and recipients use it, and why there is no server: Doccle publishes no API documentation and sender access is arranged through its sales team.",
+  "tools": []
+}

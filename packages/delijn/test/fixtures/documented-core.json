@@ -1,0 +1,3223 @@
+{
+ "/entiteiten": {
+  "entiteiten": [
+   {
+    "entiteitnummer": "1",
+    "entiteitcode": "A",
+    "omschrijving": "Antwerpen",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/entiteiten/{entiteitnummer}": {
+  "entiteitnummer": "1",
+  "entiteitcode": "A",
+  "omschrijving": "Antwerpen",
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/gemeenten/{gemeenteNummer}/haltes": {
+  "haltes": [
+   {
+    "entiteitnummer": "3",
+    "haltenummer": "306938",
+    "omschrijving": "Butsel Kerk",
+    "omschrijvingLang": "Boutersem Butsel Kerk",
+    "gemeentenummer": 57,
+    "omschrijvingGemeente": "Leuven",
+    "districtCode": "GRI",
+    "geoCoordinaat": {
+     "latitude": 0,
+     "longitude": 0
+    },
+    "halteToegankelijkheden": [
+     "MOTORISCHE_BEPERKING"
+    ],
+    "hoofdHalte": true,
+    "taal": "NEDERLANDS",
+    "classificatie": "REGULIER",
+    "bedieningsTypes": "Bus",
+    "plaats": {
+     "plaatsNaam": "Mechelen Veemarkt",
+     "verkortePlaatsNaam": "Veemarkt",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     }
+    },
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/gemeenten/{gemeenteNummer}/lijnen": {
+  "lijnen": [
+   {
+    "entiteitnummer": "3",
+    "lijnnummer": "335",
+    "lijnnummerPubliek": "335",
+    "omschrijving": "Leuven - Aarschot",
+    "vervoerRegioCode": "VR",
+    "publiek": true,
+    "vervoertype": "METRO",
+    "bedieningtype": "BELBUS",
+    "vervoerslaag": "Kernnet, Aanvullend net, Flex, Vervoer op Maat",
+    "lijnGeldigVan": "2016-08-31",
+    "lijnGeldigTot": "2016-10-30",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes": {
+  "haltes": [
+   {
+    "entiteitnummer": "3",
+    "haltenummer": "306938",
+    "omschrijving": "Butsel Kerk",
+    "omschrijvingLang": "Boutersem Butsel Kerk",
+    "gemeentenummer": 57,
+    "omschrijvingGemeente": "Leuven",
+    "districtCode": "GRI",
+    "geoCoordinaat": {
+     "latitude": 0,
+     "longitude": 0
+    },
+    "halteToegankelijkheden": [
+     "MOTORISCHE_BEPERKING"
+    ],
+    "hoofdHalte": true,
+    "taal": "NEDERLANDS",
+    "classificatie": "REGULIER",
+    "bedieningsTypes": "Bus",
+    "plaats": {
+     "plaatsNaam": "Mechelen Veemarkt",
+     "verkortePlaatsNaam": "Veemarkt",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     }
+    },
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/indebuurt/{latlng}": {
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "punten": [
+   {
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ],
+    "id": "string",
+    "naam": "string",
+    "afstand": 0,
+    "geoCoordinaat": "50.98145261213046,4.823559183763914"
+   }
+  ]
+ },
+ "/haltes/lijst/{haltesleutels}": {
+  "haltes": [
+   {
+    "entiteitnummer": "3",
+    "haltenummer": "306938",
+    "omschrijving": "Butsel Kerk",
+    "omschrijvingLang": "Boutersem Butsel Kerk",
+    "gemeentenummer": 57,
+    "omschrijvingGemeente": "Leuven",
+    "districtCode": "GRI",
+    "geoCoordinaat": {
+     "latitude": 0,
+     "longitude": 0
+    },
+    "halteToegankelijkheden": [
+     "MOTORISCHE_BEPERKING"
+    ],
+    "hoofdHalte": true,
+    "taal": "NEDERLANDS",
+    "classificatie": "REGULIER",
+    "bedieningsTypes": "Bus",
+    "plaats": {
+     "plaatsNaam": "Mechelen Veemarkt",
+     "verkortePlaatsNaam": "Veemarkt",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     }
+    },
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/lijst/{haltesleutels}/dienstregelingen": {
+  "halteDoorkomstenLijst": [
+   {
+    "ritNotas": [
+     {
+      "id": 30506,
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "ritnummer": "44",
+      "haltenummer": 303980,
+      "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+      "entiteitnummer": 3,
+      "lijnnummer": 335,
+      "richting": "HEEN"
+     }
+    ],
+    "doorkomstNotas": [
+     {
+      "id": 30506,
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "ritnummer": "44",
+      "haltenummer": 303980,
+      "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+      "entiteitnummer": 3,
+      "lijnnummer": 335,
+      "richting": "HEEN"
+     }
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ],
+    "halteDoorkomsten": [
+     {
+      "haltenummer": "308674",
+      "doorkomsten": [
+       {
+        "doorkomstId": "2024-09-24_2127_14_1_201044",
+        "entiteitnummer": "3",
+        "lijnnummer": 335,
+        "richting": "HEEN",
+        "ritnummer": "12",
+        "bestemming": "ANTWERPEN ROOSEVEL",
+        "plaatsBestemming": "Antwerpen Felixarchief",
+        "vias": "VIA WITGOOR-ARENDO",
+        "bestemmingKort": "string",
+        "bestemmingKortFrans": "string",
+        "haltenummer": "303980",
+        "dienstregelingTijdstip": "2016-09-13",
+        "doorkomstTijdstip": "2016-09-13",
+        "vrtnum": "521684",
+        "predictionStatussen": "REALTIME",
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ],
+        "status": "CANCELLED"
+       }
+      ]
+     }
+    ],
+    "dienstregelingNotas": [
+     {
+      "id": 30506,
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "ritnummer": "44",
+      "haltenummer": 303980,
+      "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+      "entiteitnummer": 3,
+      "lijnnummer": 335,
+      "richting": "HEEN"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/lijst/{haltesleutels}/lijnrichtingen": {
+  "halteLijnrichtingen": [
+   {
+    "halte": {
+     "entiteitnummer": "3",
+     "haltenummer": "306938",
+     "omschrijving": "Butsel Kerk",
+     "omschrijvingLang": "Boutersem Butsel Kerk",
+     "gemeentenummer": 57,
+     "omschrijvingGemeente": "Leuven",
+     "districtCode": "GRI",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     },
+     "halteToegankelijkheden": [
+      "MOTORISCHE_BEPERKING"
+     ],
+     "hoofdHalte": true,
+     "taal": "NEDERLANDS",
+     "classificatie": "REGULIER",
+     "bedieningsTypes": "Bus",
+     "plaats": {
+      "plaatsNaam": "Mechelen Veemarkt",
+      "verkortePlaatsNaam": "Veemarkt",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      }
+     },
+     "links": [
+      {
+       "rel": "string",
+       "url": "string"
+      }
+     ]
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/lijst/{haltesleutels}/omleidingen": {
+  "halteOmleidingen": [
+   {
+    "halte": {
+     "entiteitnummer": "3",
+     "haltenummer": "306938",
+     "omschrijving": "Butsel Kerk",
+     "omschrijvingLang": "Boutersem Butsel Kerk",
+     "gemeentenummer": 57,
+     "omschrijvingGemeente": "Leuven",
+     "districtCode": "GRI",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     },
+     "halteToegankelijkheden": [
+      "MOTORISCHE_BEPERKING"
+     ],
+     "hoofdHalte": true,
+     "taal": "NEDERLANDS",
+     "classificatie": "REGULIER",
+     "bedieningsTypes": "Bus",
+     "plaats": {
+      "plaatsNaam": "Mechelen Veemarkt",
+      "verkortePlaatsNaam": "Veemarkt",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      }
+     },
+     "links": [
+      {
+       "rel": "string",
+       "url": "string"
+      }
+     ]
+    },
+    "omleidingen": [
+     {
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "titelMeertalig": {},
+      "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+      "omschrijvingMeertalig": {},
+      "periode": {
+       "startDatum": "2022-03-10",
+       "eindDatum": "2022-03-10"
+      },
+      "lijnrichtingen": [
+       {
+        "lijnNummerPubliek": "335",
+        "entiteitnummer": "3",
+        "lijnnummer": "335",
+        "richting": "HEEN",
+        "omschrijving": "Leuven - Aarschot",
+        "bestemming": "LEUVEN GASTHUISB.",
+        "kleurVoorGrond": "#FFFFFF",
+        "kleurAchterGrond": "#991199",
+        "kleurAchterGrondRand": "#991199",
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ],
+        "kleurVoorGrondRand": "#FFFFFF"
+       }
+      ],
+      "haltes": [
+       {
+        "entiteitnummer": "3",
+        "haltenummer": "306938",
+        "omschrijving": "Butsel Kerk",
+        "omschrijvingLang": "Boutersem Butsel Kerk",
+        "gemeentenummer": 57,
+        "omschrijvingGemeente": "Leuven",
+        "districtCode": "GRI",
+        "geoCoordinaat": {
+         "latitude": 0,
+         "longitude": 0
+        },
+        "halteToegankelijkheden": [
+         "MOTORISCHE_BEPERKING"
+        ],
+        "hoofdHalte": true,
+        "taal": "NEDERLANDS",
+        "classificatie": "REGULIER",
+        "bedieningsTypes": "Bus",
+        "plaats": {
+         "plaatsNaam": "Mechelen Veemarkt",
+         "verkortePlaatsNaam": "Veemarkt",
+         "geoCoordinaat": {
+          "latitude": 0,
+          "longitude": 0
+         }
+        },
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ]
+       }
+      ],
+      "referentieOmleiding": 0,
+      "type": "string",
+      "omleidingsDagen": [
+       "string"
+      ],
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/lijst/{haltesleutels}/real-time": {
+  "halteDoorkomstenLijst": [
+   {
+    "ritNotas": [
+     {
+      "id": 30506,
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "ritnummer": "44",
+      "haltenummer": 303980,
+      "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+      "entiteitnummer": 3,
+      "lijnnummer": 335,
+      "richting": "HEEN"
+     }
+    ],
+    "doorkomstNotas": [
+     {
+      "id": 30506,
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "ritnummer": "44",
+      "haltenummer": 303980,
+      "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+      "entiteitnummer": 3,
+      "lijnnummer": 335,
+      "richting": "HEEN"
+     }
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ],
+    "halteDoorkomsten": [
+     {
+      "haltenummer": "308674",
+      "doorkomsten": [
+       {
+        "doorkomstId": "2024-09-24_2127_14_1_201044",
+        "entiteitnummer": "3",
+        "lijnnummer": 335,
+        "richting": "HEEN",
+        "ritnummer": "12",
+        "bestemming": "ANTWERPEN ROOSEVEL",
+        "plaatsBestemming": "Antwerpen Felixarchief",
+        "vias": "VIA WITGOOR-ARENDO",
+        "bestemmingKort": "string",
+        "bestemmingKortFrans": "string",
+        "haltenummer": "303980",
+        "dienstregelingTijdstip": "2016-09-13",
+        "doorkomstTijdstip": "2016-09-13",
+        "vrtnum": "521684",
+        "predictionStatussen": "REALTIME",
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ],
+        "status": "CANCELLED"
+       }
+      ]
+     }
+    ],
+    "dienstregelingNotas": [
+     {
+      "id": 30506,
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "ritnummer": "44",
+      "haltenummer": 303980,
+      "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+      "entiteitnummer": 3,
+      "lijnnummer": 335,
+      "richting": "HEEN"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/lijst/{haltesleutels}/storingen": {
+  "halteOmleidingen": [
+   {
+    "halte": {
+     "entiteitnummer": "3",
+     "haltenummer": "306938",
+     "omschrijving": "Butsel Kerk",
+     "omschrijvingLang": "Boutersem Butsel Kerk",
+     "gemeentenummer": 57,
+     "omschrijvingGemeente": "Leuven",
+     "districtCode": "GRI",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     },
+     "halteToegankelijkheden": [
+      "MOTORISCHE_BEPERKING"
+     ],
+     "hoofdHalte": true,
+     "taal": "NEDERLANDS",
+     "classificatie": "REGULIER",
+     "bedieningsTypes": "Bus",
+     "plaats": {
+      "plaatsNaam": "Mechelen Veemarkt",
+      "verkortePlaatsNaam": "Veemarkt",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      }
+     },
+     "links": [
+      {
+       "rel": "string",
+       "url": "string"
+      }
+     ]
+    },
+    "omleidingen": [
+     {
+      "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+      "titelMeertalig": {},
+      "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+      "omschrijvingMeertalig": {},
+      "periode": {
+       "startDatum": "2022-03-10",
+       "eindDatum": "2022-03-10"
+      },
+      "lijnrichtingen": [
+       {
+        "lijnNummerPubliek": "335",
+        "entiteitnummer": "3",
+        "lijnnummer": "335",
+        "richting": "HEEN",
+        "omschrijving": "Leuven - Aarschot",
+        "bestemming": "LEUVEN GASTHUISB.",
+        "kleurVoorGrond": "#FFFFFF",
+        "kleurAchterGrond": "#991199",
+        "kleurAchterGrondRand": "#991199",
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ],
+        "kleurVoorGrondRand": "#FFFFFF"
+       }
+      ],
+      "haltes": [
+       {
+        "entiteitnummer": "3",
+        "haltenummer": "306938",
+        "omschrijving": "Butsel Kerk",
+        "omschrijvingLang": "Boutersem Butsel Kerk",
+        "gemeentenummer": 57,
+        "omschrijvingGemeente": "Leuven",
+        "districtCode": "GRI",
+        "geoCoordinaat": {
+         "latitude": 0,
+         "longitude": 0
+        },
+        "halteToegankelijkheden": [
+         "MOTORISCHE_BEPERKING"
+        ],
+        "hoofdHalte": true,
+        "taal": "NEDERLANDS",
+        "classificatie": "REGULIER",
+        "bedieningsTypes": "Bus",
+        "plaats": {
+         "plaatsNaam": "Mechelen Veemarkt",
+         "verkortePlaatsNaam": "Veemarkt",
+         "geoCoordinaat": {
+          "latitude": 0,
+          "longitude": 0
+         }
+        },
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ]
+       }
+      ],
+      "referentieOmleiding": 0,
+      "type": "string",
+      "omleidingsDagen": [
+       "string"
+      ],
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/{entiteitnummer}/{haltenummer}/dienstregelingen": {
+  "ritNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "doorkomstNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "halteDoorkomsten": [
+   {
+    "haltenummer": "308674",
+    "doorkomsten": [
+     {
+      "doorkomstId": "2024-09-24_2127_14_1_201044",
+      "entiteitnummer": "3",
+      "lijnnummer": 335,
+      "richting": "HEEN",
+      "ritnummer": "12",
+      "bestemming": "ANTWERPEN ROOSEVEL",
+      "plaatsBestemming": "Antwerpen Felixarchief",
+      "vias": "VIA WITGOOR-ARENDO",
+      "bestemmingKort": "string",
+      "bestemmingKortFrans": "string",
+      "haltenummer": "303980",
+      "dienstregelingTijdstip": "2016-09-13",
+      "doorkomstTijdstip": "2016-09-13",
+      "vrtnum": "521684",
+      "predictionStatussen": "REALTIME",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "status": "CANCELLED"
+     }
+    ]
+   }
+  ],
+  "dienstregelingNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ]
+ },
+ "/haltes/{entiteitnummer}/{haltenummer}/lijnrichtingen": {
+  "lijnrichtingen": [
+   {
+    "lijnNummerPubliek": "335",
+    "entiteitnummer": "3",
+    "lijnnummer": "335",
+    "richting": "HEEN",
+    "omschrijving": "Leuven - Aarschot",
+    "bestemming": "LEUVEN GASTHUISB.",
+    "kleurVoorGrond": "#FFFFFF",
+    "kleurAchterGrond": "#991199",
+    "kleurAchterGrondRand": "#991199",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ],
+    "kleurVoorGrondRand": "#FFFFFF"
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/{entiteitnummer}/{haltenummer}/omleidingen": {
+  "omleidingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "storingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/haltes/{entiteitnummer}/{haltenummer}/real-time": {
+  "ritNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "doorkomstNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "halteDoorkomsten": [
+   {
+    "haltenummer": "308674",
+    "doorkomsten": [
+     {
+      "doorkomstId": "2024-09-24_2127_14_1_201044",
+      "entiteitnummer": "3",
+      "lijnnummer": 335,
+      "richting": "HEEN",
+      "ritnummer": "12",
+      "bestemming": "ANTWERPEN ROOSEVEL",
+      "plaatsBestemming": "Antwerpen Felixarchief",
+      "vias": "VIA WITGOOR-ARENDO",
+      "bestemmingKort": "string",
+      "bestemmingKortFrans": "string",
+      "haltenummer": "303980",
+      "dienstregelingTijdstip": "2016-09-13",
+      "doorkomstTijdstip": "2016-09-13",
+      "vrtnum": "521684",
+      "predictionStatussen": "REALTIME",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "status": "CANCELLED"
+     }
+    ]
+   }
+  ],
+  "dienstregelingNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ]
+ },
+ "/haltes/{entiteitnummer}/{haltenummer}/storingen": {
+  "omleidingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "storingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/lijnen/lijst/{lijnrichtingsleutels}/omleidingen": {
+  "omleidingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "storingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/lijnen/lijst/{lijnrichtingsleutels}/storingen": {
+  "omleidingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "storingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/lijnen/lijst/{lijnsleutels}": {
+  "lijnen": [
+   {
+    "entiteitnummer": "3",
+    "lijnnummer": "335",
+    "lijnnummerPubliek": "335",
+    "omschrijving": "Leuven - Aarschot",
+    "vervoerRegioCode": "VR",
+    "publiek": true,
+    "vervoertype": "METRO",
+    "bedieningtype": "BELBUS",
+    "vervoerslaag": "Kernnet, Aanvullend net, Flex, Vervoer op Maat",
+    "lijnGeldigVan": "2016-08-31",
+    "lijnGeldigTot": "2016-10-30",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/lijst/{lijnsleutels}/lijnkleuren": {
+  "lijnLijnkleurCodesijst": [
+   {
+    "lijn": {
+     "entiteitnummer": "3",
+     "lijnnummer": "335",
+     "lijnnummerPubliek": "335",
+     "omschrijving": "Leuven - Aarschot",
+     "vervoerRegioCode": "VR",
+     "publiek": true,
+     "vervoertype": "METRO",
+     "bedieningtype": "BELBUS",
+     "vervoerslaag": "Kernnet, Aanvullend net, Flex, Vervoer op Maat",
+     "lijnGeldigVan": "2016-08-31",
+     "lijnGeldigTot": "2016-10-30",
+     "links": [
+      {
+       "rel": "string",
+       "url": "string"
+      }
+     ]
+    },
+    "lijnkleurCodes": {
+     "voorgrond": {
+      "code": "string",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     },
+     "achtergrond": {
+      "code": "string",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     },
+     "voorgrondRand": {
+      "code": "string",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     },
+     "achtergrondRand": {
+      "code": "string",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     },
+     "links": [
+      {
+       "rel": "string",
+       "url": "string"
+      }
+     ]
+    }
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/lijst/{lijnsleutels}/lijnrichtingen": {
+  "lijnLijnrichtingen": [
+   {}
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}": {
+  "entiteitnummer": "3",
+  "lijnnummer": "335",
+  "lijnnummerPubliek": "335",
+  "omschrijving": "Leuven - Aarschot",
+  "vervoerRegioCode": "VR",
+  "publiek": true,
+  "vervoertype": "METRO",
+  "bedieningtype": "BELBUS",
+  "vervoerslaag": "Kernnet, Aanvullend net, Flex, Vervoer op Maat",
+  "lijnGeldigVan": "2016-08-31",
+  "lijnGeldigTot": "2016-10-30",
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnkleuren": {
+  "voorgrond": {
+   "code": "string",
+   "links": [
+    {
+     "rel": "string",
+     "url": "string"
+    }
+   ]
+  },
+  "achtergrond": {
+   "code": "string",
+   "links": [
+    {
+     "rel": "string",
+     "url": "string"
+    }
+   ]
+  },
+  "voorgrondRand": {
+   "code": "string",
+   "links": [
+    {
+     "rel": "string",
+     "url": "string"
+    }
+   ]
+  },
+  "achtergrondRand": {
+   "code": "string",
+   "links": [
+    {
+     "rel": "string",
+     "url": "string"
+    }
+   ]
+  },
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen": {
+  "lijnrichtingen": [
+   {
+    "lijnNummerPubliek": "335",
+    "entiteitnummer": "3",
+    "lijnnummer": "335",
+    "richting": "HEEN",
+    "omschrijving": "Leuven - Aarschot",
+    "bestemming": "LEUVEN GASTHUISB.",
+    "kleurVoorGrond": "#FFFFFF",
+    "kleurAchterGrond": "#991199",
+    "kleurAchterGrondRand": "#991199",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ],
+    "kleurVoorGrondRand": "#FFFFFF"
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}": {
+  "lijnLijnrichtingen": [
+   {}
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/dienstregelingen": {
+  "ritNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "doorkomstNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "ritDoorkomsten": [
+   {
+    "ritnummer": "44",
+    "bestemming": "ANTWERPEN ROOSEVEL",
+    "plaatsBestemming": "Antwerpen Felixarchief",
+    "vias": "VIA WITGOOR-ARENDO",
+    "bestemmingKort": "string",
+    "bestemmingKortFrans": "string",
+    "doorkomsten": [
+     {
+      "doorkomstId": "2024-09-24_2127_14_1_201044",
+      "entiteitnummer": "3",
+      "lijnnummer": 335,
+      "richting": "HEEN",
+      "ritnummer": "12",
+      "bestemming": "ANTWERPEN ROOSEVEL",
+      "plaatsBestemming": "Antwerpen Felixarchief",
+      "vias": "VIA WITGOOR-ARENDO",
+      "bestemmingKort": "string",
+      "bestemmingKortFrans": "string",
+      "haltenummer": "303980",
+      "dienstregelingTijdstip": "2016-09-13",
+      "doorkomstTijdstip": "2016-09-13",
+      "vrtnum": "521684",
+      "predictionStatussen": "REALTIME",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "status": "CANCELLED"
+     }
+    ]
+   }
+  ],
+  "dienstregelingNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/haltes": {
+  "haltes": [
+   {
+    "entiteitnummer": "3",
+    "haltenummer": "306938",
+    "omschrijving": "Butsel Kerk",
+    "omschrijvingLang": "Boutersem Butsel Kerk",
+    "gemeentenummer": 57,
+    "omschrijvingGemeente": "Leuven",
+    "districtCode": "GRI",
+    "geoCoordinaat": {
+     "latitude": 0,
+     "longitude": 0
+    },
+    "halteToegankelijkheden": [
+     "MOTORISCHE_BEPERKING"
+    ],
+    "hoofdHalte": true,
+    "taal": "NEDERLANDS",
+    "classificatie": "REGULIER",
+    "bedieningsTypes": "Bus",
+    "plaats": {
+     "plaatsNaam": "Mechelen Veemarkt",
+     "verkortePlaatsNaam": "Veemarkt",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     }
+    },
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/omleidingen": {
+  "omleidingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "storingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/real-time": {
+  "ritNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "doorkomstNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "ritDoorkomsten": [
+   {
+    "ritnummer": "44",
+    "bestemming": "ANTWERPEN ROOSEVEL",
+    "plaatsBestemming": "Antwerpen Felixarchief",
+    "vias": "VIA WITGOOR-ARENDO",
+    "bestemmingKort": "string",
+    "bestemmingKortFrans": "string",
+    "doorkomsten": [
+     {
+      "doorkomstId": "2024-09-24_2127_14_1_201044",
+      "entiteitnummer": "3",
+      "lijnnummer": 335,
+      "richting": "HEEN",
+      "ritnummer": "12",
+      "bestemming": "ANTWERPEN ROOSEVEL",
+      "plaatsBestemming": "Antwerpen Felixarchief",
+      "vias": "VIA WITGOOR-ARENDO",
+      "bestemmingKort": "string",
+      "bestemmingKortFrans": "string",
+      "haltenummer": "303980",
+      "dienstregelingTijdstip": "2016-09-13",
+      "doorkomstTijdstip": "2016-09-13",
+      "vrtnum": "521684",
+      "predictionStatussen": "REALTIME",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "status": "CANCELLED"
+     }
+    ]
+   }
+  ],
+  "dienstregelingNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/rit/{ritnummer}": {
+  "ritNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "doorkomstNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "ritDoorkomsten": [
+   {
+    "ritnummer": "44",
+    "bestemming": "ANTWERPEN ROOSEVEL",
+    "plaatsBestemming": "Antwerpen Felixarchief",
+    "vias": "VIA WITGOOR-ARENDO",
+    "bestemmingKort": "string",
+    "bestemmingKortFrans": "string",
+    "doorkomsten": [
+     {
+      "doorkomstId": "2024-09-24_2127_14_1_201044",
+      "entiteitnummer": "3",
+      "lijnnummer": 335,
+      "richting": "HEEN",
+      "ritnummer": "12",
+      "bestemming": "ANTWERPEN ROOSEVEL",
+      "plaatsBestemming": "Antwerpen Felixarchief",
+      "vias": "VIA WITGOOR-ARENDO",
+      "bestemmingKort": "string",
+      "bestemmingKortFrans": "string",
+      "haltenummer": "303980",
+      "dienstregelingTijdstip": "2016-09-13",
+      "doorkomstTijdstip": "2016-09-13",
+      "vrtnum": "521684",
+      "predictionStatussen": "REALTIME",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "status": "CANCELLED"
+     }
+    ]
+   }
+  ],
+  "dienstregelingNotas": [
+   {
+    "id": 30506,
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "ritnummer": "44",
+    "haltenummer": 303980,
+    "omschrijving": "Rijdt via Genk St-Lodewijkstraat 12u13 en Genk Campus Bret 12u14.",
+    "entiteitnummer": 3,
+    "lijnnummer": 335,
+    "richting": "HEEN"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/storingen": {
+  "omleidingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "storingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/omleidingen": {
+  "omleidingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "storingen": [
+   {
+    "titel": "Antwerpen: Werken Brabo 2 Fr. Rooseveltplaats Werken",
+    "titelMeertalig": {},
+    "omschrijving": "Periode : ... Niet-bediende haltes : ... vervanghaltes: ...",
+    "omschrijvingMeertalig": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "referentieOmleiding": 0,
+    "type": "string",
+    "omleidingsDagen": [
+     "string"
+    ],
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ]
+ },
+ "/vervoerregios": {
+  "vervoerRegios": [
+   {
+    "code": "VR",
+    "naam": "Vlaamse Rand",
+    "nr": "01",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/vervoerregios/{code}": {
+  "code": "VR",
+  "naam": "Vlaamse Rand",
+  "nr": "01",
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/entiteiten/{entiteitnummer}/haltes": {
+  "haltes": [
+   {
+    "entiteitnummer": "3",
+    "haltenummer": "306938",
+    "omschrijving": "Butsel Kerk",
+    "omschrijvingLang": "Boutersem Butsel Kerk",
+    "gemeentenummer": 57,
+    "omschrijvingGemeente": "Leuven",
+    "districtCode": "GRI",
+    "geoCoordinaat": {
+     "latitude": 0,
+     "longitude": 0
+    },
+    "halteToegankelijkheden": [
+     "MOTORISCHE_BEPERKING"
+    ],
+    "hoofdHalte": true,
+    "taal": "NEDERLANDS",
+    "classificatie": "REGULIER",
+    "bedieningsTypes": "Bus",
+    "plaats": {
+     "plaatsNaam": "Mechelen Veemarkt",
+     "verkortePlaatsNaam": "Veemarkt",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     }
+    },
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/entiteiten/{entiteitnummer}/lijnen": {
+  "lijnen": [
+   {
+    "entiteitnummer": "3",
+    "lijnnummer": "335",
+    "lijnnummerPubliek": "335",
+    "omschrijving": "Leuven - Aarschot",
+    "vervoerRegioCode": "VR",
+    "publiek": true,
+    "vervoertype": "METRO",
+    "bedieningtype": "BELBUS",
+    "vervoerslaag": "Kernnet, Aanvullend net, Flex, Vervoer op Maat",
+    "lijnGeldigVan": "2016-08-31",
+    "lijnGeldigTot": "2016-10-30",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/{entiteitnummer}/{haltenummer}": {
+  "entiteitnummer": "3",
+  "haltenummer": "306938",
+  "omschrijving": "Butsel Kerk",
+  "omschrijvingLang": "Boutersem Butsel Kerk",
+  "gemeentenummer": 57,
+  "omschrijvingGemeente": "Leuven",
+  "districtCode": "GRI",
+  "geoCoordinaat": {
+   "latitude": 0,
+   "longitude": 0
+  },
+  "halteToegankelijkheden": [
+   "MOTORISCHE_BEPERKING"
+  ],
+  "hoofdHalte": true,
+  "taal": "NEDERLANDS",
+  "classificatie": "REGULIER",
+  "bedieningsTypes": "Bus",
+  "plaats": {
+   "plaatsNaam": "Mechelen Veemarkt",
+   "verkortePlaatsNaam": "Veemarkt",
+   "geoCoordinaat": {
+    "latitude": 0,
+    "longitude": 0
+   }
+  },
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen": {
+  "lijnen": [
+   {
+    "entiteitnummer": "3",
+    "lijnnummer": "335",
+    "lijnnummerPubliek": "335",
+    "omschrijving": "Leuven - Aarschot",
+    "vervoerRegioCode": "VR",
+    "publiek": true,
+    "vervoertype": "METRO",
+    "bedieningtype": "BELBUS",
+    "vervoerslaag": "Kernnet, Aanvullend net, Flex, Vervoer op Maat",
+    "lijnGeldigVan": "2016-08-31",
+    "lijnGeldigTot": "2016-10-30",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/kleuren": {
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ],
+  "lijnkleuren": [
+   {
+    "code": "ZW",
+    "omschrijving": "Zwart"
+   }
+  ]
+ },
+ "/kleuren/{code}": {
+  "code": "ZW",
+  "omschrijving": "Zwart"
+ },
+ "/berichten": {
+  "berichten": [
+   {
+    "id": "12345",
+    "titel": {},
+    "omschrijving": {},
+    "omschrijvingMedium": {},
+    "omschrijvingKort": {},
+    "url": {},
+    "urlTekst": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "periodeOmschrijving": {},
+    "periodeOmschrijvingKort": {},
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "type": "string",
+    "subType": "string",
+    "aangemaaktOp": "2022-03-10",
+    "gewijzigdOp": "2022-03-10",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/lijst/{haltesleutels}/berichten": {
+  "halteBerichten": [
+   {
+    "halte": {
+     "entiteitnummer": "3",
+     "haltenummer": "306938",
+     "omschrijving": "Butsel Kerk",
+     "omschrijvingLang": "Boutersem Butsel Kerk",
+     "gemeentenummer": 57,
+     "omschrijvingGemeente": "Leuven",
+     "districtCode": "GRI",
+     "geoCoordinaat": {
+      "latitude": 0,
+      "longitude": 0
+     },
+     "halteToegankelijkheden": [
+      "MOTORISCHE_BEPERKING"
+     ],
+     "hoofdHalte": true,
+     "taal": "NEDERLANDS",
+     "classificatie": "REGULIER",
+     "bedieningsTypes": "Bus",
+     "plaats": {
+      "plaatsNaam": "Mechelen Veemarkt",
+      "verkortePlaatsNaam": "Veemarkt",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      }
+     },
+     "links": [
+      {
+       "rel": "string",
+       "url": "string"
+      }
+     ]
+    },
+    "berichten": [
+     {
+      "id": "12345",
+      "titel": {},
+      "omschrijving": {},
+      "omschrijvingMedium": {},
+      "omschrijvingKort": {},
+      "url": {},
+      "urlTekst": {},
+      "periode": {
+       "startDatum": "2022-03-10",
+       "eindDatum": "2022-03-10"
+      },
+      "periodeOmschrijving": {},
+      "periodeOmschrijvingKort": {},
+      "lijnrichtingen": [
+       {
+        "lijnNummerPubliek": "335",
+        "entiteitnummer": "3",
+        "lijnnummer": "335",
+        "richting": "HEEN",
+        "omschrijving": "Leuven - Aarschot",
+        "bestemming": "LEUVEN GASTHUISB.",
+        "kleurVoorGrond": "#FFFFFF",
+        "kleurAchterGrond": "#991199",
+        "kleurAchterGrondRand": "#991199",
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ],
+        "kleurVoorGrondRand": "#FFFFFF"
+       }
+      ],
+      "haltes": [
+       {
+        "entiteitnummer": "3",
+        "haltenummer": "306938",
+        "omschrijving": "Butsel Kerk",
+        "omschrijvingLang": "Boutersem Butsel Kerk",
+        "gemeentenummer": 57,
+        "omschrijvingGemeente": "Leuven",
+        "districtCode": "GRI",
+        "geoCoordinaat": {
+         "latitude": 0,
+         "longitude": 0
+        },
+        "halteToegankelijkheden": [
+         "MOTORISCHE_BEPERKING"
+        ],
+        "hoofdHalte": true,
+        "taal": "NEDERLANDS",
+        "classificatie": "REGULIER",
+        "bedieningsTypes": "Bus",
+        "plaats": {
+         "plaatsNaam": "Mechelen Veemarkt",
+         "verkortePlaatsNaam": "Veemarkt",
+         "geoCoordinaat": {
+          "latitude": 0,
+          "longitude": 0
+         }
+        },
+        "links": [
+         {
+          "rel": "string",
+          "url": "string"
+         }
+        ]
+       }
+      ],
+      "type": "string",
+      "subType": "string",
+      "aangemaaktOp": "2022-03-10",
+      "gewijzigdOp": "2022-03-10",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/haltes/{entiteitnummer}/{haltenummer}/berichten": {
+  "berichten": [
+   {
+    "id": "12345",
+    "titel": {},
+    "omschrijving": {},
+    "omschrijvingMedium": {},
+    "omschrijvingKort": {},
+    "url": {},
+    "urlTekst": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "periodeOmschrijving": {},
+    "periodeOmschrijvingKort": {},
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "type": "string",
+    "subType": "string",
+    "aangemaaktOp": "2022-03-10",
+    "gewijzigdOp": "2022-03-10",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/lijst/{lijnrichtingsleutels}/berichten": {
+  "berichten": [
+   {
+    "id": "12345",
+    "titel": {},
+    "omschrijving": {},
+    "omschrijvingMedium": {},
+    "omschrijvingKort": {},
+    "url": {},
+    "urlTekst": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "periodeOmschrijving": {},
+    "periodeOmschrijvingKort": {},
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "type": "string",
+    "subType": "string",
+    "aangemaaktOp": "2022-03-10",
+    "gewijzigdOp": "2022-03-10",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ },
+ "/lijnen/{entiteitnummer}/{lijnnummer}/lijnrichtingen/{richting}/berichten": {
+  "berichten": [
+   {
+    "id": "12345",
+    "titel": {},
+    "omschrijving": {},
+    "omschrijvingMedium": {},
+    "omschrijvingKort": {},
+    "url": {},
+    "urlTekst": {},
+    "periode": {
+     "startDatum": "2022-03-10",
+     "eindDatum": "2022-03-10"
+    },
+    "periodeOmschrijving": {},
+    "periodeOmschrijvingKort": {},
+    "lijnrichtingen": [
+     {
+      "lijnNummerPubliek": "335",
+      "entiteitnummer": "3",
+      "lijnnummer": "335",
+      "richting": "HEEN",
+      "omschrijving": "Leuven - Aarschot",
+      "bestemming": "LEUVEN GASTHUISB.",
+      "kleurVoorGrond": "#FFFFFF",
+      "kleurAchterGrond": "#991199",
+      "kleurAchterGrondRand": "#991199",
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ],
+      "kleurVoorGrondRand": "#FFFFFF"
+     }
+    ],
+    "haltes": [
+     {
+      "entiteitnummer": "3",
+      "haltenummer": "306938",
+      "omschrijving": "Butsel Kerk",
+      "omschrijvingLang": "Boutersem Butsel Kerk",
+      "gemeentenummer": 57,
+      "omschrijvingGemeente": "Leuven",
+      "districtCode": "GRI",
+      "geoCoordinaat": {
+       "latitude": 0,
+       "longitude": 0
+      },
+      "halteToegankelijkheden": [
+       "MOTORISCHE_BEPERKING"
+      ],
+      "hoofdHalte": true,
+      "taal": "NEDERLANDS",
+      "classificatie": "REGULIER",
+      "bedieningsTypes": "Bus",
+      "plaats": {
+       "plaatsNaam": "Mechelen Veemarkt",
+       "verkortePlaatsNaam": "Veemarkt",
+       "geoCoordinaat": {
+        "latitude": 0,
+        "longitude": 0
+       }
+      },
+      "links": [
+       {
+        "rel": "string",
+        "url": "string"
+       }
+      ]
+     }
+    ],
+    "type": "string",
+    "subType": "string",
+    "aangemaaktOp": "2022-03-10",
+    "gewijzigdOp": "2022-03-10",
+    "links": [
+     {
+      "rel": "string",
+      "url": "string"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "rel": "string",
+    "url": "string"
+   }
+  ]
+ }
+}

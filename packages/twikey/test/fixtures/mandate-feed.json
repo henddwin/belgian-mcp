@@ -1,0 +1,38 @@
+{
+  "GrpHdr": { "CreDtTm": "2021-04-09T12:49:46Z" },
+  "Messages": [
+    {
+      "Mndt": {
+        "MndtId": "CF2491",
+        "LclInstrm": "CORE",
+        "Ocrncs": { "SeqTp": "RCUR", "Frqcy": "ADHO", "Drtn": { "FrDt": "2021-04-09" } },
+        "CdtrSchmeId": "BE81ZZZ1234567891",
+        "Cdtr": { "Nm": "Merchant Company", "PstlAdr": { "AdrLine": "Companystreet 100", "PstCd": "1000", "TwnNm": "Brussel", "Ctry": "BE" }, "Id": "BE123456789", "CtryOfRes": "BE", "CtctDtls": { "EmailAdr": "merchant.email@example.com" } },
+        "Dbtr": { "Nm": "John Doe", "PstlAdr": { "AdrLine": "Stationstraat 43", "PstCd": "9000", "TwnNm": "Gent", "Ctry": "BE" }, "CtryOfRes": "BE", "CtctDtls": { "EmailAdr": "customer.email@example.com", "Othr": "custNumber001" } },
+        "DbtrAcct": "BE31798258915655",
+        "DbtrAgt": { "FinInstnId": { "BICFI": "GKCCBEBB", "Nm": "BELFIUS BANK" } },
+        "RfrdDoc": "Terms and Conditions",
+        "SplmtryData": [
+          { "Key": "SignerMethod#0", "Value": "itsme" },
+          { "Key": "Signer#0", "Value": "John Doe" },
+          { "Key": "SignerPlace#0", "Value": "Ghent" },
+          { "Key": "SignerDate#0", "Value": "2021-04-09T13:18:19Z" }
+        ]
+      },
+      "EvtTime": "2021-04-09T13:19:19Z"
+    },
+    {
+      "AmdmntRsn": { "Orgtr": { "Nm": "Twikey NV", "Id": "BE0533800797", "CtryOfRes": "BE", "CtctDtls": { "EmailAdr": "support@twikey.com" } }, "Rsn": "uncollectable|user" },
+      "Mndt": { "MndtId": "CF2498", "LclInstrm": "CORE", "DbtrAcct": "BE31798258915655", "SplmtryData": [] },
+      "OrgnlMndtId": "CF2498",
+      "CdtrSchmeId": "BE81ZZZ1234567891",
+      "EvtTime": "2021-04-09T13:26:53Z"
+    },
+    {
+      "CxlRsn": { "Orgtr": { "Nm": "Twikey NV", "Id": "BE0533800797", "CtryOfRes": "BE", "CtctDtls": { "EmailAdr": "support@twikey.com" } }, "Rsn": "Custom cancel reason" },
+      "OrgnlMndtId": "CF2506",
+      "CdtrSchmeId": "BE81ZZZ1234567891",
+      "EvtTime": "2021-04-09T13:30:51Z"
+    }
+  ]
+}

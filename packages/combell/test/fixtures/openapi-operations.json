@@ -1,0 +1,1004 @@
+{
+ "source": "https://api.combell.com/v2/documentation/swagger-v2.json",
+ "fetched": "2026-12-15",
+ "operations": {
+  "GET /v2/accounts": {
+   "query": [
+    "skip",
+    "take",
+    "asset_type",
+    "identifier"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/accounts": {
+   "query": [],
+   "body": "CreateAccount",
+   "responses": [
+    202,
+    400
+   ]
+  },
+  "GET /v2/accounts/{accountId}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/dns/{domainName}/records": {
+   "query": [
+    "skip",
+    "take",
+    "type",
+    "record_name",
+    "service"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/dns/{domainName}/records": {
+   "query": [],
+   "body": "DnsRecord",
+   "responses": [
+    201
+   ]
+  },
+  "GET /v2/dns/{domainName}/records/{recordId}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "PUT /v2/dns/{domainName}/records/{recordId}": {
+   "query": [],
+   "body": "DnsRecord",
+   "responses": [
+    200
+   ]
+  },
+  "DELETE /v2/dns/{domainName}/records/{recordId}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204
+   ]
+  },
+  "GET /v2/domains": {
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/domains/{domainName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/domains/registrations": {
+   "query": [],
+   "body": "RegisterDomain",
+   "responses": [
+    202
+   ]
+  },
+  "POST /v2/domains/transfers": {
+   "query": [],
+   "body": "TransferDomain",
+   "responses": [
+    202
+   ]
+  },
+  "PUT /v2/domains/{domainName}/nameservers": {
+   "query": [],
+   "body": "EditNameServers",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/domains/{domainName}/renew": {
+   "query": [],
+   "body": "EditDomainWillRenewRequest",
+   "responses": [
+    204
+   ]
+  },
+  "GET /v2/linuxhostings": {
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/linuxhostings/{domainName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/linuxhostings/{domainName}/phpsettings/availableversions": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/phpsettings/version": {
+   "query": [],
+   "body": "PhpVersion",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/settings/gzipcompression": {
+   "query": [],
+   "body": "GzipConfig",
+   "responses": [
+    204
+   ]
+  },
+  "POST /v2/linuxhostings/{domainName}/subsites": {
+   "query": [],
+   "body": "AddSubsiteRequest",
+   "responses": [
+    201
+   ]
+  },
+  "DELETE /v2/linuxhostings/{domainName}/subsites/{siteName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "POST /v2/linuxhostings/{domainName}/sites/{siteName}/hostheaders": {
+   "query": [],
+   "body": "AddHostHeaderRequest",
+   "responses": [
+    201
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/sites/{siteName}/http2/configuration": {
+   "query": [],
+   "body": "Http2Configuration",
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/ftp/configuration": {
+   "query": [],
+   "body": "FtpConfiguration",
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/sslsettings/{hostname}/letsencrypt": {
+   "query": [],
+   "body": "LetsEncryptConfig",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/sslsettings/{hostname}/autoredirect": {
+   "query": [],
+   "body": "AutoRedirectConfig",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/phpsettings/memorylimit": {
+   "query": [],
+   "body": "UpdatePhpMemoryLimitRequest",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/phpsettings/apcu": {
+   "query": [],
+   "body": "UpdatePhpAPcuRequest",
+   "responses": [
+    204
+   ]
+  },
+  "GET /v2/linuxhostings/{domainName}/scheduledtasks": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/linuxhostings/{domainName}/scheduledtasks": {
+   "query": [],
+   "body": "ScheduledTask",
+   "responses": [
+    201
+   ]
+  },
+  "GET /v2/linuxhostings/{domainName}/scheduledtasks/{scheduledTaskId}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/scheduledtasks/{scheduledTaskId}": {
+   "query": [],
+   "body": "ScheduledTask",
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "DELETE /v2/linuxhostings/{domainName}/scheduledtasks/{scheduledTaskId}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "GET /v2/linuxhostings/{domainName}/ssh/keys": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/linuxhostings/{domainName}/ssh/keys": {
+   "query": [],
+   "body": "AddSshKeyRequest",
+   "responses": [
+    201
+   ]
+  },
+  "PUT /v2/linuxhostings/{domainName}/ssh/configuration": {
+   "query": [],
+   "body": "SshConfiguration",
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "DELETE /v2/linuxhostings/{domainName}/ssh/keys/{fingerprint}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "GET /v2/mailboxes": {
+   "query": [
+    "domain_name"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/mailboxes": {
+   "query": [],
+   "body": "CreateMailboxRequest",
+   "responses": [
+    201
+   ]
+  },
+  "GET /v2/mailboxes/{mailboxName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "DELETE /v2/mailboxes/{mailboxName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "PUT /v2/mailboxes/{mailboxName}/password": {
+   "query": [],
+   "body": "UpdateMailboxPasswordRequest",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/mailboxes/{mailboxName}/autoreply": {
+   "query": [],
+   "body": "AutoReply",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/mailboxes/{mailboxName}/autoforward": {
+   "query": [],
+   "body": "AutoForward",
+   "responses": [
+    204
+   ]
+  },
+  "GET /v2/mailzones/{domainName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/mailzones/{domainName}/catchall": {
+   "query": [],
+   "body": "CreateCatchAllRequest",
+   "responses": [
+    201
+   ]
+  },
+  "DELETE /v2/mailzones/{domainName}/catchall/{emailAddress}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/mailzones/{domainName}/antispam": {
+   "query": [],
+   "body": "UpdateAntiSpamRequest",
+   "responses": [
+    204
+   ]
+  },
+  "POST /v2/mailzones/{domainName}/aliases": {
+   "query": [],
+   "body": "CreateAliasRequest",
+   "responses": [
+    201,
+    400
+   ]
+  },
+  "PUT /v2/mailzones/{domainName}/aliases/{emailAddress}": {
+   "query": [],
+   "body": "UpdateAliasRequest",
+   "responses": [
+    202,
+    400
+   ]
+  },
+  "DELETE /v2/mailzones/{domainName}/aliases/{emailAddress}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "POST /v2/mailzones/{domainName}/smtpdomains": {
+   "query": [],
+   "body": "CreateSmtpDomainRequest",
+   "responses": [
+    201,
+    400
+   ]
+  },
+  "PUT /v2/mailzones/{domainName}/smtpdomains/{hostname}": {
+   "query": [],
+   "body": "UpdateSmtpDomainRequest",
+   "responses": [
+    202,
+    400
+   ]
+  },
+  "DELETE /v2/mailzones/{domainName}/smtpdomains/{hostname}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "GET /v2/mysqldatabases": {
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/mysqldatabases": {
+   "query": [],
+   "body": "CreateMySqlDatabase",
+   "responses": [
+    202,
+    400
+   ]
+  },
+  "GET /v2/mysqldatabases/{databaseName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "DELETE /v2/mysqldatabases/{databaseName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "GET /v2/mysqldatabases/{databaseName}/users": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/mysqldatabases/{databaseName}/users": {
+   "query": [],
+   "body": "CreateMySqlUser",
+   "responses": [
+    202,
+    400
+   ]
+  },
+  "PUT /v2/mysqldatabases/{databaseName}/users/{userName}/status": {
+   "query": [],
+   "body": "UpdateUserStatusRequest",
+   "responses": [
+    204
+   ]
+  },
+  "PUT /v2/mysqldatabases/{databaseName}/users/{userName}/password": {
+   "query": [],
+   "body": "UpdateUserPasswordRequest",
+   "responses": [
+    204
+   ]
+  },
+  "DELETE /v2/mysqldatabases/{databaseName}/users/{userName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    204,
+    400
+   ]
+  },
+  "GET /v2/provisioningjobs/{jobId}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200,
+    201
+   ]
+  },
+  "GET /v2/servicepacks": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/ssh": {
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/sslcertificaterequests": {
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "POST /v2/sslcertificaterequests": {
+   "query": [],
+   "body": "CreateSslCertificateRequest",
+   "responses": [
+    201
+   ]
+  },
+  "GET /v2/sslcertificaterequests/{id}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200,
+    303,
+    410
+   ]
+  },
+  "PUT /v2/sslcertificaterequests/{id}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    202,
+    303,
+    410
+   ]
+  },
+  "GET /v2/sslcertificates": {
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/sslcertificates/{sha1Fingerprint}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/sslcertificates/{sha1Fingerprint}/download": {
+   "query": [
+    "file_format",
+    "password"
+   ],
+   "body": null,
+   "responses": [
+    200,
+    400
+   ]
+  },
+  "GET /v2/windowshostings": {
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": null,
+   "responses": [
+    200
+   ]
+  },
+  "GET /v2/windowshostings/{domainName}": {
+   "query": [],
+   "body": null,
+   "responses": [
+    200
+   ]
+  }
+ },
+ "schemas": {
+  "Account": [
+   "id",
+   "identifier",
+   "servicepack_id"
+  ],
+  "AccountDetail": [
+   "id",
+   "identifier",
+   "servicepack",
+   "addons"
+  ],
+  "AddHostHeaderRequest": [
+   "domain_name"
+  ],
+  "AddSshKeyRequest": [
+   "public_key"
+  ],
+  "AddSubsiteRequest": [
+   "domain_name",
+   "path"
+  ],
+  "AdditionalValidationAttribute": [
+   "name",
+   "value"
+  ],
+  "Addon": [
+   "id",
+   "name"
+  ],
+  "Alias": [
+   "email_address",
+   "destinations"
+  ],
+  "AntiSpam": [
+   "type",
+   "allowed_types"
+  ],
+  "ApplicationPool": [
+   "runtime",
+   "pipeline_mode",
+   "installed_net_core_runtimes"
+  ],
+  "AutoForward": [
+   "enabled",
+   "email_addresses",
+   "copy_to_myself"
+  ],
+  "AutoRedirectConfig": [
+   "enabled"
+  ],
+  "AutoReply": [
+   "enabled",
+   "subject",
+   "message"
+  ],
+  "BadRequestResponse": [
+   "validation_errors"
+  ],
+  "CatchAll": [
+   "email_addresses"
+  ],
+  "CompletionEstimation": [
+   "estimate"
+  ],
+  "CreateAccount": [
+   "identifier",
+   "servicepack_id",
+   "ftp_password"
+  ],
+  "CreateAliasRequest": [
+   "email_address",
+   "destinations"
+  ],
+  "CreateCatchAllRequest": [
+   "email_address"
+  ],
+  "CreateMailboxRequest": [
+   "email_address",
+   "account_id",
+   "password"
+  ],
+  "CreateMySqlDatabase": [
+   "database_name",
+   "account_id",
+   "password"
+  ],
+  "CreateMySqlUser": [
+   "name",
+   "password"
+  ],
+  "CreateSmtpDomainRequest": [
+   "hostname"
+  ],
+  "CreateSslCertificateRequest": [
+   "csr",
+   "certificate_type",
+   "validation_level",
+   "additional_validation_attributes"
+  ],
+  "DnsRecord": [
+   "id",
+   "type",
+   "record_name",
+   "ttl",
+   "content",
+   "priority",
+   "service",
+   "weight",
+   "target",
+   "protocol",
+   "port"
+  ],
+  "Domain": [
+   "domain_name",
+   "expiration_date",
+   "will_renew"
+  ],
+  "DomainDetail": [
+   "domain_name",
+   "expiration_date",
+   "will_renew",
+   "name_servers",
+   "registrant",
+   "can_toggle_renew"
+  ],
+  "EditDomainWillRenewRequest": [
+   "will_renew"
+  ],
+  "EditNameServers": [
+   "domain_name",
+   "name_servers"
+  ],
+  "ExtraField": [
+   "name",
+   "value"
+  ],
+  "FtpConfiguration": [
+   "enabled"
+  ],
+  "GzipConfig": [
+   "enabled"
+  ],
+  "HostHeader": [
+   "name",
+   "enabled"
+  ],
+  "Http2Configuration": [
+   "enabled"
+  ],
+  "LetsEncryptConfig": [
+   "enabled"
+  ],
+  "LinuxHosting": [
+   "domain_name",
+   "servicepack_id"
+  ],
+  "LinuxHostingDetail": [
+   "domain_name",
+   "servicepack_id",
+   "max_webspace_size",
+   "max_size",
+   "webspace_usage",
+   "actual_size",
+   "ip",
+   "ip_type",
+   "ftp_enabled",
+   "ftp_username",
+   "ssh_host",
+   "ssh_username",
+   "php_version",
+   "sites",
+   "mysql_database_names"
+  ],
+  "LinuxSite": [
+   "name",
+   "path",
+   "host_headers",
+   "ssl_enabled",
+   "https_redirect_enabled",
+   "http2_enabled"
+  ],
+  "MailZone": [
+   "name",
+   "enabled",
+   "available_accounts",
+   "aliases",
+   "anti_spam",
+   "catch_all",
+   "smtp_domains"
+  ],
+  "MailZoneAccount": [
+   "account_id",
+   "size"
+  ],
+  "Mailbox": [
+   "name",
+   "max_size",
+   "actual_size"
+  ],
+  "MailboxDetail": [
+   "name",
+   "login",
+   "max_size",
+   "actual_size",
+   "auto_reply",
+   "auto_forward"
+  ],
+  "MySqlDatabase": [
+   "name",
+   "hostname",
+   "user_count",
+   "max_size",
+   "actual_size",
+   "account_id"
+  ],
+  "MySqlUser": [
+   "name",
+   "rights",
+   "enabled"
+  ],
+  "NameServer": [
+   "name",
+   "ip"
+  ],
+  "PhpVersion": [
+   "version"
+  ],
+  "ProvisioningJobCompletion": [
+   "id",
+   "resource_links"
+  ],
+  "ProvisioningJobInfo": [
+   "id",
+   "status",
+   "completion"
+  ],
+  "RegisterDomain": [
+   "domain_name",
+   "name_servers",
+   "registrant"
+  ],
+  "Registrant": [
+   "first_name",
+   "last_name",
+   "address",
+   "postal_code",
+   "city",
+   "country_code",
+   "email",
+   "fax",
+   "phone",
+   "language_code",
+   "company_name",
+   "enterprise_number"
+  ],
+  "RegistrantInput": [
+   "first_name",
+   "last_name",
+   "address",
+   "postal_code",
+   "city",
+   "country_code",
+   "email",
+   "fax",
+   "phone",
+   "language_code",
+   "company_name",
+   "enterprise_number",
+   "extra_fields"
+  ],
+  "ScheduledTask": [
+   "id",
+   "enabled",
+   "cron_expression",
+   "script_location"
+  ],
+  "Servicepack": [
+   "id",
+   "name"
+  ],
+  "SiteBinding": [
+   "protocol",
+   "host_name",
+   "ip_address",
+   "port",
+   "cert_thumbprint",
+   "ssl_enabled"
+  ],
+  "SmtpDomain": [
+   "hostname",
+   "enabled"
+  ],
+  "SshConfiguration": [
+   "enabled"
+  ],
+  "SshKey": [
+   "fingerprint",
+   "public_key"
+  ],
+  "SshKeyDetail": [
+   "fingerprint",
+   "public_key",
+   "linux_hostings"
+  ],
+  "SslCertificate": [
+   "sha1_fingerprint",
+   "common_name",
+   "expires_after",
+   "validation_level",
+   "type"
+  ],
+  "SslCertificateDetail": [
+   "sha1_fingerprint",
+   "common_name",
+   "expires_after",
+   "validation_level",
+   "type",
+   "subject_alt_names"
+  ],
+  "SslCertificateRequest": [
+   "id",
+   "certificate_type",
+   "validation_level",
+   "vendor",
+   "common_name",
+   "order_code"
+  ],
+  "SslCertificateRequestDetail": [
+   "id",
+   "certificate_type",
+   "validation_level",
+   "vendor",
+   "common_name",
+   "order_code",
+   "subject_alt_names",
+   "validations",
+   "provider_portal_url"
+  ],
+  "SslCertificateRequestValidation": [
+   "dns_name",
+   "type",
+   "auto_validated",
+   "email_addresses",
+   "cname_validation_name",
+   "cname_validation_content",
+   "file_validation_url_http",
+   "file_validation_url_https",
+   "file_validation_content"
+  ],
+  "SslSubjectAltName": [
+   "type",
+   "value"
+  ],
+  "TransferDomain": [
+   "domain_name",
+   "auth_code",
+   "name_servers",
+   "registrant"
+  ],
+  "UpdateAliasRequest": [
+   "destinations"
+  ],
+  "UpdateAntiSpamRequest": [
+   "type"
+  ],
+  "UpdateMailboxPasswordRequest": [
+   "password"
+  ],
+  "UpdatePhpAPcuRequest": [
+   "apcu_size",
+   "enabled"
+  ],
+  "UpdatePhpMemoryLimitRequest": [
+   "memory_limit"
+  ],
+  "UpdateSmtpDomainRequest": [
+   "enabled"
+  ],
+  "UpdateUserPasswordRequest": [
+   "password"
+  ],
+  "UpdateUserStatusRequest": [
+   "enabled"
+  ],
+  "ValidationErrorMessage": [
+   "error_code",
+   "error_text"
+  ],
+  "WindowsHosting": [
+   "domain_name",
+   "servicepack_id"
+  ],
+  "WindowsHostingDetail": [
+   "domain_name",
+   "servicepack_id",
+   "max_size",
+   "actual_size",
+   "ip",
+   "ip_type",
+   "ftp_username",
+   "application_pool",
+   "sites",
+   "mssql_database_names"
+  ],
+  "WindowsSite": [
+   "name",
+   "path",
+   "bindings"
+  ]
+ }
+}

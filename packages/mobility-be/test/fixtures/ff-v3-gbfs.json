@@ -1,0 +1,21 @@
+{
+ "last_updated": "2026-12-24T09:04:02Z",
+ "ttl": 0,
+ "version": "3.0",
+ "data": {
+  "feeds": [
+   {
+    "name": "system_information",
+    "url": "https://mds.bolt.eu/gbfs/3/336/system_information"
+   },
+   {
+    "name": "vehicle_status",
+    "url": "https://mds.bolt.eu/gbfs/3/336/vehicle_status"
+   },
+   {
+    "name": "vehicle_types",
+    "url": "https://mds.bolt.eu/gbfs/3/336/vehicle_types"
+   }
+  ]
+ }
+}

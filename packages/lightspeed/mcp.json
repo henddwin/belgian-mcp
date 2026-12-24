@@ -1,0 +1,103 @@
+{
+  "slug": "lightspeed",
+  "name": "Lightspeed Restaurant (K-Series)",
+  "category": "Restaurant POS",
+  "site": "https://www.lightspeedhq.com/be/",
+  "status": "server",
+  "package": "@belgian-mcp/lightspeed",
+  "auth": "OAuth2 authorization code (API client issued by Lightspeed on request as a paid add-on; single-use refresh tokens)",
+  "summary": "Read daily and period turnover with VAT per rate, accounting groups and payment methods, receipts, best sellers, card fees, items and staff shifts from a Lightspeed Restaurant K-Series POS; optionally create or update items.",
+  "docs": "https://api-portal.lsk.lightspeed.app/",
+  "tools": [
+    {
+      "name": "lightspeed_list_businesses",
+      "summary": "Businesses and business locations (restaurants) the login can see. Use first to check the connection.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_get_day_summary",
+      "summary": "One business day: turnover incl./excl. VAT, VAT per rate, per accounting group, per payment method, tips, covers.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_get_sales_summary",
+      "summary": "A period (up to 62 days): totals per day plus VAT, accounting group and payment method breakdown for the whole period.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_top_items",
+      "summary": "Best sellers of a day or period: quantity and turnover per item.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_sales",
+      "summary": "Receipts (accounts) of one business day or a time range, with totals and payments; optionally the lines.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_get_sale",
+      "summary": "One receipt with all lines, VAT and payments, by receipt or account id on a business day, or by external reference.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_get_aggregated_sales",
+      "summary": "Lightspeed's own aggregation of sales by staff, device, tag, accounting group or statistic group.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_tax_rates",
+      "summary": "VAT rates configured at a location: code, name, multiplier, included or not, accounting reference.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_payment_methods",
+      "summary": "Payment methods of a location (cash, Bancontact, cards, vouchers) with code and accounting reference.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_accounting_groups",
+      "summary": "Accounting groups of a location (Food, Drinks, ...) with id, code and statistic group.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_payment_fees",
+      "summary": "Lightspeed Payments transactions with processing, interchange and scheme fees and surcharges.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_aborted_orders",
+      "summary": "Orders where all items were removed before sending, on one business day (beta endpoint).",
+      "write": false
+    },
+    {
+      "name": "lightspeed_search_items",
+      "summary": "Items (products) of a location by name, SKU, accounting group or ids, with prices and cost price.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_get_item",
+      "summary": "One item with prices, cost price, barcodes, accounting group and stock unit.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_shifts",
+      "summary": "Staff shifts with clock-in and clock-out times, hours worked and declared cash tips.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_list_staff",
+      "summary": "POS users (staff) of a location: id, name, active, groups.",
+      "write": false
+    },
+    {
+      "name": "lightspeed_create_item",
+      "summary": "Create an item (product) at a location.",
+      "write": true
+    },
+    {
+      "name": "lightspeed_update_item",
+      "summary": "Update an item: name, price, cost price, accounting group, SKU, active.",
+      "write": true
+    }
+  ]
+}

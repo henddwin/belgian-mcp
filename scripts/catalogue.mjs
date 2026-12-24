@@ -11,10 +11,12 @@ const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 const servers = fs.readdirSync(path.join(ROOT, "packages"))
   .filter((d) => fs.existsSync(path.join(ROOT, "packages", d, "mcp.json")))
   .map((d) => ({ ...read(path.join(ROOT, "packages", d, "mcp.json")), status: "server", path: `packages/${d}` }));
-const guides = fs.existsSync(path.join(ROOT, "guides"))
+const allGuides = fs.existsSync(path.join(ROOT, "guides"))
   ? fs.readdirSync(path.join(ROOT, "guides")).filter((f) => f.endsWith(".json"))
       .map((f) => ({ ...read(path.join(ROOT, "guides", f)), status: "guide", path: `guides/${f.replace(/\.json$/, ".md")}` }))
   : [];
+// a guide whose software now has a server is superseded by it (the guide file stays as background reading)
+const guides = allGuides.filter((g) => !servers.some((s) => s.slug === g.slug));
 const order = ["yuki", "teamleader", "douano"];
 servers.sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
 const all = [...servers, ...guides];

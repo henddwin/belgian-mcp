@@ -1,0 +1,128 @@
+{
+  "slug": "ponto",
+  "name": "Ponto (Isabel Group)",
+  "category": "Bank data (PSD2)",
+  "site": "https://myponto.com",
+  "status": "server",
+  "package": "@belgian-mcp/ponto",
+  "auth": "OAuth2 client credentials of a Ponto custom integration (client id and secret from the Ponto dashboard; 30-minute access tokens)",
+  "summary": "Read the balances and transactions of a Belgian organisation's bank accounts through Ponto, find payments by structured communication, counterpart or amount, summarise cash flow, and check bank authorizations; optionally prepare payments that a person then signs in Ponto.",
+  "docs": "https://documentation.myponto.com/api",
+  "tools": [
+    {
+      "name": "ponto_list_accounts",
+      "summary": "All bank accounts of the integration with current and available balance, bank, last synchronization and totals per currency.",
+      "write": false
+    },
+    {
+      "name": "ponto_get_account",
+      "summary": "One bank account with every field Ponto has: balances and their reference dates, authorization dates, last synchronization.",
+      "write": false
+    },
+    {
+      "name": "ponto_list_account_issues",
+      "summary": "Accounts that need attention: bank authorization expired or expiring, failed synchronization, stale data, read-only or deprecated.",
+      "write": false
+    },
+    {
+      "name": "ponto_list_transactions",
+      "summary": "Booked transactions of one account, newest first, filtered by date, direction, amount, text, counterpart IBAN or structured communication.",
+      "write": false
+    },
+    {
+      "name": "ponto_search_transactions",
+      "summary": "Search booked transactions across all accounts (or a chosen set) by text, counterpart IBAN, structured communication, amount or date.",
+      "write": false
+    },
+    {
+      "name": "ponto_get_transaction",
+      "summary": "One booked transaction with all bank fields (codes, mandate, creditor id, fee, digest).",
+      "write": false
+    },
+    {
+      "name": "ponto_summarize_cash_flow",
+      "summary": "Money in, money out and net per period (day, week or month) and per currency, with the largest counterparts.",
+      "write": false
+    },
+    {
+      "name": "ponto_list_pending_transactions",
+      "summary": "Transactions the bank has not finished processing yet (they already affect the available balance).",
+      "write": false
+    },
+    {
+      "name": "ponto_list_financial_institutions",
+      "summary": "Banks Ponto can connect to, with country, BIC and whether single, bulk and future-dated payments are supported.",
+      "write": false
+    },
+    {
+      "name": "ponto_get_financial_institution",
+      "summary": "One bank with all capabilities, accepted payment product types, maintenance window and time zone.",
+      "write": false
+    },
+    {
+      "name": "ponto_get_synchronization",
+      "summary": "Status of one synchronization with the bank: pending, running, success or error, with the bank's errors.",
+      "write": false
+    },
+    {
+      "name": "ponto_list_synchronization_updates",
+      "summary": "Transactions that were added or changed by one synchronization.",
+      "write": false
+    },
+    {
+      "name": "ponto_get_integration_scope",
+      "summary": "Which services the integration may use: account information (ai) and payment initiation (pi).",
+      "write": false
+    },
+    {
+      "name": "ponto_get_payment",
+      "summary": "Status and details of one single payment created through Ponto.",
+      "write": false
+    },
+    {
+      "name": "ponto_get_bulk_payment",
+      "summary": "Status and details of one bulk payment (batch) created through Ponto.",
+      "write": false
+    },
+    {
+      "name": "ponto_get_payment_request",
+      "summary": "One payment request (a link someone else pays): amount, signing link, whether and when it was paid.",
+      "write": false
+    },
+    {
+      "name": "ponto_start_synchronization",
+      "summary": "Ask the bank for fresh balances or transactions of one account. Needs the present user's real IP address.",
+      "write": true
+    },
+    {
+      "name": "ponto_create_payment",
+      "summary": "Money movement: prepare one SEPA credit transfer from an account. It stays unsigned until a person signs it in Ponto.",
+      "write": true
+    },
+    {
+      "name": "ponto_create_bulk_payment",
+      "summary": "Money movement: prepare a batch of up to 1000 SEPA credit transfers from one account. Unsigned until a person signs it in Ponto.",
+      "write": true
+    },
+    {
+      "name": "ponto_delete_payment",
+      "summary": "Delete a single payment that was created through Ponto.",
+      "write": true
+    },
+    {
+      "name": "ponto_delete_bulk_payment",
+      "summary": "Delete a bulk payment that was created through Ponto.",
+      "write": true
+    },
+    {
+      "name": "ponto_create_payment_request",
+      "summary": "Create a payment request: a link that lets someone else pay an amount into one of your accounts.",
+      "write": true
+    },
+    {
+      "name": "ponto_delete_payment_request",
+      "summary": "Delete a payment request so its link can no longer be paid.",
+      "write": true
+    }
+  ]
+}

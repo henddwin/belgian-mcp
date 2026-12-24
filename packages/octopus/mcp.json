@@ -1,0 +1,32 @@
+{
+  "slug": "octopus",
+  "name": "Octopus",
+  "category": "Accounting",
+  "site": "https://www.octopus.be",
+  "status": "server",
+  "auth": "Software house ID (from Octopus support) + Octopus user name and password; 10-minute tokens",
+  "summary": "Read an Octopus bookkeeping dossier: bookyears, journals, chart of accounts, customers and suppliers, open receivables and payables with aging, account history, bookings and reminders; optionally create relations and book purchase and sales documents.",
+  "tools": [
+    { "name": "octopus_list_dossiers", "summary": "The dossiers (companies) the login can open. Use first to test the connection.", "write": false },
+    { "name": "octopus_list_bookyears", "summary": "Bookyears with dates, closed flag and numbered periods.", "write": false },
+    { "name": "octopus_list_journals", "summary": "Journals of a bookyear: key, type, name, last document number.", "write": false },
+    { "name": "octopus_list_accounts", "summary": "Chart of accounts of a bookyear, filterable by number prefix or text.", "write": false },
+    { "name": "octopus_list_account_balances", "summary": "Amount per ledger account and period, optionally only those changed since a moment.", "write": false },
+    { "name": "octopus_list_vat_codes", "summary": "VAT codes with kind, percentage and default sales account.", "write": false },
+    { "name": "octopus_list_cost_centres", "summary": "Cost centres with name and closed flag.", "write": false },
+    { "name": "octopus_search_relations", "summary": "Find customers and suppliers by name, VAT number or ID.", "write": false },
+    { "name": "octopus_list_relations", "summary": "All active relations, optionally only clients or suppliers.", "write": false },
+    { "name": "octopus_list_open_receivables", "summary": "Unpaid customer documents with total, aging buckets and largest relations.", "write": false },
+    { "name": "octopus_list_open_payables", "summary": "Unpaid supplier documents with total, aging buckets and largest relations.", "write": false },
+    { "name": "octopus_list_customer_history", "summary": "Every booking on one customer's account in a period range, with totals.", "write": false },
+    { "name": "octopus_list_supplier_history", "summary": "Every booking on one supplier's account in a period range, with totals.", "write": false },
+    { "name": "octopus_list_account_history", "summary": "Every booking on one ledger account in a period range, with totals.", "write": false },
+    { "name": "octopus_get_booking", "summary": "One booked document with all its lines.", "write": false },
+    { "name": "octopus_list_modified_bookings", "summary": "Booking lines created or changed since a moment, per bookyear and journal type.", "write": false },
+    { "name": "octopus_get_journal_balance", "summary": "Balance of one financial journal (bank or cash) in a bookyear.", "write": false },
+    { "name": "octopus_list_unbalanced_invoices", "summary": "Invoices not yet matched with a payment, with relation names.", "write": false },
+    { "name": "octopus_list_reminders", "summary": "Reminder information per relation: overdue invoices and reminders already made.", "write": false },
+    { "name": "octopus_upsert_relation", "summary": "Create a customer or supplier, or update an existing one.", "write": true },
+    { "name": "octopus_create_booking", "summary": "Book one purchase or sales document with its ledger lines.", "write": true }
+  ]
+}

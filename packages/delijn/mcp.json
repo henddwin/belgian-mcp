@@ -1,0 +1,31 @@
+{
+  "slug": "delijn",
+  "name": "De Lijn",
+  "category": "Public transport",
+  "site": "https://data.delijn.be",
+  "status": "server",
+  "auth": "API key (Ocp-Apim-Subscription-Key, free self-service subscription)",
+  "summary": "Read De Lijn open data for Flemish buses and trams: find stops and lines, real-time departures, timetables, trips, detours, disruptions and traveller messages.",
+  "tools": [
+    { "name": "delijn_search_stops", "summary": "Find stops by name or place; returns the entity and stop numbers the other tools need.", "write": false },
+    { "name": "delijn_search_lines", "summary": "Find line directions by public number or description, with destination and colours.", "write": false },
+    { "name": "delijn_find_stops_nearby", "summary": "Stops within a radius of a coordinate, with distance in metres.", "write": false },
+    { "name": "delijn_get_stop", "summary": "One stop with its details and every line direction that serves it.", "write": false },
+    { "name": "delijn_get_stop_departures", "summary": "Next real-time departures at a stop with delay, cancellation and notes.", "write": false },
+    { "name": "delijn_get_stop_timetable", "summary": "Scheduled passages at a stop on a day, filterable by line and time window.", "write": false },
+    { "name": "delijn_list_stop_disruptions", "summary": "Planned detours and unplanned disruptions affecting one stop on a day.", "write": false },
+    { "name": "delijn_get_line", "summary": "One line with vehicle type, service type, validity and its directions.", "write": false },
+    { "name": "delijn_list_line_stops", "summary": "The stops of one line direction.", "write": false },
+    { "name": "delijn_get_line_timetable", "summary": "Planned trips of a line direction on a day, optionally the time at one stop.", "write": false },
+    { "name": "delijn_get_line_realtime", "summary": "Trips running now on a line direction with expected times, delays and vehicle numbers.", "write": false },
+    { "name": "delijn_get_trip", "summary": "One trip with every stop passage, scheduled and expected.", "write": false },
+    { "name": "delijn_list_line_disruptions", "summary": "Detours and disruptions on one line direction on a day.", "write": false },
+    { "name": "delijn_list_detours", "summary": "All detours across the network for a period of at most a month, filterable by text or line.", "write": false },
+    { "name": "delijn_list_messages", "summary": "Traveller messages per language for the network, one stop or one line direction.", "write": false },
+    { "name": "delijn_list_lines", "summary": "Lines of De Lijn, one entity or one municipality, filterable by text and vehicle type.", "write": false },
+    { "name": "delijn_list_entities", "summary": "De Lijn's entities (regional units) whose number is part of every stop and line key.", "write": false },
+    { "name": "delijn_list_municipalities", "summary": "Municipalities with De Lijn's own municipality number.", "write": false },
+    { "name": "delijn_list_municipality_stops", "summary": "Stops in one municipality, optionally only accessible ones.", "write": false },
+    { "name": "delijn_list_transport_regions", "summary": "Flemish transport regions (vervoerregio's) with code and name.", "write": false }
+  ]
+}

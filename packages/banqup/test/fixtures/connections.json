@@ -1,0 +1,110 @@
+{
+  "connections": [
+    {
+      "type": "business",
+      "id": "0ca2797b-6365-4bf2-a490-247075e3cede",
+      "globalIdentifiers": {
+        "fr:siret": "12345678901234",
+        "nl:kvk": "87654321",
+        "be:vat": "123456789",
+        "global:email": [
+          "john@example.com"
+        ],
+        "global:phoneNumber": [
+          "+1234567890"
+        ]
+      },
+      "assignedAccountId": "Local123",
+      "alias": "Sample Connection",
+      "connectionStatus": "CONNECTED",
+      "relationTypes": [
+        "SUPPLIER"
+      ],
+      "addresses": {
+        "main": {
+          "addressType": "BIZZ",
+          "streetName": "Nitzsche Lodge",
+          "buildingNumber": "80728",
+          "postCode": "3110",
+          "townName": "Fernandahaven",
+          "country": "BE"
+        }
+      },
+      "tags": [
+        "tag1",
+        "tag2"
+      ],
+      "active": true,
+      "metadata": {
+        "channels": {
+          "main": "delivery_on_platform",
+          "secondary": "email"
+        },
+        "department": "Accounting",
+        "logo": "https://somelinks.com/logo.jpg",
+        "website": "https://mycompanywebsite.com",
+        "notes": "some notes",
+        "industry": "Agriculture, Forestry And Fishing"
+      },
+      "spaceUrl": "https://entity.store/entitystore/v1/directory/entities/entity_1/spaces/space_1",
+      "createdAt": "2024-01-02 07:27:51 +0000",
+      "legalName": "Sample Business",
+      "tradeName": "Trade Business",
+      "businessType": "ENTERPRISE"
+    },
+    {
+      "type": "person",
+      "id": "12345678-90ab-cdef-1234-567890abcdef",
+      "globalIdentifiers": {
+        "fr:siret": "12345678901234",
+        "nl:kvk": "87654321",
+        "be:vat": "123456789",
+        "global:email": [
+          "john@example.com"
+        ],
+        "global:phoneNumber": [
+          "+1234567890"
+        ]
+      },
+      "assignedAccountId": "001",
+      "alias": "Sample Person",
+      "connectionStatus": "CONNECTED",
+      "relationTypes": [
+        "CUSTOMER"
+      ],
+      "addresses": {
+        "main": {
+          "streetName": "Milo Crossroad",
+          "house": "7850",
+          "postalCode": "3100",
+          "city": "Kubhaven",
+          "country": "Belgium",
+          "countryCode": "BE"
+        }
+      },
+      "tags": [
+        "tag3",
+        "tag4"
+      ],
+      "active": false,
+      "metadata": {
+        "channels": {
+          "main": "delivery_on_platform",
+          "secondary": "email"
+        },
+        "department": "Accounting",
+        "logo": "https://somelinks.com/logo.jpg",
+        "website": "https://mycompanywebsite.com",
+        "notes": "some notes",
+        "industry": "Agriculture, Forestry And Fishing"
+      },
+      "spaceUrl": "https://entity.store/entitystore/v1/directory/entities/entity_1/spaces/space_1",
+      "createdAt": "2024-01-02 07:27:51 +0000",
+      "firstName": "John",
+      "lastName": "Doe"
+    }
+  ],
+  "totalElements": 1,
+  "currentPage": 0,
+  "pageSize": 20
+}

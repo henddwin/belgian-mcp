@@ -1,0 +1,4 @@
+{
+ "message": "Syntax error in expert query at line 1, col 28: extraneous input '<EOF>' expecting {AND, OR, NOT, SORT, BY, DESC, IN, PHRASE, TERM, WILDCARD_TERM, ')'}",
+ "error": { "type": "QUERY_SYNTAX_ERROR", "location": { "beginColumn": 28, "beginLine": 1, "endColumn": 28, "endLine": 1 } }
+}

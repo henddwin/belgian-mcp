@@ -1,0 +1,32 @@
+{
+ "relationIdentificationServiceData": {
+  "relationKey": {
+   "id": 4
+  },
+  "externalRelationId": 0
+ },
+ "name": "Nieuwe Klant BV",
+ "firstName": "",
+ "client": true,
+ "supplier": false,
+ "defaultBookingAccountClient": 700000,
+ "defaultBookingAccountSupplier": 604000,
+ "streetAndNr": "Teststraat 4",
+ "postalCode": "9000",
+ "city": "Leuven",
+ "country": "BE",
+ "telephone": "",
+ "email": "boekhouding@relatie4.example",
+ "ibanAccountNr": "BE68539007547034",
+ "bicCode": "GKCCBEBB",
+ "contactPerson": "",
+ "currencyCode": "EUR",
+ "remarks": "",
+ "vatNr": "BE0222.333.444",
+ "vatType": 1,
+ "expirationType": 2,
+ "expirationDays": 30,
+ "active": true,
+ "invoiceDeliveryMethod": 3,
+ "participantId": "0208:0222333444"
+}

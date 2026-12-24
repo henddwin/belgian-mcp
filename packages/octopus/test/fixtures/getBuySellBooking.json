@@ -1,0 +1,31 @@
+{
+ "bookyearKey": {
+  "id": 2026
+ },
+ "journalKey": "V1",
+ "documentSequenceNr": 340,
+ "relationIdentificationServiceData": {
+  "relationKey": {
+   "id": 1
+  },
+  "externalRelationId": 5001
+ },
+ "bookyearPeriodeNr": 11,
+ "documentDate": "2026-11-20",
+ "expiryDate": "2026-12-20",
+ "comment": "",
+ "reference": "",
+ "amount": 605.0,
+ "currencyCode": "EUR",
+ "exchangeRate": 1.0,
+ "bookingLines": [
+  {
+   "accountKey": 700000,
+   "baseAmount": 500.0,
+   "vatCodeKey": "21",
+   "vatAmount": 105.0,
+   "comment": "Levering november"
+  }
+ ],
+ "paymentMethod": 1
+}

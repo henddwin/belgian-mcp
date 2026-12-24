@@ -1,0 +1,10 @@
+{
+  "_comment": "Synthetic, shaped like PagedModelEntityModelSoftSkill in the OpenAPI file. Codes 7 and 50 are the examples VDAB gives for soft skills.",
+  "_embedded": {
+    "softSkillList": [
+      { "id": "00000000-0000-4000-8000-000000000007", "code": "7", "title": { "nl": "Samenwerken om tot een gezamenlijk resultaat te komen", "fr": null }, "description": { "nl": "Synthetische omschrijving" }, "_links": { "self": { "href": "https://example.test/softskills/7" } } },
+      { "id": "00000000-0000-4000-8000-000000000050", "code": "50", "title": { "nl": "Ontleden van een probleem en aanvullende informatie zoeken" }, "_links": {} }
+    ]
+  },
+  "page": { "size": 2, "totalElements": 40, "totalPages": 20, "number": 0 }
+}

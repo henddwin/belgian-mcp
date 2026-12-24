@@ -1,0 +1,167 @@
+[
+ {
+  "id": "00000000-0000-4000-8000-000000000001",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-01",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "New Year's Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000002",
+  "startDate": "2027-03-28",
+  "endDate": "2027-03-28",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Easter"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000003",
+  "startDate": "2027-03-29",
+  "endDate": "2027-03-29",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Easter Monday"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000004",
+  "startDate": "2027-05-01",
+  "endDate": "2027-05-01",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Labour Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000005",
+  "startDate": "2027-05-06",
+  "endDate": "2027-05-06",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Ascension Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000006",
+  "startDate": "2027-05-16",
+  "endDate": "2027-05-16",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Pentecost"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000008",
+  "startDate": "2027-07-21",
+  "endDate": "2027-07-21",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "National Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000009",
+  "startDate": "2027-08-15",
+  "endDate": "2027-08-15",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Assumption Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000010",
+  "startDate": "2027-11-01",
+  "endDate": "2027-11-01",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "All Saints Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000011",
+  "startDate": "2027-11-11",
+  "endDate": "2027-11-11",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Armistice Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ },
+ {
+  "id": "00000000-0000-4000-8000-000000000012",
+  "startDate": "2027-12-25",
+  "endDate": "2027-12-25",
+  "type": "Public",
+  "name": [
+   {
+    "language": "EN",
+    "text": "Christmas Day"
+   }
+  ],
+  "regionalScope": "National",
+  "temporalScope": "FullDay",
+  "nationwide": true
+ }
+]

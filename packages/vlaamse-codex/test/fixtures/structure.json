@@ -1,0 +1,184 @@
+{
+ "Items": [
+  {
+   "ItemType": "H",
+   "Titel": null,
+   "Items": [
+    {
+     "ItemType": "H",
+     "Titel": null,
+     "Items": [
+      {
+       "ArtikelType": "",
+       "ItemType": "A",
+       "Titel": "1.1.0.0.1.",
+       "Items": [],
+       "Versions": [],
+       "Link": {
+        "Rel": "self",
+        "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/9300001"
+       },
+       "Id": 9300001
+      },
+      {
+       "ArtikelType": "",
+       "ItemType": "A",
+       "Titel": "1.1.0.0.2.",
+       "Items": [],
+       "Versions": [],
+       "Link": {
+        "Rel": "self",
+        "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/9300002"
+       },
+       "Id": 9300002
+      }
+     ],
+     "Versions": [
+      {
+       "StartDatum": "2014-01-01T00:00:00",
+       "EindDatum": null,
+       "StartDatumConditie": "SpecifiedDate",
+       "EindDatumConditie": "SpecifiedDate",
+       "ItemType": "HV",
+       "Titel": "Hoofdstuk 1 Algemene bepalingen\r\n",
+       "Items": null,
+       "Versions": [],
+       "Link": {
+        "Rel": "self",
+        "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstukVersie/9210002"
+       },
+       "Id": 9210002
+      }
+     ],
+     "Link": {
+      "Rel": "self",
+      "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/9200002"
+     },
+     "Id": 9200002
+    }
+   ],
+   "Versions": [
+    {
+     "StartDatum": "2014-01-01T00:00:00",
+     "EindDatum": null,
+     "StartDatumConditie": "SpecifiedDate",
+     "EindDatumConditie": "SpecifiedDate",
+     "ItemType": "HV",
+     "Titel": "TITEL 1 Inleidende bepalingen\r\n",
+     "Items": null,
+     "Versions": [],
+     "Link": {
+      "Rel": "self",
+      "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstukVersie/9210001"
+     },
+     "Id": 9210001
+    }
+   ],
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/9200001"
+   },
+   "Id": 9200001
+  },
+  {
+   "ItemType": "H",
+   "Titel": null,
+   "Items": [
+    {
+     "ItemType": "H",
+     "Titel": null,
+     "Items": [
+      {
+       "ArtikelType": "",
+       "ItemType": "A",
+       "Titel": "2.1.4.0.1.",
+       "Items": [],
+       "Versions": [],
+       "Link": {
+        "Rel": "self",
+        "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/9300003"
+       },
+       "Id": 9300003
+      },
+      {
+       "ArtikelType": "",
+       "ItemType": "A",
+       "Titel": "2.1.4.0.2.",
+       "Items": [],
+       "Versions": [],
+       "Link": {
+        "Rel": "self",
+        "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/9300004"
+       },
+       "Id": 9300004
+      }
+     ],
+     "Versions": [
+      {
+       "StartDatum": "2014-01-01T00:00:00",
+       "EindDatum": "2019-12-31T00:00:00",
+       "StartDatumConditie": "SpecifiedDate",
+       "EindDatumConditie": "SpecifiedDate",
+       "ItemType": "HV",
+       "Titel": "Afdeling 4 Oude tarieven",
+       "Items": null,
+       "Versions": [],
+       "Link": {
+        "Rel": "self",
+        "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstukVersie/9210004"
+       },
+       "Id": 9210004
+      },
+      {
+       "StartDatum": "2020-01-01T00:00:00",
+       "EindDatum": null,
+       "StartDatumConditie": "SpecifiedDate",
+       "EindDatumConditie": "SpecifiedDate",
+       "ItemType": "HV",
+       "Titel": "Afdeling 4 Tarieven",
+       "Items": null,
+       "Versions": [],
+       "Link": {
+        "Rel": "self",
+        "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstukVersie/9210005"
+       },
+       "Id": 9210005
+      }
+     ],
+     "Link": {
+      "Rel": "self",
+      "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/9200004"
+     },
+     "Id": 9200004
+    }
+   ],
+   "Versions": [
+    {
+     "StartDatum": "2014-01-01T00:00:00",
+     "EindDatum": null,
+     "StartDatumConditie": "SpecifiedDate",
+     "EindDatumConditie": "SpecifiedDate",
+     "ItemType": "HV",
+     "Titel": "TITEL 2 Belastingheffing",
+     "Items": null,
+     "Versions": [],
+     "Link": {
+      "Rel": "self",
+      "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstukVersie/9210003"
+     },
+     "Id": 9210003
+    }
+   ],
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/9200003"
+   },
+   "Id": 9200003
+  }
+ ],
+ "Versions": [],
+ "Link": {
+  "Rel": "self",
+  "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000001/Structuur"
+ }
+}

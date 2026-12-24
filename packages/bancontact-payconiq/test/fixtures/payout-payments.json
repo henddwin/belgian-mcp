@@ -1,0 +1,30 @@
+{
+  "size": 2,
+  "totalPages": 1,
+  "totalElements": 2,
+  "number": 0,
+  "payments": [
+    {
+      "paymentId": "5f91483d78a74914bc6f0001",
+      "payoutId": "683241784f1c9078aa33d499",
+      "paymentProfileId": "5c18cbd1296e9a26d3278518",
+      "merchantName": "Voorbeeld Bakkerij",
+      "paymentChannel": "INSTORE",
+      "currency": "EUR",
+      "amount": 1250,
+      "reference": "19848995",
+      "description": "5 coke.",
+      "transactionDate": "2026-12-14T09:15:40.000Z"
+    },
+    {
+      "paymentId": "5f91483d78a74914bc6f0002",
+      "payoutId": "683241784f1c9078aa33d499",
+      "paymentProfileId": "5c18cbd1296e9a26d3278518",
+      "merchantName": "Voorbeeld Bakkerij",
+      "paymentChannel": "INSTORE",
+      "currency": "EUR",
+      "amount": 850,
+      "transactionDate": "2026-12-14T15:02:11.000Z"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "0ca2797b-6365-4bf2-a490-247075e3cede",
+  "spaceId": "56079d21-a756-49fb-9286-9859c354aa69",
+  "description": "Sample Document",
+  "source": "Sample Source",
+  "folder": "PURCHASES",
+  "status": {
+    "pay": "FULLY_PAID"
+  },
+  "category": "INVOICE",
+  "metadata": {
+    "$schema": "https://btx.unifiedpost.com/btx/datastore/document/document_metadata/v1/document-metadata-schema.json",
+    "documentNumber": "ABC002",
+    "issueDate": "2024-01-31",
+    "invoiceType": "380",
+    "currencyCode": "EUR",
+    "dueDate": "2024-03-30",
+    "buyerReference": "CUST-001",
+    "contractReference": "CONTRACT001",
+    "purchaseOrderReference": "PO123",
+    "paymentTerms": "Net 60",
+    "notes": [
+      {
+        "code": "AAA",
+        "text": "Goods item description"
+      }
+    ],
+    "invoiceReferences": [
+      {
+        "invoiceReference": "ABC002",
+        "issueDate": "2024-01-14",
+        "invoiceType": "380"
+      }
+    ],
+    "supplier": {
+      "legalName": "Monte Carlo Ltd",
+      "tradingName": "Monte Carlo Ltd",
+      "address": {
+        "streetName": "Rue des Fleurs",
+        "buildingNumber": "22BIS",
+        "floor": "Zone industrielle de la Ballastrierre Ouest",
+        "postBox": "BP 40122",
+        "department": "Service achat",
+        "city": "LIBOURNE CEDEX",
+        "postalCode": "33506",
+        "countryCode": "FR"
+      },
+      "globalIdentifiers": {
+        "fr:siren": "349718288",
+        "fr:siret": "34971828812345",
+        "fr:vat": "FR63349718288",
+        "global:email": [
+          "montecarloltd@example.com"
+        ],
+        "global:phoneNumber": [
+          "+1234567890"
+        ]
+      }
+    },
+    "customer": {
+      "legalName": "Unifiedpost Group",
+      "tradingName": "?????????",
+      "address": {
+        "streetName": "Bloemendalelaan",
+        "buildingNumber": "62/3",
+        "buildingName": "Building West",
+        "floor": "4",
+        "room": "47",
+        "city": "Maldegem",
+        "postalCode": "9990",
+        "countryCode": "BE"
+      },
+      "globalIdentifiers": {
+        "be:vat": "BE0412887923",
+        "global:email": [
+          "john@example.com"
+        ],
+        "global:phoneNumber": [
+          "+1234567890"
+        ]
+      }
+    },
+    "delivery": {
+      "deliveryDate": "2024-01-31"
+    },
+    "prepaid": {
+      "paymentDate": "2024-08-15",
+      "code": "55",
+      "text": "Advance payment for order #12345",
+      "paymentReference": {
+        "value": "Prepaid invoice ABC002",
+        "type": "UNSTRUCTURED"
+      }
+    },
+    "paymentMeans": [
+      {
+        "code": "42",
+        "text": "PPayment to bank account, Belgian structured reference",
+        "paymentReference": {
+          "value": "001/4037/32870",
+          "type": "STRUCTURED",
+          "scheme": "OGM_VCS"
+        },
+        "paymentAccount": {
+          "identifier": "FR3330002005500000157841Z25",
+          "scheme": "IBAN",
+          "country": "FR",
+          "currency": "EUR",
+          "bank": {
+            "identifier": "CRLYFRPP",
+            "scheme": "BIC"
+          }
+        },
+        "paymentLink": "https://tx.pay-nxt.com/payment-items/807594ae-...-166eca6e81a7",
+        "paymentMandate": {
+          "identifier": "MANDATE-2026-00045",
+          "payerFinancialAccount": {
+            "identifier": "FR7630006000011234567890189"
+          }
+        }
+      }
+    ],
+    "allowances": [
+      {
+        "netAmount": "150",
+        "baseAmount": "1000",
+        "percentage": "15",
+        "vatCategory": "S",
+        "vatPercentage": "10",
+        "description": "Discount",
+        "reasonCode": "95"
+      }
+    ],
+    "charges": [
+      {
+        "netAmount": "200",
+        "baseAmount": "1000",
+        "percentage": "20",
+        "vatCategory": "S",
+        "vatPercentage": "10",
+        "description": "Advertising",
+        "reasonCode": "AA"
+      }
+    ],
+    "documentTotals": {
+      "netAmount": "1000",
+      "vatAmount": "100",
+      "grossAmount": "1100",
+      "prepaidAmount": "500",
+      "roundingDifference": "1100",
+      "payableAmount": "600",
+      "linesNetAmount": "900",
+      "allowancesNetAmount": "100",
+      "chargesNetAmount": "200"
+    },
+    "vatDetails": [
+      {
+        "vatCategory": "S",
+        "vatPercentage": "10",
+        "netAmount": "1000",
+        "vatAmount": "100",
+        "exemptionReason": "Medical supplies are exempt from VAT",
+        "exemptionReasonCode": "VATEX-EU-79-C"
+      }
+    ],
+    "uploadId": "123456789",
+    "vatChargeableMethod": "payment_date",
+    "vatAlreadyDeclared": true,
+    "processControl": {
+      "businessProcess": "goods"
+    },
+    "profileId": "urn:fdc:peppol.eu:2017:poacc:billing:01:1.0"
+  },
+  "tags": [
+    "new"
+  ],
+  "tasks": [
+    {
+      "extensionName": "com.unifiedpost.btx.data:approve",
+      "status": "approve"
+    }
+  ],
+  "connections": [
+    {
+      "id": "00000001-0000-0000-0000-000000000001",
+      "relationType": "SUPPLIER"
+    },
+    {
+      "id": "00000001-0000-0000-0000-000000000002",
+      "relationType": "CUSTOMER",
+      "displayName": "ABC Company"
+    }
+  ],
+  "retentionTime": "2023-10-04 14:20:31 +0000",
+  "rawLines": {
+    "5": {
+      "unit": {
+        "confidence": 0.99,
+        "value": "stuks",
+        "coordinates": {}
+      }
+    }
+  },
+  "rawData": {
+    "invoiceDate": {
+      "confidence": 0.99,
+      "value": "2024-01-01",
+      "coordinates": {}
+    },
+    "vatDetails": [
+      {
+        "vatCode": {
+          "confidence": 0.99,
+          "value": "ABC",
+          "coordinates": {}
+        }
+      }
+    ]
+  },
+  "processingData": {
+    "spaceExtensions": {
+      "com.unifiedpost.btx.connectors": {
+        "peppol": {
+          "sbdhInstanceIdentifiers": [
+            "12345_118e3040-51d2-11e3-8f96-0800200c9a66"
+          ]
+        }
+      }
+    }
+  },
+  "validationData": {
+    "spaceExtensions": {
+      "com.unifiedpost.btx.connectors.validator": {
+        "dataExtraction": {
+          "status": "COMPLETED",
+          "validationId": "00000001-0000-0000-0000-000000000000",
+          "results": {
+            "ocr.confidence": {
+              "level": "ERROR",
+              "locations": [
+                {
+                  "type": "field",
+                  "path": "dueDate",
+                  "parameters": {
+                    "confidence": 0.75
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "customCategories": {
+    "purchases": [
+      "fuel",
+      "restaurant"
+    ]
+  },
+  "timestamps": {
+    "createdAt": "2025-07-04 14:20:31 +0000",
+    "updatedAt": "2025-07-04 14:20:31 +0000"
+  },
+  "readOnly": false
+}

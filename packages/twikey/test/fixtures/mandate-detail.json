@@ -1,0 +1,28 @@
+{
+  "Mndt": {
+    "MndtId": "MNDT8380",
+    "LclInstrm": "CORE",
+    "Ocrncs": { "SeqTp": "RCUR", "Frqcy": "ADHO", "Drtn": { "FrDt": "2022-09-28" } },
+    "CdtrSchmeId": "BE81ZZZ1234567891",
+    "Cdtr": { "Nm": "Merchant Company", "PstlAdr": { "AdrLine": "Companystreet  51N", "PstCd": "9000", "TwnNm": "Gent", "Ctry": "BE" }, "Id": "BE0123456789", "CtryOfRes": "BE", "CtctDtls": { "EmailAdr": "merchant.email@example.com" } },
+    "Dbtr": { "Nm": "Luke Devon", "PstlAdr": { "AdrLine": "Stationstraat 43", "PstCd": "9051", "TwnNm": "Gent", "Ctry": "BE" }, "CtryOfRes": "BE", "CtctDtls": { "EmailAdr": "debtor@example.com", "Othr": "custNumber001" } },
+    "DbtrAcct": "BE31798258915655",
+    "DbtrAgt": { "FinInstnId": { "BICFI": "GKCCBEBB", "Nm": "BELFIUS BANK" } },
+    "RfrdDoc": "Terms and Conditions",
+    "SplmtryData": [
+      { "Key": "TRACKER", "Value": "rWFq" },
+      { "Key": "MandateName", "Value": "Core Mandate" },
+      { "Key": "TemplateId", "Value": 2223 },
+      { "Key": "amount", "Value": "10" },
+      { "Key": "licenseplate", "Value": "1-AAA-001" },
+      { "Key": "plan", "Value": null },
+      { "Key": "FirstName", "Value": "Luke" },
+      { "Key": "LastName", "Value": "Devon" },
+      { "Key": "Language", "Value": "nl" },
+      { "Key": "SignerMethod#0", "Value": "print" },
+      { "Key": "Signer#0", "Value": "Luke Devon" },
+      { "Key": "SignerPlace#0", "Value": "(Imported)" },
+      { "Key": "SignerDate#0", "Value": "2022-09-28T13:42:14Z" }
+    ]
+  }
+}

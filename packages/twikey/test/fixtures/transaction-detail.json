@@ -1,0 +1,6 @@
+{
+  "Entries": [
+    { "id": 558295, "contractId": 1826643, "mndtId": "MNDT123", "contract": "TC", "amount": 22.0, "admincharge": 5.0, "msg": "Monthly payment", "place": null, "ref": null, "date": "2022-03-09T12:56:29Z", "final": true, "state": "ERROR", "bkerror": "AC04", "bkmsg": "Account closed", "bkdate": "2022-03-09", "lastupdate": "2022-03-09T13:30:01Z", "bkamount": 0, "collection": 16336, "link": "https://company.twikey.com/payment/tr_zwBA7H9N5cxbOIw4g5drv2b", "reqcolldt": "2022-03-11" },
+    { "id": 381563, "contractId": 325638, "mndtId": "MNDT123", "contract": "Algemene voorwaarden", "amount": 10.0, "msg": "Monthly payment", "place": null, "ref": null, "date": "2017-09-16T14:32:05Z", "state": "OPEN", "reqcolldt": "2021-01-11" }
+  ]
+}

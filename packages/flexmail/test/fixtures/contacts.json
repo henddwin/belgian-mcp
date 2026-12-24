@@ -1,0 +1,54 @@
+{
+  "total": 2,
+  "limit": 10,
+  "offset": 0,
+  "_links": {
+    "self": {
+      "href": "/contacts"
+    }
+  },
+  "_embedded": {
+    "item": [
+      {
+        "id": 42,
+        "email": "john@flexmail.be",
+        "first_name": "John",
+        "name": "Doe",
+        "language": "nl",
+        "custom_fields": {
+          "organisation": "Flexmail",
+          "myOtherCustomField": "42"
+        },
+        "open_tracking_consent": "yes",
+        "_links": {
+          "self": {
+            "href": "/contacts/42"
+          },
+          "sources": {
+            "href": "/contacts/42/sources"
+          }
+        }
+      },
+      {
+        "id": 43,
+        "email": "doe@flexmail.be",
+        "first_name": "John",
+        "name": "Doe",
+        "language": "nl",
+        "custom_fields": {
+          "organisation": "Flexmail",
+          "myOtherCustomField": "43"
+        },
+        "open_tracking_consent": "not_set",
+        "_links": {
+          "self": {
+            "href": "/contacts/43"
+          },
+          "sources": {
+            "href": "/contacts/43/sources"
+          }
+        }
+      }
+    ]
+  }
+}

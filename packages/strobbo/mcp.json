@@ -1,0 +1,30 @@
+{
+  "slug": "strobbo",
+  "name": "Strobbo",
+  "category": "Staff planning and time registration",
+  "site": "https://strobbo.com",
+  "status": "server",
+  "auth": "API key (ApiKey header), requested from Strobbo",
+  "summary": "Read a company's Strobbo staff planning: employees, planned and open shifts, clockings, absences, payroll export lines, labour cost and the reporting module; optionally create open shifts and import daily revenue.",
+  "tools": [
+    { "name": "strobbo_check_connection", "summary": "Whether the configured key is accepted, the API host and auth mode. Use first.", "write": false },
+    { "name": "strobbo_list_workspaces", "summary": "The company's locations with id, external number and name.", "write": false },
+    { "name": "strobbo_list_statutes", "summary": "Employee statutes (set per company, e.g. Student) with contract type and default hours.", "write": false },
+    { "name": "strobbo_list_employees", "summary": "Employees as compact rows, filterable by text, workspace, active and changed since.", "write": false },
+    { "name": "strobbo_get_employee", "summary": "Full record of one employee; sensitive identifiers hidden by default.", "write": false },
+    { "name": "strobbo_list_employments", "summary": "Timeline of one employee's effective agreements in a period.", "write": false },
+    { "name": "strobbo_list_planning", "summary": "Planned shifts in a period with planned hours per day and per employee.", "write": false },
+    { "name": "strobbo_list_open_shifts", "summary": "Shifts that still need people, with required and remaining amount and status.", "write": false },
+    { "name": "strobbo_get_staffing_report", "summary": "Requested versus actual people planned per 15, 30 or 60 minutes.", "write": false },
+    { "name": "strobbo_list_time_registrations", "summary": "Clockings in a period with worked hours, open and unvalidated counts.", "write": false },
+    { "name": "strobbo_get_worked_hours_totals", "summary": "Total clocked hours grouped by paygrade, statute and user group.", "write": false },
+    { "name": "strobbo_list_absences", "summary": "Leave and absences in a period, by status (requested, approved, rejected).", "write": false },
+    { "name": "strobbo_get_payroll_data", "summary": "Payroll lines prepared for the social secretariat, totalled per wage code.", "write": false },
+    { "name": "strobbo_list_payroll_closures", "summary": "Payroll periods that are closed in Strobbo.", "write": false },
+    { "name": "strobbo_get_cost_overview", "summary": "Hours worked and labour cost per workspace in a period.", "write": false },
+    { "name": "strobbo_get_report", "summary": "Reporting module rows: planned vs clocked, revenue, wages, illness, payroll, leave balance, hourly revenue.", "write": false },
+    { "name": "strobbo_create_open_shift", "summary": "Creates an open shift in a work area.", "write": true },
+    { "name": "strobbo_delete_open_shift", "summary": "Deletes an open shift.", "write": true },
+    { "name": "strobbo_import_daily_revenue", "summary": "Sends one day's revenue and costs for a workspace.", "write": true }
+  ]
+}

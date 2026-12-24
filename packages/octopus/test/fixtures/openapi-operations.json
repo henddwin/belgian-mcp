@@ -1,0 +1,839 @@
+{
+ "getApiVersion": {
+  "method": "GET",
+  "path": "/about/version",
+  "query": {},
+  "headers": {},
+  "bodyProperties": null,
+  "responses": [
+   "200"
+  ],
+  "maxCallsPerDay": null
+ },
+ "getAccounts": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/accounts",
+  "query": {
+   "bookyearId": true
+  },
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 2
+ },
+ "getModifiedAccountAmounts": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/accounts/amounts/modified",
+  "query": {
+   "modifiedTimeStamp": false
+  },
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 48
+ },
+ "authenticateUser": {
+  "method": "POST",
+  "path": "/authentication",
+  "query": {},
+  "headers": {
+   "softwareHouseUuid": true
+  },
+  "bodyProperties": [
+   "password",
+   "user"
+  ],
+  "responses": [
+   "200",
+   "401"
+  ],
+  "bodySchema": "Credentials",
+  "bodyRequired": [
+   "password",
+   "user"
+  ],
+  "maxCallsPerDay": null
+ },
+ "getUnbalancedInvoices": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/bank/invoices",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401"
+  ],
+  "maxCallsPerDay": 48
+ },
+ "getReportModifiedBooking": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/bookyears/{bookyearId}/bookings/modified",
+  "query": {
+   "journalTypeId": true,
+   "modifiedTimeStamp": true,
+   "modifiedTimeStampTo": false
+  },
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 48
+ },
+ "getCostCentres": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/costcentres",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 2
+ },
+ "getDossiers": {
+  "method": "GET",
+  "path": "/dossiers",
+  "query": {},
+  "headers": {
+   "Token": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401"
+  ],
+  "maxCallsPerDay": 150
+ },
+ "connectDossier": {
+  "method": "POST",
+  "path": "/dossiers",
+  "query": {
+   "dossierId": true,
+   "localeId": false
+  },
+  "headers": {
+   "Token": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "403",
+   "404"
+  ],
+  "maxCallsPerDay": 150
+ },
+ "getRappelInformation": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/rappels",
+  "query": {
+   "expirationDate": true
+  },
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 400
+ },
+ "getRelations": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/relations",
+  "query": {
+   "relationId": false,
+   "extRelationId": false,
+   "name": false,
+   "vatNr": false
+  },
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": null
+ },
+ "insertUpdateRelation": {
+  "method": "PUT",
+  "path": "/dossiers/{dossierId}/relations",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": [
+   "active",
+   "bankAccountNr",
+   "bicCode",
+   "city",
+   "client",
+   "contactPerson",
+   "corporationType",
+   "country",
+   "currencyCode",
+   "defaultBookingAccountClient",
+   "defaultBookingAccountSupplier",
+   "deliveryCity",
+   "deliveryCountry",
+   "deliveryPostalCode",
+   "deliveryStreetAndNr",
+   "email",
+   "expirationDays",
+   "expirationType",
+   "externCustomerNr",
+   "factLanguage",
+   "fax",
+   "financialDiscount",
+   "firstName",
+   "ibanAccountNr",
+   "invoiceDeliveryMethod",
+   "mobile",
+   "name",
+   "participantId",
+   "postalCode",
+   "profession",
+   "relationIdentificationServiceData",
+   "remarks",
+   "sddActive",
+   "sddMandateType",
+   "sddReference",
+   "sddSeqtype",
+   "sddSignatureDate",
+   "searchField1",
+   "searchField2",
+   "streetAndNr",
+   "supplier",
+   "supplierPaymentMethod",
+   "telephone",
+   "url",
+   "vatNr",
+   "vatType"
+  ],
+  "responses": [
+   "201",
+   "204",
+   "400",
+   "401"
+  ],
+  "bodySchema": "RelationServiceData",
+  "bodyRequired": [
+   "currencyCode",
+   "relationIdentificationServiceData"
+  ],
+  "maxCallsPerDay": 400
+ },
+ "getReportHistoryAccount": {
+  "method": "POST",
+  "path": "/dossiers/{dossierId}/reports/accounts/history",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": [
+   "accountNr",
+   "fromBookyearKey",
+   "fromBookyearPeriodNr",
+   "toBookyearKey",
+   "toBookyearPeriodNr"
+  ],
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404",
+   "500"
+  ],
+  "bodySchema": "HistoryAccountQueryData",
+  "bodyRequired": [],
+  "maxCallsPerDay": 24
+ },
+ "getReportHistoryClient": {
+  "method": "POST",
+  "path": "/dossiers/{dossierId}/reports/clients/history",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": [
+   "externalRelationId",
+   "fromBookyearKey",
+   "fromBookyearPeriodNr",
+   "relationId",
+   "toBookyearKey",
+   "toBookyearPeriodNr"
+  ],
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404",
+   "500"
+  ],
+  "bodySchema": "HistoryRelationQueryData",
+  "bodyRequired": [],
+  "maxCallsPerDay": 24
+ },
+ "getReportHistorySupplier": {
+  "method": "POST",
+  "path": "/dossiers/{dossierId}/reports/suppliers/history",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": [
+   "externalRelationId",
+   "fromBookyearKey",
+   "fromBookyearPeriodNr",
+   "relationId",
+   "toBookyearKey",
+   "toBookyearPeriodNr"
+  ],
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404",
+   "500"
+  ],
+  "bodySchema": "HistoryRelationQueryData",
+  "bodyRequired": [],
+  "maxCallsPerDay": 24
+ },
+ "getReportOpenClient": {
+  "method": "POST",
+  "path": "/dossiers/{dossierId}/reports/clients/open",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": [
+   "externalRelationId",
+   "fromBookyearKey",
+   "fromBookyearPeriodNr",
+   "relationId",
+   "toBookyearKey",
+   "toBookyearPeriodNr"
+  ],
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404",
+   "500"
+  ],
+  "bodySchema": "OpenRelationQueryData",
+  "bodyRequired": [],
+  "maxCallsPerDay": 24
+ },
+ "getReportOpenSupplier": {
+  "method": "POST",
+  "path": "/dossiers/{dossierId}/reports/suppliers/open",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": [
+   "externalRelationId",
+   "fromBookyearKey",
+   "fromBookyearPeriodNr",
+   "relationId",
+   "toBookyearKey",
+   "toBookyearPeriodNr"
+  ],
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404",
+   "500"
+  ],
+  "bodySchema": "OpenRelationQueryData",
+  "bodyRequired": [],
+  "maxCallsPerDay": 24
+ },
+ "getVatCodes": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/vatcodes",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 2
+ },
+ "getBookyears": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/bookyears",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 24
+ },
+ "getBuySellBooking": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/buysellbookings",
+  "query": {
+   "bookyearId": true,
+   "journalKey": true,
+   "documentSeqNr": true
+  },
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 10
+ },
+ "insertBuySellBooking": {
+  "method": "POST",
+  "path": "/dossiers/{dossierId}/buysellbookings",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": [
+   "attachments",
+   "buySellBookingServiceData"
+  ],
+  "responses": [
+   "201",
+   "400",
+   "401",
+   "403",
+   "500"
+  ],
+  "bodySchema": "BuySellBookingAndAttachmentRequest",
+  "bodyRequired": [],
+  "maxCallsPerDay": 400
+ },
+ "getFinancialDiversBooking": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/financialdiversbookings",
+  "query": {
+   "bookyearId": true,
+   "journalKey": true,
+   "documentSeqNr": true
+  },
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 10
+ },
+ "getFinancialJournalBalance": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/bookyears/{bookyearId}/journals/{journalKey}",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 24
+ },
+ "getJournals": {
+  "method": "GET",
+  "path": "/dossiers/{dossierId}/bookyears/{bookyearId}/journals",
+  "query": {},
+  "headers": {
+   "dossierToken": true
+  },
+  "bodyProperties": null,
+  "responses": [
+   "200",
+   "400",
+   "401",
+   "404"
+  ],
+  "maxCallsPerDay": 24
+ },
+ "_schemas": {
+  "BuySellBookingServiceData": {
+   "properties": [
+    "amount",
+    "bookingLines",
+    "bookyearKey",
+    "bookyearPeriodeNr",
+    "comment",
+    "currencyCode",
+    "documentDate",
+    "documentSequenceNr",
+    "exchangeRate",
+    "expiryDate",
+    "journalKey",
+    "orderReference",
+    "paymentMethod",
+    "reference",
+    "relationIdentificationServiceData"
+   ],
+   "required": [
+    "amount",
+    "bookyearKey",
+    "bookyearPeriodeNr",
+    "currencyCode",
+    "documentDate",
+    "documentSequenceNr",
+    "exchangeRate",
+    "expiryDate",
+    "journalKey",
+    "relationIdentificationServiceData"
+   ]
+  },
+  "BuySellBookingLineServiceData": {
+   "properties": [
+    "accountKey",
+    "baseAmount",
+    "comment",
+    "costCentreKey",
+    "intrastatServiceData",
+    "overflowBookingServiceData",
+    "vatAmount",
+    "vatCodeKey",
+    "vatRecupPercentage"
+   ],
+   "required": []
+  },
+  "RelationServiceData": {
+   "properties": [
+    "active",
+    "bankAccountNr",
+    "bicCode",
+    "city",
+    "client",
+    "contactPerson",
+    "corporationType",
+    "country",
+    "currencyCode",
+    "defaultBookingAccountClient",
+    "defaultBookingAccountSupplier",
+    "deliveryCity",
+    "deliveryCountry",
+    "deliveryPostalCode",
+    "deliveryStreetAndNr",
+    "email",
+    "expirationDays",
+    "expirationType",
+    "externCustomerNr",
+    "factLanguage",
+    "fax",
+    "financialDiscount",
+    "firstName",
+    "ibanAccountNr",
+    "invoiceDeliveryMethod",
+    "mobile",
+    "name",
+    "participantId",
+    "postalCode",
+    "profession",
+    "relationIdentificationServiceData",
+    "remarks",
+    "sddActive",
+    "sddMandateType",
+    "sddReference",
+    "sddSeqtype",
+    "sddSignatureDate",
+    "searchField1",
+    "searchField2",
+    "streetAndNr",
+    "supplier",
+    "supplierPaymentMethod",
+    "telephone",
+    "url",
+    "vatNr",
+    "vatType"
+   ],
+   "required": [
+    "currencyCode",
+    "relationIdentificationServiceData"
+   ]
+  },
+  "RelationIdentificationServiceData": {
+   "properties": [
+    "externalRelationId",
+    "relationKey"
+   ],
+   "required": []
+  },
+  "OpenData": {
+   "properties": [
+    "bookyearKey",
+    "bookyearPeriodNr",
+    "comment",
+    "creditBookingAmount",
+    "creditDocumentAmount",
+    "currencyCode",
+    "debetBookingAmount",
+    "debetDocumentAmount",
+    "documentDate",
+    "documentSequenceNr",
+    "exchangeRate",
+    "expirationDate",
+    "externalRelationId",
+    "journalKey",
+    "lineSequenceNr",
+    "openBookingAmount",
+    "openDocAmount",
+    "reference",
+    "relationKey"
+   ],
+   "required": []
+  },
+  "HistoryData": {
+   "properties": [
+    "bookyearKey",
+    "bookyearPeriodNr",
+    "comment",
+    "creditBookingAmount",
+    "creditDocumentAmount",
+    "currencyCode",
+    "debetBookingAmount",
+    "debetDocumentAmount",
+    "documentDate",
+    "documentSequenceNr",
+    "exchangeRate",
+    "journalKey",
+    "reference"
+   ],
+   "required": []
+  },
+  "BookingReportData": {
+   "properties": [
+    "accountKey",
+    "bookingAmount",
+    "bookyearKey",
+    "bookyearPeriodeNr",
+    "comment",
+    "costCentreKey",
+    "currencyCode",
+    "documentAmount",
+    "documentDate",
+    "documentSequenceNr",
+    "exchangeRate",
+    "expiryDate",
+    "journalNr",
+    "journalType",
+    "lineSequenceNr",
+    "reference",
+    "relationKey",
+    "vatRecuperationPercentage",
+    "vatSectionCode"
+   ],
+   "required": []
+  },
+  "AccountServiceData": {
+   "properties": [
+    "accountKey",
+    "costCentreType",
+    "defaultCostCentreKey",
+    "description",
+    "fiscProfessionalPercentage",
+    "fiscRecupPercentage",
+    "purchaseVatCode",
+    "salesVatCode",
+    "vatRecupPercentage"
+   ],
+   "required": [
+    "accountKey"
+   ]
+  },
+  "VatCodeServiceData": {
+   "properties": [
+    "basePercentage",
+    "code",
+    "defaultSellBookingAccountNr",
+    "description",
+    "type"
+   ],
+   "required": [
+    "code"
+   ]
+  },
+  "JournalServiceData": {
+   "properties": [
+    "bookyearKey",
+    "closed",
+    "closedPeriod",
+    "currencyCode",
+    "customFieldLineList",
+    "customFieldList",
+    "insertionType",
+    "journalKey",
+    "lastBookedDocumentNr",
+    "name",
+    "protectedPeriod"
+   ],
+   "required": [
+    "bookyearKey",
+    "closed",
+    "journalKey",
+    "name"
+   ]
+  },
+  "BookyearServiceData": {
+   "properties": [
+    "bookyearDescription",
+    "bookyearKey",
+    "closed",
+    "endDate",
+    "periods",
+    "startDate"
+   ],
+   "required": [
+    "bookyearKey",
+    "closed",
+    "endDate",
+    "startDate"
+   ]
+  },
+  "DossierServiceData": {
+   "properties": [
+    "city",
+    "corporationTypeKey",
+    "country",
+    "dossierDescription",
+    "dossierKey",
+    "email",
+    "languageCode",
+    "postalCode",
+    "streetAndNr",
+    "url",
+    "vatNr"
+   ],
+   "required": [
+    "dossierKey"
+   ]
+  },
+  "BankDocumentServiceData": {
+   "properties": [
+    "amount",
+    "bookyearKey",
+    "comment",
+    "credit",
+    "currencyCode",
+    "documentDate",
+    "documentSequenceNr",
+    "expiryDate",
+    "journalKey",
+    "reference",
+    "relationKey",
+    "relationName"
+   ],
+   "required": [
+    "bookyearKey",
+    "documentSequenceNr",
+    "journalKey"
+   ]
+  },
+  "RappelInvoiceServiceData": {
+   "properties": [
+    "bookyearKey",
+    "comment",
+    "currencyCode",
+    "documentDate",
+    "documentSequenceNr",
+    "expirationDate",
+    "journalKey",
+    "openAmount",
+    "rappelInfoList",
+    "reference"
+   ],
+   "required": []
+  },
+  "CostCentreServiceData": {
+   "properties": [
+    "closed",
+    "costCentreKey",
+    "description"
+   ],
+   "required": [
+    "closed",
+    "costCentreKey",
+    "description"
+   ]
+  },
+  "AccountAmountServiceData": {
+   "properties": [
+    "accountAmountKey",
+    "balance"
+   ],
+   "required": []
+  },
+  "JournalBalance": {
+   "properties": [
+    "balance",
+    "bookyearKey",
+    "journalKey"
+   ],
+   "required": []
+  }
+ }
+}

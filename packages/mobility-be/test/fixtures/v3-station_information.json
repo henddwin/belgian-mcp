@@ -1,0 +1,26 @@
+{
+ "last_updated": "2026-12-24T09:04:19Z",
+ "ttl": 300,
+ "version": "3.0",
+ "data": {
+  "stations": [
+   {
+    "station_id": "1",
+    "name": [
+     {
+      "text": "TEST PLEIN",
+      "language": "fr"
+     },
+     {
+      "text": "TESTPLEIN",
+      "language": "nl"
+     }
+    ],
+    "lat": 50.846,
+    "lon": 4.352,
+    "address": "Teststraat 1",
+    "capacity": 20
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "TotaalAantal": 3,
+ "ResultatenLijst": [
+  {
+   "Omschrijving": "Omzendbrief",
+   "Code": "W",
+   "Afkorting": "Omz.",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocumentType/1000007"
+   },
+   "Id": 1000007
+  }
+ ]
+}

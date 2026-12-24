@@ -1,0 +1,95 @@
+{
+  "lines": [
+    {
+      "id": "7a1cf570-db5c-4e41-992e-9890532212ae",
+      "sequence": 1,
+      "data": {
+        "$schema": "https://btx.unifiedpost.com/btx/datastore/document/document_line/v1/document-line-schema.json",
+        "quantity": "2",
+        "unit": "H87",
+        "netAmount": "80.56",
+        "currency": "USD",
+        "metadata": {
+          "externalLineId": "A",
+          "notes": [
+            {
+              "code": "AAA",
+              "text": "Goods item description"
+            },
+            {
+              "code": "AAB",
+              "text": "Net 60"
+            }
+          ],
+          "buyerAccountingReference": "CUST-001",
+          "invoiceReferences": [
+            {
+              "invoiceReference": "ABC002",
+              "invoiceType": "380",
+              "issueDate": "2024-01-14",
+              "invoiceNumber": "ABC002"
+            }
+          ],
+          "delivery": {
+            "name": "xxxxxx",
+            "address": {
+              "department": "Service achat",
+              "streetName": "RUE DES FLEURS",
+              "buildingNumber": "22BIS",
+              "floor": "Zone industrielle de la Ballastrierre Ouest",
+              "postBox": "BP 40122",
+              "townName": "LIBOURNE CEDEX",
+              "postCode": "33506",
+              "country": "FR"
+            },
+            "deliveryDate": "2024-01-10"
+          },
+          "startDate": "2024-01-23",
+          "endDate": "2024-06-23",
+          "allowances": [
+            {
+              "netAmount": "20.0",
+              "baseAmount": "1000",
+              "percentage": "15",
+              "vatCategory": "S",
+              "vatPercentage": "10",
+              "description": "Discount",
+              "reasonCode": "95"
+            }
+          ],
+          "charges": [
+            {
+              "netAmount": "76.67",
+              "baseAmount": "1000",
+              "percentage": "20",
+              "vatCategory": "S",
+              "vatPercentage": "10",
+              "description": "Advertising",
+              "reasonCode": "AA"
+            }
+          ]
+        },
+        "pricing": {
+          "itemNetPrice": "80.56",
+          "itemGrossPrice": "96.67",
+          "itemPriceQuantity": "40.278192",
+          "itemPriceDiscount": "10.0"
+        },
+        "vatDetails": {
+          "vatCategory": "S",
+          "vatPercentage": "0.2",
+          "vatAmount": "16.11"
+        },
+        "productIdentifiers": {
+          "itemId": "item1",
+          "itemCategory": "Electronics",
+          "itemName": "Sony WH-1000XM6",
+          "itemDescription": "Noise-cancelling wireless headphones with Bluetooth."
+        }
+      }
+    }
+  ],
+  "totalElements": 42,
+  "currentPage": 1,
+  "pageSize": 1
+}

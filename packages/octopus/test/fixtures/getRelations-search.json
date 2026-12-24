@@ -1,0 +1,34 @@
+[
+ {
+  "relationIdentificationServiceData": {
+   "relationKey": {
+    "id": 1
+   },
+   "externalRelationId": 5001
+  },
+  "name": "Voorbeeld Horeca NV",
+  "firstName": "",
+  "client": true,
+  "supplier": false,
+  "defaultBookingAccountClient": 700000,
+  "defaultBookingAccountSupplier": 604000,
+  "streetAndNr": "Teststraat 1",
+  "postalCode": "9000",
+  "city": "Gent",
+  "country": "BE",
+  "telephone": "",
+  "email": "boekhouding@relatie1.example",
+  "ibanAccountNr": "BE68539007547034",
+  "bicCode": "GKCCBEBB",
+  "contactPerson": "",
+  "currencyCode": "EUR",
+  "remarks": "",
+  "vatNr": "BE0111.222.333",
+  "vatType": 1,
+  "expirationType": 2,
+  "expirationDays": 30,
+  "active": true,
+  "invoiceDeliveryMethod": 3,
+  "participantId": "0208:0111222333"
+ }
+]

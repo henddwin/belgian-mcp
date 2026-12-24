@@ -4,7 +4,7 @@
   "category": "Contractor ERP",
   "site": "https://www.robaws.com",
   "status": "guide",
-  "auth": "HTTP Basic (API user key + secret) or OAuth 2.0 for marketplace apps",
-  "summary": "Read clients, quotes, projects, work orders and invoices of a Belgian contractor.",
+  "auth": "HTTP Basic (API user key + secret) or OAuth 2.0 for marketplace apps; official MCP uses Robaws account sign-in",
+  "summary": "Read clients, quotes, projects, work orders, planning and invoices of a Belgian contractor; Robaws runs an official MCP server that can also write.",
   "tools": []
 }

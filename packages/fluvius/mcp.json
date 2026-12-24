@@ -1,0 +1,25 @@
+{
+  "slug": "fluvius",
+  "name": "Fluvius open data",
+  "category": "Energy / grid data",
+  "site": "https://opendata.fluvius.be",
+  "status": "server",
+  "auth": "None for public datasets (optional Opendatasoft API key)",
+  "summary": "Read the public open data of Fluvius, the Flemish electricity and gas grid operator: grid operator per postcode, energy use per sector and per street, solar and other local production, EV charge points, batteries, energy sharing and digital meter counts, plus any other dataset on the portal through ODSQL queries.",
+  "tools": [
+    { "name": "fluvius_list_datasets", "summary": "The datasets on the portal with ID, title, theme, record count and last change; full-text search.", "write": false },
+    { "name": "fluvius_get_dataset", "summary": "One dataset's description, field names and meaning, facets, attachments and licence.", "write": false },
+    { "name": "fluvius_query_records", "summary": "Rows from any dataset with ODSQL select, where, group_by, order_by, refine and paging.", "write": false },
+    { "name": "fluvius_list_facet_values", "summary": "Distinct values with counts of facet fields, to get exact spellings before filtering.", "write": false },
+    { "name": "fluvius_list_attachments", "summary": "Files attached to a dataset (legends, zipped consumption profiles) with download URLs.", "write": false },
+    { "name": "fluvius_get_grid_operator", "summary": "Electricity and gas grid operator and both gas type fields (H or L) for a postcode or municipality; their difference is unverified.", "write": false },
+    { "name": "fluvius_get_consumption_by_sector", "summary": "Yearly electricity and gas off-take and injection per NACE sector in one municipality.", "write": false },
+    { "name": "fluvius_get_street_consumption", "summary": "Yearly electricity and gas use in kWh per street, with kWh per access point.", "write": false },
+    { "name": "fluvius_get_local_production", "summary": "Local production installations and installed kVA per technology for a municipality or all of Flanders.", "write": false },
+    { "name": "fluvius_summarize_production_installations", "summary": "Production installations in one postcode by type or by year of commissioning.", "write": false },
+    { "name": "fluvius_summarize_ev_charge_points", "summary": "Registered private EV charge points in one postcode per year, with total kVA.", "write": false },
+    { "name": "fluvius_summarize_storage_systems", "summary": "Home and larger batteries in one postcode: count, kWh capacity and kVA.", "write": false },
+    { "name": "fluvius_get_energy_sharing", "summary": "Active energy-sharing groups and participants per group type in a postcode or municipality.", "write": false },
+    { "name": "fluvius_count_access_points", "summary": "Active access points per energy, market service and metering type in a postcode, with the digital meter share overall and for off-take points only.", "write": false }
+  ]
+}

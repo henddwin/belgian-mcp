@@ -1,0 +1,10 @@
+{
+  "slug": "juportal",
+  "name": "Juportal (Belgian case law)",
+  "category": "Legal (case law)",
+  "site": "https://juportal.be",
+  "status": "guide",
+  "auth": "None (public website; no API, robots.txt disallows automated access)",
+  "summary": "Understand Belgian ECLI identifiers and link to published court decisions on Juportal; there is no API and the site forbids crawlers, so decisions are opened by the user.",
+  "tools": []
+}

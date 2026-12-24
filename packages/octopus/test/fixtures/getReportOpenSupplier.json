@@ -1,0 +1,52 @@
+[
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "A1",
+  "documentSequenceNr": 200,
+  "lineSequenceNr": 1,
+  "bookyearPeriodNr": 10,
+  "documentDate": "2026-10-05",
+  "expirationDate": "2026-11-04",
+  "relationKey": {
+   "id": 2
+  },
+  "externalRelationId": 0,
+  "currencyCode": "EUR",
+  "exchangeRate": 1.0,
+  "debetBookingAmount": 0.0,
+  "creditBookingAmount": 847.0,
+  "debetDocumentAmount": 0.0,
+  "creditDocumentAmount": 847.0,
+  "openBookingAmount": 847.0,
+  "openDocAmount": 847.0,
+  "comment": "",
+  "reference": "F2026-881"
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "A1",
+  "documentSequenceNr": 210,
+  "lineSequenceNr": 1,
+  "bookyearPeriodNr": 12,
+  "documentDate": "2026-12-02",
+  "expirationDate": "2099-12-31",
+  "relationKey": {
+   "id": 2
+  },
+  "externalRelationId": 0,
+  "currencyCode": "EUR",
+  "exchangeRate": 1.0,
+  "debetBookingAmount": 0.0,
+  "creditBookingAmount": 363.0,
+  "debetDocumentAmount": 0.0,
+  "creditDocumentAmount": 363.0,
+  "openBookingAmount": 363.0,
+  "openDocAmount": 363.0,
+  "comment": "",
+  "reference": "F2026-960"
+ }
+]

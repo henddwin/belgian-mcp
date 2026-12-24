@@ -1,0 +1,17 @@
+{
+ "total_count": 1,
+ "results": [
+  {
+   "time": "2026-12-24T09:02:43+00:00",
+   "facilityname": "Test Fietsenstalling",
+   "id": "00-0",
+   "totalplaces": 220,
+   "freeplaces": 178,
+   "occupiedplaces": 42,
+   "bezetting": 19,
+   "geo_point_2d": null,
+   "id_parking": "Test",
+   "occupation": 19
+  }
+ ]
+}

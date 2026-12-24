@@ -1,0 +1,78 @@
+{
+ "shipmentId": "541757635",
+ "shipmentDateTime": "2018-04-17T10:55:37+02:00",
+ "shipmentReference": "BOLCOM001",
+ "pickupPoint": true,
+ "order": {
+  "orderId": "4123456789",
+  "orderPlacedDateTime": "2018-04-17T10:55:37+02:00"
+ },
+ "shipmentDetails": {
+  "pickupPointName": "Albert Heijn: UTRECHT",
+  "salutation": "MALE",
+  "firstName": "Billie",
+  "surname": "Jansen",
+  "streetName": "Dorpstraat",
+  "houseNumber": "1",
+  "houseNumberExtension": "B",
+  "extraAddressInformation": "Apartment",
+  "zipCode": "1111ZZ",
+  "city": "Utrecht",
+  "countryCode": "NL",
+  "email": "billie@verkopen.bol.com",
+  "company": "bol.com",
+  "deliveryPhoneNumber": "012123456",
+  "language": "nl"
+ },
+ "billingDetails": {
+  "salutation": "MALE",
+  "firstName": "Billie",
+  "surname": "Jansen",
+  "streetName": "Dorpstraat",
+  "houseNumber": "1",
+  "houseNumberExtension": "B",
+  "extraAddressInformation": "Apartment",
+  "zipCode": "1111ZZ",
+  "city": "Utrecht",
+  "countryCode": "NL",
+  "email": "billie@verkopen.bol.com",
+  "company": "bol.com",
+  "vatNumber": "NL999999999B99",
+  "kvkNumber": "99887766",
+  "orderReference": "MijnReferentie"
+ },
+ "shipmentItems": [
+  {
+   "orderItemId": "1234567891",
+   "fulfilment": {
+    "method": "FBR",
+    "distributionParty": "RETAILER",
+    "latestDeliveryDate": "2017-02-10"
+   },
+   "offer": {
+    "offerId": "6ff736b5-cdd0-4150-8c67-78269ee986f5",
+    "reference": "BOLCOM00123"
+   },
+   "product": {
+    "ean": "0000007740404",
+    "title": "Product Title"
+   },
+   "quantity": 10,
+   "quantityShipped": 10,
+   "unitPrice": 12.99,
+   "commission": 5.0
+  }
+ ],
+ "transport": {
+  "transportId": "312778947",
+  "transporterCode": "TNT",
+  "trackAndTrace": "3SBOL0987654321",
+  "shippingLabelId": "123456789",
+  "transportEvents": [
+   {
+    "eventCode": "AT_TRANSPORTER",
+    "eventDateTime": "2021-07-28T17:21:07+02:00"
+   }
+  ]
+ }
+}

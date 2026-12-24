@@ -1,0 +1,9 @@
+{
+  "_comment": "Synthetic, shaped like EntityModelRelease in the OpenAPI file.",
+  "number": "3.23",
+  "description": "Synthetic test release",
+  "previousRelease": "3.22",
+  "nextRelease": null,
+  "releaseDate": "2026-10-01T00:00:00Z",
+  "_links": { "self": { "href": "https://example.test/releases/3.23" } }
+}

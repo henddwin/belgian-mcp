@@ -1,0 +1,138 @@
+{
+  "slug": "banqup",
+  "name": "Banqup (formerly Billtobox)",
+  "category": "Invoicing / Peppol access point",
+  "site": "https://www.banqup.com/en-be",
+  "status": "server",
+  "package": "@belgian-mcp/banqup",
+  "auth": "OAuth2 client credentials (own app on the Banqup Developer Portal, whitelisted by a space administrator)",
+  "summary": "Read sales and purchase invoices, open receivables and payables with ageing, Peppol delivery status, business partners, products and matched payments in Banqup; optionally approve, refuse, dispute, resolve or send documents, mark invoices paid and create business partners.",
+  "docs": "https://docs.btx.banqup.com",
+  "tools": [
+    {
+      "name": "banqup_list_spaces",
+      "summary": "Spaces (companies or partner workspaces) this app can access. Use to check the connection and find space ids.",
+      "write": false
+    },
+    {
+      "name": "banqup_get_space",
+      "summary": "One space with its company (entity) details, identifiers, address and VAT registration.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_sales_invoices",
+      "summary": "Sales invoices and credit notes by date, customer, number, document status, payment status or amount.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_purchase_invoices",
+      "summary": "Purchase invoices and credit notes by date, supplier, number, document status, payment status or amount.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_open_receivables",
+      "summary": "Unpaid sales invoices, oldest due first, with days overdue, totals and ageing buckets.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_open_payables",
+      "summary": "Unpaid purchase invoices, oldest due first, with days overdue, totals and ageing buckets.",
+      "write": false
+    },
+    {
+      "name": "banqup_search_documents",
+      "summary": "Any document type in any folder (quotes, orders, delivery notes, receipts, statements, files), with free filters.",
+      "write": false
+    },
+    {
+      "name": "banqup_get_document",
+      "summary": "One document with parties, totals, VAT per rate, payment details, lines, statuses and matched payments.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_document_files",
+      "summary": "The files behind a document: representations (PDF, UBL XML) and attachments, with ids for download.",
+      "write": false
+    },
+    {
+      "name": "banqup_download_document_file",
+      "summary": "Content of one representation or attachment: XML as text, PDF and other binaries as base64.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_document_payments",
+      "summary": "Payments matched to one document (balance offsets): amount, match status, payment reference.",
+      "write": false
+    },
+    {
+      "name": "banqup_summarise_invoices",
+      "summary": "Totals for a period: net, VAT and gross per month, per VAT rate and per customer or supplier.",
+      "write": false
+    },
+    {
+      "name": "banqup_search_business_partners",
+      "summary": "Customers and suppliers by name, VAT or enterprise number, country or relation type.",
+      "write": false
+    },
+    {
+      "name": "banqup_get_business_partner",
+      "summary": "One customer or supplier with identifiers, address, bank accounts and delivery channels (Peppol, email).",
+      "write": false
+    },
+    {
+      "name": "banqup_lookup_peppol_participant",
+      "summary": "Whether a company is registered on Peppol, by Belgian enterprise number or another identifier. Partner-level endpoint; access for business apps unverified.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_products",
+      "summary": "Products and services from the product catalogues: name, price, VAT rate, unit.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_clients",
+      "summary": "For accountants: the clients of a partner space, with status and identifiers.",
+      "write": false
+    },
+    {
+      "name": "banqup_list_client_documents",
+      "summary": "For accountants: invoices and other documents in one client's space, filtered by date, folder or status.",
+      "write": false
+    },
+    {
+      "name": "banqup_approve_document",
+      "summary": "Approve a purchase invoice (or other document) so it can be paid.",
+      "write": true
+    },
+    {
+      "name": "banqup_refuse_document",
+      "summary": "Refuse a received invoice with a reason. The supplier can be informed of the refusal.",
+      "write": true
+    },
+    {
+      "name": "banqup_dispute_document",
+      "summary": "Put a received invoice in dispute with a reason, pending discussion with the supplier.",
+      "write": true
+    },
+    {
+      "name": "banqup_resolve_document",
+      "summary": "Resolve a refused, disputed, approved or cancelled invoice back to VALIDATED.",
+      "write": true
+    },
+    {
+      "name": "banqup_send_document",
+      "summary": "Send a sales document to the customer over Peppol or email. This reaches a third party and cannot be undone.",
+      "write": true
+    },
+    {
+      "name": "banqup_mark_document_paid",
+      "summary": "Record that an invoice was paid outside Banqup (amount, date, method). Does not move money.",
+      "write": true
+    },
+    {
+      "name": "banqup_create_business_partner",
+      "summary": "Create a customer or supplier (business) with identifiers and address.",
+      "write": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "dossierKey": {
+   "id": 101
+  },
+  "dossierDescription": "Voorbeeld Bakkerij BV",
+  "vatNr": "BE0123.456.749",
+  "streetAndNr": "Voorbeeldstraat 1",
+  "country": "BE",
+  "postalCode": "9000",
+  "city": "Gent",
+  "url": "",
+  "email": "info@voorbeeld-bakkerij.example",
+  "corporationTypeKey": {
+   "id": 9
+  },
+  "languageCode": "NL"
+ },
+ {
+  "dossierKey": {
+   "id": 102
+  },
+  "dossierDescription": "Exemple Consulting SRL",
+  "vatNr": "BE0987.654.312",
+  "streetAndNr": "Rue de l'Exemple 2",
+  "country": "BE",
+  "postalCode": "1000",
+  "city": "Bruxelles",
+  "corporationTypeKey": {
+   "id": 9
+  },
+  "languageCode": "FR"
+ }
+]

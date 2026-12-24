@@ -1,0 +1,6 @@
+{
+  "code": "UNAUTHORIZED",
+  "message": "API key is missing or invalid.",
+  "traceId": "abc123xyz456",
+  "spanId": "op789trace"
+}

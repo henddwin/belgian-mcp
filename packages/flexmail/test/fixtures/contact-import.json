@@ -1,0 +1,20 @@
+{
+  "id": "0b3f7a52-1c1d-4e5f-9a6b-2d3c4e5f6a7b",
+  "status": "completed",
+  "report": {
+    "total_added": 3,
+    "total_updated": 1,
+    "total_ignored": 0,
+    "open_tracking_consent": {
+      "new_not_set": 2,
+      "set_to_yes": 1,
+      "set_to_no": 0,
+      "kept_no": 0
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "/contacts/imports/0b3f7a52-1c1d-4e5f-9a6b-2d3c4e5f6a7b"
+    }
+  }
+}

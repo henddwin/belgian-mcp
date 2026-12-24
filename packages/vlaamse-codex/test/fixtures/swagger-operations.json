@@ -1,0 +1,563 @@
+{
+ "source": "https://codex.opendata.api.vlaanderen.be/swagger/docs/v1",
+ "fetched": "2026-12-24",
+ "searchInputProperties": [
+  "WetgevingDocumentTypeId",
+  "DatumVan",
+  "DatumTot",
+  "BSDatumVan",
+  "BSDatumTot",
+  "Opschrift",
+  "Tekst",
+  "EnkelGeldigeTeksten",
+  "TrefwoordIds"
+ ],
+ "operations": [
+  {
+   "method": "GET",
+   "path": "/api/Thema",
+   "query": [
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/Thema/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/Thema/{id}/WetgevingDocumenten",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/Trefwoord",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/TrefWoord/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/Trefwoord/BegintMet/{value}",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/Trefwoord/Bevat/{value}",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/Trefwoord/{id}/WetgevingDocumenten",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikel/{id}",
+   "query": [
+    "datum"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/WetgevingArtikel/artikelIdEnDocumentId",
+   "query": [
+    "numac",
+    "artikelNummer",
+    "datum"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikel/{id}/Versies",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "POST",
+   "path": "/api/WetgevingArtikel",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{id}/VolledigeArtikelVersie",
+   "query": [
+    "geannoteerd"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/WetgevingArtikelVersie/{id}/VolledigeArtikelVersie",
+   "query": [
+    "datum",
+    "geannoteerd"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikel/{id}/Versies/{datum}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/DocumentRelaties",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/DocumentRelaties/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/ArtikelversieRelaties",
+   "query": [
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/ArtikelversieRelaties/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{id}/Bestanden",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/Bestanden/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/Bestanden/{id}/Download",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/Bestanden/{bestandsNaam}/Download",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/HoofdstukVersieRelaties",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingArtikelVersie/{wetgevingArtikelversieId}/HoofdstukVersieRelaties/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": false
+  },
+  {
+   "method": "POST",
+   "path": "/api/WetgevingDocument",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{id}/Structuur",
+   "query": [
+    "includeArtikelen",
+    "includeVersies",
+    "datum"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/WetgevingDocument/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/WetgevingDocument/{id}/Structuur",
+   "query": [
+    "includeArtikelen",
+    "includeVersies",
+    "datum"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/numac/{numac}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/WetgevingDocument/numac/{numac}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{id}/VolledigDocument",
+   "query": [
+    "datum",
+    "geannoteerd",
+    "defaultPrintTakeValue"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/WetgevingDocument/{id}/VolledigDocument",
+   "query": [
+    "datum",
+    "geannoteerd",
+    "defaultPrintTakeValue"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/Datum/{jaar}",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/Datum/{jaar}/{maand}",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/Datum/{jaar}/{maand}/{dag}",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/BijgewerktTot",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{id}/Versies",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{id}/Trefwoorden",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{id}/Themas",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/ExterneLinks",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/ExterneLinks/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/Errata",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/Errata/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/DocumentRelaties",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/DocumentRelaties/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/ArtikelversieRelaties",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/{wetgevingDocumentId}/ArtikelversieRelaties/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocumentType",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocumentType/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocumentType/{id}/WetgevingDocumenten",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder",
+    "gewijzigdSinds"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocumentVersie/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocumentVersie/Hoofdstuk/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocumentVersie/Artikel/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingDocument/Zoeken",
+   "query": [
+    "zoekTerm",
+    "skip",
+    "take"
+   ],
+   "body": false
+  },
+  {
+   "method": "POST",
+   "path": "/api/WetgevingDocument/GeavanceerdZoeken",
+   "query": [
+    "skip",
+    "take"
+   ],
+   "body": true
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingHoofdstuk/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingHoofdstuk/{id}/Versies",
+   "query": [
+    "excludeDeleted"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingHoofdstuk/{id}/Versies/{datum}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingHoofdstukVersie/{id}",
+   "query": [],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingHoofdstukVersie/{wetgevingHoofdstukVersieId}/ArtikelversieRelaties",
+   "query": [
+    "skip",
+    "take",
+    "orderBy",
+    "sortOrder"
+   ],
+   "body": false
+  },
+  {
+   "method": "GET",
+   "path": "/api/WetgevingHoofdstukVersie/{wetgevingHoofdstukversieId}/ArtikelversieRelaties/{id}",
+   "query": [],
+   "body": false
+  }
+ ]
+}

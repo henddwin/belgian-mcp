@@ -1,0 +1,10 @@
+{
+  "slug": "codabox",
+  "name": "CodaBox",
+  "category": "Bank statements and payroll files (CODA, SODA)",
+  "site": "https://codabox.com",
+  "status": "guide",
+  "auth": "X-Software-Company key issued to software vendors by CodaBox, plus HTTP Basic credentials per accounting firm",
+  "summary": "How CODA bank statements, SODA payroll files and invoices are delivered to accounting software, and why access is limited to approved software vendors.",
+  "tools": []
+}

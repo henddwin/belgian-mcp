@@ -1,0 +1,10 @@
+{
+  "slug": "dexxter",
+  "name": "Dexxter",
+  "category": "Accounting (sole traders)",
+  "site": "https://dexxter.be",
+  "status": "guide",
+  "auth": "None available: Dexxter publishes no API, API key or webhook for users; access is the web and mobile app login, or the accountant portal",
+  "summary": "What Dexxter holds for a Belgian sole trader, why there is no public API to wrap, and how an agent can still work with the data through exports, the accountant portal, Peppol and bank data.",
+  "tools": []
+}

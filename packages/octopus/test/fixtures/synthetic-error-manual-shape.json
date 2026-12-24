@@ -1,0 +1,5 @@
+{
+ "octopusErrorCode": "ERR-401",
+ "description": "Authentication failed. Please check your credentials.",
+ "technicalDescription": "Invalid token or expired session."
+}

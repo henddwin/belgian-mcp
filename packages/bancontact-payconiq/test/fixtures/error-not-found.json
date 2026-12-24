@@ -1,0 +1,6 @@
+{
+  "code": "PAYMENT_NOT_FOUND",
+  "message": "no payment could be found",
+  "traceId": "abc123xyz456",
+  "spanId": "op789trace"
+}

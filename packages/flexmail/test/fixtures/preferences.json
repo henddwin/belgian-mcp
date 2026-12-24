@@ -1,0 +1,25 @@
+{
+  "total": 1,
+  "limit": 25,
+  "offset": 0,
+  "_links": {
+    "self": {
+      "href": "/preferences"
+    }
+  },
+  "_embedded": {
+    "item": [
+      {
+        "id": 3,
+        "title": "Monthly newsletter",
+        "label": "Subscribe to our monthly newsletter",
+        "description": "Once a month the most recent news in your inbox",
+        "_links": {
+          "self": {
+            "href": "/preferences/3"
+          }
+        }
+      }
+    ]
+  }
+}

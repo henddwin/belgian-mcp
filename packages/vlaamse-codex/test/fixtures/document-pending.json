@@ -1,0 +1,25 @@
+{
+ "BSDatum": "0001-01-01T00:00:00",
+ "BSPagina": 0,
+ "StartDatum": "2999-12-31T00:00:00",
+ "EindDatum": null,
+ "StartDatumConditie": "DateToBeDeterminedByFlemishGovernment",
+ "EindDatumConditie": "SpecifiedDate",
+ "Commentaar": "  ",
+ "IsFederaal": false,
+ "KbNummer": null,
+ "Numac": 2099000002,
+ "Opmerkingen": [
+  "Nog niet in werking."
+ ],
+ "MetaData": [],
+ "Opschrift": "tot wijziging van het voorbeelddecreet over lokale heffingen",
+ "Datum": "2026-11-13T00:00:00",
+ "WetgevingDocumentType": "Decreet",
+ "HeeftInhoud": true,
+ "Link": {
+  "Rel": "self",
+  "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/9000002"
+ },
+ "Id": 9000002
+}

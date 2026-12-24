@@ -1,0 +1,5 @@
+{
+  "Entries": [
+    { "id": 218914, "contractId": 1320345, "mndtId": "MNDT123", "contract": "CTR123", "amount": 5.63, "admincharge": 10.0, "msg": "Delivery fee", "place": null, "ref": "DLVRY EXPRESS 001", "date": "2020-12-09T16:07:19Z", "final": true, "state": "ERROR", "bkerror": "AM04", "bkmsg": "Insufficient funds", "bkdate": "2020-12-09", "lastupdate": "2020-12-09T16:07:24Z", "bkamount": 0, "collection": 9314, "reqcolldt": "2020-12-11", "link": "https://mycompany.twikey.com/payment/tr_...", "actions": [ { "type": "FAIL_SOFT", "reason": "AM04", "action": "again", "at": "2020-12-09T16:07:24Z" }, { "type": "FAIL_SOFT", "reason": "AM04", "action": "backup", "at": "2020-12-10T03:30:09Z" } ] }
+  ]
+}

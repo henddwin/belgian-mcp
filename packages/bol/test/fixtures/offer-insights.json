@@ -1,0 +1,32 @@
+{
+ "offerInsights": [
+  {
+   "name": "BUY_BOX_PERCENTAGE",
+   "type": "percentage",
+   "total": 50,
+   "countries": [
+    {
+     "countryCode": "NL",
+     "value": 100.0
+    }
+   ],
+   "periods": [
+    {
+     "period": {
+      "day": 1,
+      "week": 49,
+      "month": 12,
+      "year": 2019
+     },
+     "total": 50,
+     "countries": [
+      {
+       "countryCode": "NL",
+       "value": 100.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

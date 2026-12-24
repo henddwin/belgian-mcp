@@ -1,0 +1,25 @@
+{
+ "TotaalAantal": 3,
+ "ResultatenLijst": [
+  {
+   "Omschrijving": "Decreet",
+   "Code": "M",
+   "Afkorting": "Decr.",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocumentType/1000001"
+   },
+   "Id": 1000001
+  },
+  {
+   "Omschrijving": "Besluit van de Vlaamse Regering",
+   "Code": "Q",
+   "Afkorting": "B.V.R.",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocumentType/1000002"
+   },
+   "Id": 1000002
+  }
+ ]
+}

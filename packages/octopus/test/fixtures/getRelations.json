@@ -1,0 +1,98 @@
+[
+ {
+  "relationIdentificationServiceData": {
+   "relationKey": {
+    "id": 1
+   },
+   "externalRelationId": 5001
+  },
+  "name": "Voorbeeld Horeca NV",
+  "firstName": "",
+  "client": true,
+  "supplier": false,
+  "defaultBookingAccountClient": 700000,
+  "defaultBookingAccountSupplier": 604000,
+  "streetAndNr": "Teststraat 1",
+  "postalCode": "9000",
+  "city": "Gent",
+  "country": "BE",
+  "telephone": "",
+  "email": "boekhouding@relatie1.example",
+  "ibanAccountNr": "BE68539007547034",
+  "bicCode": "GKCCBEBB",
+  "contactPerson": "",
+  "currencyCode": "EUR",
+  "remarks": "",
+  "vatNr": "BE0111.222.333",
+  "vatType": 1,
+  "expirationType": 2,
+  "expirationDays": 30,
+  "active": true,
+  "invoiceDeliveryMethod": 3,
+  "participantId": "0208:0111222333"
+ },
+ {
+  "relationIdentificationServiceData": {
+   "relationKey": {
+    "id": 2
+   },
+   "externalRelationId": 0
+  },
+  "name": "Test Meelhandel BV",
+  "firstName": "",
+  "client": false,
+  "supplier": true,
+  "defaultBookingAccountClient": 700000,
+  "defaultBookingAccountSupplier": 604000,
+  "streetAndNr": "Teststraat 2",
+  "postalCode": "9000",
+  "city": "Aalst",
+  "country": "BE",
+  "telephone": "",
+  "email": "boekhouding@relatie2.example",
+  "ibanAccountNr": "BE68539007547034",
+  "bicCode": "GKCCBEBB",
+  "contactPerson": "",
+  "currencyCode": "EUR",
+  "remarks": "",
+  "vatNr": "BE0444.555.666",
+  "vatType": 1,
+  "expirationType": 2,
+  "expirationDays": 30,
+  "active": true,
+  "invoiceDeliveryMethod": 3,
+  "participantId": "0208:0444555666"
+ },
+ {
+  "relationIdentificationServiceData": {
+   "relationKey": {
+    "id": 3
+   },
+   "externalRelationId": 0
+  },
+  "name": "Demo Catering VOF",
+  "firstName": "",
+  "client": true,
+  "supplier": true,
+  "defaultBookingAccountClient": 700000,
+  "defaultBookingAccountSupplier": 604000,
+  "streetAndNr": "Teststraat 3",
+  "postalCode": "9000",
+  "city": "Brugge",
+  "country": "BE",
+  "telephone": "",
+  "email": "boekhouding@relatie3.example",
+  "ibanAccountNr": "BE68539007547034",
+  "bicCode": "GKCCBEBB",
+  "contactPerson": "",
+  "currencyCode": "EUR",
+  "remarks": "",
+  "vatNr": "BE0777.888.999",
+  "vatType": 1,
+  "expirationType": 2,
+  "expirationDays": 30,
+  "active": true,
+  "invoiceDeliveryMethod": 3,
+  "participantId": "0208:0777888999"
+ }
+]

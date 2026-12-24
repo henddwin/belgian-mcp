@@ -1,0 +1,610 @@
+{
+ "source": "https://connect.companyweb.be/V2.0/alacarteService.asmx?WSDL (read 24 December 2026). Element names per complex type, in WSDL order.",
+ "types": {
+  "RequestCompanyByRegistrationNumber": [
+   "CountryCode",
+   "RegistrationNumber",
+   "Login",
+   "Password",
+   "ServiceIntegrator",
+   "LoginHash",
+   "Language"
+  ],
+  "ResponseCompanyV2_0": [
+   "StatusCode",
+   "StatusMessage",
+   "CompanyResponse"
+  ],
+  "RequestCompanyByVat": [
+   "CountryCode",
+   "VatNumber",
+   "Login",
+   "Password",
+   "ServiceIntegrator",
+   "LoginHash",
+   "Language"
+  ],
+  "RequestSearch": [
+   "CountryCode",
+   "SearchTerm",
+   "PostalCodeOrCityName",
+   "Login",
+   "Password",
+   "ServiceIntegrator",
+   "LoginHash",
+   "Language"
+  ],
+  "ResponseSearch": [
+   "StatusCode",
+   "StatusMessage",
+   "SearchResponseList"
+  ],
+  "RequestAddToAlerts": [
+   "Company",
+   "Login",
+   "Password",
+   "ServiceIntegrator",
+   "LoginHash",
+   "Language"
+  ],
+  "ResponseAddToAlerts": [
+   "StatusCode",
+   "StatusMessage"
+  ],
+  "RequestAddListToAlerts": [
+   "Companies",
+   "Login",
+   "Password",
+   "ServiceIntegrator",
+   "LoginHash",
+   "Language"
+  ],
+  "ResponseAddListToAlerts": [
+   "StatusCode",
+   "StatusMessage",
+   "NumberOfAlertsAddedOrUpdated",
+   "InvalidCompanies"
+  ],
+  "RequestFetchBulkAlerts": [
+   "PageSize",
+   "ConfirmedCompanies",
+   "Login",
+   "Password",
+   "ServiceIntegrator",
+   "LoginHash",
+   "Language"
+  ],
+  "ResponseFetchBulkAlerts": [
+   "StatusCode",
+   "StatusMessage",
+   "RemainingChanges",
+   "CompanyResponses"
+  ],
+  "CompanyResponseV2_0": [
+   "PreferredLanguages",
+   "CountryCode",
+   "RegistrationNumber",
+   "VatNumber",
+   "VatEnabled",
+   "RsinNumber",
+   "IsInFollowUp",
+   "FollowUpReference",
+   "CompanyName",
+   "CompanyNameAndForm",
+   "CommercialName",
+   "ShortName",
+   "LegalForm",
+   "DirectMarketingIndicator",
+   "Address",
+   "TelephoneNumber",
+   "TelephoneNumberAll",
+   "EmailAddress",
+   "EmailAddressAll",
+   "Website",
+   "WebsiteAll",
+   "CompanyStatus",
+   "StartDate",
+   "EndDate",
+   "Score",
+   "CreditLimit",
+   "PaymentExperience",
+   "WarningsOverview",
+   "CurrentManagement",
+   "ExternalManagement",
+   "MainActivity",
+   "Activities",
+   "Establishments",
+   "JointCommitees",
+   "SocialSecurityInformation",
+   "ParentCompanies",
+   "SubsidiaryCompanies",
+   "SocialSecuritySummons",
+   "JudicialAgreements",
+   "Curators",
+   "BankruptcyOpen",
+   "BankruptcyClose",
+   "DetailUrl",
+   "ReportUrl",
+   "CustomReportUrl",
+   "BalanceUrl",
+   "Publications",
+   "Balances",
+   "DeclarationsOfLiability",
+   "KycLinkedEntities",
+   "KycReportUrl",
+   "Peppol",
+   "LeiRecords",
+   "CustomValues",
+   "Radar"
+  ],
+  "ArrayOfSearchResponseItem": [
+   "SearchResponseItem"
+  ],
+  "AlertCompany": [
+   "CountryCode",
+   "IdentifierType",
+   "Identifier",
+   "Reference"
+  ],
+  "ArrayOfAlertCompany": [
+   "AlertCompany"
+  ],
+  "ArrayOfInvalidAlertCompany": [
+   "InvalidAlertCompany"
+  ],
+  "ArrayOfConfirmedCompany": [
+   "ConfirmedCompany"
+  ],
+  "RemainingChanges": [
+   "MoreAvailable",
+   "RemainingChangesCount"
+  ],
+  "ArrayOfCompanyResponseV2_0": [
+   "CompanyResponseV2_0"
+  ],
+  "PreferredLanguagesResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "StringResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "BooleanResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "LegalFormResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "DirectMarketingIndicatorFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "AddressResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "StringListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "CompanyStatusResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "IntegerResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "ScoreResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "CreditLimitResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "PaymentExperienceResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "WarningsOverviewResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "ManagementListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "ActivityResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "ActivityListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "EstablishmentsListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "JointCommiteesListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "SocialSecurityResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "ParticipationsListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "SocialSecuritySummonsListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "JudicialAgreementsListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "CuratorListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "BankruptcyResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "PublicationsListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "FiscalYearListResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "DeclarationsOfLiabilityResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "KycLinkedEntitiesResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "PeppolResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "LeiRecordsResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "CustomValuesResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "RadarResponseFragment": [
+   "IsEnabled",
+   "Value"
+  ],
+  "SearchResponseItem": [
+   "CountryCode",
+   "RegistrationNumber",
+   "CompanyName",
+   "Country",
+   "Street",
+   "City",
+   "IsActive"
+  ],
+  "InvalidAlertCompany": [
+   "Code",
+   "Message",
+   "Company"
+  ],
+  "ConfirmedCompany": [
+   "CountryCode",
+   "RegistrationNumber"
+  ],
+  "PreferredLanguages": [
+   "UsesDutch",
+   "UsesFrench",
+   "UsesGerman",
+   "LanguageString"
+  ],
+  "LegalForm": [
+   "Abbreviation",
+   "Code"
+  ],
+  "DirectMarketingIndicator": [
+   "DirectMarketingOptOut",
+   "Description"
+  ],
+  "Address": [
+   "Street",
+   "HouseNumber",
+   "Box",
+   "HouseNumberAndBox",
+   "PostalCode",
+   "City",
+   "Country",
+   "CountryCode",
+   "Line1",
+   "Line2",
+   "Line3",
+   "BeStAddId"
+  ],
+  "ArrayOfString": [
+   "string"
+  ],
+  "Status": [
+   "Code",
+   "Info"
+  ],
+  "Score": [
+   "Info",
+   "ScoreImage",
+   "ScoreAsInt",
+   "ScoreAsDecimal"
+  ],
+  "CreditLimit": [
+   "Limit",
+   "Code",
+   "Info"
+  ],
+  "PaymentExperience": [
+   "PercentagePayedAfter0To30Days",
+   "PercentagePayedAfter30To60Days",
+   "PercentagePayedAfter60To90Days",
+   "PercentagePayedAfter90To120Days",
+   "PercentagePayedAfter120To160Days",
+   "PercentagePayedAfter160DaysOrMore",
+   "Warning",
+   "ReportUrl"
+  ],
+  "WarningsOverview": [
+   "Warnings",
+   "Url"
+  ],
+  "ManagementList": [
+   "Management",
+   "Url"
+  ],
+  "Activity": [
+   "Source",
+   "Code",
+   "Description",
+   "IsMainCategory"
+  ],
+  "ArrayOfActivity": [
+   "Activity"
+  ],
+  "ArrayOfEstablishment": [
+   "Establishment"
+  ],
+  "ArrayOfJointCommitee": [
+   "JointCommitee"
+  ],
+  "SocialSecurityInformation": [
+   "RegistrationId"
+  ],
+  "ArrayOfParticipation": [
+   "Participation"
+  ],
+  "ArrayOfRszPublication": [
+   "RszPublication"
+  ],
+  "ArrayOfJudicialAgreement": [
+   "JudicialAgreement"
+  ],
+  "ArrayOfCurator": [
+   "Curator"
+  ],
+  "BankrupcyPublication": [
+   "Griffie",
+   "Date",
+   "Reason",
+   "ClaimsDate",
+   "Info"
+  ],
+  "ArrayOfPublication": [
+   "Publication"
+  ],
+  "ArrayOfBalance": [
+   "Balance"
+  ],
+  "DeclarationsOfLiability": [
+   "LiableParty",
+   "BeneficiaryParties",
+   "BeneficiaryPartiesUrl"
+  ],
+  "KycLinkedEntities": [
+   "Root",
+   "LinkedCompanies",
+   "LinkedPersons"
+  ],
+  "ArrayOfPeppolBusinessCard": [
+   "PeppolBusinessCard"
+  ],
+  "ArrayOfLeiRecord": [
+   "LeiRecord"
+  ],
+  "ArrayOfCustomValue": [
+   "CustomValue"
+  ],
+  "Radar": [
+   "Score",
+   "Categories"
+  ],
+  "ArrayOfManagement": [
+   "Management"
+  ],
+  "Establishment": [
+   "EstablishmentNumber",
+   "Name",
+   "Address",
+   "Activities",
+   "StartDate"
+  ],
+  "JointCommitee": [
+   "Code",
+   "Description"
+  ],
+  "Participation": [
+   "RegistrationNumber",
+   "VatNumber",
+   "Name",
+   "CountryCode",
+   "NumberOfShares",
+   "SharesPercentage",
+   "Subsidiaries"
+  ],
+  "RszPublication": [
+   "PublicationDate",
+   "Title"
+  ],
+  "JudicialAgreement": [
+   "Status",
+   "StartDate",
+   "EndDate",
+   "Griffie"
+  ],
+  "Curator": [
+   "AppointedDate",
+   "Name",
+   "FirstName",
+   "Address",
+   "Fax",
+   "Telephone",
+   "Email"
+  ],
+  "Publication": [
+   "Id",
+   "Type",
+   "PublicationDate",
+   "Title",
+   "Language",
+   "PdfNumber",
+   "Url"
+  ],
+  "Balance": [
+   "FiscalYear",
+   "FromDate",
+   "ToDate",
+   "DepositDate",
+   "Currency",
+   "BalanceType",
+   "BalanceData"
+  ],
+  "DeclarationOfLiabilityParty": [
+   "RegistrationNumber",
+   "VatNumber",
+   "Name",
+   "CountryCode",
+   "StartDate",
+   "EndDate"
+  ],
+  "ArrayOfDeclarationOfLiabilityParty": [
+   "DeclarationOfLiabilityParty"
+  ],
+  "KycLinkedCompany": [
+   "Vat",
+   "Name",
+   "LegalForm",
+   "LinkType",
+   "SharesPercentage",
+   "SharesDate"
+  ],
+  "ArrayOfKycLinkedCompany": [
+   "KycLinkedCompany"
+  ],
+  "ArrayOfKycLinkedPerson": [
+   "KycLinkedPerson"
+  ],
+  "PeppolBusinessCard": [
+   "ParticipantId",
+   "RegistrationDate",
+   "DocumentTypes"
+  ],
+  "LeiRecord": [
+   "Lei",
+   "RegistrationDate",
+   "EntityCategory",
+   "Status"
+  ],
+  "CustomValue": [
+   "Key",
+   "Value"
+  ],
+  "ArrayOfRadarCategory": [
+   "RadarCategory"
+  ],
+  "Management": [
+   "FunctionCode",
+   "FunctionDescription",
+   "StartDate",
+   "EndDate",
+   "CompanyCountryCode",
+   "CompanyRegistrationNumber",
+   "CompanyVatNumber",
+   "CompanyRepresentedBy",
+   "CompanyRepresentative",
+   "PersonName",
+   "Person",
+   "CompanyName",
+   "Type",
+   "AmountOfActiveMandates",
+   "AmountOfPastMandates"
+  ],
+  "ArrayOfBalanceData": [
+   "BalanceData"
+  ],
+  "KycSharesPercentage": [
+   "IsAvailable",
+   "Value"
+  ],
+  "KycSharesDate": [
+   "IsAvailable",
+   "Value"
+  ],
+  "KycLinkedPerson": [
+   "Chain",
+   "Firstname",
+   "Lastname",
+   "IsDuplicatePath"
+  ],
+  "PeppolId": [
+   "Scheme",
+   "Value"
+  ],
+  "ArrayOfPeppolDocumentType": [
+   "PeppolDocumentType"
+  ],
+  "RadarCategory": [
+   "Code",
+   "Name",
+   "Score"
+  ],
+  "PersonName": [
+   "Lastname",
+   "Firstname"
+  ],
+  "BalanceData": [
+   "Key",
+   "Value"
+  ],
+  "ArrayOfKycLink": [
+   "KycLink"
+  ],
+  "PeppolDocumentType": [
+   "Id",
+   "DisplayName",
+   "IsDeprecated"
+  ],
+  "KycLink": [
+   "Vat"
+  ]
+ }
+}

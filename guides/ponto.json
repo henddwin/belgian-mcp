@@ -4,7 +4,7 @@
   "category": "Bank data (PSD2)",
   "site": "https://myponto.com",
   "status": "guide",
-  "auth": "OAuth 2.0 client credentials for custom integrations (30-minute tokens)",
-  "summary": "Read balances and transactions of Belgian business bank accounts.",
+  "auth": "OAuth2 client credentials of a custom integration (30-minute access tokens, no refresh token); Ponto Connect for vendors uses mutual TLS, request signatures and authorization code with PKCE",
+  "summary": "Read balances and transactions of Belgian business bank accounts and prepare payments that a person signs in Ponto; a server exists in packages/ponto.",
   "tools": []
 }

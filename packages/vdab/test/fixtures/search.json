@@ -1,0 +1,34 @@
+{
+  "_comment": "Synthetic, shaped like PagedModelEntityModelCompetentSearchResult in the OpenAPI file. The nurse ID and code OP-202 are VDAB's own documented example.",
+  "_embedded": {
+    "competentSearchResultList": [
+      {
+        "document": {
+          "id": "cee9ee58-43a9-4300-b6c4-8bf1f7b59c28",
+          "releaseId": "00000000-0000-4000-8000-000000000323",
+          "releaseNumber": "3.23",
+          "entityType": "OCCUPATIONAL_PROFILE",
+          "code": "OP-202",
+          "codeAsNumber": 202,
+          "title": { "nl": "Verpleegkundige", "fr": "Infirmier", "en": null, "de": null },
+          "usedInOccupationalProfiles": true
+        },
+        "highlight": "<em>Verpleegkundige</em>",
+        "_links": { "self": { "href": "https://example.test/self" } }
+      },
+      {
+        "document": {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "releaseNumber": "3.23",
+          "entityType": "ALTERNATIVE_NAME",
+          "code": "AN-1",
+          "title": { "nl": "Verpleegkundige thuiszorg", "fr": null, "en": null, "de": null },
+          "usedInOccupationalProfiles": true
+        },
+        "highlight": "<em>Verpleegkundige</em> thuiszorg"
+      }
+    ]
+  },
+  "_links": { "self": { "href": "https://example.test/search" } },
+  "page": { "size": 20, "totalElements": 2, "totalPages": 1, "number": 0 }
+}

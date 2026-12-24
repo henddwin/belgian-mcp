@@ -1,0 +1,4 @@
+{
+ "message": "Unknown search field 'foo-bar' found in expert query",
+ "error": { "type": "QUERY_UNKNOWN_FIELD", "location": { "beginColumn": 22, "beginLine": 1, "endColumn": 29, "endLine": 1 }, "fieldName": "foo-bar" }
+}

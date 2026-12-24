@@ -1,0 +1,7 @@
+{
+  "_links": { "self": "/creditor/collect/query?ct=2223&reqcolldt=2024-05-06&page=0" },
+  "collections": [
+    { "id": 47737, "pmtinfid": "BE81ZZZ0850209849-240503033438-2223", "ct": 1234, "tx": 25, "amount": 578.55, "status": "Sent", "reqcolldt": "2024-05-06", "generated": "2024-05-03", "progress": "download" },
+    { "id": 47695, "pmtinfid": "BE81ZZZ0850209849-240502080510-2223", "ct": 1234, "tx": 3, "amount": 21.45, "status": "Sent", "reqcolldt": "2024-05-06", "generated": "2024-05-02", "progress": "download" }
+  ]
+}

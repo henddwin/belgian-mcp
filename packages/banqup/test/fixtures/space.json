@@ -1,0 +1,57 @@
+{
+  "id": "00000001-0000-0000-0000-000000000000",
+  "name": "Invoices space",
+  "type": "BUSINESS",
+  "status": "ACTIVE",
+  "region": "eu",
+  "entity": {
+    "id": "00000002-0000-0000-0000-000000000000",
+    "name": "The Four cubes Antwerp",
+    "countryCode": "BE",
+    "verified": true,
+    "locale": "nl-BE",
+    "description": "This is a company",
+    "globalIdentifiers": {
+      "nl:kvk": "62196830",
+      "fr:siret": "46802815115880"
+    },
+    "metadata": {
+      "source": "crm"
+    },
+    "settings": {
+      "vatChargeableMethod": "payment_date"
+    },
+    "addresses": {
+      "main": {
+        "streetName": "Nitzsche Lodge",
+        "buildingNumber": "80728",
+        "postCode": "3110",
+        "postBox": "PO Box 1234",
+        "townName": "Fernandahaven",
+        "country": "BE"
+      }
+    }
+  },
+  "paymentMetaData": {
+    "ocs:merchantAccountId": "12345"
+  },
+  "globalIdentifiers": {
+    "global:gln": [
+      "1548079098355"
+    ]
+  },
+  "isDefault": true,
+  "timestamps": {
+    "createdAt": "2025-07-04 14:20:31 +0000",
+    "updatedAt": "2025-07-04 14:20:32 +0000"
+  },
+  "addresses": {
+    "main": {
+      "streetName": "Rue Belliard",
+      "buildingNumber": "1",
+      "postCode": "1040",
+      "townName": "Brussels",
+      "country": "BE"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "name": "SALES_FORECAST",
+ "type": "DECIMAL",
+ "total": {
+  "minimum": 10.5,
+  "maximum": 20.5
+ },
+ "countries": [
+  {
+   "countryCode": "NL",
+   "minimum": 10.5,
+   "maximum": 20.5
+  }
+ ],
+ "periods": [
+  {
+   "weeksAhead": 2,
+   "total": {
+    "minimum": 10.5,
+    "maximum": 20.5
+   },
+   "countries": [
+    {
+     "countryCode": "NL",
+     "minimum": 10.5,
+     "maximum": 20.5
+    }
+   ]
+  }
+ ]
+}

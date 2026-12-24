@@ -1,0 +1,53 @@
+{
+ "notices": [
+  {
+   "publication-number": "100001-2026",
+   "notice-title": {
+    "nld": "België – Schoonmaakdiensten – Schoonmaak van het gemeentehuis en de bibliotheek",
+    "fra": "Belgique – Services de nettoyage – Schoonmaak van het gemeentehuis en de bibliotheek",
+    "eng": "Belgium – Cleaning services – Schoonmaak van het gemeentehuis en de bibliotheek"
+   },
+   "title-proc": { "nld": "Schoonmaak van het gemeentehuis en de bibliotheek" },
+   "notice-type": "cn-standard",
+   "form-type": "competition",
+   "procedure-type": "open",
+   "contract-nature": ["services", "services"],
+   "publication-date": "2026-12-20+01:00",
+   "deadline-receipt-tender-date-lot": ["2027-01-20+01:00", "2027-01-15+01:00", "2027-01-20+01:00"],
+   "buyer-name": { "nld": ["Gemeente Voorbeeld"] },
+   "buyer-city": { "mul": ["Voorbeeld"] },
+   "classification-cpv": ["90911200", "90911200", "90919200"],
+   "main-classification-proc": ["90911200"],
+   "place-of-performance": ["BE234", "BEL", "BE234", "BEL"],
+   "estimated-value-proc": 250000,
+   "estimated-value-cur-proc": "EUR",
+   "document-url-lot": ["https://www.publicprocurement.be/publication-workspaces/00000000-0000-4000-8000-000000000001/documents"],
+   "submission-url-lot": ["https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/00000000-0000-4000-8000-000000000001/general"],
+   "links": {
+    "xml": { "MUL": "https://ted.europa.eu/en/notice/100001-2026/xml" },
+    "pdf": { "ENG": "https://ted.europa.eu/en/notice/100001-2026/pdf", "NLD": "https://ted.europa.eu/nl/notice/100001-2026/pdf" },
+    "html": { "ENG": "https://ted.europa.eu/en/notice/-/detail/100001-2026", "NLD": "https://ted.europa.eu/nl/notice/-/detail/100001-2026", "FRA": "https://ted.europa.eu/fr/notice/-/detail/100001-2026" }
+   }
+  },
+  {
+   "publication-number": "100002-2026",
+   "notice-title": { "fra": "Belgique – Services de nettoyage de vitres – Nettoyage des vitres du centre administratif", "nld": "België – Glazenwassersdiensten – Nettoyage des vitres du centre administratif" },
+   "title-proc": { "fra": "Nettoyage des vitres du centre administratif" },
+   "notice-type": "cn-standard",
+   "form-type": "competition",
+   "procedure-type": "open",
+   "contract-nature": ["services"],
+   "publication-date": "2026-12-19+01:00",
+   "deadline-receipt-tender-date-lot": ["2027-01-10+01:00"],
+   "buyer-name": { "fra": ["Commune Exemple"] },
+   "buyer-city": { "mul": ["Exemple"] },
+   "classification-cpv": ["90911300"],
+   "main-classification-proc": ["90911300"],
+   "place-of-performance": ["BE352", "BEL"],
+   "links": { "html": { "ENG": "https://ted.europa.eu/en/notice/-/detail/100002-2026" } }
+  }
+ ],
+ "totalNoticeCount": 42,
+ "iterationNextToken": null,
+ "timedOut": false
+}

@@ -1,0 +1,1 @@
+{ "id": 123456, "email": "mycustomer@example.com", "firstname": "John", "lastname": "Doe", "address": "Kortrijksesteenweg 1112", "city": "Gent", "zip": "9000", "country": "BE", "customerNumber": "customer123", "l": "nl", "mobile": "+32488995577", "companyName": "Twikey NV", "coc": "0899784660", "vatno": "BE0899784660", "peppol": "9925:BE0899784660", "delivery": "peppol" }

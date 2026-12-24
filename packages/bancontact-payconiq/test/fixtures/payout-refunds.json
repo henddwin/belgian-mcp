@@ -1,0 +1,20 @@
+{
+  "size": 1,
+  "totalPages": 1,
+  "totalElements": 1,
+  "number": 0,
+  "refunds": [
+    {
+      "refundId": "61f1204b4d07487d6ac57842",
+      "paymentId": "5f91483d78a74914bc6f0002",
+      "payoutId": "683241784f1c9078aa33d499",
+      "paymentProfileId": "5c18cbd1296e9a26d3278518",
+      "merchantName": "Voorbeeld Bakkerij",
+      "paymentChannel": "INSTORE",
+      "currency": "EUR",
+      "amount": 500,
+      "description": "refund for Cookie Shop",
+      "transactionDate": "2026-12-14T16:00:00.000Z"
+    }
+  ]
+}

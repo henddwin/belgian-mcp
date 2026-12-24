@@ -1,0 +1,23 @@
+{
+  "total": 1,
+  "limit": 25,
+  "offset": 0,
+  "_links": {
+    "self": {
+      "href": "/sources"
+    }
+  },
+  "_embedded": {
+    "item": [
+      {
+        "id": 7,
+        "name": "newsletter signup form",
+        "_links": {
+          "self": {
+            "href": "/sources/7"
+          }
+        }
+      }
+    ]
+  }
+}

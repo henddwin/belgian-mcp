@@ -1,0 +1,104 @@
+{
+ "source": "https://connect.companyweb.be/V2.0/alacarteService.asmx?WSDL (read 15 December 2026)",
+ "endpoint": "https://connect.companyweb.be/V2.0/alacarteService.asmx",
+ "operations": {
+  "GetCompanyByRegistrationNumber": {
+   "soapAction": "ALaCarte/AlacarteServiceV2_0/GetCompanyByRegistrationNumber",
+   "request": [
+    "CountryCode",
+    "RegistrationNumber",
+    "Login",
+    "Password",
+    "ServiceIntegrator",
+    "LoginHash",
+    "Language"
+   ]
+  },
+  "GetCompanyByVat": {
+   "soapAction": "ALaCarte/AlacarteServiceV2_0/GetCompanyByVat",
+   "request": [
+    "CountryCode",
+    "VatNumber",
+    "Login",
+    "Password",
+    "ServiceIntegrator",
+    "LoginHash",
+    "Language"
+   ]
+  },
+  "SearchCompanies": {
+   "soapAction": "ALaCarte/AlacarteServiceV2_0/SearchCompanies",
+   "request": [
+    "CountryCode",
+    "SearchTerm",
+    "PostalCodeOrCityName",
+    "Login",
+    "Password",
+    "ServiceIntegrator",
+    "LoginHash",
+    "Language"
+   ]
+  },
+  "Alerts_AddCompany": {
+   "soapAction": "ALaCarte/AlacarteServiceV2_0/Alerts_AddCompany",
+   "request": [
+    {
+     "Company": [
+      "CountryCode",
+      "IdentifierType",
+      "Identifier",
+      "Reference"
+     ]
+    },
+    "Login",
+    "Password",
+    "ServiceIntegrator",
+    "LoginHash",
+    "Language"
+   ]
+  },
+  "Alerts_AddListOfCompanies": {
+   "soapAction": "ALaCarte/AlacarteServiceV2_0/Alerts_AddListOfCompanies",
+   "request": [
+    {
+     "Companies": [
+      {
+       "AlertCompany": [
+        "CountryCode",
+        "IdentifierType",
+        "Identifier",
+        "Reference"
+       ]
+      }
+     ]
+    },
+    "Login",
+    "Password",
+    "ServiceIntegrator",
+    "LoginHash",
+    "Language"
+   ]
+  },
+  "Alerts_FetchBulk": {
+   "soapAction": "ALaCarte/AlacarteServiceV2_0/Alerts_FetchBulk",
+   "request": [
+    "PageSize",
+    {
+     "ConfirmedCompanies": [
+      {
+       "ConfirmedCompany": [
+        "CountryCode",
+        "RegistrationNumber"
+       ]
+      }
+     ]
+    },
+    "Login",
+    "Password",
+    "ServiceIntegrator",
+    "LoginHash",
+    "Language"
+   ]
+  }
+ }
+}

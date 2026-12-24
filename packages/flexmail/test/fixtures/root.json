@@ -1,0 +1,16 @@
+{
+  "user": {
+    "first_name": "John",
+    "name": "Doe",
+    "company": "Flexmail",
+    "email": "john@flexmail.be"
+  },
+  "_links": {
+    "self": {
+      "href": "/"
+    },
+    "contacts": {
+      "href": "/contacts"
+    }
+  }
+}

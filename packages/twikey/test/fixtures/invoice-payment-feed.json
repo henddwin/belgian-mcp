@@ -1,0 +1,5 @@
+{
+  "Payments": [
+    { "eventId": "evt_mXvrIbQj14D7Z", "eventType": "payment", "occurredAt": "2026-01-15T15:19:19.471Z", "amount": 30, "currency": "EUR", "origin": { "object": "invoice", "id": "d9e601e7-18ee-4a88-a71c-bc68ace0021e", "number": "192274614", "ref": "truearchitect" }, "gateway": { "id": 847, "name": "ABN NL23XXXXXXXXXX8701", "type": "bank", "iban": "NL23ABNA0838498701" }, "details": { "source": "direct_debit", "paymentId": 7868235, "transactionE2e": "7864B9BB0E6440159E430875C6E7809D", "mndtId": "Y3QQB4VSUTNQ47R" } }
+  ]
+}

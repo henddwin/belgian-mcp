@@ -1,0 +1,53 @@
+[
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "V1",
+  "documentSequenceNr": 290,
+  "bookyearPeriodNr": 1,
+  "documentDate": "2026-01-05",
+  "currencyCode": "EUR",
+  "exchangeRate": 1.0,
+  "debetBookingAmount": 968.0,
+  "creditBookingAmount": 0.0,
+  "debetDocumentAmount": 968.0,
+  "creditDocumentAmount": 0.0,
+  "comment": "",
+  "reference": ""
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "F1",
+  "documentSequenceNr": 2,
+  "bookyearPeriodNr": 2,
+  "documentDate": "2026-02-03",
+  "currencyCode": "EUR",
+  "exchangeRate": 1.0,
+  "debetBookingAmount": 0.0,
+  "creditBookingAmount": 968.0,
+  "debetDocumentAmount": 0.0,
+  "creditDocumentAmount": 968.0,
+  "comment": "Betaling factuur 290",
+  "reference": ""
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "V1",
+  "documentSequenceNr": 301,
+  "bookyearPeriodNr": 1,
+  "documentDate": "2026-01-15",
+  "currencyCode": "EUR",
+  "exchangeRate": 1.0,
+  "debetBookingAmount": 1210.0,
+  "creditBookingAmount": 0.0,
+  "debetDocumentAmount": 1210.0,
+  "creditDocumentAmount": 0.0,
+  "comment": "",
+  "reference": "+++090/9337/55493+++"
+ }
+]

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<TaxipostLocator version="1.0" type="TaxipostLocatorList">
+   <Copyright>
+      <Txt>&lt;div class="TaxiPostCopyright"&gt;© TaxiPost, Geo6 2026 - Casper (internal)&lt;/div&gt;</Txt>
+   </Copyright>
+   <Query>
+      <Zone>1020</Zone>
+      <Street>ARAUCARIALAAN</Street>
+      <Number></Number>
+      <Language>FR</Language>
+      <Type>4</Type>
+      <Limit>10</Limit>
+      <CheckDate>1</CheckDate>
+      <DeliveryDate>19-02-2026</DeliveryDate>
+      <CheckList>0</CheckList>
+      <CheckOpen>1</CheckOpen>
+      <IncludeAttributes>1</IncludeAttributes>
+      <IncludeBoxNumber>1</IncludeBoxNumber>
+   </Query>
+   <Reference type="bpost">
+      <Source>Persy-2026-2</Source>
+      <Index>1/1 records</Index>
+      <Name>ARAUCARIALAAN</Name>
+      <ZipId>1020</ZipId>
+   </Reference>
+   <PoiList>
+      <Poi>
+         <Record>
+           <Id>42599</Id>
+           <Type>4</Type>
+          <Name>DISTRIBUTEUR LAKEN DE WAND BPOST</Name>
+          <Street>AVENUE DE LA BRISE</Street>
+          <Number>13-15</Number>
+          <BoxNumber></BoxNumber>
+          <Zip>1020</Zip>
+          <City>BRUXELLES</City>
+          <Country>BE</Country>
+          <ClosedFrom></ClosedFrom>
+          <ClosedTo></ClosedTo>
+          <X>149280</X>
+          <Y>176349</Y>
+          <Longitude>4.35852</Longitude>
+          <Latitude>50.89749</Latitude>
+          <Attributes>
+            <Attribute>
+               <AttributeCode>LOCKERTYPE</AttributeCode>
+               <TextValue>CLASSIC</TextValue>
+            </Attribute>
+            <Attribute>
+               <AttributeCode>NIGHTDELIVERY</AttributeCode>
+               <TextValue>FALSE</TextValue>
+            </Attribute>
+          </Attributes>
+          <Hours>
+            <Monday><AMOpen>00:01</AMOpen><AMClose>23:59</AMClose><PMOpen></PMOpen><PMClose></PMClose></Monday>
+            <Tuesday><AMOpen>00:01</AMOpen><AMClose>23:59</AMClose><PMOpen></PMOpen><PMClose></PMClose></Tuesday>
+            <Wednesday><AMOpen>00:01</AMOpen><AMClose>23:59</AMClose><PMOpen></PMOpen><PMClose></PMClose></Wednesday>
+            <Thursday><AMOpen>00:01</AMOpen><AMClose>23:59</AMClose><PMOpen></PMOpen><PMClose></PMClose></Thursday>
+            <Friday><AMOpen>00:01</AMOpen><AMClose>23:59</AMClose><PMOpen></PMOpen><PMClose></PMClose></Friday>
+            <Saturday><AMOpen>00:01</AMOpen><AMClose>23:59</AMClose><PMOpen></PMOpen><PMClose></PMClose></Saturday>
+            <Sunday><AMOpen>00:01</AMOpen><AMClose>23:59</AMClose><PMOpen></PMOpen><PMClose></PMClose></Sunday>
+          </Hours>
+         </Record>
+         <Distance>547.81</Distance>
+         <Info ServiceRef="http://pudo.bpost.cloud/Locator?Function=info&amp;Partner=XXXXXX&amp;Id=42599&amp;Type=4&amp;Language=FR&amp;IncludeAttributes=1&amp;IncludeBoxNumber=1&amp;MergeParcelPointsIntoPostalPoints=1"/>
+      </Poi>
+   </PoiList>
+</TaxipostLocator>

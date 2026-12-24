@@ -1,0 +1,21 @@
+{
+ "TotaalAantal": 2,
+ "ResultatenLijst": [
+  {
+   "Naam": "belasting",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/Trefwoord/9100010"
+   },
+   "Id": 9100010
+  },
+  {
+   "Naam": "gemeentebelasting",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/Trefwoord/9100011"
+   },
+   "Id": 9100011
+  }
+ ]
+}

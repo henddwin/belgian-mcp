@@ -1,0 +1,33 @@
+{
+  "slug": "twikey",
+  "name": "Twikey",
+  "category": "Payments (SEPA direct debit)",
+  "site": "https://www.twikey.com",
+  "status": "server",
+  "auth": "API key (exchanged for a 24-hour session token)",
+  "summary": "Look up SEPA direct debit mandates, transactions, invoices, payment links, customers, subscriptions and collection batches in Twikey; with writes on, invite customers to sign a mandate, create debits, invoices and payment links.",
+  "tools": [
+    { "name": "twikey_check_connection", "summary": "Logs in and returns the Twikey company id, API host and which tool groups are enabled. Use first to test the setup.", "write": false },
+    { "name": "twikey_search_mandates", "summary": "Mandates by customer number, email or IBAN, with state, sign date, IBAN and attributes.", "write": false },
+    { "name": "twikey_get_mandate", "summary": "One mandate by number: state, collectable or not, debtor, IBAN, bank, signer and attributes.", "write": false },
+    { "name": "twikey_list_transactions", "summary": "Direct debit transactions by id, reference or mandate, with state, bank error and totals per state.", "write": false },
+    { "name": "twikey_export_transactions", "summary": "Transactions in id order from a starting id, for bulk export.", "write": false },
+    { "name": "twikey_get_invoice", "summary": "One invoice by id or number: state, amounts, dates, payment attempts and customer.", "write": false },
+    { "name": "twikey_get_payment_link", "summary": "Payment link status by link id, reference or transaction id.", "write": false },
+    { "name": "twikey_get_customer", "summary": "One customer by customer number: contact details, company, VAT and Peppol address.", "write": false },
+    { "name": "twikey_list_subscriptions", "summary": "Subscriptions by mandate, customer or state, with amount, recurrence and next run.", "write": false },
+    { "name": "twikey_get_subscription", "summary": "One subscription by mandate number and reference.", "write": false },
+    { "name": "twikey_list_collections", "summary": "Direct debit batches sent to the bank, with transaction count, amount and dates.", "write": false },
+    { "name": "twikey_read_mandate_feed", "summary": "Mandates signed, updated or cancelled since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.", "write": false },
+    { "name": "twikey_read_transaction_feed", "summary": "Transactions paid or failed since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.", "write": false },
+    { "name": "twikey_read_invoice_feed", "summary": "Invoices whose state changed since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.", "write": false },
+    { "name": "twikey_read_invoice_payment_feed", "summary": "Payment, failure and refund events on invoices since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.", "write": false },
+    { "name": "twikey_read_payment_link_feed", "summary": "Payment links paid or changed since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.", "write": false },
+    { "name": "twikey_create_mandate_invite", "summary": "Writes: prepares a mandate and returns the signing URL; can let Twikey send the invite.", "write": true },
+    { "name": "twikey_cancel_mandate", "summary": "Writes: cancels a mandate for good, with a reason.", "write": true },
+    { "name": "twikey_create_transaction", "summary": "Writes: money movement. Adds a direct debit on a signed mandate for the next collection.", "write": true },
+    { "name": "twikey_create_invoice", "summary": "Writes: registers an invoice or credit note; collected by direct debit when the customer has a mandate.", "write": true },
+    { "name": "twikey_send_invoice_action", "summary": "Writes: sends an invoice or reminder to the customer, or re-offers it for direct debit.", "write": true },
+    { "name": "twikey_create_payment_link", "summary": "Writes: creates a one-off payment link and returns its URL; can let Twikey send it.", "write": true }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "A1",
+  "name": "Aankopen",
+  "closed": false,
+  "currencyCode": "EUR",
+  "lastBookedDocumentNr": 212,
+  "protectedPeriod": 9,
+  "closedPeriod": 0,
+  "insertionType": 1
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "V1",
+  "name": "Verkopen",
+  "closed": false,
+  "currencyCode": "EUR",
+  "lastBookedDocumentNr": 348,
+  "protectedPeriod": 9,
+  "closedPeriod": 0,
+  "insertionType": 1
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "F1",
+  "name": "Bank zichtrekening",
+  "closed": false,
+  "currencyCode": "EUR",
+  "lastBookedDocumentNr": 11,
+  "protectedPeriod": 9,
+  "closedPeriod": 0
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "D1",
+  "name": "Diverse verrichtingen",
+  "closed": false,
+  "currencyCode": "EUR",
+  "lastBookedDocumentNr": 4,
+  "protectedPeriod": 9,
+  "closedPeriod": 0
+ }
+]

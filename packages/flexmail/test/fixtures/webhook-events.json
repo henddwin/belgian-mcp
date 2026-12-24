@@ -1,0 +1,6 @@
+{
+  "events": [
+    "contact.created",
+    "contact.updated"
+  ]
+}

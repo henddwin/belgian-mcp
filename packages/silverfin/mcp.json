@@ -1,0 +1,138 @@
+{
+  "slug": "silverfin",
+  "name": "Silverfin",
+  "category": "Accounting firm platform",
+  "site": "https://www.silverfin.com",
+  "status": "server",
+  "package": "@belgian-mcp/silverfin",
+  "auth": "OAuth2 authorization code (API application requested from Silverfin; firm-scoped token endpoint; single-use refresh tokens)",
+  "summary": "Read an accounting firm's client companies, periods, trial balances, adjustments, workflow status, reconciliations with review status, remarks and documents in Silverfin; optionally post remarks and book adjustments.",
+  "docs": "https://developer.silverfin.com/reference",
+  "tools": [
+    {
+      "name": "silverfin_get_current_user",
+      "summary": "Who is logged in, and which accounting firm the connection is scoped to. Use to check the connection.",
+      "write": false
+    },
+    {
+      "name": "silverfin_search_companies",
+      "summary": "Find client companies of the firm by name, VAT number, registration number, file code, type, country or group.",
+      "write": false
+    },
+    {
+      "name": "silverfin_get_company",
+      "summary": "One client company with all its fields, including the bookkeeping sync link.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_company_people",
+      "summary": "Directors and shareholders of a client company as recorded in Silverfin.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_periods",
+      "summary": "Bookkeeping periods of a company with end date, fiscal year and lock state.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_accounts",
+      "summary": "Chart of accounts of a company: number, name, type and the original number from the bookkeeping package.",
+      "write": false
+    },
+    {
+      "name": "silverfin_get_trial_balance",
+      "summary": "Balance per account for one period, with totals per account type and per first digit of the account number.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_account_reviews",
+      "summary": "Per account in a period: value, starred flag, and who prepared and reviewed it.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_adjustments",
+      "summary": "Adjustment entries booked in Silverfin for a period, with their lines.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_workflows",
+      "summary": "Workflows of a company in a period, each with its current status.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_reconciliations",
+      "summary": "Reconciliations (working papers) of a period with preparation and review status and counts per status.",
+      "write": false
+    },
+    {
+      "name": "silverfin_get_reconciliation_results",
+      "summary": "The named results a reconciliation template calculated for a period.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_reports",
+      "summary": "Reports available for a company in a period.",
+      "write": false
+    },
+    {
+      "name": "silverfin_get_report_results",
+      "summary": "The named results of one report in a period (KPIs the report template calculates).",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_remarks",
+      "summary": "Remarks and to-dos on a period: questions, review notes and open tasks.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_remark_comments",
+      "summary": "The replies under one remark.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_open_transactions",
+      "summary": "Currently open payables and receivables of a company, as synced from the bookkeeping package.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_documents",
+      "summary": "Contents of a folder in the permanent documents of a company.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_client_meetings",
+      "summary": "Completed client meetings of a company with title, summary and counts.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_users",
+      "summary": "Active users of the firm, or the users with access to one company.",
+      "write": false
+    },
+    {
+      "name": "silverfin_list_firm_workflows",
+      "summary": "The workflow templates the firm uses (annual accounts, corporate tax, ...).",
+      "write": false
+    },
+    {
+      "name": "silverfin_create_remark",
+      "summary": "Post a remark or to-do on a period. Followers of the file, which can include the client, can be notified by Silverfin.",
+      "write": true
+    },
+    {
+      "name": "silverfin_add_remark_comment",
+      "summary": "Reply to a remark. Followers of the remark, which can include the client, can be notified by Silverfin.",
+      "write": true
+    },
+    {
+      "name": "silverfin_set_remark_done",
+      "summary": "Mark a to-do remark as done, or reopen it.",
+      "write": true
+    },
+    {
+      "name": "silverfin_create_adjustment",
+      "summary": "Book an adjustment entry in a period. This changes the closing figures of the client file.",
+      "write": true
+    }
+  ]
+}

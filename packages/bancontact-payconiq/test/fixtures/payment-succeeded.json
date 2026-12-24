@@ -1,0 +1,26 @@
+{
+  "paymentId": "5f91483d78a74914bc6f0001",
+  "createdAt": "2026-12-14T09:15:02.000Z",
+  "expireAt": "2026-12-14T09:17:02.000Z",
+  "succeededAt": "2026-12-14T09:15:40.000Z",
+  "currency": "EUR",
+  "status": "SUCCEEDED",
+  "creditor": {
+    "profileId": "5c18cbd1296e9a26d3278518",
+    "merchantId": "62da9e5e8f5e0426fa2cf1b7",
+    "name": "Voorbeeld Bakkerij",
+    "iban": "BE68539007547034",
+    "callbackUrl": "https://shop.example.com/callback"
+  },
+  "debtor": { "name": "John", "iban": "*************12636" },
+  "amount": 1250,
+  "description": "5 coke.",
+  "message": "Money send.",
+  "reference": "19848995",
+  "bulkId": "Bulk-1-200",
+  "_links": {
+    "self": { "href": "https://merchant.api.bancontact.net/v3/payments/5f91483d78a74914bc6f0001" },
+    "deeplink": { "href": "https://pay.bancontact.net/pay/2/5f91483d78a74914bc6f0001" },
+    "qrcode": { "href": "https://qrcodegenerator.api.bancontact.net/qrcode?c=https%3A%2F%2Fpay.bancontact.net%2Fpay%2F2%2F5f91483d78a74914bc6f0001" }
+  }
+}

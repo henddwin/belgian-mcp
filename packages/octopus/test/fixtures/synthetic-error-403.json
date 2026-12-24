@@ -1,0 +1,5 @@
+{
+ "errorCode": 403,
+ "errorMessage": "Dagboek is afgesloten of in gebruik door een andere gebruiker",
+ "technicalInfo": "Journal either closed or open by other user"
+}

@@ -1,0 +1,32 @@
+{
+ "last_updated": "2026-12-24T09:04:19Z",
+ "ttl": 3600,
+ "version": "3.0",
+ "data": {
+  "vehicle_types": [
+   {
+    "vehicle_type_id": "mechanical",
+    "form_factor": "bicycle",
+    "propulsion_type": "human",
+    "name": [
+     {
+      "text": "Testbike",
+      "language": "en"
+     }
+    ]
+   },
+   {
+    "vehicle_type_id": "electrical",
+    "form_factor": "bicycle",
+    "propulsion_type": "electric_assist",
+    "max_range_meters": 50000,
+    "name": [
+     {
+      "text": "Testbike",
+      "language": "en"
+     }
+    ]
+   }
+  ]
+ }
+}

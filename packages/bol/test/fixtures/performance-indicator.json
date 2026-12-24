@@ -1,0 +1,25 @@
+{
+ "performanceIndicators": [
+  {
+   "name": "CANCELLATIONS",
+   "type": "PERCENTAGE",
+   "details": {
+    "period": {
+     "week": "05",
+     "year": "2019"
+    },
+    "score": {
+     "conforms": true,
+     "numerator": 5,
+     "denominator": 10,
+     "value": 0.5,
+     "distanceToNorm": 0.1
+    },
+    "norm": {
+     "condition": "<=",
+     "value": 0.6
+    }
+   }
+  }
+ ]
+}

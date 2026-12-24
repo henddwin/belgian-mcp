@@ -1,0 +1,101 @@
+{
+  "slug": "vlaamse-codex",
+  "name": "Vlaamse Codex",
+  "category": "Legislation",
+  "site": "https://codex.vlaanderen.be",
+  "status": "server",
+  "auth": "None (public open data API)",
+  "summary": "Search Flemish legislation in the Vlaamse Codex, read any article as it was valid on a given date, and follow which acts changed it.",
+  "tools": [
+    {
+      "name": "vlaamse_codex_search_legislation",
+      "summary": "Full-text search over Flemish legislation, newest first, with the matching article versions per document.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_search_legislation_advanced",
+      "summary": "Search with filters: title words, text words, document type, signing and Staatsblad date ranges, keywords, only texts in force.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_get_document",
+      "summary": "One act by Codex id or numac: type, dates, Staatsblad reference, entry into force and end, remarks and keywords.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_get_document_outline",
+      "summary": "Table of contents of an act as valid on a date: chapters and articles with their ids, filterable.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_find_article",
+      "summary": "Turn an article number of an act (by numac) into the Codex article id, with its breadcrumb.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_get_article_text",
+      "summary": "The text of one article as valid on a date, as plain text or HTML, with its validity period.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_article_versions",
+      "summary": "Every version of one article with its validity period.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_article_amendments",
+      "summary": "Which articles of which acts changed one article version.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_document_versions",
+      "summary": "Every known version (consolidation) of one act with its validity period.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_document_relations",
+      "summary": "Acts that one act changes, acts that changed it, and see-also references.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_document_links",
+      "summary": "External links of an act (such as Grondwettelijk Hof rulings) and its errata.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_documents_by_date",
+      "summary": "Acts signed in a given year, month or day, optionally only those changed since a date.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_changed_documents",
+      "summary": "Acts added or changed in the Codex since a date.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_document_types",
+      "summary": "The document types (Decreet, Besluit van de Vlaamse Regering, Omzendbrief, ...) with their ids.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_documents_of_type",
+      "summary": "Acts of one document type, optionally only those changed since a date.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_search_keywords",
+      "summary": "Codex keywords that contain or start with a word, with their ids.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_list_keyword_documents",
+      "summary": "Acts tagged with one keyword.",
+      "write": false
+    },
+    {
+      "name": "vlaamse_codex_get_updated_until",
+      "summary": "The date up to which the Codex is updated. Also a connection test.",
+      "write": false
+    }
+  ]
+}

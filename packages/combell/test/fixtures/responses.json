@@ -1,0 +1,156 @@
+{
+  "accounts": [
+    { "id": 1001, "identifier": "example.be", "servicepack_id": 2011 },
+    { "id": 1002, "identifier": "voorbeeld.be", "servicepack_id": 2012 }
+  ],
+  "account": {
+    "id": 1001,
+    "identifier": "example.be",
+    "servicepack": { "id": 2011, "name": "Synthetic Linux Pack" },
+    "addons": [{ "id": 31, "name": "Synthetic Extra Mailboxes" }]
+  },
+  "servicepacks": [
+    { "id": 2011, "name": "Synthetic Linux Pack" },
+    { "id": 2012, "name": "Synthetic Windows Pack" }
+  ],
+  "domains": [
+    { "domain_name": "example.be", "expiration_date": "2027-01-04T00:00:00Z", "will_renew": true },
+    { "domain_name": "voorbeeld.be", "expiration_date": "2027-06-30T00:00:00Z", "will_renew": false },
+    { "domain_name": "exemple.eu", "expiration_date": "2028-03-01T00:00:00Z" }
+  ],
+  "domain": {
+    "domain_name": "example.be",
+    "expiration_date": "2027-01-04T00:00:00Z",
+    "will_renew": true,
+    "name_servers": [
+      { "name": "ns1.example.net", "ip": "192.0.2.53" },
+      { "name": "ns2.example.net", "ip": "198.51.100.53" }
+    ],
+    "registrant": {
+      "first_name": "Jan",
+      "last_name": "Voorbeeld",
+      "address": "Voorbeeldstraat 1",
+      "postal_code": "9000",
+      "city": "Gent",
+      "country_code": "BE",
+      "email": "jan@example.be",
+      "fax": "",
+      "phone": "+32.12345678",
+      "language_code": "nl",
+      "company_name": "Voorbeeld BV",
+      "enterprise_number": "BE0123456789"
+    },
+    "can_toggle_renew": true
+  },
+  "dnsRecords": [
+    { "id": "5001", "type": "A", "record_name": "@", "ttl": 3600, "content": "192.0.2.10" },
+    { "id": "5002", "type": "A", "record_name": "www", "ttl": 3600, "content": "192.0.2.10" },
+    { "id": "5003", "type": "MX", "record_name": "@", "ttl": 3600, "content": "mx.example.net", "priority": 10 },
+    { "id": "5004", "type": "TXT", "record_name": "@", "ttl": 3600, "content": "v=spf1 include:spf.example.net -all" },
+    { "id": "5005", "type": "SRV", "ttl": 3600, "priority": 0, "service": "_sip", "weight": 5, "target": "sip.example.net", "protocol": "TCP", "port": 5060 }
+  ],
+  "linuxHostings": [{ "domain_name": "example.be", "servicepack_id": 2011 }],
+  "linuxHosting": {
+    "domain_name": "example.be",
+    "servicepack_id": 2011,
+    "max_webspace_size": 10000,
+    "max_size": 10000,
+    "webspace_usage": 2500,
+    "actual_size": 2500,
+    "ip": "192.0.2.10",
+    "ip_type": "shared",
+    "ftp_enabled": true,
+    "ftp_username": "examplebe",
+    "ssh_host": "ssh.example.net",
+    "ssh_username": "examplebe",
+    "php_version": "8.3",
+    "sites": [
+      {
+        "name": "example.be",
+        "path": "/www",
+        "host_headers": [
+          { "name": "example.be", "enabled": true },
+          { "name": "www.example.be", "enabled": true }
+        ],
+        "ssl_enabled": true,
+        "https_redirect_enabled": true,
+        "http2_enabled": true
+      }
+    ],
+    "mysql_database_names": ["ID100001_example"]
+  },
+  "scheduledTasks": [{ "id": "7001", "enabled": true, "cron_expression": "*/15 * * * *", "script_location": "/www/cron.php" }],
+  "windowsHostings": [{ "domain_name": "voorbeeld.be", "servicepack_id": 2012 }],
+  "windowsHosting": {
+    "domain_name": "voorbeeld.be",
+    "servicepack_id": 2012,
+    "max_size": 5000,
+    "actual_size": 4750,
+    "ip": "198.51.100.20",
+    "ip_type": "shared",
+    "ftp_username": "voorbeeldbe",
+    "application_pool": { "runtime": "v4.0", "pipeline_mode": "Integrated", "installed_net_core_runtimes": ["8.0.0"] },
+    "sites": [
+      {
+        "name": "voorbeeld.be",
+        "path": "/www",
+        "bindings": [
+          { "protocol": "https", "host_name": "voorbeeld.be", "ip_address": "198.51.100.20", "port": 443, "cert_thumbprint": "0000000000000000000000000000000000000000", "ssl_enabled": true }
+        ]
+      }
+    ],
+    "mssql_database_names": ["voorbeeld_db"]
+  },
+  "mailboxes": [
+    { "name": "info@example.be", "max_size": 1000, "actual_size": 120 },
+    { "name": "jan@example.be", "max_size": 1000, "actual_size": 950 }
+  ],
+  "mailbox": {
+    "name": "jan@example.be",
+    "login": "jan@example.be",
+    "max_size": 1000,
+    "actual_size": 950,
+    "auto_reply": { "enabled": false, "subject": "", "message": "" },
+    "auto_forward": { "enabled": true, "email_addresses": ["archief@example.be"], "copy_to_myself": true }
+  },
+  "mailZone": {
+    "name": "example.be",
+    "enabled": true,
+    "available_accounts": [{ "account_id": 1001, "size": 1000 }],
+    "aliases": [{ "email_address": "sales@example.be", "destinations": ["info@example.be"] }],
+    "anti_spam": { "type": "basic", "allowed_types": ["none", "basic", "advanced"] },
+    "catch_all": { "email_addresses": [] },
+    "smtp_domains": [{ "hostname": "example.eu", "enabled": true }]
+  },
+  "mysqlDatabases": [
+    { "name": "ID100001_example", "hostname": "ID100001_example.db.example.net", "user_count": 1, "max_size": 500, "actual_size": 125, "account_id": 1001 }
+  ],
+  "mysqlUsers": [{ "name": "ID100001_example", "rights": "read_and_write", "enabled": true }],
+  "sslCertificates": [
+    { "sha1_fingerprint": "AAAABBBBCCCCDDDDEEEEFFFF0000111122223333", "common_name": "example.be", "expires_after": "2027-01-10T12:00:00Z", "validation_level": "domain_validated", "type": "standard" },
+    { "sha1_fingerprint": "1111222233334444555566667777888899990000", "common_name": "*.voorbeeld.be", "expires_after": "2027-11-01T12:00:00Z", "validation_level": "organization_validated", "type": "wildcard" }
+  ],
+  "sslCertificate": {
+    "sha1_fingerprint": "AAAABBBBCCCCDDDDEEEEFFFF0000111122223333",
+    "common_name": "example.be",
+    "expires_after": "2027-01-10T12:00:00Z",
+    "validation_level": "domain_validated",
+    "type": "standard",
+    "subject_alt_names": [
+      { "type": "dns", "value": "example.be" },
+      { "type": "dns", "value": "www.example.be" }
+    ]
+  },
+  "provisioningJobOngoing": {
+    "id": "11111111-2222-4333-8444-555555555555",
+    "status": "ongoing",
+    "completion": { "estimate": "2026-12-15T10:05:00Z" }
+  },
+  "provisioningJobCompleted": {
+    "id": "11111111-2222-4333-8444-555555555555",
+    "resource_links": ["/v2/accounts/1003"]
+  },
+  "badRequest": {
+    "validation_errors": [{ "error_code": "dns_invalid_ttl", "error_text": "The ttl for the record is invalid." }]
+  }
+}

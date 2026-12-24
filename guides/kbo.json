@@ -4,7 +4,7 @@
   "category": "Company register",
   "site": "https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises",
   "status": "guide",
-  "auth": "Free account for the Public Search web service; free sign-up for the Open Data CSV",
-  "summary": "Look up any Belgian company by enterprise or VAT number: legal name, address, legal form, status and activities.",
+  "auth": "Free account for the Public Search web service (free of charge since 15 October 2026); free sign-up and licence for the Open Data CSV",
+  "summary": "Ways into the Belgian company register (Public Search web service, Open Data file, complete reuse file) and what each holds; the Open Data file is wrapped by the kbo server in packages/kbo.",
   "tools": []
 }

@@ -1,0 +1,48 @@
+{
+  "_comment": "VDAB's documented sample from 'Voorbeeld voor testing - Competent 2 API' (September 2025), shortened to two knowledge items and two behavioural indicators.",
+  "id": "ba60a51e-6813-4926-ab95-f02171a2fe54",
+  "code": "CP-18721",
+  "skill": {
+    "id": "5000971b-59db-452b-b7cf-1213839a7c43",
+    "code": "SK-11901",
+    "description": { "nl": "Voedselveilig en hygiënisch werken", "fr": "Travailler selon les directives de sécurité alimentaire et d'hygiène", "en": null, "de": null },
+    "regions": [],
+    "type": "skill"
+  },
+  "knowledgeItems": [
+    {
+      "id": "ad7c82e3-aaf6-49f3-b82c-51ca528a4344",
+      "code": "KN-7901",
+      "description": { "nl": "Codex over het welzijn op het werk", "fr": "Code du bien-être au travail", "en": null, "de": null },
+      "regions": [],
+      "type": "knowledge"
+    },
+    {
+      "id": "d86a9435-2216-47e4-97bd-59ff00a72ec6",
+      "code": "KN-3839",
+      "description": { "nl": "Hazard Analysis Critical Control Point (HACCP)", "fr": "Analyse des dangers - Points critiques de contrôle pour leur maîtrise", "en": null, "de": null },
+      "regions": [],
+      "type": "knowledge"
+    }
+  ],
+  "behaviouralIndicators": [
+    {
+      "id": "669e572c-9ad7-4b03-a7c6-16b837172f97",
+      "code": "BI-13081",
+      "description": { "nl": "Reinigt en desinfecteert volgens interne procedure", "fr": "Nettoie et désinfecte selon la procédure interne", "en": null, "de": null },
+      "regions": [],
+      "type": "behaviouralindicator"
+    },
+    {
+      "id": "c08fb8ba-af1c-4de1-b31a-e84d3eaa408b",
+      "code": "BI-891",
+      "description": { "nl": "Sorteert afval en voert het af volgens de voorschriften", "fr": "Trie les déchets et les évacue selon les directives", "en": null, "de": null },
+      "regions": [],
+      "type": "behaviouralindicator"
+    }
+  ],
+  "_links": {
+    "self": { "href": "https://api.vdab.be/competent/api/external/v2/releases/3.23/technicalcompetences/ba60a51e-6813-4926-ab95-f02171a2fe54" },
+    "usedInOccupationalProfiles": { "href": "https://api.vdab.be/competent/api/external/v2/releases/3.23/technicalcompetences/ba60a51e-6813-4926-ab95-f02171a2fe54/occupationalprofiles/used" }
+  }
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "V1",
+  "documentSequenceNr": 340,
+  "bookyearPeriodNr": 11,
+  "documentDate": "2026-11-20",
+  "currencyCode": "EUR",
+  "exchangeRate": 1.0,
+  "debetBookingAmount": 0.0,
+  "creditBookingAmount": 500.0,
+  "debetDocumentAmount": 0.0,
+  "creditDocumentAmount": 500.0,
+  "comment": "",
+  "reference": ""
+ },
+ {
+  "bookyearKey": {
+   "id": 2026
+  },
+  "journalKey": "V1",
+  "documentSequenceNr": 345,
+  "bookyearPeriodNr": 12,
+  "documentDate": "2026-12-01",
+  "currencyCode": "EUR",
+  "exchangeRate": 1.0,
+  "debetBookingAmount": 0.0,
+  "creditBookingAmount": 2000.0,
+  "debetDocumentAmount": 0.0,
+  "creditDocumentAmount": 2000.0,
+  "comment": "",
+  "reference": ""
+ }
+]

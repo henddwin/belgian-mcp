@@ -1,0 +1,31 @@
+{
+  "slug": "basisregisters",
+  "name": "Basisregisters Vlaanderen and Geopunt",
+  "category": "Addresses and geodata",
+  "site": "https://basisregisters.vlaanderen.be",
+  "status": "server",
+  "auth": "None for reads (optional API key in x-api-key for a higher rate limit)",
+  "summary": "Check and clean Flemish addresses against the official register, geocode and reverse geocode them, and go from an address to its cadastral parcel (CaPaKey), building and building units.",
+  "tools": [
+    { "name": "basisregisters_match_address", "summary": "Match a structured address (street, number, postcode or municipality) against the register, with a score per candidate.", "write": false },
+    { "name": "basisregisters_search_addresses", "summary": "Free-text search for addresses or street names in the register.", "write": false },
+    { "name": "basisregisters_suggest_addresses", "summary": "Autocomplete a partial address line (Geopunt, Flanders and Brussels).", "write": false },
+    { "name": "basisregisters_geocode_address", "summary": "Coordinates (WGS84, Lambert 72, Lambert 2008) and address parts for one address line (Geopunt).", "write": false },
+    { "name": "basisregisters_find_nearest_address", "summary": "Reverse geocoding: the closest address to a point, within 1,000 m (Geopunt).", "write": false },
+    { "name": "basisregisters_get_address", "summary": "One address by register ID: official spelling, street, box number, postcode, NIS code, status, position.", "write": false },
+    { "name": "basisregisters_list_addresses", "summary": "Addresses matching exact filters, e.g. every box number at one house number, with paging.", "write": false },
+    { "name": "basisregisters_list_streets", "summary": "Official street names with their IDs, by name and/or municipality.", "write": false },
+    { "name": "basisregisters_get_municipality", "summary": "A municipality by NIS code: names per language, official and facility languages, status.", "write": false },
+    { "name": "basisregisters_list_municipalities", "summary": "Municipalities with NIS code and status, to resolve a name to a NIS code.", "write": false },
+    { "name": "basisregisters_get_postal_code", "summary": "A postcode with its municipality, postal names, status and NUTS3 code.", "write": false },
+    { "name": "basisregisters_list_postal_codes", "summary": "Postcodes of a municipality or postal name.", "write": false },
+    { "name": "basisregisters_get_parcel", "summary": "A parcel in the register by CaPaKey, with the address IDs linked to it.", "write": false },
+    { "name": "basisregisters_list_parcels", "summary": "Parcels linked to one address ID.", "write": false },
+    { "name": "basisregisters_get_cadastral_parcel", "summary": "Cadastral parcel details from Geopunt CaPaKey: municipality, department, section, addresses, centre, bounding box.", "write": false },
+    { "name": "basisregisters_find_parcel_at_point", "summary": "The cadastral parcel that contains a coordinate (Geopunt CaPaKey).", "write": false },
+    { "name": "basisregisters_get_building", "summary": "A building by register ID: status, building units and parcels.", "write": false },
+    { "name": "basisregisters_list_buildings", "summary": "Buildings standing on one parcel.", "write": false },
+    { "name": "basisregisters_get_building_unit", "summary": "A building unit: status, function, position, building and linked addresses.", "write": false },
+    { "name": "basisregisters_list_building_units", "summary": "Building units linked to one address or building.", "write": false }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "TotaalAantal": 2,
+ "ResultatenLijst": [
+  {
+   "Naam": "fiscaliteit",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/Trefwoord/9100001"
+   },
+   "Id": 9100001
+  },
+  {
+   "Naam": "voorbeeldheffing",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/Trefwoord/9100002"
+   },
+   "Id": 9100002
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "offers": [
+  {
+   "offerId": "6ff736b5-cdd0-4150-8c67-78269ee986f5",
+   "ean": "0000007740404",
+   "lastModifiedDateTime": "2018-11-14T08:34:41Z",
+   "reference": "AX1234",
+   "onHoldByRetailer": false,
+   "economicOperatorId": "0c6573a2-a80c-48b7-a03e-d5939f1173fa",
+   "stock": { "amount": 6, "correctedStock": 5, "managedByRetailer": false },
+   "countryAvailabilities": [
+    { "countryCode": "NL", "forSale": true },
+    { "countryCode": "BE", "forSale": false }
+   ],
+   "condition": { "category": "SECONDHAND", "state": "AS_NEW", "comment": "Slightly used" },
+   "product": { "bolProductId": "9200000045327288" },
+   "pricing": { "bundlePrices": [{ "quantity": 1, "unitPrice": 9.99 }] },
+   "fulfilment": {
+    "method": "FBR",
+    "schedule": "MY_DELIVERY_PROMISE",
+    "deliveryPromise": { "minimumDaysToCustomer": 0, "maximumDaysToCustomer": 1, "ultimateOrderTime": "14:00" }
+   }
+  }
+ ],
+ "page": { "pageSize": 25, "nextCursor": "eyJpZCI6MTA1LCJjcmVhdGVkIjoiMjAyNS0wOC0xOVQxMjozNDo1NloifQ==" }
+}
