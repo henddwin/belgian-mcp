@@ -185,6 +185,14 @@ npm run build && npm run start:http             # or: belgian-mcp-clearfacts htt
   Files up to 25 MB are accepted; that limit is this server's, since ClearFacts documents none.
 - `GET /health` reports liveness.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/clearfacts/mcp` with your own account by sending the header
+`X-Clearfacts-Access-Token: <personal access token>` on every request (add `X-Clearfacts-Login-Url` for an
+accountant's own login domain). The token is only used for that request and nothing is stored. Hosted routes are
+read-only: the write tools are never registered there. VANDAM client links connect through OpenID Connect instead,
+and the rotating refresh token is kept in an encrypted token database.
+
 ## Environment
 
 See [`.env.example`](.env.example). Secrets only come from the environment, never from files in the repo.

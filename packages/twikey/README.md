@@ -172,6 +172,12 @@ Put it behind HTTPS. Then add `https://your-host/mcp/<MCP_ACCESS_KEY>` as a cust
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+URL: `https://mcp.vandam.ai/twikey/mcp`. Send your own Twikey credentials as headers on every request:
+`X-Twikey-Api-Key` (required) and `X-Twikey-Api-Url` (optional, e.g. `https://api.beta.twikey.com`).
+Nothing is stored. Hosted routes are read-only: write tools and feed tools are never offered there.
+
 ## Errors
 
 When Twikey answers with an error the tool returns it as is: the HTTP status, Twikey's error code and message

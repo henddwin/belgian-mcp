@@ -408,8 +408,8 @@ export class LightspeedClient {
   }
 }
 
-export function environmentFromEnv(): Environment {
-  const raw = (process.env.LIGHTSPEED_ENV || "production").toLowerCase();
+export function environmentFromEnv(env: Record<string, string | undefined> = process.env): Environment {
+  const raw = (env.LIGHTSPEED_ENV || "production").toLowerCase();
   if (raw === "production" || raw === "prod") return "production";
   if (raw === "trial" || raw === "demo") return "trial";
   throw new LightspeedError(`LIGHTSPEED_ENV must be "production" or "trial", got "${raw}".`);

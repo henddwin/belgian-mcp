@@ -105,6 +105,10 @@ All variables are listed in [.env.example](.env.example).
 | `MCP_ACCESS_KEY` | HTTP only | Shared secret, min 16 characters (`openssl rand -hex 32`) |
 | `PORT` | HTTP only | Default 3000 |
 
+## Hosted on mcp.vandam.ai
+
+Use it without running anything: `https://mcp.vandam.ai/vdab/mcp`. It answers with VANDAM's own free VDAB open data key. To use your own key (your own call quota), send it as header `X-Vdab-Api-Key: <your VDAB_API_KEY>`. Hosted routes are read-only.
+
 ## Run it locally
 
 ```bash

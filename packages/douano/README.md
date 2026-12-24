@@ -94,6 +94,10 @@ npm start               # listens on PORT (3000), MCP at /mcp
 
 Serverless hosts without a persistent disk are a poor fit, because refreshed tokens must be written back to `tokens.json`.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/douano/mcp` with your own Douano access, sent as headers on every request: `X-Douano-Base-Url` (your company's address, e.g. `https://yourcompany.douano.com`) and `X-Douano-Access-Token` (a current access token; it is not refreshed and nothing is stored). VANDAM client links connect once in the browser instead, and their rotating refresh token is kept encrypted in the token database. Hosted routes are read-only: write tools are never listed, whatever `DOUANO_ALLOW_WRITE` says.
+
 ## Configuration
 
 See [.env.example](.env.example) for every variable.

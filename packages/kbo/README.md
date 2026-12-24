@@ -162,6 +162,13 @@ indexes are built once. Serverless hosts that start a fresh process per request 
 fit; this package ships no Vercel configuration for that reason. Read the licence section above before you open it
 to anyone outside your organisation.
 
+## Hosted on mcp.vandam.ai
+
+`https://mcp.vandam.ai/kbo/mcp` is listed but not served: this server reads a local multi-gigabyte extract of the
+KBO Open Data files and indexes it in memory, which a stateless function cannot do. The route answers with that
+reason. There are no headers to send. Every server on mcp.vandam.ai is read-only; run this one yourself (see
+"Run it remote") with the extracted files on disk.
+
 ## Unverified
 
 Checked on 24 December 2026 against the cookbook R018.00, the licence, the data catalogue, the CBE Open Data page,

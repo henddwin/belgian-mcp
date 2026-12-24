@@ -8,8 +8,10 @@
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "declaration": false,
+    "declaration": true,
     "sourceMap": false
   },
-  "include": ["src"]
+  "include": [
+    "src"
+  ]
 }

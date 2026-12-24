@@ -98,6 +98,12 @@ Add to `claude_desktop_config.json`:
 claude mcp add vlaamse-codex -- node /absolute/path/to/belgian-mcp/packages/vlaamse-codex/dist/stdio.js
 ```
 
+## Hosted on mcp.vandam.ai
+
+VANDAM hosts this server at `https://mcp.vandam.ai/vlaamse-codex/mcp`. The Codex data is public, so no headers or
+key are needed. Hosted routes are read-only (this server has no write tools anyway) and always call the official
+Codex API; the base URL override is ignored there.
+
 ## Run it remote
 
 HTTP mode serves streamable HTTP (stateless, JSON responses) at:

@@ -177,6 +177,15 @@ offline against synthetic fixtures shaped after the documented samples; it has n
   the financial institution tells whether a bank delivers pending transactions, but the documented financial
   institution object has no such attribute. The server therefore does not report it.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/ponto/mcp` without running anything yourself. Send your own custom integration's credentials as headers on every request; nothing is stored:
+
+- `X-Ponto-Client-Id` (required)
+- `X-Ponto-Client-Secret` (required)
+
+Hosted routes are read-only: the write tools are never registered there, whatever you send. The API base is fixed to `https://api.myponto.com`.
+
 ## Development
 
 ```sh

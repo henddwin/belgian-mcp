@@ -137,6 +137,10 @@ MCP_ACCESS_KEY=$(openssl rand -hex 32) PORT=3000 npm start
 Put it behind HTTPS on any Node host (Railway, Fly.io, Render, a VM, Docker). Then add
 `https://your-host/mcp/<MCP_ACCESS_KEY>` as a custom connector in Claude.
 
+## Hosted on mcp.vandam.ai
+
+A hosted copy runs at `https://mcp.vandam.ai/fluvius/mcp`. Fluvius open data is public, so no headers are needed. To use your own Opendatasoft key and quota instead of the shared one, send it as `X-Fluvius-Api-Key: <key>`. Hosted routes are read-only.
+
 ## Limits and errors
 
 * Without `group_by` the API returns at most 100 rows per call and `offset + limit` may not exceed 10,000 (the

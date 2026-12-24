@@ -110,6 +110,10 @@ npm run build && npm start   # listens on PORT, default 3000
 On Vercel, `vercel.json` and `api/index.js` serve the same app as one function; set the same environment variables
 in the project. `GET /health` shows whether Strobbo and the access key are configured, without showing either.
 
+## Hosted on mcp.vandam.ai
+
+The server also runs at `https://mcp.vandam.ai/strobbo/mcp` with your own Strobbo credentials, sent as headers on every request (nothing is stored): either `X-Strobbo-Api-Key`, or `X-Strobbo-Tenant-Pool-Api-Key` together with `X-Strobbo-Company-External-Identifier`. Hosted routes are read-only: the write tools are never registered there, and sensitive fields stay hidden.
+
 ## Configuration
 
 See [.env.example](.env.example). `STROBBO_API_KEY` is required. `STROBBO_ALLOW_WRITE=1` adds the write tools.

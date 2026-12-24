@@ -21,6 +21,11 @@ export interface TokenSet {
 export interface TokenStore {
   load(): Promise<TokenSet | null>;
   save(tokens: TokenSet): Promise<void>;
+  /**
+   * Optional exclusive lock across processes (the hosted token database). When present, a renewal reads the stored
+   * tokens again inside the lock, so two requests never spend the same refresh token.
+   */
+  withLock?<T>(fn: () => Promise<T>): Promise<T>;
 }
 
 export class WinbooksError extends Error {
@@ -368,7 +373,22 @@ export class WinbooksClient {
 
   private async renew(force: boolean): Promise<string> {
     this.requireConfig();
-    const current = this.tokens ?? (await this.opts.store.load());
+    const store = this.opts.store;
+    if (!store.withLock) return this.renewWith(force, this.tokens ?? (await store.load()));
+    // Locked store: another instance may have renewed meanwhile, so read the stored tokens inside the lock and use
+    // them when they are valid (and, for a forced renewal, newer than the access token that was just rejected).
+    const rejected = force ? this.tokens?.access_token : undefined;
+    return store.withLock(async () => {
+      const stored = await store.load();
+      if (stored?.access_token && this.now() < stored.expires_at && (!force || stored.access_token !== rejected)) {
+        this.tokens = stored;
+        return stored.access_token;
+      }
+      return this.renewWith(true, stored ?? this.tokens);
+    });
+  }
+
+  private async renewWith(force: boolean, current: TokenSet | null): Promise<string> {
     if (!force && current?.access_token && this.now() < current.expires_at) {
       this.tokens = current;
       return current.access_token;

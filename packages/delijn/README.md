@@ -148,6 +148,10 @@ Put it behind HTTPS. Then add `https://your-host/mcp/<MCP_ACCESS_KEY>` as a cust
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/delijn/mcp` without any setup: it runs on VANDAM's free De Lijn key. To use your own call quota, send your key as the header `X-Delijn-Subscription-Key`. Hosted routes are read-only (De Lijn's API is GET-only anyway) and keep nothing between requests.
+
 ## What is unverified
 
 These points are not confirmed on a primary source. The code handles them carefully, but check them against a live key:

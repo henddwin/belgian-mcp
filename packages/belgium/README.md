@@ -61,11 +61,17 @@ that it is assigned, active or VAT-registered. For that, use the KBO server or g
 
 ## Get access
 
-There is nothing to sign up for and no environment variable to set. There is no hosted endpoint yet, so either:
+There is nothing to sign up for and no environment variable to set. Use the hosted endpoint below, or:
 
 1. **Local:** follow "Run it locally" below.
 2. **Remote:** deploy it yourself ("Run it remote" below) and add `https://<your-host>/mcp` as a custom connector in
    Claude (Settings > Connectors > Add custom connector). No key is needed.
+
+## Hosted on mcp.vandam.ai
+
+Connector URL: `https://mcp.vandam.ai/belgium/mcp` (the same tools also answer at `https://mcp.vandam.ai/mcp`).
+No headers or key are needed: this server is keyless and public. Hosted routes are read-only, like every route on
+mcp.vandam.ai, and the library directory is served from the snapshot bundled at build time.
 
 ## Run it locally
 

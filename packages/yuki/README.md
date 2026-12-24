@@ -141,6 +141,17 @@ Put it behind HTTPS. Then add `https://your-host/mcp/<MCP_ACCESS_KEY>` as a cust
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/yuki/mcp` without running anything yourself. Send your own Yuki credentials as headers on every request; nothing is stored:
+
+- `X-Yuki-Access-Key` (required)
+- `X-Yuki-Administration-Id` (required)
+- `X-Yuki-Region` (optional, `be` or `nl`, default `be`)
+- `X-Yuki-Domain-Id` (optional)
+
+Hosted routes are read-only. `YUKI_BASE_URL` is not accepted there; pick the region instead.
+
 ## Security notes
 
 * The access key never appears in tool output or in `/health`; tests check this.

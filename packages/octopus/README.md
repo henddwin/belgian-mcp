@@ -184,6 +184,18 @@ is recycled.
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+Use it without running anything yourself at `https://mcp.vandam.ai/octopus/mcp`. Send your own Octopus credentials as headers on every request:
+
+- `X-Octopus-Software-House-Uuid`: your software house ID
+- `X-Octopus-User`: the Octopus login with the webservice module
+- `X-Octopus-Password`: its password
+- `X-Octopus-Dossier-Id` (optional): default dossier
+- `X-Octopus-Locale-Id` (optional): language of Octopus's error messages
+
+Nothing is stored; each request logs in with the credentials it carries, and tokens and cache live only for that request. Hosted routes are read-only: the write tools are never listed there, whatever `OCTOPUS_ALLOW_WRITE` says. Because the cache does not survive between requests, the lists Octopus allows only twice per day are best fetched once per conversation.
+
 ## Errors
 
 On any answer outside 2xx a tool returns an error with the HTTP status, the operation and Octopus's own message, for

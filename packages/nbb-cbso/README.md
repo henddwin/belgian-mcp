@@ -129,6 +129,10 @@ claude mcp add nbb-cbso \
   -- node /ABSOLUTE/PATH/belgian-mcp/packages/nbb-cbso/dist/stdio.js
 ```
 
+## Hosted on mcp.vandam.ai
+
+Use it without running anything: `https://mcp.vandam.ai/nbb-cbso/mcp`. Annual accounts are public data, so it answers with VANDAM's own subscription key and needs no headers. To use your own NBB quota, send `X-Nbb-Cbso-Subscription-Key` (and optionally `X-Nbb-Cbso-Extracts-Subscription-Key`, or `X-Nbb-Cbso-Env: uat` for a test-portal key); your key is used for that request only and never stored. Hosted routes are read-only.
+
 ## Run it remote
 
 HTTP mode serves streamable HTTP (stateless, JSON responses) at:

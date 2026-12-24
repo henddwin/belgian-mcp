@@ -200,6 +200,15 @@ documentation. Without them, use a host with a fixed IP address.
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+Use it without running anything yourself at `https://mcp.vandam.ai/combell/mcp`. Send your own Combell credentials as headers on every request:
+
+- `X-Combell-Api-Key`: your API key
+- `X-Combell-Api-Secret`: the secret that belongs to it
+
+Nothing is stored; each request signs with the key and secret it carries. Hosted routes are read-only: the write tools are never listed there, whatever `COMBELL_ALLOW_WRITE` says.
+
 ## Errors
 
 Nothing is retried or replaced by a weaker path. When Combell answers with an error, the tool returns it with the

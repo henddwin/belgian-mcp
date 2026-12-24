@@ -109,6 +109,13 @@ The server listens on `PORT` (default 3000) at `/mcp` (streamable HTTP, stateles
 (at least 16 characters). `/health` answers without a key and shows only whether write tools are on. Put it behind
 HTTPS. The token file must be writable (`TOKEN_DIR`).
 
+## Hosted on mcp.vandam.ai
+
+`https://mcp.vandam.ai/winbooks/mcp` runs this server without installing anything. Send your own access on every
+request as headers: `X-Winbooks-Api-Host`, `X-Winbooks-Email` and `X-Winbooks-Exchange-Token` (required), and
+optionally `X-Winbooks-Folder` and `X-Winbooks-Refresh-Token`. Nothing is stored. The host must be an https WinBooks API
+host (`winbooksonweb.be` or `winbooksapis.be`). Hosted routes are read-only: the write tools are never offered there.
+
 ## Environment variables
 
 See [.env.example](.env.example). `WINBOOKS_API_HOST`, `WINBOOKS_EMAIL` and `WINBOOKS_EXCHANGE_TOKEN` are required.

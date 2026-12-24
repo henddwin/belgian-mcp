@@ -141,6 +141,13 @@ npm run build && npm run start:http             # or: belgian-mcp-banqup http
 - `GET /health` reports liveness.
 - There is no token file to keep: the server asks Banqup for a short-lived access token when it needs one.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/banqup/mcp` without running anything yourself. Send your own Banqup app credentials as
+headers on every request: `X-Banqup-Client-Id` and `X-Banqup-Client-Secret` (required), plus optional
+`X-Banqup-Api-Host` (for example the sandbox host) and `X-Banqup-Space-Id`. Nothing is stored. Hosted routes are
+read-only: write tools are never registered there.
+
 ## Environment
 
 See [`.env.example`](.env.example). Secrets only come from the environment, never from files in the repo.

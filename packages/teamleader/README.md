@@ -133,6 +133,13 @@ npm run build && npm run start:http             # or: belgian-mcp-teamleader htt
 - Put `TOKEN_DIR` on a persistent volume: the refresh token rotates and must survive restarts.
 - `GET /health` reports liveness.
 
+## Hosted on mcp.vandam.ai
+
+Endpoint: `https://mcp.vandam.ai/teamleader/mcp`. Send your own Teamleader access token on every request as the
+header `X-Teamleader-Access-Token`. It is not stored and not refreshed, so send a fresh one when it expires (about an
+hour). VANDAM client links log in once through the browser instead; their rotating refresh token is kept in VANDAM's
+encrypted token database (Upstash Redis). Hosted routes are always read-only: write tools are never registered.
+
 ## Environment
 
 See [`.env.example`](.env.example). Secrets only come from the environment, never from files in the repo.

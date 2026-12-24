@@ -64,7 +64,26 @@ export function normalizeBaseUrl(raw: string): string {
   return `${u.protocol}//${u.host}`;
 }
 
-export class FileTokenStore {
+/** Where the client keeps its token set. load/save may be sync (file) or async (hosted token database). */
+export interface TokenStore {
+  load(): Tokens | null | Promise<Tokens | null>;
+  save(t: Tokens): void | Promise<void>;
+  /** Optional cross-process lock so a rotating refresh token is used and saved by one caller at a time. */
+  withLock?<T>(fn: () => Promise<T>): Promise<T>;
+}
+
+/** Keeps one token set in memory only (hosted routes: nothing touches the disk). */
+export class MemoryTokenStore implements TokenStore {
+  constructor(private tokens: Tokens | null = null) {}
+  load(): Tokens | null {
+    return this.tokens;
+  }
+  save(t: Tokens): void {
+    this.tokens = t;
+  }
+}
+
+export class FileTokenStore implements TokenStore {
   private cached: Tokens | null | undefined;
   constructor(private readonly dir: string) {}
 
@@ -90,18 +109,25 @@ export class FileTokenStore {
 }
 
 export class DouanoClient {
-  readonly store: FileTokenStore;
+  readonly store: TokenStore;
   private refreshing: Promise<void> | null = null;
 
   constructor(
     readonly config: DouanoConfig,
-    private readonly fetchFn: FetchFn = fetch
+    private readonly fetchFn: FetchFn = fetch,
+    store?: TokenStore
   ) {
-    this.store = new FileTokenStore(config.tokenDir);
+    this.store = store ?? new FileTokenStore(config.tokenDir);
+  }
+
+  /** The file token store (stdio and self-hosted HTTP). Throws when this client uses another store. */
+  get fileStore(): FileTokenStore {
+    if (!(this.store instanceof FileTokenStore)) throw new Error("This Douano client does not use a token file.");
+    return this.store;
   }
 
   hasTokens(): boolean {
-    return this.store.load() !== null;
+    return this.fileStore.load() !== null;
   }
 
   /** The URL a person opens once to grant this server access to their Douano company. */
@@ -116,11 +142,11 @@ export class DouanoClient {
     return `${this.config.baseUrl}/authorize?${params}`;
   }
 
-  async exchangeCode(code: string, redirectUri: string): Promise<void> {
-    await this.tokenRequest({ grant_type: "authorization_code", code, redirect_uri: redirectUri });
+  async exchangeCode(code: string, redirectUri: string): Promise<Tokens> {
+    return this.tokenRequest({ grant_type: "authorization_code", code, redirect_uri: redirectUri });
   }
 
-  private async tokenRequest(body: Record<string, string>): Promise<void> {
+  private async tokenRequest(body: Record<string, string>): Promise<Tokens> {
     const res = await this.fetchFn(`${this.config.baseUrl}/oauth/token`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -130,17 +156,30 @@ export class DouanoClient {
       throw new Error(`Douano token request failed (${res.status}): ${(await res.text()).slice(0, 500)}`);
     }
     const data = (await res.json()) as { access_token: string; refresh_token?: string; expires_in?: number };
-    const previous = this.store.load();
-    this.store.save({
+    const previous = await this.store.load();
+    const tokens: Tokens = {
       access_token: data.access_token,
       // keep the old refresh token if the server does not rotate it
       refresh_token: data.refresh_token ?? previous?.refresh_token ?? "",
       expires_at: Date.now() + Math.max((data.expires_in ?? 3600) - 300, 60) * 1000,
-    });
+    };
+    await this.store.save(tokens);
+    return tokens;
+  }
+
+  /** Refreshes under the store's lock (when it has one); re-reads first so a token another caller just rotated is reused. */
+  private async refresh(): Promise<void> {
+    const run = async () => {
+      const t = await this.store.load();
+      if (t && Date.now() < t.expires_at) return;
+      if (!t?.refresh_token) throw new Error("Douano access token expired and no refresh token is stored. Run the auth flow again.");
+      await this.tokenRequest({ grant_type: "refresh_token", refresh_token: t.refresh_token });
+    };
+    await (this.store.withLock ? this.store.withLock(run) : run());
   }
 
   private async accessToken(): Promise<string> {
-    const t = this.store.load();
+    const t = await this.store.load();
     if (!t) {
       throw new Error(
         "Not connected to Douano yet. Run `npx @belgian-mcp/douano auth` once (stdio), or open /auth/<MCP_ACCESS_KEY> on the HTTP server."
@@ -148,12 +187,12 @@ export class DouanoClient {
     }
     if (Date.now() >= t.expires_at) {
       if (!t.refresh_token) throw new Error("Douano access token expired and no refresh token is stored. Run the auth flow again.");
-      this.refreshing ??= this.tokenRequest({ grant_type: "refresh_token", refresh_token: t.refresh_token }).finally(() => {
+      this.refreshing ??= this.refresh().finally(() => {
         this.refreshing = null;
       });
       await this.refreshing;
     }
-    return this.store.load()!.access_token;
+    return (await this.store.load())!.access_token;
   }
 
   async request(method: "GET" | "POST", apiPath: string, query?: Query, body?: unknown): Promise<unknown> {

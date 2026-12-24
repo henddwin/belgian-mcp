@@ -35,7 +35,7 @@ export interface MobilityConfig {
 
 export class MobilityError extends Error {}
 
-export function configFromEnv(env: NodeJS.ProcessEnv = process.env): MobilityConfig {
+export function configFromEnv(env: Record<string, string | undefined> = process.env): MobilityConfig {
   const cache = Number(env.MOBILITY_BE_CACHE_SECONDS ?? 60);
   const timeout = Number(env.MOBILITY_BE_TIMEOUT_MS ?? 20_000);
   return {

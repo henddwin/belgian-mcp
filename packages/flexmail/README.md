@@ -173,6 +173,10 @@ On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/
 Flexmail rate-limits per account, client IP address and endpoint. A hosted server shares its IP address and account
 with every user of the connector, so they share one budget.
 
+## Hosted on mcp.vandam.ai
+
+Use it without running anything yourself: `https://mcp.vandam.ai/flexmail/mcp`. Send your own Flexmail credentials as headers on every request: `X-Flexmail-Account-Id` and `X-Flexmail-Personal-Access-Token`. Nothing is stored. Hosted routes are read-only: write tools are never registered there, and requests always go to `https://api.flexmail.eu`.
+
 ## Errors
 
 When Flexmail refuses a request, the tool returns an error with the HTTP status and Flexmail's own message, for

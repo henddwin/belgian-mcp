@@ -147,6 +147,18 @@ npm run build && npm run start:http             # or: belgian-mcp-exact-online h
 - Put `TOKEN_DIR` on a persistent volume: the refresh token rotates and must survive restarts.
 - `GET /health` reports liveness.
 
+## Hosted on mcp.vandam.ai
+
+`https://mcp.vandam.ai/exact-online/mcp`, with your own Exact account sent as headers on every request (nothing is stored):
+
+- `X-Exact-Online-Access-Token`: a current OAuth access token (required; Exact tokens live 10 minutes and are not
+  refreshed here)
+- `X-Exact-Online-Base-Url` (optional, e.g. `https://start.exactonline.nl`; only Exact hosts are accepted) and
+  `X-Exact-Online-Division` (optional)
+
+VANDAM client links connect once in the browser and keep the rotating refresh token in VANDAM's encrypted token
+database. Hosted routes are always read-only: the write tools are never registered there.
+
 ## Environment
 
 See [`.env.example`](.env.example). Secrets only come from the environment, never from files in the repo.

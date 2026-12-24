@@ -148,6 +148,10 @@ Put it behind HTTPS. Then add `https://your-host/mcp/<MCP_ACCESS_KEY>` as a cust
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+Endpoint: `https://mcp.vandam.ai/basisregisters/mcp`. This is public data, so no headers are needed; the host uses VANDAM's own register API key. To use your own key (and your own rate limit), send it as header `X-Basisregisters-Api-Key`. Hosted routes are read-only, and the base URL overrides are not honoured there.
+
 ## What is confirmed and what is not
 
 Every endpoint, parameter and response field above comes from these primary sources, read on 24 December 2026:

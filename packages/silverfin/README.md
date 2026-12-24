@@ -148,6 +148,19 @@ npm run build && npm run start:http             # or: belgian-mcp-silverfin http
 - Put `TOKEN_DIR` on a persistent volume: the refresh token rotates and must survive restarts.
 - `GET /health` reports liveness.
 
+## Hosted on mcp.vandam.ai
+
+`https://mcp.vandam.ai/silverfin/mcp`, with your own Silverfin account sent as headers on every request (nothing is stored):
+
+- `X-Silverfin-Access-Token`: a current OAuth access token (required; Silverfin tokens live 2 hours and are not
+  refreshed here)
+- `X-Silverfin-Firm-Id`: the firm id the token was granted for (required)
+- `X-Silverfin-Language` (optional: nl, fr, en), `X-Silverfin-Base-Url` and `X-Silverfin-Auth-Url` (optional; only
+  `*.getsilverfin.com` hosts are accepted)
+
+VANDAM client links connect once in the browser and keep the single-use refresh token in VANDAM's encrypted token
+database (Upstash), rotated under a lock. Hosted routes are always read-only: the write tools are never registered there.
+
 ## Environment
 
 See [`.env.example`](.env.example). Secrets only come from the environment, never from files in the repo.

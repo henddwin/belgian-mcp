@@ -1,6 +1,2827 @@
 {
- "generatedAt": "2026-12-24T09:42:25.201Z",
+ "generatedAt": "2026-12-24T09:50:34.251Z",
  "entries": [
+  {
+   "slug": "bancontact-payconiq",
+   "name": "Bancontact Payconiq (Bancontact Pro)",
+   "category": "Payments",
+   "site": "https://www.bancontact.com/en/professional/what-is-bancontact-pro",
+   "status": "server",
+   "auth": "API key per product (Bearer); payouts and refunds need signed requests (JWS, ES256)",
+   "summary": "Check whether a customer paid by Bancontact QR code, total what came in per day, reconcile payouts with the bank statement and build invoice QR links; optionally create, cancel and refund payments.",
+   "tools": [
+    {
+     "name": "bancontact_payconiq_get_connection_status",
+     "summary": "Tests the key and shows environment, merchant, and whether writes and signed requests are set up. Use first.",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_get_payment",
+     "summary": "One payment: status, amount, reference, payer first name and masked IBAN, QR and deeplink.",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_search_payments",
+     "summary": "One page of payments, newest first, filtered by period, status and reference.",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_summarize_payments",
+     "summary": "Totals for a period: count and amount per status, amount collected, breakdown per Belgian day.",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_check_reference_paid",
+     "summary": "Whether an invoice or order reference has a succeeded payment, with every attempt.",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_get_refund_iban",
+     "summary": "The payer's full IBAN for a manual refund by bank transfer. Moves no money.",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_build_qr_link",
+     "summary": "Builds the payment link and QR image link for an invoice, receipt or top-up. No API call.",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_list_payouts",
+     "summary": "Payouts to the merchant's bank account on one date, with totals. Needs signed requests (JWS signing unverified against the live API).",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_list_payout_payments",
+     "summary": "The payments inside a payout or a date range of up to 30 days. Needs signed requests (JWS signing unverified against the live API).",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_list_payout_refunds",
+     "summary": "The refunds deducted from a payout or in a date range. Needs signed requests (JWS signing unverified against the live API).",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_get_refund",
+     "summary": "Status and amount of one refund. Needs signed requests (JWS signing unverified against the live API).",
+     "write": false
+    },
+    {
+     "name": "bancontact_payconiq_create_payment",
+     "summary": "Create a payment request and get its QR code and deeplink.",
+     "write": true
+    },
+    {
+     "name": "bancontact_payconiq_create_pos_payment",
+     "summary": "Send an amount to a static QR sticker at one till.",
+     "write": true
+    },
+    {
+     "name": "bancontact_payconiq_cancel_payment",
+     "summary": "Cancel a payment request that is still pending.",
+     "write": true
+    },
+    {
+     "name": "bancontact_payconiq_acknowledge_payment",
+     "summary": "Accept a payment waiting for merchant acknowledgement (void flow).",
+     "write": true
+    },
+    {
+     "name": "bancontact_payconiq_create_refund",
+     "summary": "Send money back for a succeeded payment. Needs signed requests (JWS signing unverified against the live API).",
+     "write": true
+    }
+   ],
+   "path": "packages/bancontact-payconiq"
+  },
+  {
+   "slug": "banqup",
+   "name": "Banqup (formerly Billtobox)",
+   "category": "Invoicing / Peppol access point",
+   "site": "https://www.banqup.com/en-be",
+   "status": "server",
+   "package": "@belgian-mcp/banqup",
+   "auth": "OAuth2 client credentials (own app on the Banqup Developer Portal, whitelisted by a space administrator)",
+   "summary": "Read sales and purchase invoices, open receivables and payables with ageing, Peppol delivery status, business partners, products and matched payments in Banqup; optionally approve, refuse, dispute, resolve or send documents, mark invoices paid and create business partners.",
+   "docs": "https://docs.btx.banqup.com",
+   "tools": [
+    {
+     "name": "banqup_list_spaces",
+     "summary": "Spaces (companies or partner workspaces) this app can access. Use to check the connection and find space ids.",
+     "write": false
+    },
+    {
+     "name": "banqup_get_space",
+     "summary": "One space with its company (entity) details, identifiers, address and VAT registration.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_sales_invoices",
+     "summary": "Sales invoices and credit notes by date, customer, number, document status, payment status or amount.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_purchase_invoices",
+     "summary": "Purchase invoices and credit notes by date, supplier, number, document status, payment status or amount.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_open_receivables",
+     "summary": "Unpaid sales invoices, oldest due first, with days overdue, totals and ageing buckets.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_open_payables",
+     "summary": "Unpaid purchase invoices, oldest due first, with days overdue, totals and ageing buckets.",
+     "write": false
+    },
+    {
+     "name": "banqup_search_documents",
+     "summary": "Any document type in any folder (quotes, orders, delivery notes, receipts, statements, files), with free filters.",
+     "write": false
+    },
+    {
+     "name": "banqup_get_document",
+     "summary": "One document with parties, totals, VAT per rate, payment details, lines, statuses and matched payments.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_document_files",
+     "summary": "The files behind a document: representations (PDF, UBL XML) and attachments, with ids for download.",
+     "write": false
+    },
+    {
+     "name": "banqup_download_document_file",
+     "summary": "Content of one representation or attachment: XML as text, PDF and other binaries as base64.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_document_payments",
+     "summary": "Payments matched to one document (balance offsets): amount, match status, payment reference.",
+     "write": false
+    },
+    {
+     "name": "banqup_summarise_invoices",
+     "summary": "Totals for a period: net, VAT and gross per month, per VAT rate and per customer or supplier.",
+     "write": false
+    },
+    {
+     "name": "banqup_search_business_partners",
+     "summary": "Customers and suppliers by name, VAT or enterprise number, country or relation type.",
+     "write": false
+    },
+    {
+     "name": "banqup_get_business_partner",
+     "summary": "One customer or supplier with identifiers, address, bank accounts and delivery channels (Peppol, email).",
+     "write": false
+    },
+    {
+     "name": "banqup_lookup_peppol_participant",
+     "summary": "Whether a company is registered on Peppol, by Belgian enterprise number or another identifier. Partner-level endpoint; access for business apps unverified.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_products",
+     "summary": "Products and services from the product catalogues: name, price, VAT rate, unit.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_clients",
+     "summary": "For accountants: the clients of a partner space, with status and identifiers.",
+     "write": false
+    },
+    {
+     "name": "banqup_list_client_documents",
+     "summary": "For accountants: invoices and other documents in one client's space, filtered by date, folder or status.",
+     "write": false
+    },
+    {
+     "name": "banqup_approve_document",
+     "summary": "Approve a purchase invoice (or other document) so it can be paid.",
+     "write": true
+    },
+    {
+     "name": "banqup_refuse_document",
+     "summary": "Refuse a received invoice with a reason. The supplier can be informed of the refusal.",
+     "write": true
+    },
+    {
+     "name": "banqup_dispute_document",
+     "summary": "Put a received invoice in dispute with a reason, pending discussion with the supplier.",
+     "write": true
+    },
+    {
+     "name": "banqup_resolve_document",
+     "summary": "Resolve a refused, disputed, approved or cancelled invoice back to VALIDATED.",
+     "write": true
+    },
+    {
+     "name": "banqup_send_document",
+     "summary": "Send a sales document to the customer over Peppol or email. This reaches a third party and cannot be undone.",
+     "write": true
+    },
+    {
+     "name": "banqup_mark_document_paid",
+     "summary": "Record that an invoice was paid outside Banqup (amount, date, method). Does not move money.",
+     "write": true
+    },
+    {
+     "name": "banqup_create_business_partner",
+     "summary": "Create a customer or supplier (business) with identifiers and address.",
+     "write": true
+    }
+   ],
+   "path": "packages/banqup"
+  },
+  {
+   "slug": "basisregisters",
+   "name": "Basisregisters Vlaanderen and Geopunt",
+   "category": "Addresses and geodata",
+   "site": "https://basisregisters.vlaanderen.be",
+   "status": "server",
+   "auth": "None for reads (optional API key in x-api-key for a higher rate limit)",
+   "summary": "Check and clean Flemish addresses against the official register, geocode and reverse geocode them, and go from an address to its cadastral parcel (CaPaKey), building and building units.",
+   "tools": [
+    {
+     "name": "basisregisters_match_address",
+     "summary": "Match a structured address (street, number, postcode or municipality) against the register, with a score per candidate.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_search_addresses",
+     "summary": "Free-text search for addresses or street names in the register.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_suggest_addresses",
+     "summary": "Autocomplete a partial address line (Geopunt, Flanders and Brussels).",
+     "write": false
+    },
+    {
+     "name": "basisregisters_geocode_address",
+     "summary": "Coordinates (WGS84, Lambert 72, Lambert 2008) and address parts for one address line (Geopunt).",
+     "write": false
+    },
+    {
+     "name": "basisregisters_find_nearest_address",
+     "summary": "Reverse geocoding: the closest address to a point, within 1,000 m (Geopunt).",
+     "write": false
+    },
+    {
+     "name": "basisregisters_get_address",
+     "summary": "One address by register ID: official spelling, street, box number, postcode, NIS code, status, position.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_list_addresses",
+     "summary": "Addresses matching exact filters, e.g. every box number at one house number, with paging.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_list_streets",
+     "summary": "Official street names with their IDs, by name and/or municipality.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_get_municipality",
+     "summary": "A municipality by NIS code: names per language, official and facility languages, status.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_list_municipalities",
+     "summary": "Municipalities with NIS code and status, to resolve a name to a NIS code.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_get_postal_code",
+     "summary": "A postcode with its municipality, postal names, status and NUTS3 code.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_list_postal_codes",
+     "summary": "Postcodes of a municipality or postal name.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_get_parcel",
+     "summary": "A parcel in the register by CaPaKey, with the address IDs linked to it.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_list_parcels",
+     "summary": "Parcels linked to one address ID.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_get_cadastral_parcel",
+     "summary": "Cadastral parcel details from Geopunt CaPaKey: municipality, department, section, addresses, centre, bounding box.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_find_parcel_at_point",
+     "summary": "The cadastral parcel that contains a coordinate (Geopunt CaPaKey).",
+     "write": false
+    },
+    {
+     "name": "basisregisters_get_building",
+     "summary": "A building by register ID: status, building units and parcels.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_list_buildings",
+     "summary": "Buildings standing on one parcel.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_get_building_unit",
+     "summary": "A building unit: status, function, position, building and linked addresses.",
+     "write": false
+    },
+    {
+     "name": "basisregisters_list_building_units",
+     "summary": "Building units linked to one address or building.",
+     "write": false
+    }
+   ],
+   "path": "packages/basisregisters"
+  },
+  {
+   "slug": "belgium",
+   "name": "Belgium core",
+   "category": "Reference",
+   "site": "https://mcp.vandam.ai",
+   "status": "server",
+   "auth": "None (keyless, offline; HTTP mode needs no access key)",
+   "package": "@belgian-mcp/belgium",
+   "summary": "Check Belgian enterprise, VAT, IBAN, OGM and national numbers, read CODA bank statements, list public holidays, place a postcode in its province and region, and find the right server or guide in this library.",
+   "tools": [
+    {
+     "name": "belgium_validate_kbo_number",
+     "summary": "Check an enterprise or establishment unit number and return its official notation and VAT number (the mod-97 check-digit rule is unverified on a government source).",
+     "write": false
+    },
+    {
+     "name": "belgium_validate_vat_number",
+     "summary": "Check and normalise a Belgian VAT number (BE + enterprise number).",
+     "write": false
+    },
+    {
+     "name": "belgium_generate_ogm",
+     "summary": "Build an OGM/VCS structured communication (+++123/4567/89012+++) from an invoice or customer number.",
+     "write": false
+    },
+    {
+     "name": "belgium_validate_ogm",
+     "summary": "Check an OGM/VCS structured communication.",
+     "write": false
+    },
+    {
+     "name": "belgium_validate_iban",
+     "summary": "Check a Belgian IBAN (ISO 13616) and derive the bank's BIC and name from the NBB list; the Belgian account check digits are unverified.",
+     "write": false
+    },
+    {
+     "name": "belgium_get_bank",
+     "summary": "Find a Belgian bank by bank code, BIC or name in the NBB list.",
+     "write": false
+    },
+    {
+     "name": "belgium_parse_coda",
+     "summary": "Turn a CODA bank statement file into JSON: balances, movements, counterparties, OGM, trailer checks.",
+     "write": false
+    },
+    {
+     "name": "belgium_list_public_holidays",
+     "summary": "The ten legal public holidays for a year, Easter-based ones included.",
+     "write": false
+    },
+    {
+     "name": "belgium_validate_national_number",
+     "summary": "Check a national register or bis number without echoing or storing it.",
+     "write": false
+    },
+    {
+     "name": "belgium_get_postcode",
+     "summary": "Postcode to places, municipality, province and region (bpost list).",
+     "write": false
+    },
+    {
+     "name": "belgium_search_postcodes",
+     "summary": "Find postcodes by place or municipality name.",
+     "write": false
+    },
+    {
+     "name": "belgium_search_software",
+     "summary": "Search this library's servers and guides by software, category or task.",
+     "write": false
+    },
+    {
+     "name": "belgium_get_software",
+     "summary": "One library entry by slug, with its tools, auth and install hint.",
+     "write": false
+    }
+   ],
+   "path": "packages/belgium"
+  },
+  {
+   "slug": "bol",
+   "name": "bol (Retailer API)",
+   "category": "Marketplace / e-commerce",
+   "site": "https://www.bol.com",
+   "status": "server",
+   "auth": "OAuth2 client credentials (client ID + secret from the seller dashboard)",
+   "summary": "Read a bol seller account: open orders, shipments, returns, offers with price and stock, stock in bol's warehouse, bol's invoices, performance scores and competing offers; with writes on, update stock and price, confirm shipments, cancel items and handle returns.",
+   "tools": [
+    {
+     "name": "bol_get_retailer",
+     "summary": "The seller account behind the credentials: names, VAT number, rating and reviews. Use first to test the connection.",
+     "write": false
+    },
+    {
+     "name": "bol_list_orders",
+     "summary": "Orders with their items in short form, by default the open orders the seller must ship.",
+     "write": false
+    },
+    {
+     "name": "bol_get_order",
+     "summary": "One order in full: addresses, items, prices including VAT, commission and delivery dates.",
+     "write": false
+    },
+    {
+     "name": "bol_list_shipments",
+     "summary": "Shipments of the last 3 months, newest first, optionally for one order.",
+     "write": false
+    },
+    {
+     "name": "bol_get_shipment",
+     "summary": "One shipment with items, transporter, track and trace code and transport events.",
+     "write": false
+    },
+    {
+     "name": "bol_list_returns",
+     "summary": "Returns registered by customers, unhandled or handled, with reason and RMA id.",
+     "write": false
+    },
+    {
+     "name": "bol_get_return",
+     "summary": "One return in full, including the customer's details and processing results.",
+     "write": false
+    },
+    {
+     "name": "bol_list_offers",
+     "summary": "The seller's offers with price tiers, stock, condition, fulfilment and per-country sale state.",
+     "write": false
+    },
+    {
+     "name": "bol_get_offer",
+     "summary": "One offer plus bol's reasons when it is not for sale.",
+     "write": false
+    },
+    {
+     "name": "bol_list_inventory",
+     "summary": "Stock in bol's own warehouse (FBB / LVB): regular and graded stock per EAN.",
+     "write": false
+    },
+    {
+     "name": "bol_list_replenishments",
+     "summary": "Replenishments sent or announced to bol's warehouse.",
+     "write": false
+    },
+    {
+     "name": "bol_list_invoices",
+     "summary": "Invoices bol issued to the seller, by default for the past 4 weeks.",
+     "write": false
+    },
+    {
+     "name": "bol_get_invoice",
+     "summary": "One bol invoice in JSON.",
+     "write": false
+    },
+    {
+     "name": "bol_get_invoice_specification",
+     "summary": "The transactions behind one bol invoice, for reconciliation.",
+     "write": false
+    },
+    {
+     "name": "bol_get_performance_indicators",
+     "summary": "bol's weekly service scores against the norm: cancellations, fulfilment, track and trace, returns, reviews and more.",
+     "write": false
+    },
+    {
+     "name": "bol_get_offer_insights",
+     "summary": "Product page visits or buy box percentage for one offer over time, per country.",
+     "write": false
+    },
+    {
+     "name": "bol_get_sales_forecast",
+     "summary": "bol's platform-wide sales forecast for one offer for the coming weeks.",
+     "write": false
+    },
+    {
+     "name": "bol_get_search_terms",
+     "summary": "Search volume on bol for a term over time, per country, with related terms.",
+     "write": false
+    },
+    {
+     "name": "bol_get_commission",
+     "summary": "What bol charges for one unit of an EAN at a given price, with reductions.",
+     "write": false
+    },
+    {
+     "name": "bol_list_competing_offers",
+     "summary": "All sellers' offers for one EAN with price, country and the best offer.",
+     "write": false
+    },
+    {
+     "name": "bol_get_product_ratings",
+     "summary": "Customer ratings of a product per star value, with total and average.",
+     "write": false
+    },
+    {
+     "name": "bol_get_process_status",
+     "summary": "The state of a change bol processes in the background, by process status id.",
+     "write": false
+    },
+    {
+     "name": "bol_update_offer_stock",
+     "summary": "Writes: sets the seller's own stock amount on one offer.",
+     "write": true
+    },
+    {
+     "name": "bol_update_offer_price",
+     "summary": "Writes: replaces the price tiers of one offer (EUR including VAT).",
+     "write": true
+    },
+    {
+     "name": "bol_set_offer_on_hold",
+     "summary": "Writes: pauses one offer or offers it for sale again.",
+     "write": true
+    },
+    {
+     "name": "bol_create_shipment",
+     "summary": "Writes: confirms that order items were shipped, with carrier and track and trace code; bol informs the customer.",
+     "write": true
+    },
+    {
+     "name": "bol_cancel_order_item",
+     "summary": "Writes: cancels one order item with a reason code; cannot be undone.",
+     "write": true
+    },
+    {
+     "name": "bol_handle_return",
+     "summary": "Writes: records how one returned item was handled, which can lead to a refund by bol.",
+     "write": true
+    }
+   ],
+   "path": "packages/bol"
+  },
+  {
+   "slug": "bpost",
+   "name": "bpost",
+   "category": "Shipping",
+   "site": "https://www.bpost.be",
+   "status": "server",
+   "auth": "Account ID + passphrase (HTTP Basic) for Shipping Manager; separate tracking password and x-api-keys for the other services",
+   "summary": "Look up bpost Shipping Manager orders, track parcels, find pick-up points and parcel lockers, validate Belgian addresses, and (when writes are on) create orders and print labels.",
+   "tools": [
+    {
+     "name": "bpost_get_connection_status",
+     "summary": "Which of the four bpost services are configured and which tools depend on each. Makes no call to bpost.",
+     "write": false
+    },
+    {
+     "name": "bpost_get_order",
+     "summary": "One Shipping Manager order by reference: boxes with status, barcode, product, receiver or pick-up point.",
+     "write": false
+    },
+    {
+     "name": "bpost_get_product_configuration",
+     "summary": "Products the account may ship with, price per weight band and country in euro cents, and enabled options.",
+     "write": false
+    },
+    {
+     "name": "bpost_get_box_label",
+     "summary": "Reprint of the existing label of one printed box, by barcode, as PDF or PNG.",
+     "write": false
+    },
+    {
+     "name": "bpost_track_parcel",
+     "summary": "Scan history, latest status, delivery time and pick-up point for one barcode.",
+     "write": false
+    },
+    {
+     "name": "bpost_build_tracking_link",
+     "summary": "The public bpost tracking link for a barcode and postal code. Makes no call to bpost.",
+     "write": false
+    },
+    {
+     "name": "bpost_explain_status_code",
+     "summary": "Meaning of a Track & Trace status code such as L00 or U01, from the bpost manual.",
+     "write": false
+    },
+    {
+     "name": "bpost_find_pickup_points",
+     "summary": "Nearest post offices, post points, parcel points and parcel lockers with distance and opening hours.",
+     "write": false
+    },
+    {
+     "name": "bpost_get_pickup_point",
+     "summary": "Details and opening hours of one pick-up point or parcel locker by ID.",
+     "write": false
+    },
+    {
+     "name": "bpost_validate_address",
+     "summary": "Check up to 100 Belgian addresses against bpost's delivery-point database and get the corrected form.",
+     "write": false
+    },
+    {
+     "name": "bpost_create_order",
+     "summary": "Create a domestic Shipping Manager order with one or more boxes (home, pick-up point or parcel locker).",
+     "write": true
+    },
+    {
+     "name": "bpost_create_order_labels",
+     "summary": "Print labels for the unprinted boxes of an order; assigns barcodes and sets the boxes to PRINTED.",
+     "write": true
+    },
+    {
+     "name": "bpost_update_order_status",
+     "summary": "Set the unprinted boxes of an order to OPEN, ON-HOLD or CANCELLED.",
+     "write": true
+    }
+   ],
+   "path": "packages/bpost"
+  },
+  {
+   "slug": "clearfacts",
+   "name": "ClearFacts",
+   "category": "Accounting",
+   "site": "https://www.clearfacts.be",
+   "status": "server",
+   "package": "@belgian-mcp/clearfacts",
+   "auth": "Personal access token (created under profile > Integrations), or OpenID Connect authorization code with rotating refresh tokens",
+   "summary": "List the administrations an accountant's ClearFacts platform gives you access to, read their journals, customers, archive categories and monthly document statistics, check an uploaded document, and optionally upload invoices and archive files.",
+   "docs": "https://developer.clearfacts.be/",
+   "tools": [
+    {
+     "name": "clearfacts_get_current_user",
+     "summary": "Who the token belongs to. Use to check the connection.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_get_accountant",
+     "summary": "The accounting firm behind this ClearFacts platform: name, company number, email, address.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_list_administrations",
+     "summary": "Administrations (client companies) the user can access, optionally filtered by name, number or account manager.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_get_administration",
+     "summary": "One administration with address, account manager and the email addresses that deliver documents to its inbox.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_list_journals",
+     "summary": "Journals (dagboeken) of an administration with type, credit-note flag, default flag and last document number.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_list_customers",
+     "summary": "Customers of an administration (id, name, company number, email, phone, address), optionally filtered by name or number.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_get_document",
+     "summary": "One uploaded document by id: date, comment, file name, pages, and for invoices the type and payment state.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_list_archive_categories",
+     "summary": "Archive categories of an administration, for the various archive and the permanent archive.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_get_company_statistics",
+     "summary": "Monthly counts per administration: documents processed, or invoices recognised automatically (AIR).",
+     "write": false
+    },
+    {
+     "name": "clearfacts_list_associates",
+     "summary": "Staff of the accounting firm on ClearFacts: name, email, role, active, groups.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_list_associate_groups",
+     "summary": "Associate groups (teams) of the accounting firm with id, name and group email.",
+     "write": false
+    },
+    {
+     "name": "clearfacts_upload_document",
+     "summary": "Upload a purchase invoice, sales invoice or various document to the inbox of an administration.",
+     "write": true
+    },
+    {
+     "name": "clearfacts_upload_archive_file",
+     "summary": "Upload a file straight into the various or permanent archive of an administration, under a category.",
+     "write": true
+    },
+    {
+     "name": "clearfacts_add_associate",
+     "summary": "Create a staff login at the accounting firm (sends an activation email by default).",
+     "write": true
+    },
+    {
+     "name": "clearfacts_edit_associate",
+     "summary": "Change a staff login at the accounting firm: name, email, role, language, groups, active.",
+     "write": true
+    }
+   ],
+   "path": "packages/clearfacts"
+  },
+  {
+   "slug": "combell",
+   "name": "Combell",
+   "category": "Hosting, domains and e-mail",
+   "site": "https://www.combell.com",
+   "status": "server",
+   "auth": "API key and secret (HMAC-SHA256 signed requests, IP whitelist)",
+   "summary": "Look up a Combell reseller account's domain names and their expiry, DNS records, Linux and Windows hostings, mailboxes, MySQL databases and SSL certificates; optionally change DNS records, mail aliases, auto-replies, forwards and domain renewal.",
+   "tools": [
+    {
+     "name": "combell_list_accounts",
+     "summary": "Accounts (hosting packages) with id, identifier and service pack id.",
+     "write": false
+    },
+    {
+     "name": "combell_get_account",
+     "summary": "One account with its service pack and addons.",
+     "write": false
+    },
+    {
+     "name": "combell_list_servicepacks",
+     "summary": "Service packs (package types) with id and name.",
+     "write": false
+    },
+    {
+     "name": "combell_list_domains",
+     "summary": "All domain names with expiry date, days left and renewal state, soonest first.",
+     "write": false
+    },
+    {
+     "name": "combell_get_domain",
+     "summary": "One domain: expiry, renewal, name servers and registrant.",
+     "write": false
+    },
+    {
+     "name": "combell_list_dns_records",
+     "summary": "All DNS records of a domain, filterable by type, name or content.",
+     "write": false
+    },
+    {
+     "name": "combell_list_linux_hostings",
+     "summary": "Linux hosting accounts.",
+     "write": false
+    },
+    {
+     "name": "combell_get_linux_hosting",
+     "summary": "One Linux hosting: disk usage, IP, PHP version, sites, SSL state, databases, optionally cron tasks.",
+     "write": false
+    },
+    {
+     "name": "combell_list_windows_hostings",
+     "summary": "Windows hosting accounts.",
+     "write": false
+    },
+    {
+     "name": "combell_get_windows_hosting",
+     "summary": "One Windows hosting: disk usage, IP, application pool, sites and bindings, MSSQL databases.",
+     "write": false
+    },
+    {
+     "name": "combell_list_mailboxes",
+     "summary": "Mailboxes of a domain with size used and allowed, fullest first.",
+     "write": false
+    },
+    {
+     "name": "combell_get_mailbox",
+     "summary": "One mailbox with its auto-reply and auto-forward settings.",
+     "write": false
+    },
+    {
+     "name": "combell_get_mail_zone",
+     "summary": "Mail routing of a domain: aliases, catch-all, anti-spam, extra SMTP domains.",
+     "write": false
+    },
+    {
+     "name": "combell_list_mysql_databases",
+     "summary": "MySQL databases with host name and size used and allowed.",
+     "write": false
+    },
+    {
+     "name": "combell_get_mysql_database",
+     "summary": "One MySQL database with its users and their rights.",
+     "write": false
+    },
+    {
+     "name": "combell_list_ssl_certificates",
+     "summary": "SSL certificates bought through Combell with expiry and days left, soonest first.",
+     "write": false
+    },
+    {
+     "name": "combell_get_ssl_certificate",
+     "summary": "One SSL certificate with every host name it covers.",
+     "write": false
+    },
+    {
+     "name": "combell_get_provisioning_job",
+     "summary": "Status of a provisioning job, or the created resources when it is done.",
+     "write": false
+    },
+    {
+     "name": "combell_create_dns_record",
+     "summary": "Create a DNS record in a live zone.",
+     "write": true
+    },
+    {
+     "name": "combell_update_dns_record",
+     "summary": "Change one DNS record; only the fields you pass change.",
+     "write": true
+    },
+    {
+     "name": "combell_delete_dns_record",
+     "summary": "Delete one DNS record; the deleted record is returned.",
+     "write": true
+    },
+    {
+     "name": "combell_set_mailbox_autoreply",
+     "summary": "Turn a mailbox's auto-reply on or off and set its text.",
+     "write": true
+    },
+    {
+     "name": "combell_set_mailbox_autoforward",
+     "summary": "Turn a mailbox's forwarding on or off and set the addresses.",
+     "write": true
+    },
+    {
+     "name": "combell_create_mail_alias",
+     "summary": "Create a mail alias that forwards to one or more addresses.",
+     "write": true
+    },
+    {
+     "name": "combell_delete_mail_alias",
+     "summary": "Delete a mail alias.",
+     "write": true
+    },
+    {
+     "name": "combell_set_domain_renewal",
+     "summary": "Set whether a domain name renews at expiry (renewal is invoiced).",
+     "write": true
+    }
+   ],
+   "path": "packages/combell"
+  },
+  {
+   "slug": "companyweb",
+   "name": "Companyweb",
+   "category": "Company information",
+   "site": "https://www.companyweb.be",
+   "status": "server",
+   "auth": "Companyweb login and password plus an integrator name and secret issued by Companyweb (daily SHA-1 login hash)",
+   "summary": "Check Belgian customers and suppliers through a Companyweb subscription: identity, health score, credit limit, warnings, annual account figures, directors, group structure, publications, Peppol IDs and changes on the alert list. Operations and fields are checked against the public WSDL; the login hash formula, the date format and the alert confirm behaviour are unverified.",
+   "tools": [
+    {
+     "name": "companyweb_search_companies",
+     "summary": "Find companies by name, optionally narrowed by postal code or city.",
+     "write": false
+    },
+    {
+     "name": "companyweb_get_company",
+     "summary": "Profile of one company by VAT or registration number: identity, address, contact, status, activity, score and credit limit.",
+     "write": false
+    },
+    {
+     "name": "companyweb_get_financial_health",
+     "summary": "Health score, credit limit, payment behaviour, warnings, bankruptcy, reorganisation, RSZ summonses and curators.",
+     "write": false
+    },
+    {
+     "name": "companyweb_get_annual_accounts",
+     "summary": "Key figures of filed annual accounts per fiscal year, newest first.",
+     "write": false
+    },
+    {
+     "name": "companyweb_list_directors",
+     "summary": "Directors and other mandate holders, and mandates the company holds elsewhere.",
+     "write": false
+    },
+    {
+     "name": "companyweb_get_group_structure",
+     "summary": "Parent companies, subsidiaries, declarations of liability and KYC ownership chains.",
+     "write": false
+    },
+    {
+     "name": "companyweb_list_establishments",
+     "summary": "Establishment units, activity codes, joint committees and social security registration.",
+     "write": false
+    },
+    {
+     "name": "companyweb_list_publications",
+     "summary": "Official publications (appointments, address and capital changes), newest first.",
+     "write": false
+    },
+    {
+     "name": "companyweb_get_einvoicing_identifiers",
+     "summary": "Peppol registrations with receivable document types, LEI records and VAT liability.",
+     "write": false
+    },
+    {
+     "name": "companyweb_get_report_links",
+     "summary": "Links to the Companyweb detail page, full report, annual accounts and KYC report.",
+     "write": false
+    },
+    {
+     "name": "companyweb_list_available_sections",
+     "summary": "Which data sections the customer's API package includes. Use first to test the connection.",
+     "write": false
+    },
+    {
+     "name": "companyweb_list_alert_changes",
+     "summary": "Next page of changed companies on the alert list, without confirming them (that this leaves them in place is unverified).",
+     "write": false
+    },
+    {
+     "name": "companyweb_confirm_alert_changes",
+     "summary": "Writes: confirm alert changes as processed and fetch the next page (confirm semantics unverified).",
+     "write": true
+    }
+   ],
+   "path": "packages/companyweb"
+  },
+  {
+   "slug": "delijn",
+   "name": "De Lijn",
+   "category": "Public transport",
+   "site": "https://data.delijn.be",
+   "status": "server",
+   "auth": "API key (Ocp-Apim-Subscription-Key, free self-service subscription)",
+   "summary": "Read De Lijn open data for Flemish buses and trams: find stops and lines, real-time departures, timetables, trips, detours, disruptions and traveller messages.",
+   "tools": [
+    {
+     "name": "delijn_search_stops",
+     "summary": "Find stops by name or place; returns the entity and stop numbers the other tools need.",
+     "write": false
+    },
+    {
+     "name": "delijn_search_lines",
+     "summary": "Find line directions by public number or description, with destination and colours.",
+     "write": false
+    },
+    {
+     "name": "delijn_find_stops_nearby",
+     "summary": "Stops within a radius of a coordinate, with distance in metres.",
+     "write": false
+    },
+    {
+     "name": "delijn_get_stop",
+     "summary": "One stop with its details and every line direction that serves it.",
+     "write": false
+    },
+    {
+     "name": "delijn_get_stop_departures",
+     "summary": "Next real-time departures at a stop with delay, cancellation and notes.",
+     "write": false
+    },
+    {
+     "name": "delijn_get_stop_timetable",
+     "summary": "Scheduled passages at a stop on a day, filterable by line and time window.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_stop_disruptions",
+     "summary": "Planned detours and unplanned disruptions affecting one stop on a day.",
+     "write": false
+    },
+    {
+     "name": "delijn_get_line",
+     "summary": "One line with vehicle type, service type, validity and its directions.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_line_stops",
+     "summary": "The stops of one line direction.",
+     "write": false
+    },
+    {
+     "name": "delijn_get_line_timetable",
+     "summary": "Planned trips of a line direction on a day, optionally the time at one stop.",
+     "write": false
+    },
+    {
+     "name": "delijn_get_line_realtime",
+     "summary": "Trips running now on a line direction with expected times, delays and vehicle numbers.",
+     "write": false
+    },
+    {
+     "name": "delijn_get_trip",
+     "summary": "One trip with every stop passage, scheduled and expected.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_line_disruptions",
+     "summary": "Detours and disruptions on one line direction on a day.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_detours",
+     "summary": "All detours across the network for a period of at most a month, filterable by text or line.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_messages",
+     "summary": "Traveller messages per language for the network, one stop or one line direction.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_lines",
+     "summary": "Lines of De Lijn, one entity or one municipality, filterable by text and vehicle type.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_entities",
+     "summary": "De Lijn's entities (regional units) whose number is part of every stop and line key.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_municipalities",
+     "summary": "Municipalities with De Lijn's own municipality number.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_municipality_stops",
+     "summary": "Stops in one municipality, optionally only accessible ones.",
+     "write": false
+    },
+    {
+     "name": "delijn_list_transport_regions",
+     "summary": "Flemish transport regions (vervoerregio's) with code and name.",
+     "write": false
+    }
+   ],
+   "path": "packages/delijn"
+  },
+  {
+   "slug": "e-procurement",
+   "name": "Belgian public procurement (TED)",
+   "category": "Public procurement",
+   "site": "https://ted.europa.eu",
+   "status": "server",
+   "auth": "None (public TED Search API v3)",
+   "summary": "Find Belgian calls for tenders and contract awards published on TED: open tenders by CPV, region and keyword, recent notices, who won which contract and for how much, and full notice detail with the publicprocurement.be document links.",
+   "tools": [
+    {
+     "name": "e_procurement_search_notices",
+     "summary": "Search Belgian notices by keyword, CPV, buyer, winner, region (NUTS), notice kind and dates.",
+     "write": false
+    },
+    {
+     "name": "e_procurement_list_open_tenders",
+     "summary": "Calls for tenders from Belgian buyers still open for bids, soonest deadline first.",
+     "write": false
+    },
+    {
+     "name": "e_procurement_list_recent_notices",
+     "summary": "Belgian notices published in the last N days, newest first, optionally by kind, CPV, region or keyword.",
+     "write": false
+    },
+    {
+     "name": "e_procurement_list_awards",
+     "summary": "Contract award notices: winners, awarded value, buyer and CPV, filterable by winner or buyer name.",
+     "write": false
+    },
+    {
+     "name": "e_procurement_get_notice",
+     "summary": "One notice by publication number: lots, values, deadlines, buyer email, winners and all links.",
+     "write": false
+    },
+    {
+     "name": "e_procurement_run_expert_query",
+     "summary": "Run or syntax-check a raw TED expert search query, any country, chosen fields.",
+     "write": false
+    }
+   ],
+   "path": "packages/e-procurement"
+  },
+  {
+   "slug": "exact-online",
+   "name": "Exact Online (Belgium)",
+   "category": "Accounting",
+   "site": "https://www.exact.com/be",
+   "status": "server",
+   "package": "@belgian-mcp/exact-online",
+   "auth": "OAuth2 authorization code (own app registration in Exact Online, public https redirect URI; rotating refresh tokens)",
+   "summary": "Read divisions, relations, open receivables and payables with ageing, sales invoices, sales and purchase entries, ledger lines, trial balance per PCMN class, bank entries, items, VAT codes and journals in Exact Online; optionally create a relation or an open sales invoice.",
+   "docs": "https://start.exactonline.be/docs/HlpRestAPIResources.aspx",
+   "tools": [
+    {
+     "name": "exact_online_get_current_user",
+     "write": false,
+     "summary": "Who is logged in, and which division (company) is current. Use to check the connection."
+    },
+    {
+     "name": "exact_online_list_divisions",
+     "write": false,
+     "summary": "The divisions (companies) the logged-in user can reach, with number, name, VAT number and status."
+    },
+    {
+     "name": "exact_online_search_accounts",
+     "write": false,
+     "summary": "Find relations (customers and suppliers) by name, VAT number, code or email."
+    },
+    {
+     "name": "exact_online_get_account",
+     "write": false,
+     "summary": "One relation with all details, optionally with its open receivables and payables."
+    },
+    {
+     "name": "exact_online_list_receivables",
+     "write": false,
+     "summary": "Open customer items (unpaid sales invoices) with days overdue, totals and ageing buckets."
+    },
+    {
+     "name": "exact_online_list_payables",
+     "write": false,
+     "summary": "Open supplier items (unpaid purchase invoices) with days overdue, totals and ageing buckets."
+    },
+    {
+     "name": "exact_online_get_aging",
+     "write": false,
+     "summary": "Outstanding amounts per customer or per supplier, split over Exact's four age groups."
+    },
+    {
+     "name": "exact_online_get_outstanding_overview",
+     "write": false,
+     "summary": "Totals of outstanding and overdue invoices, to receive and to pay, in one call."
+    },
+    {
+     "name": "exact_online_list_sales_invoices",
+     "write": false,
+     "summary": "Sales invoices from the invoicing module by date, status, customer or number."
+    },
+    {
+     "name": "exact_online_get_sales_invoice",
+     "write": false,
+     "summary": "One sales invoice with its lines (items, quantities, prices, VAT)."
+    },
+    {
+     "name": "exact_online_list_sales_entries",
+     "write": false,
+     "summary": "Sales invoices and credit notes as booked in the ledger, by date, customer or status."
+    },
+    {
+     "name": "exact_online_list_purchase_entries",
+     "write": false,
+     "summary": "Purchase invoices and credit notes as booked in the ledger, by date, supplier or status."
+    },
+    {
+     "name": "exact_online_get_entry",
+     "write": false,
+     "summary": "One sales or purchase entry with its ledger lines (G/L account, amount, VAT code)."
+    },
+    {
+     "name": "exact_online_list_gl_accounts",
+     "write": false,
+     "summary": "The chart of accounts (G/L accounts) with code, name, type and VAT code."
+    },
+    {
+     "name": "exact_online_list_transaction_lines",
+     "write": false,
+     "summary": "Ledger lines (all journals) by date or period, G/L account, relation, journal or entry number."
+    },
+    {
+     "name": "exact_online_get_trial_balance",
+     "write": false,
+     "summary": "Debit, credit and balance per G/L account and per PCMN class for a reporting year."
+    },
+    {
+     "name": "exact_online_get_profit_loss_overview",
+     "write": false,
+     "summary": "Revenue, costs and result for the current period and year against the previous year."
+    },
+    {
+     "name": "exact_online_list_bank_entries",
+     "write": false,
+     "summary": "Bank statements booked in Exact: journal, period, opening and closing balance, status."
+    },
+    {
+     "name": "exact_online_list_bank_entry_lines",
+     "write": false,
+     "summary": "Bank statement lines: date, amount, description, linked relation and G/L account."
+    },
+    {
+     "name": "exact_online_search_items",
+     "write": false,
+     "summary": "Find items (products and services) by code or description, with prices, VAT code and stock."
+    },
+    {
+     "name": "exact_online_list_vat_codes",
+     "write": false,
+     "summary": "The VAT codes of the division with description, type and usage flags."
+    },
+    {
+     "name": "exact_online_list_journals",
+     "write": false,
+     "summary": "The journals (sales, purchase, bank, cash, general) with code, type and bank account."
+    },
+    {
+     "name": "exact_online_list_financial_periods",
+     "write": false,
+     "summary": "The financial periods with start and end date, so you know how the fiscal year is cut."
+    },
+    {
+     "name": "exact_online_create_account",
+     "write": true,
+     "summary": "Create a relation (customer and/or supplier)."
+    },
+    {
+     "name": "exact_online_create_sales_invoice",
+     "write": true,
+     "summary": "Create an open sales invoice with item lines for a customer (not printed, sent or booked)."
+    }
+   ],
+   "path": "packages/exact-online"
+  },
+  {
+   "slug": "flexmail",
+   "name": "Flexmail",
+   "category": "Email marketing",
+   "site": "https://flexmail.be",
+   "status": "server",
+   "auth": "HTTP Basic (account ID + personal access token)",
+   "summary": "Look up contacts in a Flexmail email marketing account with their interests and sources, and read segments, custom fields, opt-in forms and webhooks; optionally create, update, import and unsubscribe contacts and start double opt-ins.",
+   "tools": [
+    {
+     "name": "flexmail_get_account",
+     "summary": "The user behind the token and the account's contact languages. Use first to test the connection.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_contacts",
+     "summary": "A page of contacts with the total count, optionally only those subscribed to one interest.",
+     "write": false
+    },
+    {
+     "name": "flexmail_get_contact",
+     "summary": "One contact by id or email, with interests and sources.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_interests",
+     "summary": "The account's interests, searchable by name and visibility.",
+     "write": false
+    },
+    {
+     "name": "flexmail_get_interest",
+     "summary": "One interest: name, visibility, label, description.",
+     "write": false
+    },
+    {
+     "name": "flexmail_get_interest_translations",
+     "summary": "Label and description of one interest per contact language.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_segments",
+     "summary": "Active segments with number of contacts and last campaign date.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_sources",
+     "summary": "Sources: where contacts came from.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_custom_fields",
+     "summary": "Custom contact fields with type, placeholder and options.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_opt_in_forms",
+     "summary": "Active opt-in forms.",
+     "write": false
+    },
+    {
+     "name": "flexmail_get_opt_in_form",
+     "summary": "One opt-in form with fields, confirmation email settings and interests.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_preferences",
+     "summary": "Preferences, the deprecated model that came before interests.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_webhooks",
+     "summary": "Configured webhooks: event, target URL, enabled.",
+     "write": false
+    },
+    {
+     "name": "flexmail_list_webhook_events",
+     "summary": "Event names a webhook can subscribe to on this account.",
+     "write": false
+    },
+    {
+     "name": "flexmail_get_contact_import",
+     "summary": "Status and report of one bulk contact import.",
+     "write": false
+    },
+    {
+     "name": "flexmail_create_contact",
+     "summary": "Create one contact without a confirmation email.",
+     "write": true
+    },
+    {
+     "name": "flexmail_update_contact",
+     "summary": "Change names, language or custom fields of one contact.",
+     "write": true
+    },
+    {
+     "name": "flexmail_unsubscribe_contact",
+     "summary": "Unsubscribe one contact from all communication.",
+     "write": true
+    },
+    {
+     "name": "flexmail_add_contact_interest",
+     "summary": "Subscribe one contact to one interest.",
+     "write": true
+    },
+    {
+     "name": "flexmail_remove_contact_interest",
+     "summary": "Remove one contact from one interest.",
+     "write": true
+    },
+    {
+     "name": "flexmail_submit_opt_in",
+     "summary": "Start a double opt-in; Flexmail sends a confirmation email to the address.",
+     "write": true
+    },
+    {
+     "name": "flexmail_import_contacts",
+     "summary": "Create or update up to 1000 contacts in one bulk import.",
+     "write": true
+    },
+    {
+     "name": "flexmail_create_interest",
+     "summary": "Create an interest.",
+     "write": true
+    },
+    {
+     "name": "flexmail_update_interest",
+     "summary": "Change name, visibility, label or description of an interest.",
+     "write": true
+    },
+    {
+     "name": "flexmail_create_webhook",
+     "summary": "Create a webhook; Flexmail then sends contact events to the target URL.",
+     "write": true
+    },
+    {
+     "name": "flexmail_delete_webhook",
+     "summary": "Delete a webhook.",
+     "write": true
+    }
+   ],
+   "path": "packages/flexmail"
+  },
+  {
+   "slug": "fluvius",
+   "name": "Fluvius open data",
+   "category": "Energy / grid data",
+   "site": "https://opendata.fluvius.be",
+   "status": "server",
+   "auth": "None for public datasets (optional Opendatasoft API key)",
+   "summary": "Read the public open data of Fluvius, the Flemish electricity and gas grid operator: grid operator per postcode, energy use per sector and per street, solar and other local production, EV charge points, batteries, energy sharing and digital meter counts, plus any other dataset on the portal through ODSQL queries.",
+   "tools": [
+    {
+     "name": "fluvius_list_datasets",
+     "summary": "The datasets on the portal with ID, title, theme, record count and last change; full-text search.",
+     "write": false
+    },
+    {
+     "name": "fluvius_get_dataset",
+     "summary": "One dataset's description, field names and meaning, facets, attachments and licence.",
+     "write": false
+    },
+    {
+     "name": "fluvius_query_records",
+     "summary": "Rows from any dataset with ODSQL select, where, group_by, order_by, refine and paging.",
+     "write": false
+    },
+    {
+     "name": "fluvius_list_facet_values",
+     "summary": "Distinct values with counts of facet fields, to get exact spellings before filtering.",
+     "write": false
+    },
+    {
+     "name": "fluvius_list_attachments",
+     "summary": "Files attached to a dataset (legends, zipped consumption profiles) with download URLs.",
+     "write": false
+    },
+    {
+     "name": "fluvius_get_grid_operator",
+     "summary": "Electricity and gas grid operator and both gas type fields (H or L) for a postcode or municipality; their difference is unverified.",
+     "write": false
+    },
+    {
+     "name": "fluvius_get_consumption_by_sector",
+     "summary": "Yearly electricity and gas off-take and injection per NACE sector in one municipality.",
+     "write": false
+    },
+    {
+     "name": "fluvius_get_street_consumption",
+     "summary": "Yearly electricity and gas use in kWh per street, with kWh per access point.",
+     "write": false
+    },
+    {
+     "name": "fluvius_get_local_production",
+     "summary": "Local production installations and installed kVA per technology for a municipality or all of Flanders.",
+     "write": false
+    },
+    {
+     "name": "fluvius_summarize_production_installations",
+     "summary": "Production installations in one postcode by type or by year of commissioning.",
+     "write": false
+    },
+    {
+     "name": "fluvius_summarize_ev_charge_points",
+     "summary": "Registered private EV charge points in one postcode per year, with total kVA.",
+     "write": false
+    },
+    {
+     "name": "fluvius_summarize_storage_systems",
+     "summary": "Home and larger batteries in one postcode: count, kWh capacity and kVA.",
+     "write": false
+    },
+    {
+     "name": "fluvius_get_energy_sharing",
+     "summary": "Active energy-sharing groups and participants per group type in a postcode or municipality.",
+     "write": false
+    },
+    {
+     "name": "fluvius_count_access_points",
+     "summary": "Active access points per energy, market service and metering type in a postcode, with the digital meter share overall and for off-take points only.",
+     "write": false
+    }
+   ],
+   "path": "packages/fluvius"
+  },
+  {
+   "slug": "kbo",
+   "name": "KBO / BCE Open Data (Crossroads Bank for Enterprises)",
+   "category": "Company register",
+   "site": "https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises/services-everyone/public-data-available-reuse/cbe-open-data",
+   "status": "server",
+   "auth": "None at runtime: reads the official Open Data CSV files that the operator downloads after free registration",
+   "summary": "Look up active Belgian enterprises in a local copy of the official KBO Open Data file: by enterprise or VAT number or by name, with legal form, juridical situation, addresses, establishment units, NACE activities with descriptions and contact data.",
+   "tools": [
+    {
+     "name": "kbo_get_dataset_info",
+     "summary": "Which Open Data snapshot is loaded, how old it is, which files are present, and the licence conditions. Use first.",
+     "write": false
+    },
+    {
+     "name": "kbo_get_enterprise",
+     "summary": "One enterprise by enterprise or VAT number: names, status, juridical situation, legal form, start date, address; optionally activities, contacts, establishment units and branches.",
+     "write": false
+    },
+    {
+     "name": "kbo_validate_number",
+     "summary": "Whether a number is well formed, passes the mod-97 check and is in the file as an enterprise or establishment unit.",
+     "write": false
+    },
+    {
+     "name": "kbo_check_enterprises",
+     "summary": "Checks up to 500 numbers at once: found or not, name, juridical situation, legal form and municipality.",
+     "write": false
+    },
+    {
+     "name": "kbo_search_enterprises",
+     "summary": "Finds active enterprises by legal name, commercial name or abbreviation, optionally in one zip code.",
+     "write": false
+    },
+    {
+     "name": "kbo_list_establishments",
+     "summary": "The establishment units of an enterprise with names, start dates and addresses.",
+     "write": false
+    },
+    {
+     "name": "kbo_get_establishment",
+     "summary": "One establishment unit by its number, with contacts, activities and the enterprise it belongs to.",
+     "write": false
+    },
+    {
+     "name": "kbo_list_activities",
+     "summary": "NACE-BEL activity codes of an enterprise or establishment unit with descriptions and main/secondary classification.",
+     "write": false
+    },
+    {
+     "name": "kbo_list_contacts",
+     "summary": "Phone, e-mail and web address in the file for an enterprise or establishment unit.",
+     "write": false
+    },
+    {
+     "name": "kbo_list_branches",
+     "summary": "Belgian branches of a foreign entity with names and addresses.",
+     "write": false
+    },
+    {
+     "name": "kbo_search_codes",
+     "summary": "The code tables of the file: legal forms, juridical situations, NACE codes and more, by code prefix or words.",
+     "write": false
+    }
+   ],
+   "path": "packages/kbo"
+  },
+  {
+   "slug": "lightspeed",
+   "name": "Lightspeed Restaurant (K-Series)",
+   "category": "Restaurant POS",
+   "site": "https://www.lightspeedhq.com/be/",
+   "status": "server",
+   "package": "@belgian-mcp/lightspeed",
+   "auth": "OAuth2 authorization code (API client issued by Lightspeed on request as a paid add-on; single-use refresh tokens)",
+   "summary": "Read daily and period turnover with VAT per rate, accounting groups and payment methods, receipts, best sellers, card fees, items and staff shifts from a Lightspeed Restaurant K-Series POS; optionally create or update items.",
+   "docs": "https://api-portal.lsk.lightspeed.app/",
+   "tools": [
+    {
+     "name": "lightspeed_list_businesses",
+     "summary": "Businesses and business locations (restaurants) the login can see. Use first to check the connection.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_get_day_summary",
+     "summary": "One business day: turnover incl./excl. VAT, VAT per rate, per accounting group, per payment method, tips, covers.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_get_sales_summary",
+     "summary": "A period (up to 62 days): totals per day plus VAT, accounting group and payment method breakdown for the whole period.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_top_items",
+     "summary": "Best sellers of a day or period: quantity and turnover per item.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_sales",
+     "summary": "Receipts (accounts) of one business day or a time range, with totals and payments; optionally the lines.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_get_sale",
+     "summary": "One receipt with all lines, VAT and payments, by receipt or account id on a business day, or by external reference.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_get_aggregated_sales",
+     "summary": "Lightspeed's own aggregation of sales by staff, device, tag, accounting group or statistic group.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_tax_rates",
+     "summary": "VAT rates configured at a location: code, name, multiplier, included or not, accounting reference.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_payment_methods",
+     "summary": "Payment methods of a location (cash, Bancontact, cards, vouchers) with code and accounting reference.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_accounting_groups",
+     "summary": "Accounting groups of a location (Food, Drinks, ...) with id, code and statistic group.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_payment_fees",
+     "summary": "Lightspeed Payments transactions with processing, interchange and scheme fees and surcharges.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_aborted_orders",
+     "summary": "Orders where all items were removed before sending, on one business day (beta endpoint).",
+     "write": false
+    },
+    {
+     "name": "lightspeed_search_items",
+     "summary": "Items (products) of a location by name, SKU, accounting group or ids, with prices and cost price.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_get_item",
+     "summary": "One item with prices, cost price, barcodes, accounting group and stock unit.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_shifts",
+     "summary": "Staff shifts with clock-in and clock-out times, hours worked and declared cash tips.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_list_staff",
+     "summary": "POS users (staff) of a location: id, name, active, groups.",
+     "write": false
+    },
+    {
+     "name": "lightspeed_create_item",
+     "summary": "Create an item (product) at a location.",
+     "write": true
+    },
+    {
+     "name": "lightspeed_update_item",
+     "summary": "Update an item: name, price, cost price, accounting group, SKU, active.",
+     "write": true
+    }
+   ],
+   "path": "packages/lightspeed"
+  },
+  {
+   "slug": "mobility-be",
+   "name": "Belgian mobility and calendar data",
+   "category": "Reference",
+   "site": "https://openholidaysapi.org",
+   "status": "server",
+   "auth": "None (public keyless sources: OpenHolidays API, operators' GBFS feeds, Stad Gent open data)",
+   "summary": "Belgian legal and school holidays per community, working-day counts, live shared bikes, scooters and cars from the operators' GBFS feeds, and live Ghent car park and bike parking occupancy.",
+   "tools": [
+    {
+     "name": "mobility_be_list_public_holidays",
+     "summary": "Public holidays in a year or range, each flagged as one of the ten legal paid holidays, with weekday.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_list_school_holidays",
+     "summary": "School holiday periods for the Flemish, French and/or German-speaking community.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_check_date",
+     "summary": "For one date: weekday, legal holiday or not, and which communities have school holidays.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_count_working_days",
+     "summary": "Working days between two dates minus the legal holidays, with weekend holidays listed apart.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_list_shared_mobility_systems",
+     "summary": "The Belgian bike-share, scooter and car-share systems this server reads, with their ids.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_find_stations",
+     "summary": "Bike-share stations near a point or by name with live bikes per type and free docks.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_get_station",
+     "summary": "Live status of one bike-share station.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_find_vehicles",
+     "summary": "Rentable scooters, bikes or cars of one operator near a point, with range and battery.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_list_ghent_car_parks",
+     "summary": "Ghent car parks with live free spaces, opening state and address.",
+     "write": false
+    },
+    {
+     "name": "mobility_be_list_ghent_bike_parkings",
+     "summary": "Live free places in Ghent's monitored bike parkings.",
+     "write": false
+    }
+   ],
+   "path": "packages/mobility-be"
+  },
+  {
+   "slug": "nbb-cbso",
+   "name": "NBB Central Balance Sheet Office (CBSO)",
+   "category": "Company data",
+   "site": "https://www.nbb.be/en/central-balance-sheet-office",
+   "status": "server",
+   "auth": "API key (free NBB-CBSO-Subscription-Key per product, after a signed subscription form and NBB approval)",
+   "summary": "Read the annual accounts any Belgian company or association filed with the National Bank: filings per enterprise number, headline figures and trends, raw rubrics, directors, shareholders, participations, the PDF, and the daily list of new filings.",
+   "tools": [
+    {
+     "name": "nbb_cbso_list_filings",
+     "summary": "All filings of one enterprise number, newest exercise first, with the latest annual accounts flagged.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_get_filing",
+     "summary": "Reference data of one filing: exercise dates, model, deposit type, name, address, legal form.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_get_key_figures",
+     "summary": "Headline figures (assets, equity, debts, cash, turnover, gross margin, results, staff FTE) for this and the previous year (matching of rubric codes in the JSON unverified against live data).",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_get_figure_history",
+     "summary": "Headline figures for the last N exercises, one row per fiscal year (matching of rubric codes in the JSON unverified against live data).",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_get_rubrics",
+     "summary": "Raw rubric codes and values of one annual account, filterable by code, prefix and period.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_get_company_profile",
+     "summary": "Legal-entity data as filed: name, address, legal form, joint committees, section counts.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_list_administrators",
+     "summary": "Directors with their mandates and the representatives of legal-person directors.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_list_shareholders",
+     "summary": "Reported shareholders with voting rights and percentages.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_list_participations",
+     "summary": "Participating interests in other companies, with percentages and the held company's equity and result.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_get_filing_pdf",
+     "summary": "The published annual account as an embedded PDF (max 10 MB).",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_list_daily_filings",
+     "summary": "Filings published on one past day, filterable by postal code, legal form and model (Extracts key).",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_explain_code",
+     "summary": "Offline lookup of legal form, model, mandate function, joint committee and headline rubric codes.",
+     "write": false
+    },
+    {
+     "name": "nbb_cbso_check_enterprise_number",
+     "summary": "Offline mod-97 check and formatting of a Belgian enterprise or VAT number.",
+     "write": false
+    }
+   ],
+   "path": "packages/nbb-cbso"
+  },
+  {
+   "slug": "octopus",
+   "name": "Octopus",
+   "category": "Accounting",
+   "site": "https://www.octopus.be",
+   "status": "server",
+   "auth": "Software house ID (from Octopus support) + Octopus user name and password; 10-minute tokens",
+   "summary": "Read an Octopus bookkeeping dossier: bookyears, journals, chart of accounts, customers and suppliers, open receivables and payables with aging, account history, bookings and reminders; optionally create relations and book purchase and sales documents.",
+   "tools": [
+    {
+     "name": "octopus_list_dossiers",
+     "summary": "The dossiers (companies) the login can open. Use first to test the connection.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_bookyears",
+     "summary": "Bookyears with dates, closed flag and numbered periods.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_journals",
+     "summary": "Journals of a bookyear: key, type, name, last document number.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_accounts",
+     "summary": "Chart of accounts of a bookyear, filterable by number prefix or text.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_account_balances",
+     "summary": "Amount per ledger account and period, optionally only those changed since a moment.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_vat_codes",
+     "summary": "VAT codes with kind, percentage and default sales account.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_cost_centres",
+     "summary": "Cost centres with name and closed flag.",
+     "write": false
+    },
+    {
+     "name": "octopus_search_relations",
+     "summary": "Find customers and suppliers by name, VAT number or ID.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_relations",
+     "summary": "All active relations, optionally only clients or suppliers.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_open_receivables",
+     "summary": "Unpaid customer documents with total, aging buckets and largest relations.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_open_payables",
+     "summary": "Unpaid supplier documents with total, aging buckets and largest relations.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_customer_history",
+     "summary": "Every booking on one customer's account in a period range, with totals.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_supplier_history",
+     "summary": "Every booking on one supplier's account in a period range, with totals.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_account_history",
+     "summary": "Every booking on one ledger account in a period range, with totals.",
+     "write": false
+    },
+    {
+     "name": "octopus_get_booking",
+     "summary": "One booked document with all its lines.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_modified_bookings",
+     "summary": "Booking lines created or changed since a moment, per bookyear and journal type.",
+     "write": false
+    },
+    {
+     "name": "octopus_get_journal_balance",
+     "summary": "Balance of one financial journal (bank or cash) in a bookyear.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_unbalanced_invoices",
+     "summary": "Invoices not yet matched with a payment, with relation names.",
+     "write": false
+    },
+    {
+     "name": "octopus_list_reminders",
+     "summary": "Reminder information per relation: overdue invoices and reminders already made.",
+     "write": false
+    },
+    {
+     "name": "octopus_upsert_relation",
+     "summary": "Create a customer or supplier, or update an existing one.",
+     "write": true
+    },
+    {
+     "name": "octopus_create_booking",
+     "summary": "Book one purchase or sales document with its ledger lines.",
+     "write": true
+    }
+   ],
+   "path": "packages/octopus"
+  },
+  {
+   "slug": "officient",
+   "name": "Officient (Exact Officient)",
+   "category": "HR",
+   "site": "https://www.officient.io",
+   "status": "server",
+   "package": "@belgian-mcp/officient",
+   "auth": "Bearer token: temporary access token from the Officient developer page, or OAuth2 authorization code with your own client app",
+   "summary": "Look up employees, see who is off and how much leave is left, read wages, contracts, assets, company cars, expenses and Dimona declarations in Officient; optionally add people, calendar events and signature requests.",
+   "docs": "https://apidocs.officient.io/reference",
+   "tools": [
+    {
+     "name": "officient_get_account",
+     "write": false,
+     "summary": "The Officient account this server is connected to. Use to check the connection."
+    },
+    {
+     "name": "officient_list_people",
+     "write": false,
+     "summary": "All employees with id, name, work email, role and payroll link."
+    },
+    {
+     "name": "officient_search_people",
+     "write": false,
+     "summary": "Find a person by name, email or national number."
+    },
+    {
+     "name": "officient_get_person",
+     "write": false,
+     "summary": "One person's profile: contact details, team, role, manager, employment dates, custom fields."
+    },
+    {
+     "name": "officient_list_teams",
+     "write": false,
+     "summary": "Teams in the account (id and name)."
+    },
+    {
+     "name": "officient_get_person_calendar",
+     "write": false,
+     "summary": "One person's time off, sick days, overtime and scheduled hours for a year, month or day."
+    },
+    {
+     "name": "officient_list_absences",
+     "write": false,
+     "summary": "Who is off between two dates, across all employees or a chosen set."
+    },
+    {
+     "name": "officient_get_leave_balances",
+     "write": false,
+     "summary": "One person's yearly allowance per leave type, with what is already taken and planned."
+    },
+    {
+     "name": "officient_list_leave_types",
+     "write": false,
+     "summary": "The account's custom event types for a year (holiday, overtime, ...) with ids."
+    },
+    {
+     "name": "officient_list_leave_requests",
+     "write": false,
+     "summary": "Calendar (time off) requests, pending or closed, with the requester."
+    },
+    {
+     "name": "officient_get_leave_request",
+     "write": false,
+     "summary": "One calendar request with its days, durations and outcome per day."
+    },
+    {
+     "name": "officient_get_wage",
+     "write": false,
+     "summary": "One person's current wage and weekly schedule, or the full wage history."
+    },
+    {
+     "name": "officient_list_contracts",
+     "write": false,
+     "summary": "Contract documents in Officient (id, name, owner), optionally for one person."
+    },
+    {
+     "name": "officient_get_contract",
+     "write": false,
+     "summary": "One contract with who signed and when; optionally a 30-second PDF link."
+    },
+    {
+     "name": "officient_list_assets",
+     "write": false,
+     "summary": "Company assets (laptops, phones, keycards) with owner, price, serial number."
+    },
+    {
+     "name": "officient_list_vehicles",
+     "write": false,
+     "summary": "Fleet: cars, motorbikes and bicycles with owner and plate."
+    },
+    {
+     "name": "officient_get_vehicle",
+     "write": false,
+     "summary": "One vehicle by id or plate: fuel, CO2, contract type, catalogue value, yearly cost."
+    },
+    {
+     "name": "officient_list_documents",
+     "write": false,
+     "summary": "Documents filed on a person, asset or vehicle (file name, type, upload date)."
+    },
+    {
+     "name": "officient_list_expenses",
+     "write": false,
+     "summary": "Approved expense claims of a year or month, with totals per person and payout status."
+    },
+    {
+     "name": "officient_list_dimonas",
+     "write": false,
+     "summary": "Belgium: the Dimona declarations of one person (IN, OUT, status, contract dates)."
+    },
+    {
+     "name": "officient_list_people_changes",
+     "write": false,
+     "summary": "Which personal data changed in the last days (at most 7), per person."
+    },
+    {
+     "name": "officient_add_person",
+     "write": true,
+     "summary": "Create a new person (name, emails, phone)."
+    },
+    {
+     "name": "officient_set_person_role",
+     "write": true,
+     "summary": "Set a person's role (function title) from a start date."
+    },
+    {
+     "name": "officient_add_calendar_event",
+     "write": true,
+     "summary": "Add time off, sick days or other events to a person's calendar."
+    },
+    {
+     "name": "officient_delete_calendar_event",
+     "write": true,
+     "summary": "Remove one event (for example a day off) from a person's calendar."
+    },
+    {
+     "name": "officient_request_contract_signature",
+     "write": true,
+     "summary": "Email the signers an invitation to sign an existing contract."
+    }
+   ],
+   "path": "packages/officient"
+  },
+  {
+   "slug": "ponto",
+   "name": "Ponto (Isabel Group)",
+   "category": "Bank data (PSD2)",
+   "site": "https://myponto.com",
+   "status": "server",
+   "package": "@belgian-mcp/ponto",
+   "auth": "OAuth2 client credentials of a Ponto custom integration (client id and secret from the Ponto dashboard; 30-minute access tokens)",
+   "summary": "Read the balances and transactions of a Belgian organisation's bank accounts through Ponto, find payments by structured communication, counterpart or amount, summarise cash flow, and check bank authorizations; optionally prepare payments that a person then signs in Ponto.",
+   "docs": "https://documentation.myponto.com/api",
+   "tools": [
+    {
+     "name": "ponto_list_accounts",
+     "summary": "All bank accounts of the integration with current and available balance, bank, last synchronization and totals per currency.",
+     "write": false
+    },
+    {
+     "name": "ponto_get_account",
+     "summary": "One bank account with every field Ponto has: balances and their reference dates, authorization dates, last synchronization.",
+     "write": false
+    },
+    {
+     "name": "ponto_list_account_issues",
+     "summary": "Accounts that need attention: bank authorization expired or expiring, failed synchronization, stale data, read-only or deprecated.",
+     "write": false
+    },
+    {
+     "name": "ponto_list_transactions",
+     "summary": "Booked transactions of one account, newest first, filtered by date, direction, amount, text, counterpart IBAN or structured communication.",
+     "write": false
+    },
+    {
+     "name": "ponto_search_transactions",
+     "summary": "Search booked transactions across all accounts (or a chosen set) by text, counterpart IBAN, structured communication, amount or date.",
+     "write": false
+    },
+    {
+     "name": "ponto_get_transaction",
+     "summary": "One booked transaction with all bank fields (codes, mandate, creditor id, fee, digest).",
+     "write": false
+    },
+    {
+     "name": "ponto_summarize_cash_flow",
+     "summary": "Money in, money out and net per period (day, week or month) and per currency, with the largest counterparts.",
+     "write": false
+    },
+    {
+     "name": "ponto_list_pending_transactions",
+     "summary": "Transactions the bank has not finished processing yet (they already affect the available balance).",
+     "write": false
+    },
+    {
+     "name": "ponto_list_financial_institutions",
+     "summary": "Banks Ponto can connect to, with country, BIC and whether single, bulk and future-dated payments are supported.",
+     "write": false
+    },
+    {
+     "name": "ponto_get_financial_institution",
+     "summary": "One bank with all capabilities, accepted payment product types, maintenance window and time zone.",
+     "write": false
+    },
+    {
+     "name": "ponto_get_synchronization",
+     "summary": "Status of one synchronization with the bank: pending, running, success or error, with the bank's errors.",
+     "write": false
+    },
+    {
+     "name": "ponto_list_synchronization_updates",
+     "summary": "Transactions that were added or changed by one synchronization.",
+     "write": false
+    },
+    {
+     "name": "ponto_get_integration_scope",
+     "summary": "Which services the integration may use: account information (ai) and payment initiation (pi).",
+     "write": false
+    },
+    {
+     "name": "ponto_get_payment",
+     "summary": "Status and details of one single payment created through Ponto.",
+     "write": false
+    },
+    {
+     "name": "ponto_get_bulk_payment",
+     "summary": "Status and details of one bulk payment (batch) created through Ponto.",
+     "write": false
+    },
+    {
+     "name": "ponto_get_payment_request",
+     "summary": "One payment request (a link someone else pays): amount, signing link, whether and when it was paid.",
+     "write": false
+    },
+    {
+     "name": "ponto_start_synchronization",
+     "summary": "Ask the bank for fresh balances or transactions of one account. Needs the present user's real IP address.",
+     "write": true
+    },
+    {
+     "name": "ponto_create_payment",
+     "summary": "Money movement: prepare one SEPA credit transfer from an account. It stays unsigned until a person signs it in Ponto.",
+     "write": true
+    },
+    {
+     "name": "ponto_create_bulk_payment",
+     "summary": "Money movement: prepare a batch of up to 1000 SEPA credit transfers from one account. Unsigned until a person signs it in Ponto.",
+     "write": true
+    },
+    {
+     "name": "ponto_delete_payment",
+     "summary": "Delete a single payment that was created through Ponto.",
+     "write": true
+    },
+    {
+     "name": "ponto_delete_bulk_payment",
+     "summary": "Delete a bulk payment that was created through Ponto.",
+     "write": true
+    },
+    {
+     "name": "ponto_create_payment_request",
+     "summary": "Create a payment request: a link that lets someone else pay an amount into one of your accounts.",
+     "write": true
+    },
+    {
+     "name": "ponto_delete_payment_request",
+     "summary": "Delete a payment request so its link can no longer be paid.",
+     "write": true
+    }
+   ],
+   "path": "packages/ponto"
+  },
+  {
+   "slug": "silverfin",
+   "name": "Silverfin",
+   "category": "Accounting firm platform",
+   "site": "https://www.silverfin.com",
+   "status": "server",
+   "package": "@belgian-mcp/silverfin",
+   "auth": "OAuth2 authorization code (API application requested from Silverfin; firm-scoped token endpoint; single-use refresh tokens)",
+   "summary": "Read an accounting firm's client companies, periods, trial balances, adjustments, workflow status, reconciliations with review status, remarks and documents in Silverfin; optionally post remarks and book adjustments.",
+   "docs": "https://developer.silverfin.com/reference",
+   "tools": [
+    {
+     "name": "silverfin_get_current_user",
+     "summary": "Who is logged in, and which accounting firm the connection is scoped to. Use to check the connection.",
+     "write": false
+    },
+    {
+     "name": "silverfin_search_companies",
+     "summary": "Find client companies of the firm by name, VAT number, registration number, file code, type, country or group.",
+     "write": false
+    },
+    {
+     "name": "silverfin_get_company",
+     "summary": "One client company with all its fields, including the bookkeeping sync link.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_company_people",
+     "summary": "Directors and shareholders of a client company as recorded in Silverfin.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_periods",
+     "summary": "Bookkeeping periods of a company with end date, fiscal year and lock state.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_accounts",
+     "summary": "Chart of accounts of a company: number, name, type and the original number from the bookkeeping package.",
+     "write": false
+    },
+    {
+     "name": "silverfin_get_trial_balance",
+     "summary": "Balance per account for one period, with totals per account type and per first digit of the account number.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_account_reviews",
+     "summary": "Per account in a period: value, starred flag, and who prepared and reviewed it.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_adjustments",
+     "summary": "Adjustment entries booked in Silverfin for a period, with their lines.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_workflows",
+     "summary": "Workflows of a company in a period, each with its current status.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_reconciliations",
+     "summary": "Reconciliations (working papers) of a period with preparation and review status and counts per status.",
+     "write": false
+    },
+    {
+     "name": "silverfin_get_reconciliation_results",
+     "summary": "The named results a reconciliation template calculated for a period.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_reports",
+     "summary": "Reports available for a company in a period.",
+     "write": false
+    },
+    {
+     "name": "silverfin_get_report_results",
+     "summary": "The named results of one report in a period (KPIs the report template calculates).",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_remarks",
+     "summary": "Remarks and to-dos on a period: questions, review notes and open tasks.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_remark_comments",
+     "summary": "The replies under one remark.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_open_transactions",
+     "summary": "Currently open payables and receivables of a company, as synced from the bookkeeping package.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_documents",
+     "summary": "Contents of a folder in the permanent documents of a company.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_client_meetings",
+     "summary": "Completed client meetings of a company with title, summary and counts.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_users",
+     "summary": "Active users of the firm, or the users with access to one company.",
+     "write": false
+    },
+    {
+     "name": "silverfin_list_firm_workflows",
+     "summary": "The workflow templates the firm uses (annual accounts, corporate tax, ...).",
+     "write": false
+    },
+    {
+     "name": "silverfin_create_remark",
+     "summary": "Post a remark or to-do on a period. Followers of the file, which can include the client, can be notified by Silverfin.",
+     "write": true
+    },
+    {
+     "name": "silverfin_add_remark_comment",
+     "summary": "Reply to a remark. Followers of the remark, which can include the client, can be notified by Silverfin.",
+     "write": true
+    },
+    {
+     "name": "silverfin_set_remark_done",
+     "summary": "Mark a to-do remark as done, or reopen it.",
+     "write": true
+    },
+    {
+     "name": "silverfin_create_adjustment",
+     "summary": "Book an adjustment entry in a period. This changes the closing figures of the client file.",
+     "write": true
+    }
+   ],
+   "path": "packages/silverfin"
+  },
+  {
+   "slug": "strobbo",
+   "name": "Strobbo",
+   "category": "Staff planning and time registration",
+   "site": "https://strobbo.com",
+   "status": "server",
+   "auth": "API key (ApiKey header), requested from Strobbo",
+   "summary": "Read a company's Strobbo staff planning: employees, planned and open shifts, clockings, absences, payroll export lines, labour cost and the reporting module; optionally create open shifts and import daily revenue.",
+   "tools": [
+    {
+     "name": "strobbo_check_connection",
+     "summary": "Whether the configured key is accepted, the API host and auth mode. Use first.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_workspaces",
+     "summary": "The company's locations with id, external number and name.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_statutes",
+     "summary": "Employee statutes (set per company, e.g. Student) with contract type and default hours.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_employees",
+     "summary": "Employees as compact rows, filterable by text, workspace, active and changed since.",
+     "write": false
+    },
+    {
+     "name": "strobbo_get_employee",
+     "summary": "Full record of one employee; sensitive identifiers hidden by default.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_employments",
+     "summary": "Timeline of one employee's effective agreements in a period.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_planning",
+     "summary": "Planned shifts in a period with planned hours per day and per employee.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_open_shifts",
+     "summary": "Shifts that still need people, with required and remaining amount and status.",
+     "write": false
+    },
+    {
+     "name": "strobbo_get_staffing_report",
+     "summary": "Requested versus actual people planned per 15, 30 or 60 minutes.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_time_registrations",
+     "summary": "Clockings in a period with worked hours, open and unvalidated counts.",
+     "write": false
+    },
+    {
+     "name": "strobbo_get_worked_hours_totals",
+     "summary": "Total clocked hours grouped by paygrade, statute and user group.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_absences",
+     "summary": "Leave and absences in a period, by status (requested, approved, rejected).",
+     "write": false
+    },
+    {
+     "name": "strobbo_get_payroll_data",
+     "summary": "Payroll lines prepared for the social secretariat, totalled per wage code.",
+     "write": false
+    },
+    {
+     "name": "strobbo_list_payroll_closures",
+     "summary": "Payroll periods that are closed in Strobbo.",
+     "write": false
+    },
+    {
+     "name": "strobbo_get_cost_overview",
+     "summary": "Hours worked and labour cost per workspace in a period.",
+     "write": false
+    },
+    {
+     "name": "strobbo_get_report",
+     "summary": "Reporting module rows: planned vs clocked, revenue, wages, illness, payroll, leave balance, hourly revenue.",
+     "write": false
+    },
+    {
+     "name": "strobbo_create_open_shift",
+     "summary": "Creates an open shift in a work area.",
+     "write": true
+    },
+    {
+     "name": "strobbo_delete_open_shift",
+     "summary": "Deletes an open shift.",
+     "write": true
+    },
+    {
+     "name": "strobbo_import_daily_revenue",
+     "summary": "Sends one day's revenue and costs for a workspace.",
+     "write": true
+    }
+   ],
+   "path": "packages/strobbo"
+  },
+  {
+   "slug": "twikey",
+   "name": "Twikey",
+   "category": "Payments (SEPA direct debit)",
+   "site": "https://www.twikey.com",
+   "status": "server",
+   "auth": "API key (exchanged for a 24-hour session token)",
+   "summary": "Look up SEPA direct debit mandates, transactions, invoices, payment links, customers, subscriptions and collection batches in Twikey; with writes on, invite customers to sign a mandate, create debits, invoices and payment links.",
+   "tools": [
+    {
+     "name": "twikey_check_connection",
+     "summary": "Logs in and returns the Twikey company id, API host and which tool groups are enabled. Use first to test the setup.",
+     "write": false
+    },
+    {
+     "name": "twikey_search_mandates",
+     "summary": "Mandates by customer number, email or IBAN, with state, sign date, IBAN and attributes.",
+     "write": false
+    },
+    {
+     "name": "twikey_get_mandate",
+     "summary": "One mandate by number: state, collectable or not, debtor, IBAN, bank, signer and attributes.",
+     "write": false
+    },
+    {
+     "name": "twikey_list_transactions",
+     "summary": "Direct debit transactions by id, reference or mandate, with state, bank error and totals per state.",
+     "write": false
+    },
+    {
+     "name": "twikey_export_transactions",
+     "summary": "Transactions in id order from a starting id, for bulk export.",
+     "write": false
+    },
+    {
+     "name": "twikey_get_invoice",
+     "summary": "One invoice by id or number: state, amounts, dates, payment attempts and customer.",
+     "write": false
+    },
+    {
+     "name": "twikey_get_payment_link",
+     "summary": "Payment link status by link id, reference or transaction id.",
+     "write": false
+    },
+    {
+     "name": "twikey_get_customer",
+     "summary": "One customer by customer number: contact details, company, VAT and Peppol address.",
+     "write": false
+    },
+    {
+     "name": "twikey_list_subscriptions",
+     "summary": "Subscriptions by mandate, customer or state, with amount, recurrence and next run.",
+     "write": false
+    },
+    {
+     "name": "twikey_get_subscription",
+     "summary": "One subscription by mandate number and reference.",
+     "write": false
+    },
+    {
+     "name": "twikey_list_collections",
+     "summary": "Direct debit batches sent to the bank, with transaction count, amount and dates.",
+     "write": false
+    },
+    {
+     "name": "twikey_read_mandate_feed",
+     "summary": "Mandates signed, updated or cancelled since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.",
+     "write": false
+    },
+    {
+     "name": "twikey_read_transaction_feed",
+     "summary": "Transactions paid or failed since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.",
+     "write": false
+    },
+    {
+     "name": "twikey_read_invoice_feed",
+     "summary": "Invoices whose state changed since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.",
+     "write": false
+    },
+    {
+     "name": "twikey_read_invoice_payment_feed",
+     "summary": "Payment, failure and refund events on invoices since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.",
+     "write": false
+    },
+    {
+     "name": "twikey_read_payment_link_feed",
+     "summary": "Payment links paid or changed since the previous read. Needs TWIKEY_ENABLE_FEEDS=1; moves the key's feed position.",
+     "write": false
+    },
+    {
+     "name": "twikey_create_mandate_invite",
+     "summary": "Writes: prepares a mandate and returns the signing URL; can let Twikey send the invite.",
+     "write": true
+    },
+    {
+     "name": "twikey_cancel_mandate",
+     "summary": "Writes: cancels a mandate for good, with a reason.",
+     "write": true
+    },
+    {
+     "name": "twikey_create_transaction",
+     "summary": "Writes: money movement. Adds a direct debit on a signed mandate for the next collection.",
+     "write": true
+    },
+    {
+     "name": "twikey_create_invoice",
+     "summary": "Writes: registers an invoice or credit note; collected by direct debit when the customer has a mandate.",
+     "write": true
+    },
+    {
+     "name": "twikey_send_invoice_action",
+     "summary": "Writes: sends an invoice or reminder to the customer, or re-offers it for direct debit.",
+     "write": true
+    },
+    {
+     "name": "twikey_create_payment_link",
+     "summary": "Writes: creates a one-off payment link and returns its URL; can let Twikey send it.",
+     "write": true
+    }
+   ],
+   "path": "packages/twikey"
+  },
+  {
+   "slug": "vdab",
+   "name": "VDAB open data",
+   "category": "Labour market (Flanders)",
+   "site": "https://developer.vdab.be/opendata/",
+   "status": "server",
+   "auth": "API key (X-IBM-Client-Id) from a free self-service application on VDAB's open data developer portal",
+   "summary": "Look up the Flemish Competent standard (occupational profiles, competences, skills, knowledge, soft skills, release changes) and upcoming VDAB events; vacancies and trainings need a VDAB partner agreement and are not included.",
+   "tools": [
+    {
+     "name": "vdab_list_competent_releases",
+     "summary": "The Competent release numbers VDAB publishes.",
+     "write": false
+    },
+    {
+     "name": "vdab_get_competent_release",
+     "summary": "One release (or 'current'): number, description, date, previous and next release. Good first call to test the key.",
+     "write": false
+    },
+    {
+     "name": "vdab_search_competent",
+     "summary": "Keyword search over occupations, alternative job titles, competences, skills and more, with ID, type, code and title per hit.",
+     "write": false
+    },
+    {
+     "name": "vdab_get_competent_by_ids",
+     "summary": "Type, code and title for up to 50 Competent IDs at once.",
+     "write": false
+    },
+    {
+     "name": "vdab_list_competent_items",
+     "summary": "One page of a Competent list: occupational profiles, technical competences, skills, knowledge, soft skills, sectors and more.",
+     "write": false
+    },
+    {
+     "name": "vdab_get_competent_item",
+     "summary": "Everything about one Competent item by ID, for example a technical competence with its skill, knowledge items and behavioural indicators.",
+     "write": false
+    },
+    {
+     "name": "vdab_check_competent_usage",
+     "summary": "Whether a competence, skill, knowledge item or other building block is used in any occupational profile.",
+     "write": false
+    },
+    {
+     "name": "vdab_list_competent_changes",
+     "summary": "What was created, updated, deleted or replaced in a release compared with the previous one.",
+     "write": false
+    },
+    {
+     "name": "vdab_list_events",
+     "summary": "Upcoming VDAB events (job fairs, info sessions) per session, filterable by organiser, text, place, date and online.",
+     "write": false
+    }
+   ],
+   "path": "packages/vdab"
+  },
+  {
+   "slug": "vlaamse-codex",
+   "name": "Vlaamse Codex",
+   "category": "Legislation",
+   "site": "https://codex.vlaanderen.be",
+   "status": "server",
+   "auth": "None (public open data API)",
+   "summary": "Search Flemish legislation in the Vlaamse Codex, read any article as it was valid on a given date, and follow which acts changed it.",
+   "tools": [
+    {
+     "name": "vlaamse_codex_search_legislation",
+     "summary": "Full-text search over Flemish legislation, newest first, with the matching article versions per document.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_search_legislation_advanced",
+     "summary": "Search with filters: title words, text words, document type, signing and Staatsblad date ranges, keywords, only texts in force.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_get_document",
+     "summary": "One act by Codex id or numac: type, dates, Staatsblad reference, entry into force and end, remarks and keywords.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_get_document_outline",
+     "summary": "Table of contents of an act as valid on a date: chapters and articles with their ids, filterable.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_find_article",
+     "summary": "Turn an article number of an act (by numac) into the Codex article id, with its breadcrumb.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_get_article_text",
+     "summary": "The text of one article as valid on a date, as plain text or HTML, with its validity period.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_article_versions",
+     "summary": "Every version of one article with its validity period.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_article_amendments",
+     "summary": "Which articles of which acts changed one article version.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_document_versions",
+     "summary": "Every known version (consolidation) of one act with its validity period.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_document_relations",
+     "summary": "Acts that one act changes, acts that changed it, and see-also references.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_document_links",
+     "summary": "External links of an act (such as Grondwettelijk Hof rulings) and its errata.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_documents_by_date",
+     "summary": "Acts signed in a given year, month or day, optionally only those changed since a date.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_changed_documents",
+     "summary": "Acts added or changed in the Codex since a date.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_document_types",
+     "summary": "The document types (Decreet, Besluit van de Vlaamse Regering, Omzendbrief, ...) with their ids.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_documents_of_type",
+     "summary": "Acts of one document type, optionally only those changed since a date.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_search_keywords",
+     "summary": "Codex keywords that contain or start with a word, with their ids.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_list_keyword_documents",
+     "summary": "Acts tagged with one keyword.",
+     "write": false
+    },
+    {
+     "name": "vlaamse_codex_get_updated_until",
+     "summary": "The date up to which the Codex is updated. Also a connection test.",
+     "write": false
+    }
+   ],
+   "path": "packages/vlaamse-codex"
+  },
+  {
+   "slug": "winbooks",
+   "name": "WinBooks on Web",
+   "category": "Accounting",
+   "site": "https://www.winbooks.be",
+   "status": "server",
+   "package": "@belgian-mcp/winbooks",
+   "auth": "Exchange token (OAuth2-style): a licence admin grants access under Control Panel > Company > External applications; the token is traded for a bearer access token",
+   "summary": "Find customers and suppliers, read the chart of accounts, journals, periods, journal entries, account and party transactions, open items (unverified filter) and invoicing documents in a WinBooks on Web folder; optionally create customers.",
+   "docs": "https://help-winbooks.atlassian.net/wiki/spaces/DEV/pages/3211271/WinBooks+on+Web+Rest+API",
+   "tools": [
+    {
+     "name": "winbooks_check_connection",
+     "summary": "Check that the exchange token works and the folder is reachable.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_customers",
+     "summary": "Find customers by code or part of the name.",
+     "write": false
+    },
+    {
+     "name": "winbooks_get_customer",
+     "summary": "One customer with addresses, contacts and bank accounts.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_suppliers",
+     "summary": "Find suppliers by code or part of the name.",
+     "write": false
+    },
+    {
+     "name": "winbooks_get_supplier",
+     "summary": "One supplier with addresses, contacts and bank accounts.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_gl_accounts",
+     "summary": "General ledger accounts, optionally by code prefix.",
+     "write": false
+    },
+    {
+     "name": "winbooks_get_gl_account",
+     "summary": "One general ledger account by code.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_journals",
+     "summary": "Accounting journals with code, name and type.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_book_periods",
+     "summary": "Book periods (months) with dates and closing state.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_vat_codes",
+     "summary": "VAT codes of the folder.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_entries",
+     "summary": "Journal entries (document headers) by journal, date or number.",
+     "write": false
+    },
+    {
+     "name": "winbooks_get_entry",
+     "summary": "One journal entry with all its lines.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_account_transactions",
+     "summary": "Lines booked on one general ledger account in a period.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_party_transactions",
+     "summary": "Lines booked on the central account of one customer or supplier.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_open_items",
+     "summary": "Unmatched customer or supplier lines with days overdue and totals per party (filter unverified).",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_documents",
+     "summary": "Invoicing documents (orders, invoices, credit notes) by party, journal or date.",
+     "write": false
+    },
+    {
+     "name": "winbooks_get_document",
+     "summary": "One invoicing document with lines and addresses.",
+     "write": false
+    },
+    {
+     "name": "winbooks_list_items",
+     "summary": "Articles of the invoicing module.",
+     "write": false
+    },
+    {
+     "name": "winbooks_get_record",
+     "summary": "Any object of the WinBooks object model by code or id.",
+     "write": false
+    },
+    {
+     "name": "winbooks_query_records",
+     "summary": "Search any object type with conditions, joins, selected properties and ordering.",
+     "write": false
+    },
+    {
+     "name": "winbooks_create_customer",
+     "summary": "Create a customer with its third party and one address.",
+     "write": true
+    }
+   ],
+   "path": "packages/winbooks"
+  },
   {
    "slug": "yuki",
    "name": "Yuki",
@@ -335,6 +3156,17 @@
    "path": "packages/douano"
   },
   {
+   "slug": "accountable",
+   "name": "Accountable",
+   "category": "Accounting (sole traders)",
+   "site": "https://www.accountable.eu",
+   "status": "guide",
+   "auth": "No API key or public API; the official MCP server (beta) uses OAuth sign-in with the user's Accountable login and 2FA",
+   "summary": "How to reach a Belgian sole trader's invoices, expenses, bank transactions and tax deadlines in Accountable through its official MCP server, and why there is no public API to wrap.",
+   "tools": [],
+   "path": "guides/accountable.md"
+  },
+  {
    "slug": "billit",
    "name": "Billit",
    "category": "Invoicing / Peppol access point",
@@ -346,26 +3178,59 @@
    "path": "guides/billit.md"
   },
   {
-   "slug": "exact-online",
-   "name": "Exact Online (Belgium)",
-   "category": "Accounting",
-   "site": "https://www.exact.com/be",
+   "slug": "codabox",
+   "name": "CodaBox",
+   "category": "Bank statements and payroll files (CODA, SODA)",
+   "site": "https://codabox.com",
    "status": "guide",
-   "auth": "OAuth 2.0 authorization code (Exact App Center app)",
-   "summary": "Read open receivables and payables, journal lines, VAT and the trial balance per division.",
+   "auth": "X-Software-Company key issued to software vendors by CodaBox, plus HTTP Basic credentials per accounting firm",
+   "summary": "How CODA bank statements, SODA payroll files and invoices are delivered to accounting software, and why access is limited to approved software vendors.",
    "tools": [],
-   "path": "guides/exact-online.md"
+   "path": "guides/codabox.md"
   },
   {
-   "slug": "kbo",
-   "name": "KBO / BCE (Crossroads Bank for Enterprises)",
-   "category": "Company register",
-   "site": "https://economie.fgov.be/en/themes/enterprises/crossroads-bank-enterprises",
+   "slug": "dexxter",
+   "name": "Dexxter",
+   "category": "Accounting (sole traders)",
+   "site": "https://dexxter.be",
    "status": "guide",
-   "auth": "Free account for the Public Search web service; free sign-up for the Open Data CSV",
-   "summary": "Look up any Belgian company by enterprise or VAT number: legal name, address, legal form, status and activities.",
+   "auth": "None available: Dexxter publishes no API, API key or webhook for users; access is the web and mobile app login, or the accountant portal",
+   "summary": "What Dexxter holds for a Belgian sole trader, why there is no public API to wrap, and how an agent can still work with the data through exports, the accountant portal, Peppol and bank data.",
    "tools": [],
-   "path": "guides/kbo.md"
+   "path": "guides/dexxter.md"
+  },
+  {
+   "slug": "doccle",
+   "name": "Doccle",
+   "category": "Document box (invoices, payslips, registered mail)",
+   "site": "https://doccle.be",
+   "status": "guide",
+   "auth": "No public API. Senders connect through a contract with Doccle sales; users log in with itsme or email in the web and mobile app",
+   "summary": "What Doccle is, how billers and recipients use it, and why there is no server: Doccle publishes no API documentation and sender access is arranged through its sales team.",
+   "tools": [],
+   "path": "guides/doccle.md"
+  },
+  {
+   "slug": "intigriti",
+   "name": "Intigriti",
+   "category": "Security (bug bounty)",
+   "site": "https://www.intigriti.com",
+   "status": "guide",
+   "auth": "OAuth 2.0 authorization code (client ID and secret from a company admin); official MCP uses the same with PKCE",
+   "summary": "Read bug bounty programs and vulnerability submissions, and update them with write scope, through Intigriti's official MCP server; the Reward System is not available over MCP and is called through the REST API.",
+   "tools": [],
+   "path": "guides/intigriti.md"
+  },
+  {
+   "slug": "juportal",
+   "name": "Juportal (Belgian case law)",
+   "category": "Legal (case law)",
+   "site": "https://juportal.be",
+   "status": "guide",
+   "auth": "None (public website; no API, robots.txt disallows automated access)",
+   "summary": "Understand Belgian ECLI identifiers and link to published court decisions on Juportal; there is no API and the site forbids crawlers, so decisions are opened by the user.",
+   "tools": [],
+   "path": "guides/juportal.md"
   },
   {
    "slug": "mollie",
@@ -390,17 +3255,6 @@
    "path": "guides/odoo.md"
   },
   {
-   "slug": "officient",
-   "name": "Officient (Exact Officient)",
-   "category": "HR",
-   "site": "https://www.officient.io",
-   "status": "guide",
-   "auth": "OAuth 2.0 authorization code, bearer token",
-   "summary": "Read employees, contracts, time off and assets of a Belgian employer.",
-   "tools": [],
-   "path": "guides/officient.md"
-  },
-  {
    "slug": "peppol",
    "name": "Peppol (Belgian B2B e-invoicing)",
    "category": "E-invoicing",
@@ -412,24 +3266,13 @@
    "path": "guides/peppol.md"
   },
   {
-   "slug": "ponto",
-   "name": "Ponto (Isabel Group)",
-   "category": "Bank data (PSD2)",
-   "site": "https://myponto.com",
-   "status": "guide",
-   "auth": "OAuth 2.0 client credentials for custom integrations (30-minute tokens)",
-   "summary": "Read balances and transactions of Belgian business bank accounts.",
-   "tools": [],
-   "path": "guides/ponto.md"
-  },
-  {
    "slug": "robaws",
    "name": "Robaws",
    "category": "Contractor ERP",
    "site": "https://www.robaws.com",
    "status": "guide",
-   "auth": "HTTP Basic (API user key + secret) or OAuth 2.0 for marketplace apps",
-   "summary": "Read clients, quotes, projects, work orders and invoices of a Belgian contractor.",
+   "auth": "HTTP Basic (API user key + secret) or OAuth 2.0 for marketplace apps; official MCP uses Robaws account sign-in",
+   "summary": "Read clients, quotes, projects, work orders, planning and invoices of a Belgian contractor; Robaws runs an official MCP server that can also write.",
    "tools": [],
    "path": "guides/robaws.md"
   },
@@ -445,15 +3288,26 @@
    "path": "guides/sendcloud.md"
   },
   {
-   "slug": "silverfin",
-   "name": "Silverfin",
-   "category": "Accounting firm platform",
-   "site": "https://www.silverfin.com",
+   "slug": "social-secretariats",
+   "name": "Belgian social secretariats (SD Worx, Liantis, Acerta, Partena Professional, Securex)",
+   "category": "Payroll",
+   "site": "https://www.socialsecurity.be/employer/instructions/dmfa/nl/latest/instructions/employers/mandataries/socialserviceproviders.html",
    "status": "guide",
-   "auth": "OAuth 2.0 authorization code, firm-specific endpoints",
-   "summary": "Read an accounting firm's client companies, periods, trial balances and reconciliation status.",
+   "auth": "OAuth 2.0 with credentials the secretariat issues per employer (Securex: client credentials plus a subscription key; SD Worx, Acerta and Liantis details only from aggregator docs); Partena Professional exchanges files",
+   "summary": "Which payroll API each of the five large social secretariats has, how an employer gets credentials, what data is reachable, and which aggregators cover it.",
    "tools": [],
-   "path": "guides/silverfin.md"
+   "path": "guides/social-secretariats.md"
+  },
+  {
+   "slug": "staatsblad",
+   "name": "Belgisch Staatsblad / Moniteur belge and Justel",
+   "category": "Legal (official gazette, legislation, company publications)",
+   "site": "https://www.ejustice.just.fgov.be",
+   "status": "guide",
+   "auth": "None (public website; no API, and robots.txt disallows all search, ELI, Justel, company publication and PDF paths)",
+   "summary": "Build stable ELI links to Belgian laws (NUMAC copied exactly) and links to a company's publications in the annex by enterprise number; there is no API and robots.txt keeps crawlers out of every content path, so the user opens the pages.",
+   "tools": [],
+   "path": "guides/staatsblad.md"
   }
  ]
 }

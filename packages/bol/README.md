@@ -197,6 +197,16 @@ bol asks sellers not to request a new token for every call and blocks IP address
 each cold start requests one token (valid for about 5 minutes); that stays far below normal use, but do not put a
 health check on `/mcp` that fires every few seconds.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/bol/mcp` without running anything yourself. Send your own bol Retailer API credentials as headers on every request:
+
+- `X-Bol-Client-Id`: your client ID
+- `X-Bol-Client-Secret`: your client secret
+- `X-Bol-Demo: 1` (optional): call bol's demo environment
+
+Nothing is stored. Hosted routes are read-only: the write tools are never registered there, whatever you send.
+
 ## Security notes
 
 * The client secret and the access token never appear in tool output or in `/health`; tests check this.

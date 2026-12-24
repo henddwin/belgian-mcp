@@ -111,6 +111,10 @@ MCP_ACCESS_KEY=$(openssl rand -hex 32) npm start
 On Vercel, `vercel.json` builds the package and serves `dist/http.js` through `api/index.js`; set `MCP_ACCESS_KEY` in
 the project's environment variables.
 
+## Hosted on mcp.vandam.ai
+
+Endpoint: `https://mcp.vandam.ai/mobility-be/mcp`. Every source is public and keyless, so no headers are needed. Hosted routes are read-only.
+
 ## Looked at and not wrapped
 
 * **transportdata.be** (the Belgian National Access Point for transport data) showed a "Temporarily unavailable" page

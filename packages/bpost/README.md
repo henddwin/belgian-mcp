@@ -220,6 +220,14 @@ Put it behind HTTPS. Then add `https://your-host/mcp/<MCP_ACCESS_KEY>` as a cust
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+Endpoint: `https://mcp.vandam.ai/bpost/mcp`. It runs with your own bpost credentials, sent as headers on every
+request and never stored: `X-Bpost-Account-Id` plus `X-Bpost-Passphrase` (Shipping Manager),
+`X-Bpost-Tracking-Password` (Track & Trace) and `X-Bpost-Geolocator-Api-Key` (pick-up points), and/or
+`X-Bpost-Address-Api-Key` (address validation). Send the ones for the services you use. Hosted routes are
+read-only: the write tools are never registered there.
+
 ## Security notes
 
 * No credential appears in tool output or in `/health`; tests check this.

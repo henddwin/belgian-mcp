@@ -20,7 +20,7 @@ describe("DouanoClient", () => {
     expect(c.hasTokens()).toBe(false);
     await c.exchangeCode("the-code", "http://localhost:8765/oauth/callback");
     expect(f.requests[0].body).toMatchObject({ grant_type: "authorization_code", code: "the-code", client_id: "test-client" });
-    const saved = JSON.parse(readFileSync(c.store.file, "utf8"));
+    const saved = JSON.parse(readFileSync(c.fileStore.file, "utf8"));
     expect(saved.access_token).toBe("a");
     expect(saved.refresh_token).toBe("r");
   });

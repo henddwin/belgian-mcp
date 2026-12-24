@@ -183,6 +183,20 @@ Put it behind HTTPS, then add `https://your-host/mcp/<MCP_ACCESS_KEY>` as a cust
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401. The cache
 lives per function instance, so it saves fewer calls there than on a long-running host.
 
+## Hosted on mcp.vandam.ai
+
+URL: `https://mcp.vandam.ai/companyweb/mcp`
+
+Send your own Companyweb credentials as headers on every request; nothing is stored:
+
+- `X-Companyweb-Login`
+- `X-Companyweb-Password`
+- `X-Companyweb-Service-Integrator`
+- `X-Companyweb-Integrator-Secret`
+- `X-Companyweb-Language` (optional: NL, FR or EN)
+
+Hosted routes are read-only: `companyweb_confirm_alert_changes` is never registered there, whatever you send.
+
 ## Security notes
 
 * The password and integrator secret are sent only inside the SOAP request over HTTPS; they never appear in tool

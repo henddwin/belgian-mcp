@@ -211,6 +211,16 @@ Put it behind HTTPS. Then add `https://your-host/mcp/<MCP_ACCESS_KEY>` as a cust
 
 On Vercel the server cannot refuse to boot, so without `MCP_ACCESS_KEY` every `/mcp` request answers 401.
 
+## Hosted on mcp.vandam.ai
+
+Use `https://mcp.vandam.ai/bancontact-payconiq/mcp` without running anything yourself. Send your own credentials as headers on every request; nothing is stored:
+
+- `X-Bancontact-Payconiq-Api-Key` (required)
+- `X-Bancontact-Payconiq-Env` (`prod` or `preprod`, default `prod`)
+- For payouts and refunds: `X-Bancontact-Payconiq-Profile-Id`, `X-Bancontact-Payconiq-Merchant-Id`, `X-Bancontact-Payconiq-Jws-Kid` and `X-Bancontact-Payconiq-Jws-Private-Key` (PEM on one line with `\n`)
+
+Hosted routes are read-only: the write tools are never registered there, whatever you send.
+
 ## Security notes
 
 * The API key and the private key never appear in tool output or in `/health`; tests check this.

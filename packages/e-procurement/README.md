@@ -158,6 +158,11 @@ MCP_ACCESS_KEY=$(openssl rand -hex 32) npm start
 On Vercel, `vercel.json` and `api/index.js` serve the compiled app as one function; set `MCP_ACCESS_KEY` in the
 project's environment variables.
 
+## Hosted on mcp.vandam.ai
+
+VANDAM hosts this server at `https://mcp.vandam.ai/e-procurement/mcp`. The TED Search API is public and anonymous,
+so no credential headers are needed. Hosted routes are read-only (as is every tool in this package).
+
 ## Licence
 
 MIT. TED data is published by the Publications Office of the European Union; see the

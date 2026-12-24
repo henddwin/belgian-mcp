@@ -3,8 +3,13 @@
   "private": true,
   "description": "Open-source MCP servers and agent guides for Belgian business software.",
   "license": "MIT",
-  "workspaces": ["packages/*"],
-  "engines": { "node": ">=22" },
+  "workspaces": [
+    "packages/*",
+    "hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "npm run build --workspaces --if-present",
     "test": "npm test --workspaces --if-present",

@@ -1,0 +1,71 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { Client } from "@modelcontextprotocol/sdk/client/index.js";
+import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js";
+import { HOSTED, createHostedServer } from "../src/hosted.js";
+import { TOOL_NAMES } from "../src/tools.js";
+import { mockFetch } from "./helpers.js";
+
+const ROOT = join(import.meta.dirname, "..");
+
+async function connectHosted(env: Record<string, string | undefined>) {
+  const server = createHostedServer(env, { allowWrite: false });
+  const [a, b] = InMemoryTransport.createLinkedPair();
+  const client = new Client({ name: "hosted-test", version: "1.0.0" });
+  await Promise.all([server.connect(a), client.connect(b)]);
+  return client;
+}
+
+afterEach(() => vi.unstubAllGlobals());
+
+describe("hosted adapter", () => {
+  it("HOSTED has a valid shape and every variable is documented", () => {
+    expect(HOSTED.slug).toBe("delijn");
+    expect(HOSTED.kind).toBe("public");
+    expect(HOSTED.hostable).toBe(true);
+    expect(HOSTED.oauth).toBeUndefined();
+    const example = readFileSync(join(ROOT, ".env.example"), "utf8");
+    const vars = [...HOSTED.credentialVars, ...(HOSTED.hostVars ?? []), ...(HOSTED.requiredAnyOf ?? []).flat()];
+    expect(vars.length).toBeGreaterThan(0);
+    for (const v of vars) {
+      expect(v).toMatch(/^[A-Z][A-Z0-9_]*$/);
+      expect(example, v).toMatch(new RegExp(`^#?\\s*${v}=`, "m"));
+    }
+    for (const v of HOSTED.credentialVars) {
+      expect(v).not.toMatch(/^(MCP_ACCESS_KEY|PORT|PUBLIC_URL|TOKEN_DIR)$|_ALLOW_WRITE$|CACHE|TIMEOUT|BASE_URL/);
+    }
+  });
+
+  it("lists only read tools, even when env asks for writes", async () => {
+    const client = await connectHosted({ DELIJN_SUBSCRIPTION_KEY: "k", DELIJN_ALLOW_WRITE: "true" });
+    const { tools } = await client.listTools();
+    expect(tools.map((t) => t.name).sort()).toEqual([...TOOL_NAMES].sort());
+    for (const t of tools) {
+      expect(t.annotations?.readOnlyHint, t.name).toBe(true);
+      expect(t.annotations?.destructiveHint ?? false, t.name).toBe(false);
+    }
+  });
+
+  it("two servers send their own key upstream and ignore base URL overrides", async () => {
+    const fx = mockFetch();
+    vi.stubGlobal("fetch", fx.impl);
+    const a = await connectHosted({ DELIJN_SUBSCRIPTION_KEY: "key-a", DELIJN_CORE_BASE_URL: "https://evil.example" });
+    const b = await connectHosted({ DELIJN_SUBSCRIPTION_KEY: "key-b", DELIJN_SEARCH_BASE_URL: "https://evil.example" });
+    const ra: any = await a.callTool({ name: "delijn_search_stops", arguments: { query: "Veemarkt" } });
+    const rb: any = await b.callTool({ name: "delijn_search_stops", arguments: { query: "Veemarkt" } });
+    expect(ra.isError).toBeFalsy();
+    expect(rb.isError).toBeFalsy();
+    expect(fx.requests.map((r) => r.headers["Ocp-Apim-Subscription-Key"])).toEqual(["key-a", "key-b"]);
+    for (const r of fx.requests) expect(r.url.host).toBe("api.delijn.be");
+  });
+
+  it("without a key the tool answers with a clear error, no request is sent", async () => {
+    const fx = mockFetch();
+    vi.stubGlobal("fetch", fx.impl);
+    const c = await connectHosted({});
+    const r: any = await c.callTool({ name: "delijn_search_stops", arguments: { query: "Veemarkt" } });
+    expect(r.isError).toBe(true);
+    expect(fx.requests).toHaveLength(0);
+  });
+});

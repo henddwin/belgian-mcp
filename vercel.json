@@ -1,0 +1,56 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build && npm run catalogue",
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "regions": [
+    "fra1"
+  ],
+  "functions": {
+    "api/index.mjs": {
+      "includeFiles": "{hosted,packages/*}/dist/**",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/mcp",
+      "destination": "/api"
+    },
+    {
+      "source": "/health",
+      "destination": "/api"
+    },
+    {
+      "source": "/oauth/callback",
+      "destination": "/api"
+    },
+    {
+      "source": "/c/:client/mcp",
+      "destination": "/api"
+    },
+    {
+      "source": "/c/:client/:slug/mcp",
+      "destination": "/api"
+    },
+    {
+      "source": "/c/:client/:slug/connect",
+      "destination": "/api"
+    },
+    {
+      "source": "/:slug/mcp",
+      "destination": "/api"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

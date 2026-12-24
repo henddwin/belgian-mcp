@@ -171,6 +171,14 @@ npm run build && npm run start:http             # or: belgian-mcp-lightspeed htt
 - Put `TOKEN_DIR` on a persistent volume: the refresh token rotates and must survive restarts.
 - `GET /health` reports liveness.
 
+## Hosted on mcp.vandam.ai
+
+Endpoint: `https://mcp.vandam.ai/lightspeed/mcp`. Send your own Lightspeed access token on every request as the header
+`X-Lightspeed-Access-Token` (optional: `X-Lightspeed-Env: trial`, `X-Lightspeed-Business-Location-Id`). The token is
+used as is and never refreshed or stored; access tokens live 25 minutes. VANDAM client links log in once through the
+browser with your own API client (redirect URI `https://mcp.vandam.ai/oauth/callback`) and keep the rotating refresh
+token in VANDAM's token database. Hosted routes are always read-only: the write tools are never registered there.
+
 ## Environment
 
 See [`.env.example`](.env.example). Secrets only come from the environment, never from files in the repo.

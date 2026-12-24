@@ -49,5 +49,5 @@ export async function runAuthFlow(client: DouanoClient, redirectUri = localRedir
     });
   });
 
-  process.stderr.write(`Tokens stored in ${client.store.file}\n`);
+  process.stderr.write(`Tokens stored in ${client.fileStore.file}\n`);
 }

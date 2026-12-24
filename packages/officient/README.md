@@ -151,6 +151,10 @@ npm run build && npm run start:http             # or: belgian-mcp-officient http
 
 Anyone with the access key can read HR data through this server. Treat the key like a password and serve it over HTTPS only.
 
+## Hosted on mcp.vandam.ai
+
+Use it without running anything: point your MCP client at `https://mcp.vandam.ai/officient/mcp` and send your own Officient access token on every request as header `X-Officient-Access-Token` (a temporary token from https://app.officient.io/developer). Nothing is stored. VANDAM client links connect once with OAuth instead; their tokens live in VANDAM's encrypted token database. Hosted routes are read-only: write tools are never registered there, whatever `OFFICIENT_ALLOW_WRITE` says.
+
 ## Errors and retries
 
 Officient errors come back as tool errors with the HTTP status and Officient's message (`reason_phrase`, or the OAuth
