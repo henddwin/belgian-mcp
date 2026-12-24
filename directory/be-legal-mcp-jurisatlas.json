@@ -1,0 +1,29 @@
+{
+  "slug": "be-legal-mcp-jurisatlas",
+  "name": "be-legal-mcp (JurisAtlas Belgium)",
+  "software": "Belgian legislation, official gazette and case law (Justel, Juportal, Constitutional Court, Council of State)",
+  "vendor": "JurisAtlas",
+  "category": "Legal (case law)",
+  "kind": "community",
+  "maintainer": "jurisatlas",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "uvx --from https://github.com/jurisatlas/be-legal-mcp/archive/refs/heads/main.zip be-legal-mcp",
+  "repo": "https://github.com/jurisatlas/be-legal-mcp",
+  "docs": "https://github.com/jurisatlas/be-legal-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 6,
+  "license": "MIT",
+  "belgian_relevance": "Belgian lawyers and legal teams need legislation and court decisions (Juportal, Constitutional Court, Council of State) side by side, and no official MCP server exists for them.",
+  "summary": "An agent can search and read Belgian legislation and gazette texts and court decisions from first instance up to the Court of Cassation and Constitutional Court, with citation verification and HTML or PDF text extraction.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/jurisatlas/be-legal-mcp",
+  "unverified": [
+    "How the server reaches Juportal was not checked; the Juportal guide in this repo notes that Juportal's robots.txt disallows its search form.",
+    "The repository has 0 stars and the server is a single 66 KB Python file plus GUI installers."
+  ]
+}

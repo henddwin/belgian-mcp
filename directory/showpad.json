@@ -1,0 +1,30 @@
+{
+  "slug": "showpad",
+  "name": "Showpad MCP server",
+  "software": "Showpad",
+  "vendor": "Showpad",
+  "category": "Sales enablement",
+  "kind": "official",
+  "maintainer": "Showpad",
+  "endpoint": "https://mcp.showpad.com/mcp/v1",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.showpad.com/docs/integrations/platform-independent/mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 13,
+  "license": null,
+  "belgian_relevance": "Showpad was founded in Ghent in 2011 and still has an office there, and Belgian sales teams use it to manage and share sales content.",
+  "summary": "An agent can search and fetch Showpad content, filter with ShowQL, ask questions over the library, read shared spaces and their engagement, and create tracked share links (the only write), with each user's own Showpad role.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.showpad.com/docs/integrations/platform-independent/mcp",
+  "unverified": [
+    "Transport is not stated on the docs page.",
+    "The page calls the feature an open beta but its prerequisites say to contact your account manager for the private beta.",
+    "A subdomain endpoint https://<company>.showpad.biz/mcp/v1 also exists; an admin must register the MCP client manually (no dynamic client registration is mentioned).",
+    "The tool count of 13 is 10 text tools plus 3 MCP App tools."
+  ]
+}

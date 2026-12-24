@@ -1,0 +1,28 @@
+{
+  "slug": "belgian-legal-lexicon",
+  "name": "Belgian legal lexicon MCP server (Dutch-French)",
+  "software": "Belgian legal lexicon, Dutch-French (Philippe Lognoul)",
+  "vendor": "Philippe Lognoul",
+  "category": "Legislation",
+  "kind": "community",
+  "maintainer": "philippelognoul",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "uvx --from git+https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr#subdirectory=mcp belgian-legal-lexicon-mcp",
+  "repo": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr",
+  "docs": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr/tree/main/mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 3,
+  "license": "CC-BY-4.0",
+  "belgian_relevance": "Belgian statutes are published in Dutch and French, and legal and translation work in Belgium needs the exact equivalent term the law itself uses.",
+  "summary": "An agent can look up or search 50 Dutch terms of Belgian court procedure, deeds, property and company law and get the French equivalent, the article that fixes it in both languages, the usual pitfall and a sample sentence.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr/tree/main/mcp",
+  "unverified": [
+    "CC BY 4.0 is the licence of the lexicon data; the licence of the server code itself is not stated separately.",
+    "It is a small translation aid (50 terms), not a legislation database."
+  ]
+}

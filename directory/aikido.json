@@ -1,0 +1,30 @@
+{
+  "slug": "aikido",
+  "name": "Aikido MCP server",
+  "software": "Aikido Security",
+  "vendor": "Aikido Security",
+  "category": "Security (code scanning)",
+  "kind": "official",
+  "maintainer": "Aikido Security",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @aikidosec/mcp",
+  "repo": null,
+  "docs": "https://help.aikido.dev/ai-and-dev-tools/aikido-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 16,
+  "license": "AGPL-3.0",
+  "belgian_relevance": "Aikido Security was founded in Belgium and has its European headquarters in Ghent; development teams use it to scan code, dependencies and cloud setups for vulnerabilities.",
+  "summary": "An agent in an IDE can run Aikido SAST, secrets, dependency and infrastructure-as-code scans on local code and list, ignore, snooze or re-rate issues in the Aikido workspace.",
+  "verified_on": "2026-12-24",
+  "source": "https://registry.npmjs.org/@aikidosec/mcp",
+  "unverified": [
+    "Auth is a browser sign-in link returned on the first tool call, or a personal access token in AIKIDO_API_KEY; the sign-in is not standard MCP OAuth, so 'oauth' is approximate.",
+    "The tool count of 16 was counted from tool names in the published npm package (version 1.0.37, 10 December 2026), not from a documented list.",
+    "The package licence is AGPL with a commercial option; no public source repository is linked.",
+    "Read-write is inferred from the ignore, snooze and severity tools, which change issue state in Aikido."
+  ]
+}

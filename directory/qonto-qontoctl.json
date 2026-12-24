@@ -1,0 +1,28 @@
+{
+  "slug": "qonto-qontoctl",
+  "name": "QontoCtl",
+  "software": "Qonto",
+  "vendor": "Qonto",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "alexey-pelykh",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx qontoctl mcp",
+  "repo": "https://github.com/alexey-pelykh/qontoctl",
+  "docs": "https://qontoctl.org",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "AGPL-3.0",
+  "belgian_relevance": "Qonto is a business account for SMEs and freelancers that operates in Belgium among other EU countries.",
+  "summary": "A CLI that doubles as a local MCP server for the Qonto Business API, run with your own credentials.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/alexey-pelykh/qontoctl",
+  "unverified": [
+    "Auth is an API key or OAuth access token; exact tool count and write scope not confirmed.",
+    "Independent, not affiliated with Qonto; last push 24 September 2026."
+  ]
+}

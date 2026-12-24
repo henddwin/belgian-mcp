@@ -1,0 +1,31 @@
+{
+  "slug": "teamleader-boostu",
+  "name": "BoostU Teamleader MCP server",
+  "software": "Teamleader Focus",
+  "vendor": "Teamleader",
+  "category": "CRM",
+  "kind": "community",
+  "maintainer": "boostuagency",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y boostu-teamleader-mcp",
+  "repo": "https://github.com/boostuagency/boostu-teamleader-mcp",
+  "docs": "https://github.com/boostuagency/boostu-teamleader-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": 100,
+  "license": "MIT",
+  "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+  "summary": "An agent can list and read contacts, companies, deals, invoices, quotations, projects and more in 21 tool groups, and create, update, send, book or register payments, with your own Teamleader integration credentials.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/boostuagency/boostu-teamleader-mcp",
+  "unverified": [
+    "The README claims over 100 tools; its tool tables list about 93.",
+    "Several write endpoints have not been tested against a live account, per the README.",
+    "Needs TEAMLEADER_CLIENT_ID, TEAMLEADER_CLIENT_SECRET and a rotating TEAMLEADER_REFRESH_TOKEN.",
+    "A hosted multi-tenant edition runs at https://teamleader-mcp.boostu.be (free preview, paid later); not reviewed.",
+    "Teamleader is not affiliated with this server."
+  ]
+}

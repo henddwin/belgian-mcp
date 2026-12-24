@@ -1,0 +1,31 @@
+{
+  "slug": "peliqan",
+  "name": "Peliqan MCP",
+  "software": "Peliqan (connectors incl. Yuki, Exact Online, Silverfin, Billit, Teamleader)",
+  "vendor": "Peliqan",
+  "category": "Unified API",
+  "kind": "official",
+  "maintainer": "Peliqan",
+  "endpoint": "https://mcp.peliqan.io/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://peliqan.io/model-context-protocol/yuki-mcp/",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Peliqan is a Belgian data platform whose MCP covers Belgian accounting tools without their own server, such as Yuki, Silverfin and Exact Online.",
+  "summary": "An agent can query a user's connected apps, for example Yuki invoices, GL balances and VAT codes from a synced warehouse copy, and create sales invoices or contacts where the connector allows writeback.",
+  "verified_on": "2026-12-24",
+  "source": "https://peliqan.io/model-context-protocol/yuki-mcp/",
+  "unverified": [
+    "Paid: from 15 euro per connection per month, 7-day trial.",
+    "The transport name is not stated; DCR comes from the server's OAuth metadata.",
+    "Another Peliqan page says Claude calls each app's live API with no synced copy, which conflicts with the Yuki page.",
+    "Silverfin is read-only; Octopus, WinBooks, ClearFacts, Ponto and Twikey are not named.",
+    "That Peliqan is Belgian was not confirmed on a page fetched today."
+  ]
+}

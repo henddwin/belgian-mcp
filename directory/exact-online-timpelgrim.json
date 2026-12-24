@@ -1,0 +1,28 @@
+{
+  "slug": "exact-online-timpelgrim",
+  "name": "exactonline-mcp (Tim Pelgrim)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "TimPelgrim",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/TimPelgrim/exactonline-mcp",
+  "docs": "https://github.com/TimPelgrim/exactonline-mcp",
+  "auth": "oauth",
+  "access": "read",
+  "tools": 18,
+  "license": null,
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "A read-only Python server with 18 tools for revenue, financial reports, account balances and endpoint discovery in Exact Online.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/TimPelgrim/exactonline-mcp",
+  "unverified": [
+    "Last push 24 December 2025, so no commit in the last 12 months; looks abandoned.",
+    "No license file."
+  ]
+}

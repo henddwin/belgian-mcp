@@ -89,7 +89,16 @@
         "write": true
       }
     ],
-    "path": "packages/bancontact-payconiq"
+    "path": "packages/bancontact-payconiq",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/bancontact-payconiq/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Bancontact-Payconiq-Api-Key"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "banqup",
@@ -228,7 +237,17 @@
         "write": true
       }
     ],
-    "path": "packages/banqup"
+    "path": "packages/banqup",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/banqup/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Banqup-Client-Id",
+        "X-Banqup-Client-Secret"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "basisregisters",
@@ -340,7 +359,14 @@
         "write": false
       }
     ],
-    "path": "packages/basisregisters"
+    "path": "packages/basisregisters",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/basisregisters/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "belgium",
@@ -409,16 +435,33 @@
       },
       {
         "name": "belgium_search_software",
-        "summary": "Search this library's servers and guides by software, category or task.",
+        "summary": "Search the directory of official, community and library MCP servers and guides for Belgian business software; official servers first.",
         "write": false
       },
       {
         "name": "belgium_get_software",
         "summary": "One library entry by slug, with its tools, auth and install hint.",
         "write": false
+      },
+      {
+        "name": "belgium_list_recipes",
+        "summary": "List worked recipes that combine several servers for one Belgian business question.",
+        "write": false
+      },
+      {
+        "name": "belgium_get_recipe",
+        "summary": "Read one recipe: servers, tool calls in order, how to join the data, Belgian gotchas.",
+        "write": false
       }
     ],
-    "path": "packages/belgium"
+    "path": "packages/belgium",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "bol",
@@ -570,7 +613,17 @@
         "write": true
       }
     ],
-    "path": "packages/bol"
+    "path": "packages/bol",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/bol/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Bol-Client-Id",
+        "X-Bol-Client-Secret"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "bpost",
@@ -647,7 +700,17 @@
         "write": true
       }
     ],
-    "path": "packages/bpost"
+    "path": "packages/bpost",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/bpost/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Bpost-Account-Id",
+        "X-Bpost-Passphrase"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "clearfacts",
@@ -736,7 +799,16 @@
         "write": true
       }
     ],
-    "path": "packages/clearfacts"
+    "path": "packages/clearfacts",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/clearfacts/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Clearfacts-Access-Token"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "combell",
@@ -878,7 +950,17 @@
         "write": true
       }
     ],
-    "path": "packages/combell"
+    "path": "packages/combell",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/combell/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Combell-Api-Key",
+        "X-Combell-Api-Secret"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "companyweb",
@@ -955,7 +1037,19 @@
         "write": true
       }
     ],
-    "path": "packages/companyweb"
+    "path": "packages/companyweb",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/companyweb/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Companyweb-Login",
+        "X-Companyweb-Password",
+        "X-Companyweb-Service-Integrator",
+        "X-Companyweb-Integrator-Secret"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "delijn",
@@ -1067,7 +1161,14 @@
         "write": false
       }
     ],
-    "path": "packages/delijn"
+    "path": "packages/delijn",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/delijn/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "e-procurement",
@@ -1109,7 +1210,14 @@
         "write": false
       }
     ],
-    "path": "packages/e-procurement"
+    "path": "packages/e-procurement",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/e-procurement/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "exact-online",
@@ -1248,7 +1356,16 @@
         "summary": "Create an open sales invoice with item lines for a customer (not printed, sent or booked)."
       }
     ],
-    "path": "packages/exact-online"
+    "path": "packages/exact-online",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/exact-online/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Exact-Online-Access-Token"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "flexmail",
@@ -1390,7 +1507,17 @@
         "write": true
       }
     ],
-    "path": "packages/flexmail"
+    "path": "packages/flexmail",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/flexmail/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Flexmail-Account-Id",
+        "X-Flexmail-Personal-Access-Token"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "fluvius",
@@ -1472,7 +1599,14 @@
         "write": false
       }
     ],
-    "path": "packages/fluvius"
+    "path": "packages/fluvius",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/fluvius/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "kbo",
@@ -1539,7 +1673,11 @@
         "write": false
       }
     ],
-    "path": "packages/kbo"
+    "path": "packages/kbo",
+    "hosted": {
+      "hostable": false,
+      "reason": "KBO reads a local multi-gigabyte extract of the KBO Open Data files (KBO_DATA_DIR) and indexes it in memory, so it needs a disk and a long-running process; run it yourself with the extracted files."
+    }
   },
   {
     "slug": "lightspeed",
@@ -1643,7 +1781,16 @@
         "write": true
       }
     ],
-    "path": "packages/lightspeed"
+    "path": "packages/lightspeed",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/lightspeed/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Lightspeed-Access-Token"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "mobility-be",
@@ -1705,7 +1852,14 @@
         "write": false
       }
     ],
-    "path": "packages/mobility-be"
+    "path": "packages/mobility-be",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/mobility-be/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "nbb-cbso",
@@ -1782,7 +1936,14 @@
         "write": false
       }
     ],
-    "path": "packages/nbb-cbso"
+    "path": "packages/nbb-cbso",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/nbb-cbso/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "octopus",
@@ -1899,7 +2060,18 @@
         "write": true
       }
     ],
-    "path": "packages/octopus"
+    "path": "packages/octopus",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/octopus/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Octopus-Software-House-Uuid",
+        "X-Octopus-User",
+        "X-Octopus-Password"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "officient",
@@ -2043,7 +2215,16 @@
         "summary": "Email the signers an invitation to sign an existing contract."
       }
     ],
-    "path": "packages/officient"
+    "path": "packages/officient",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/officient/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Officient-Access-Token"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "ponto",
@@ -2172,7 +2353,17 @@
         "write": true
       }
     ],
-    "path": "packages/ponto"
+    "path": "packages/ponto",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/ponto/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Ponto-Client-Id",
+        "X-Ponto-Client-Secret"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "silverfin",
@@ -2311,7 +2502,17 @@
         "write": true
       }
     ],
-    "path": "packages/silverfin"
+    "path": "packages/silverfin",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/silverfin/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Silverfin-Access-Token",
+        "X-Silverfin-Firm-Id"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "strobbo",
@@ -2418,7 +2619,16 @@
         "write": true
       }
     ],
-    "path": "packages/strobbo"
+    "path": "packages/strobbo",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/strobbo/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Strobbo-Api-Key"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "twikey",
@@ -2540,7 +2750,16 @@
         "write": true
       }
     ],
-    "path": "packages/twikey"
+    "path": "packages/twikey",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/twikey/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Twikey-Api-Key"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "vdab",
@@ -2597,7 +2816,14 @@
         "write": false
       }
     ],
-    "path": "packages/vdab"
+    "path": "packages/vdab",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/vdab/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "vlaamse-codex",
@@ -2699,7 +2925,14 @@
         "write": false
       }
     ],
-    "path": "packages/vlaamse-codex"
+    "path": "packages/vlaamse-codex",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/vlaamse-codex/mcp",
+      "kind": "public",
+      "headers": [],
+      "readOnly": true
+    }
   },
   {
     "slug": "winbooks",
@@ -2818,7 +3051,18 @@
         "write": true
       }
     ],
-    "path": "packages/winbooks"
+    "path": "packages/winbooks",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/winbooks/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Winbooks-Api-Host",
+        "X-Winbooks-Email",
+        "X-Winbooks-Exchange-Token"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "yuki",
@@ -2900,7 +3144,17 @@
         "write": false
       }
     ],
-    "path": "packages/yuki"
+    "path": "packages/yuki",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/yuki/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Yuki-Access-Key",
+        "X-Yuki-Administration-Id"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "teamleader",
@@ -3049,7 +3303,16 @@
         "write": true
       }
     ],
-    "path": "packages/teamleader"
+    "path": "packages/teamleader",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/teamleader/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Teamleader-Access-Token"
+      ],
+      "readOnly": true
+    }
   },
   {
     "slug": "douano",
@@ -3151,7 +3414,3392 @@
         "write": true
       }
     ],
-    "path": "packages/douano"
+    "path": "packages/douano",
+    "hosted": {
+      "hostable": true,
+      "url": "https://mcp.vandam.ai/douano/mcp",
+      "kind": "account",
+      "headers": [
+        "X-Douano-Base-Url",
+        "X-Douano-Access-Token"
+      ],
+      "readOnly": true
+    }
+  },
+  {
+    "slug": "accountable",
+    "name": "Accountable MCP server",
+    "software": "Accountable",
+    "vendor": "Accountable",
+    "category": "Accounting (sole traders)",
+    "kind": "official",
+    "maintainer": "Accountable",
+    "endpoint": "https://app.accountable.eu/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://www.accountable.eu/en-be/help-center/how-to-connect-accountable-to-claude-or-chatgpt-accountable-mcp/",
+    "auth": "oauth-cimd",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Accountable is bookkeeping and tax software built for Belgian freelancers and sole traders, including VAT returns.",
+    "summary": "An agent can read and, if the user allows it per area, change expenses, invoices, credit notes, quotes, clients, bank transactions, tax deadlines, assets and vehicles; it cannot submit tax returns or move money.",
+    "verified_on": "2026-12-24",
+    "source": "https://www.accountable.eu/en-be/help-center/how-to-connect-accountable-to-claude-or-chatgpt-accountable-mcp/",
+    "unverified": [
+      "In beta according to the help article (updated 10 December 2026).",
+      "Only Claude, ChatGPT web, Claude Code and Codex are supported; DCR does not work.",
+      "The article does not name the transport or a tool count."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/accountable.json"
+  },
+  {
+    "slug": "aikido",
+    "name": "Aikido MCP server",
+    "software": "Aikido Security",
+    "vendor": "Aikido Security",
+    "category": "Security (code scanning)",
+    "kind": "official",
+    "maintainer": "Aikido Security",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y @aikidosec/mcp",
+    "repo": null,
+    "docs": "https://help.aikido.dev/ai-and-dev-tools/aikido-mcp",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": "AGPL-3.0",
+    "belgian_relevance": "Aikido Security was founded in Belgium and has its European headquarters in Ghent; development teams use it to scan code, dependencies and cloud setups for vulnerabilities.",
+    "summary": "An agent in an IDE can run Aikido SAST, secrets, dependency and infrastructure-as-code scans on local code and list, ignore, snooze or re-rate issues in the Aikido workspace.",
+    "verified_on": "2026-12-24",
+    "source": "https://registry.npmjs.org/@aikidosec/mcp",
+    "unverified": [
+      "Auth is a browser sign-in link returned on the first tool call, or a personal access token in AIKIDO_API_KEY; the sign-in is not standard MCP OAuth, so 'oauth' is approximate.",
+      "The tool count of 16 was counted from tool names in the published npm package (version 1.0.37, 10 December 2026), not from a documented list.",
+      "The package licence is AGPL with a commercial option; no public source repository is linked.",
+      "Read-write is inferred from the ignore, snooze and severity tools, which change issue state in Aikido."
+    ],
+    "tool_count": 16,
+    "status": "official",
+    "path": "directory/aikido.json"
+  },
+  {
+    "slug": "apideck",
+    "name": "Apideck MCP server",
+    "software": "Apideck Unified API (covers Exact Online, Yuki, Banqup, SD Worx, Acerta, Liantis, Officient, Flexmail and others)",
+    "vendor": "Apideck",
+    "category": "Unified API",
+    "kind": "official",
+    "maintainer": "Apideck (apideck-libraries)",
+    "endpoint": "https://mcp.apideck.dev/mcp",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": "npx -y @apideck/mcp start",
+    "repo": "https://github.com/apideck-libraries/mcp",
+    "docs": "https://developers.apideck.com/mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Apideck has connectors for Belgian accounting, invoicing and HR software such as Exact Online, Yuki, Banqup, SD Worx, Acerta and Liantis, most of which have no MCP server of their own.",
+    "summary": "An agent can reach 200+ connectors across accounting, HRIS, CRM and file storage through one server, by default in a dynamic mode of four meta-tools (list_tools, describe_tool_input, execute_tool, list_scopes); delete tools are hidden by default.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/apideck-libraries/mcp",
+    "unverified": [
+      "The README says 380+ tools in full mode; the default dynamic mode exposes 4.",
+      "The SD Worx connector page lists only Employees and Companies as live HRIS tools.",
+      "Apideck publishes this server for its own Unified API, so it is official for Apideck but not for the Belgian vendors it wraps.",
+      "The Exact Online connector page (apideck.com/mcp-server/exact-online) lists 14 live and 7 beta accounting resources; the Banqup page lists only Invoices and Customers as live."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/apideck.json"
+  },
+  {
+    "slug": "argus-belgian-tenders",
+    "name": "Argus Belgian tenders MCP",
+    "software": "Argus (Belgian public tender insights)",
+    "vendor": "Argus",
+    "category": "Public procurement",
+    "kind": "official",
+    "maintainer": "Argus",
+    "endpoint": "https://argus.ing/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://argus.ing/connect",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "It analyses Belgian public tenders: who bids, who wins and at what price.",
+    "summary": "An agent can look up bidder and winner patterns, competitor counts and published award notices, and score a user's own award reports.",
+    "verified_on": "2026-12-24",
+    "source": "https://argus.ing/connect",
+    "unverified": [
+      "The connect page does not list tools or name its data sources (BOSA or TED).",
+      "Access is recorded as read-write because users can upload award reports; whether MCP tools themselves write is not stated.",
+      "No legal entity or pricing is given on the page; transport is from the MCP registry entry.",
+      "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/argus-belgian-tenders.json"
+  },
+  {
+    "slug": "be-eli-mcp",
+    "name": "be-eli-mcp (Belgian legislation by ELI)",
+    "software": "Belgisch Staatsblad / Moniteur belge and Justel (ejustice.just.fgov.be)",
+    "vendor": "FPS Justice (data); server by MateMatic",
+    "category": "Legislation",
+    "kind": "community",
+    "maintainer": "matematicsolutions",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "pip install be-eli-mcp",
+    "repo": "https://github.com/matematicsolutions/be-eli-mcp",
+    "docs": "https://github.com/matematicsolutions/be-eli-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "The Belgisch Staatsblad / Moniteur belge is the official source of every Belgian federal act, and companies and advisers cite it by ELI and NUMAC.",
+    "summary": "An agent can fetch the metadata and the verbatim consolidated text of a Belgian act in French, Dutch or German by its ELI coordinates, and browse a year's acts per type to find NUMAC numbers.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/matematicsolutions/be-eli-mcp",
+    "unverified": [
+      "There is no free-text search, because ejustice.just.fgov.be offers no keyword search API, according to the README.",
+      "The licence status of the source data is described by the README itself as not independently verified."
+    ],
+    "tool_count": 4,
+    "status": "community",
+    "path": "directory/be-eli-mcp.json"
+  },
+  {
+    "slug": "be-legal-mcp-jurisatlas",
+    "name": "be-legal-mcp (JurisAtlas Belgium)",
+    "software": "Belgian legislation, official gazette and case law (Justel, Juportal, Constitutional Court, Council of State)",
+    "vendor": "JurisAtlas",
+    "category": "Legal (case law)",
+    "kind": "community",
+    "maintainer": "jurisatlas",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "uvx --from https://github.com/jurisatlas/be-legal-mcp/archive/refs/heads/main.zip be-legal-mcp",
+    "repo": "https://github.com/jurisatlas/be-legal-mcp",
+    "docs": "https://github.com/jurisatlas/be-legal-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Belgian lawyers and legal teams need legislation and court decisions (Juportal, Constitutional Court, Council of State) side by side, and no official MCP server exists for them.",
+    "summary": "An agent can search and read Belgian legislation and gazette texts and court decisions from first instance up to the Court of Cassation and Constitutional Court, with citation verification and HTML or PDF text extraction.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/jurisatlas/be-legal-mcp",
+    "unverified": [
+      "How the server reaches Juportal was not checked; the Juportal guide in this repo notes that Juportal's robots.txt disallows its search form.",
+      "The repository has 0 stars and the server is a single 66 KB Python file plus GUI installers."
+    ],
+    "tool_count": 6,
+    "status": "community",
+    "path": "directory/be-legal-mcp-jurisatlas.json"
+  },
+  {
+    "slug": "belgian-law-ansvar",
+    "name": "Belgian Law MCP (Ansvar)",
+    "software": "Belgian federal legislation from Justel",
+    "vendor": "Ansvar Systems AB",
+    "category": "Legislation",
+    "kind": "community",
+    "maintainer": "Ansvar-Systems",
+    "endpoint": "https://gateway.ansvar.eu/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": "npx @ansvar/belgian-law-mcp",
+    "repo": "https://github.com/Ansvar-Systems/Belgian-law-mcp",
+    "docs": "https://ansvar.eu/coverage/belgium",
+    "auth": "oauth-dcr",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "Belgian statute law (Code civil, Code pénal, Code des sociétés et des associations, the 2018 data protection law) is what compliance and legal teams in Belgium need to cite exactly.",
+    "summary": "An agent can full-text search Belgian federal statutes and retrieve provisions verbatim with citations; the Ansvar gateway adds EU regulations and other jurisdictions behind one OAuth sign-in.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Ansvar-Systems/Belgian-law-mcp",
+    "unverified": [
+      "The GitHub repository is archived; the README says the corpus is now served only through the commercial Ansvar gateway, and the pre-built database is not redistributed.",
+      "The README states 5,775 statutes and 142,743 provisions, but the Ansvar coverage page for Belgium gives no count.",
+      "Ansvar's quickstart says national law requires the paid Solo tier; which tier unlocks Belgian law was not confirmed on the Belgium page.",
+      "The npm package @ansvar/belgian-law-mcp (1.0.0) exists, but whether it still works without the hosted database was not tested.",
+      "Ansvar Systems is not the publisher of Belgian law, so the entry is recorded as community."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/belgian-law-ansvar.json"
+  },
+  {
+    "slug": "belgian-legal-lexicon",
+    "name": "Belgian legal lexicon MCP server (Dutch-French)",
+    "software": "Belgian legal lexicon, Dutch-French (Philippe Lognoul)",
+    "vendor": "Philippe Lognoul",
+    "category": "Legislation",
+    "kind": "community",
+    "maintainer": "philippelognoul",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "uvx --from git+https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr#subdirectory=mcp belgian-legal-lexicon-mcp",
+    "repo": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr",
+    "docs": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr/tree/main/mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "CC-BY-4.0",
+    "belgian_relevance": "Belgian statutes are published in Dutch and French, and legal and translation work in Belgium needs the exact equivalent term the law itself uses.",
+    "summary": "An agent can look up or search 50 Dutch terms of Belgian court procedure, deeds, property and company law and get the French equivalent, the article that fixes it in both languages, the usual pitfall and a sample sentence.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr/tree/main/mcp",
+    "unverified": [
+      "CC BY 4.0 is the licence of the lexicon data; the licence of the server code itself is not stated separately.",
+      "It is a small translation aid (50 terms), not a legislation database."
+    ],
+    "tool_count": 3,
+    "status": "community",
+    "path": "directory/belgian-legal-lexicon.json"
+  },
+  {
+    "slug": "belgium-data-desk",
+    "name": "Belgium Data Desk MCP server",
+    "software": "Belgium Data Desk (catalogue of about 23,000 Belgian open-data records)",
+    "vendor": "Vecture",
+    "category": "Open data",
+    "kind": "community",
+    "maintainer": "vecture-be",
+    "endpoint": "https://data.vecture.be/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/vecture-be/belgium-data-desk",
+    "docs": "https://data.vecture.be",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "It answers common Belgian public-data questions from the authoritative publisher (Statbel, IRCEL-CELINE, VMM, KMI, Infrabel, Elia, Onroerend Erfgoed, Departement Omgeving, DOV) without an account.",
+    "summary": "An agent can search and preview Belgian open datasets, and get Statbel statistics, real-estate prices, bankruptcies, air quality, Flemish flood risk, heritage and zoning at an address, river levels, KMI weather, Infrabel train punctuality and Elia grid data.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/vecture-be/belgium-data-desk",
+    "unverified": [
+      "The tool count of 24 was read from a live tools/list call on 24 December 2026; the README table lists 23 because it omits contact_publisher, which only drafts a message and sends nothing.",
+      "The repository has 0 stars; the project is run by an independent party, not by a Belgian public body."
+    ],
+    "tool_count": 24,
+    "status": "community",
+    "path": "directory/belgium-data-desk.json"
+  },
+  {
+    "slug": "belgium-public-transport-mcp",
+    "name": "Public Transport Belgium MCP",
+    "software": "SNCB/NMBS (via iRail), STIB/MIVB and De Lijn",
+    "vendor": "Community",
+    "category": "Public transport",
+    "kind": "community",
+    "maintainer": "sebasvermeir-sys",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP",
+    "docs": "https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP",
+    "auth": "other",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "It covers the three operators most Belgian commuters combine: SNCB trains, Brussels STIB and Flemish De Lijn.",
+    "summary": "An agent can find stops, read live departures and arrivals, plan train journeys, follow a train, list SNCB, STIB or De Lijn disruptions, read train composition and run a door-to-door Brussels to Gent commute check.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP",
+    "unverified": [
+      "There is no shared hosted endpoint: you deploy your own Cloudflare Worker and protect it with a bearer token you choose (auth recorded as other).",
+      "STIB needs a free Belgian Mobility open data key and De Lijn a free De Lijn open data key; TEC is not supported."
+    ],
+    "tool_count": 8,
+    "status": "community",
+    "path": "directory/belgium-public-transport-mcp.json"
+  },
+  {
+    "slug": "billit-bdeforce",
+    "name": "mcp-server-billit (B-Deforce)",
+    "software": "Billit",
+    "vendor": "Billit",
+    "category": "Invoicing / Peppol access point",
+    "kind": "community",
+    "maintainer": "B-Deforce",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/B-Deforce/mcp-server-billit",
+    "docs": "https://github.com/B-Deforce/mcp-server-billit",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+    "summary": "A small local Python server for invoice work in one's own Billit account, with read-only supplier tools and sales invoice sending over Peppol or e-mail without silent fallback.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/B-Deforce/mcp-server-billit",
+    "unverified": [
+      "Installed from source with pip install -e .",
+      "Tool count not stated.",
+      "Last push 23 December 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/billit-bdeforce.json"
+  },
+  {
+    "slug": "billit-benjaminfrombe",
+    "name": "Billit MCP (benjaminfrombe)",
+    "software": "Billit",
+    "vendor": "Billit",
+    "category": "Invoicing / Peppol access point",
+    "kind": "community",
+    "maintainer": "benjaminfrombe",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "pip install billit-mcp",
+    "repo": "https://github.com/benjaminfrombe/Billit-mcp",
+    "docs": "https://github.com/benjaminfrombe/Billit-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+    "summary": "A Python stdio server with 44 tools for Billit parties, products, orders, payments, files, webhooks, Peppol, reports and lookups.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/benjaminfrombe/Billit-mcp",
+    "unverified": [
+      "The PyPI package name was not opened on PyPI.",
+      "Last push 27 November 2026."
+    ],
+    "tool_count": 44,
+    "status": "community",
+    "path": "directory/billit-benjaminfrombe.json"
+  },
+  {
+    "slug": "billit-elty",
+    "name": "billit-mcp (elty Belgium)",
+    "software": "Billit",
+    "vendor": "Billit",
+    "category": "Invoicing / Peppol access point",
+    "kind": "community",
+    "maintainer": "eltyBelgium",
+    "endpoint": null,
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/eltyBelgium/billit-mcp",
+    "docs": "https://github.com/eltyBelgium/billit-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+    "summary": "An agent can use 34 tools across the Billit API (orders, parties, Peppol and more), deployed on Cloudflare Workers or run locally, with read tools annotated read-only and deletes destructive.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/eltyBelgium/billit-mcp",
+    "unverified": [
+      "Uses a Billit API key and party ID; the Worker is protected by a bearer token you generate.",
+      "Last push 28 August 2026."
+    ],
+    "tool_count": 34,
+    "status": "community",
+    "path": "directory/billit-elty.json"
+  },
+  {
+    "slug": "billit-tailormade",
+    "name": "Tailormade Billit MCP",
+    "software": "Billit",
+    "vendor": "Billit",
+    "category": "Invoicing / Peppol access point",
+    "kind": "community",
+    "maintainer": "tailormade-eu",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/tailormade-eu/Tailormade.BillitMcp",
+    "docs": "https://github.com/tailormade-eu/Tailormade.BillitMcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+    "summary": "An agent can use 39 tools for Billit orders, parties, products, Peppol e-invoicing, documents and financial operations from Claude Desktop or Claude Code.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/tailormade-eu/Tailormade.BillitMcp",
+    "unverified": [
+      "Transport and auth are inferred; the short README does not state them.",
+      "Last push 22 December 2026."
+    ],
+    "tool_count": 39,
+    "status": "community",
+    "path": "directory/billit-tailormade.json"
+  },
+  {
+    "slug": "billit",
+    "name": "Billit MCP server",
+    "software": "Billit",
+    "vendor": "Billit",
+    "category": "Invoicing / Peppol access point",
+    "kind": "official",
+    "maintainer": "Billit",
+    "endpoint": "https://mcp.my.billit.eu",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://docs.billit.be/docs/mcp",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+    "summary": "An agent can read invoices, credit notes, offers, parties, supplier invoices to review, bank balances and transactions, check Peppol participants and KBO companies, and create sales drafts or send payment reminders after confirmation.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.billit.be/docs/mcp",
+    "unverified": [
+      "The docs page does not name the transport; streamable HTTP is inferred from the remote endpoint.",
+      "Dynamic client registration and PKCE S256 come from the server's OAuth metadata (mcp.my.billit.eu/.well-known/oauth-authorization-server), not from the docs page; custom clients still need Billit developer onboarding and a whitelisted callback.",
+      "A sandbox endpoint exists at https://mcp.my.sandbox.billit.eu.",
+      "Beta or general availability is not stated."
+    ],
+    "tool_count": 18,
+    "status": "official",
+    "path": "directory/billit.json"
+  },
+  {
+    "slug": "bol-bartwaardenburg",
+    "name": "bol-mcp",
+    "software": "bol (Retailer API)",
+    "vendor": "bol",
+    "category": "Marketplace / e-commerce",
+    "kind": "community",
+    "maintainer": "BartWaardenburg",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y bol-mcp",
+    "repo": "https://github.com/BartWaardenburg/bol-mcp",
+    "docs": "https://github.com/BartWaardenburg/bol-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "bol is the largest marketplace in Belgium and the Netherlands, and many Belgian webshops sell through it.",
+    "summary": "An agent can manage bol.com orders, offers, shipments, returns, invoices and commissions through 76 tools over Retailer API v10, with BOL_CLIENT_ID and BOL_CLIENT_SECRET.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/BartWaardenburg/bol-mcp",
+    "unverified": [
+      "bol's market position in Belgium was not confirmed on a page fetched today."
+    ],
+    "tool_count": 76,
+    "status": "community",
+    "path": "directory/bol-bartwaardenburg.json"
+  },
+  {
+    "slug": "bpost-emasspost-markminnoye",
+    "name": "BPost e-MassPost MCP server",
+    "software": "bpost e-MassPost",
+    "vendor": "bpost",
+    "category": "Shipping",
+    "kind": "community",
+    "maintainer": "markminnoye",
+    "endpoint": "https://bpost.sonicrocket.app/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/markminnoye/bpost-mcp",
+    "docs": "https://github.com/markminnoye/bpost-mcp",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "bpost is the Belgian postal operator, and e-MassPost is how companies announce and deposit mass mailings with it.",
+    "summary": "An agent can upload a mailing CSV, map columns, fix rows, pre-validate addresses with OptiAddress and submit or announce e-MassPost deposits and mailings, through 15 tools on a hosted endpoint.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/markminnoye/bpost-mcp",
+    "unverified": [
+      "The README license section says 'Private, all rights reserved' although the repo is public.",
+      "The hosted endpoint is run by the maintainer (sign-in with Google, then OAuth); it is not a bpost service.",
+      "Last push 21 October 2026.",
+      "The hosted endpoint returned HTTP 503 on 24 December 2026."
+    ],
+    "tool_count": 15,
+    "status": "community",
+    "path": "directory/bpost-emasspost-markminnoye.json"
+  },
+  {
+    "slug": "busibee",
+    "name": "Busibee MCP server",
+    "software": "Busibee (Belgian company data: KBO, NBB annual accounts, Gazette, Peppol status)",
+    "vendor": "Busibee",
+    "category": "Company information",
+    "kind": "official",
+    "maintainer": "Busibee",
+    "endpoint": "https://api.busibee.be/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://busibee.be/en/mcp",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "It brings public Belgian company data into an assistant for free with a Busibee account.",
+    "summary": "An agent can search and fetch public Belgian company data and follow, unfollow and list followed companies on the user's Busibee account.",
+    "verified_on": "2026-12-24",
+    "source": "https://busibee.be/en/mcp",
+    "unverified": [
+      "The MCP page names the tools but not the exact data sources; the KBO, NBB, Gazette and Peppol scope comes from the 15 December survey.",
+      "A Busibee API key works for clients without OAuth.",
+      "The page says the Claude directory listing is pending approval.",
+      "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+    ],
+    "tool_count": 5,
+    "status": "official",
+    "path": "directory/busibee.json"
+  },
+  {
+    "slug": "chift",
+    "name": "Chift MCP server",
+    "software": "Chift unified API (accounting, invoicing, POS, e-commerce, payment, banking)",
+    "vendor": "Chift",
+    "category": "Unified API",
+    "kind": "official",
+    "maintainer": "Chift",
+    "endpoint": "https://mcp.chift.eu/mcp",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": "uvx chift-mcp-server@latest",
+    "repo": "https://github.com/chift-oneapi/chift-mcp",
+    "docs": "https://docs.chift.eu/ai/mcp/remote",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Chift is a Belgian unified API that connects software to accounting, invoicing and POS tools used in Belgium.",
+    "summary": "An agent can call Chift's unified API across accounting, invoicing, POS, e-commerce, PMS, payment and banking for one consumer, limited to the verticals and read or write scopes the builder and user grant.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.chift.eu/ai/mcp/remote",
+    "unverified": [
+      "The docs do not give a tool count or name the Belgian accounting packages it covers.",
+      "CIMD support comes from the OAuth metadata at backend.chift.app, not from the docs page.",
+      "The local stdio server in chift-oneapi/chift-mcp has no license file and was last pushed 1 June 2026."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/chift.json"
+  },
+  {
+    "slug": "collibra-chip",
+    "name": "Collibra MCP server (CHIP, local)",
+    "software": "Collibra Data Intelligence Platform",
+    "vendor": "Collibra",
+    "category": "Data governance",
+    "kind": "official",
+    "maintainer": "collibra",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/collibra/chip",
+    "docs": "https://github.com/collibra/chip",
+    "auth": "other",
+    "access": "read-write",
+    "license": "Apache-2.0",
+    "belgian_relevance": "Collibra is a data governance platform with Belgian customers such as Colruyt Group, Telenet and BNP Paribas Fortis shown on its site.",
+    "summary": "A self-run Go binary that lets an agent discover data assets, query the business glossary, read asset details and lineage, and with write tools change assets, against a Collibra instance with Basic Auth credentials.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/collibra/chip",
+    "unverified": [
+      "49 tools are listed; 18 data quality tools register only with --data-quality, so 31 are on by default.",
+      "Install is a prebuilt binary from the GitHub releases page or a Go build; there is no npx or uvx command.",
+      "HTTP mode binds to localhost only."
+    ],
+    "tool_count": 49,
+    "status": "official",
+    "path": "directory/collibra-chip.json"
+  },
+  {
+    "slug": "collibra",
+    "name": "Collibra MCP server (hosted)",
+    "software": "Collibra Data Intelligence Platform",
+    "vendor": "Collibra",
+    "category": "Data governance",
+    "kind": "official",
+    "maintainer": "Collibra",
+    "endpoint": "https://<instance>.collibra.com/rest/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/collibra/chip",
+    "docs": "https://www.collibra.com/products/mcp-server",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Collibra is a data governance platform with Belgian customers such as Colruyt Group, Telenet and BNP Paribas Fortis shown on its site.",
+    "summary": "An agent can search assets and glossary terms, follow lineage, read data contracts and classifications, and create or edit assets, propose glossary terms and manage classification matches within Collibra permissions.",
+    "verified_on": "2026-12-24",
+    "source": "https://www.collibra.com/products/mcp-server",
+    "unverified": [
+      "The product page says 25+ governance tools without an exact count.",
+      "Transport is not stated on the product page.",
+      "Collibra's Brussels origin was not confirmed on a page fetched today.",
+      "OAuth needs an admin-created OAuth 2.0 application in Collibra."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/collibra.json"
+  },
+  {
+    "slug": "combell-boostu",
+    "name": "Combell MCP server (BoostU)",
+    "software": "Combell",
+    "vendor": "Combell",
+    "category": "Hosting, domains and e-mail",
+    "kind": "community",
+    "maintainer": "boostuagency",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y combell-mcp-boostu",
+    "repo": "https://github.com/boostuagency/combell-mcp-boostu",
+    "docs": "https://github.com/boostuagency/combell-mcp-boostu",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Combell is a large Belgian hosting provider that many Belgian SMEs use for domains, websites, mailboxes and databases.",
+    "summary": "An agent can manage a Combell account through the Combell API v2: domains and DNS records, Linux and Windows hosting, mailboxes, MySQL databases and users, SSH keys, scheduled tasks and SSL certificates.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/boostuagency/combell-mcp-boostu",
+    "unverified": [
+      "BoostU also runs a managed hosted edition at combell-mcp.boostu.be (free preview, then paid); its MCP URL was not read, so endpoint is null.",
+      "Some tools purchase services or cannot be undone; the README says these are marked SIDE EFFECT and carry the destructiveHint annotation."
+    ],
+    "tool_count": 74,
+    "status": "community",
+    "path": "directory/combell-boostu.json"
+  },
+  {
+    "slug": "combell-joehoel",
+    "name": "combell-mcp (Joehoel)",
+    "software": "Combell",
+    "vendor": "Combell",
+    "category": "Hosting, domains and e-mail",
+    "kind": "community",
+    "maintainer": "Joehoel",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/Joehoel/combell-mcp",
+    "docs": "https://github.com/Joehoel/combell-mcp",
+    "auth": "other",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Combell is a large Belgian hosting provider that many Belgian SMEs use for domains, websites, mailboxes and databases.",
+    "summary": "A self-hosted Laravel app that lets an agent look up a Combell account, its Linux hosting, databases, hosting overview and domain health.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Joehoel/combell-mcp",
+    "unverified": [
+      "Auth combines OAuth (Laravel Passport, scope mcp:use) for the MCP connection with the Combell API token and secret sent as headers, so it is recorded as other.",
+      "The tool count of 5 and read-only access are inferred from the files in app/Mcp/Tools; the README does not list tools.",
+      "Last push 22 June 2026."
+    ],
+    "tool_count": 5,
+    "status": "community",
+    "path": "directory/combell-joehoel.json"
+  },
+  {
+    "slug": "delijn-jbrems",
+    "name": "De Lijn MCP (jbrems)",
+    "software": "De Lijn Open Data Core API",
+    "vendor": "De Lijn (API); server by community",
+    "category": "Public transport",
+    "kind": "community",
+    "maintainer": "jbrems",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/jbrems/de-lijn-mcp",
+    "docs": "https://github.com/jbrems/de-lijn-mcp",
+    "auth": "api-key",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "De Lijn runs bus and tram transport across Flanders.",
+    "summary": "An agent can list municipalities and their stops, read the lines serving a stop, the next passages with real-time overrides, the full day timetable, real-time data and stop alerts, detours and disruptions.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/jbrems/de-lijn-mcp",
+    "unverified": [
+      "The repository description calls it an example; it has no licence file.",
+      "You run it yourself (locally or on your own Vercel project) with your own De Lijn subscription key; the de-lijn-mcp.vercel.app homepage was not checked as a public endpoint."
+    ],
+    "tool_count": 7,
+    "status": "community",
+    "path": "directory/delijn-jbrems.json"
+  },
+  {
+    "slug": "deliverect-docs",
+    "name": "Deliverect developer docs MCP server",
+    "software": "Deliverect",
+    "vendor": "Deliverect",
+    "category": "Restaurant ordering and delivery",
+    "kind": "official",
+    "maintainer": "Deliverect",
+    "endpoint": "https://developers.deliverect.com/mcp?branch=1.1-restaurants",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://developers.deliverect.com/docs/deliverect-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "Deliverect was founded in Ghent in 2018 and is the integration layer many restaurant and retail POS builders must connect to.",
+    "summary": "An agent building a Deliverect integration can search the Deliverect API documentation and generate integration code, with one endpoint per product branch (restaurants, retail with ?branch=2.0-retail, ordering with ?branch=3.0-ordering-experience).",
+    "verified_on": "2026-12-24",
+    "source": "https://developers.deliverect.com/docs/deliverect-mcp",
+    "unverified": [
+      "The docs say headers can be passed when an API needs authentication but name no auth scheme.",
+      "Tool names and count are not published, and the transport is not named."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/deliverect-docs.json"
+  },
+  {
+    "slug": "deliverect-nobanks",
+    "name": "deliverect-mcp (NoBanks)",
+    "software": "Deliverect",
+    "vendor": "Deliverect",
+    "category": "Restaurant ordering and delivery",
+    "kind": "community",
+    "maintainer": "NoBanks",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/NoBanks/deliverect-mcp",
+    "docs": "https://github.com/NoBanks/deliverect-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Deliverect was founded in Ghent in 2018 and connects restaurant POS systems to delivery platforms.",
+    "summary": "A small Python server that lets an agent read and manage Deliverect orders, menus, locations, channels, busy mode and snooze status over the Public API, with writes gated by a setting.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/NoBanks/deliverect-mcp",
+    "unverified": [
+      "Needs DELIVERECT_CLIENT_ID and DELIVERECT_CLIENT_SECRET, which Deliverect issues to integration partners.",
+      "The README badge points to a PyPI package deliverect-mcp that does not exist on PyPI.",
+      "Last push 31 May 2026; the official read-only server at mcp.deliverect.com covers most read needs."
+    ],
+    "tool_count": 8,
+    "status": "community",
+    "path": "directory/deliverect-nobanks.json"
+  },
+  {
+    "slug": "deliverect",
+    "name": "Deliverect MCP server",
+    "software": "Deliverect",
+    "vendor": "Deliverect",
+    "category": "Restaurant ordering and delivery",
+    "kind": "official",
+    "maintainer": "Deliverect",
+    "endpoint": "https://mcp.deliverect.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/Deliverect/mcp-server-guide",
+    "docs": "https://github.com/Deliverect/mcp-server-guide",
+    "auth": "oauth-dcr",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "Deliverect was founded in Ghent in 2018 and connects restaurant POS systems to delivery platforms and own ordering channels.",
+    "summary": "An agent can read orders and order status, billing and product sales reports, stores and opening hours, menus, schedules and operational health such as paused channels and failed orders; it cannot change menus, prices, orders or hours.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Deliverect/mcp-server-guide",
+    "unverified": [
+      "The guide says the server supports both dynamic client registration and client ID metadata documents.",
+      "No tool count or tool names are published.",
+      "The guide repository is MIT-licensed, but the server itself is not open source."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/deliverect.json"
+  },
+  {
+    "slug": "e-invoice-be",
+    "name": "e-invoice.be Peppol MCP server",
+    "software": "e-invoice.be",
+    "vendor": "e-invoice.be",
+    "category": "E-invoicing",
+    "kind": "official",
+    "maintainer": "e-invoice-be",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "npx -y e-invoice-api-mcp@latest",
+    "repo": "https://github.com/e-invoice-be/e-invoice-ts",
+    "docs": "https://github.com/e-invoice-be/e-invoice-ts/tree/main/packages/mcp-server",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "Apache-2.0",
+    "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices. e-invoice.be is a Belgian Peppol API provider.",
+    "summary": "An agent can search the e-invoice.be API docs and run TypeScript against the e-invoice.be SDK in a sandbox, so it can do anything the API key allows, such as sending and reading Peppol invoices.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/e-invoice-be/e-invoice-ts/tree/main/packages/mcp-server",
+    "unverified": [
+      "Write access depends on the API key and the method allow and block flags; the code tool itself cannot write files.",
+      "Generated with Stainless; npm lists version 2.1.5 published 1 December 2026.",
+      "No hosted endpoint is published; HTTP mode is for self-hosting.",
+      "That e-invoice.be is a Belgian company was not confirmed on a page fetched today."
+    ],
+    "tool_count": 2,
+    "status": "official",
+    "path": "directory/e-invoice-be.json"
+  },
+  {
+    "slug": "energy-mcp-belgium",
+    "name": "Energy MCP Belgium",
+    "software": "Elia Open Data",
+    "vendor": "Elia (data); server by community",
+    "category": "Energy / grid data",
+    "kind": "community",
+    "maintainer": "Junaid-Bashir",
+    "endpoint": "https://energy-mcp-belgium.junaidbashir392.workers.dev/mcp",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "pip install energy-mcp-belgium",
+    "repo": "https://github.com/Junaid-Bashir/energy-mcp-belgium",
+    "docs": "https://github.com/Junaid-Bashir/energy-mcp-belgium",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Elia is Belgium's electricity transmission operator, and its open data on load, generation and imbalance prices matters for energy-intensive companies.",
+    "summary": "An agent can retrieve Belgian generation, load, imbalance and price data from six Elia datasets and run deterministic energy calculations.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Junaid-Bashir/energy-mcp-belgium",
+    "unverified": [
+      "The hosted endpoint is described as a demo with service limits."
+    ],
+    "tool_count": 8,
+    "status": "community",
+    "path": "directory/energy-mcp-belgium.json"
+  },
+  {
+    "slug": "equivista",
+    "name": "Equivista MCP server",
+    "software": "Equivista (Belgian company data from KBO and the National Bank of Belgium)",
+    "vendor": "Equivista",
+    "category": "Company information",
+    "kind": "official",
+    "maintainer": "peterloomans",
+    "endpoint": "https://equivista.be/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/peterloomans/equivista-mcp",
+    "docs": "https://equivista.be/api/docs",
+    "auth": "api-key",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "It gives KBO profiles, financials, employees, mandates and shareholders of Belgian companies.",
+    "summary": "An agent can search Belgian companies and read their KBO profile, annual financial summary, employment figures, current mandates, shareholders and participations.",
+    "verified_on": "2026-12-24",
+    "source": "https://equivista.be/api/docs",
+    "unverified": [
+      "Anonymous use is allowed for one request per IP per day; registered accounts get five a day.",
+      "The GitHub repository holds integration files only (MIT); the hosted service is closed source.",
+      "No legal entity is named on the docs page."
+    ],
+    "tool_count": 8,
+    "status": "official",
+    "path": "directory/equivista.json"
+  },
+  {
+    "slug": "eur-lex-cyanheads",
+    "name": "EUR-Lex MCP server (cyanheads)",
+    "software": "EUR-Lex and CELLAR (EU legislation and CJEU case law)",
+    "vendor": "Publications Office of the EU (data); server by community",
+    "category": "Legislation",
+    "kind": "community",
+    "maintainer": "cyanheads",
+    "endpoint": "https://eur-lex.caseyjhand.com/mcp",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "npx -y @cyanheads/eur-lex-mcp-server",
+    "repo": "https://github.com/cyanheads/eur-lex-mcp-server",
+    "docs": "https://github.com/cyanheads/eur-lex-mcp-server",
+    "auth": "none",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "EU regulations apply directly in Belgium and CELLAR records Belgian national implementing measures for directives.",
+    "summary": "An agent can search EU legislation and CJEU case law, fetch documents with ELI and Official Journal references, resolve citations, traverse amendments, repeals and transpositions, browse EuroVoc and run read-only SPARQL.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/cyanheads/eur-lex-mcp-server",
+    "unverified": [
+      "The public hosted endpoint is run by the maintainer; no service terms were read."
+    ],
+    "tool_count": 7,
+    "status": "community",
+    "path": "directory/eur-lex-cyanheads.json"
+  },
+  {
+    "slug": "eur-lex-scimorph",
+    "name": "EUR-LEX MCP Server (scimorph)",
+    "software": "EUR-Lex SOAP webservice",
+    "vendor": "Publications Office of the EU (data); server by community",
+    "category": "Legislation",
+    "kind": "community",
+    "maintainer": "scimorph",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/scimorph/eur-lex-mcp",
+    "docs": "https://github.com/scimorph/eur-lex-mcp",
+    "auth": "other",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "EU law applies directly in Belgium, and EUR-Lex expert search is the official way to query it.",
+    "summary": "An agent can run EUR-Lex expert search queries and fetch a document by CELEX number as a resource.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/scimorph/eur-lex-mcp",
+    "unverified": [
+      "Looks abandoned: last push 13 June 2025, more than 12 months ago.",
+      "Needs EUR-Lex webservice credentials (username and password), so auth is recorded as other.",
+      "The tool count of 1 (expert_search, plus one resource template) is read from the README."
+    ],
+    "tool_count": 1,
+    "status": "community",
+    "path": "directory/eur-lex-scimorph.json"
+  },
+  {
+    "slug": "eurlex-honeyfield",
+    "name": "eurlex-mcp-server (Honeyfield)",
+    "software": "EUR-Lex Cellar API",
+    "vendor": "Publications Office of the EU (data); server by community",
+    "category": "Legislation",
+    "kind": "community",
+    "maintainer": "Honeyfield-Org",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "npx -y eurlex-mcp-server",
+    "repo": "https://github.com/Honeyfield-Org/eurlex-mcp-server",
+    "docs": "https://github.com/Honeyfield-Org/eurlex-mcp-server",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "It lists how member states, Belgium included, transposed a given EU directive, next to the EU text itself.",
+    "summary": "An agent can search EU acts, fetch full and consolidated texts and outlines, read LEGISSUM summaries, search EuroVoc, find CJEU case law, list national transposition measures, explore citations and run read-only SPARQL.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Honeyfield-Org/eurlex-mcp-server",
+    "unverified": [],
+    "tool_count": 12,
+    "status": "community",
+    "path": "directory/eurlex-honeyfield.json"
+  },
+  {
+    "slug": "exact-online-boostu",
+    "name": "boostU Exact Online MCP",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "boostuagency",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx boostu-exactonline-mcp",
+    "repo": "https://github.com/boostuagency/boostu-exactonline-mcp",
+    "docs": "https://github.com/boostuagency/boostu-exactonline-mcp",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition. boostU is a Belgian agency.",
+    "summary": "An agent can work with 147 tools over ten groups (relations, sales, financial, banking, VAT, reports and more) against one's own registered Exact app; EXACT_READ_ONLY=true registers no write tools.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/boostuagency/boostu-exactonline-mcp",
+    "unverified": [
+      "A hosted paid edition is advertised at exact-mcp.boostu.be.",
+      "That boostU is Belgian was not confirmed on a page fetched today.",
+      "Last push 7 December 2026."
+    ],
+    "tool_count": 147,
+    "status": "community",
+    "path": "directory/exact-online-boostu.json"
+  },
+  {
+    "slug": "exact-online-borgels",
+    "name": "mcp-server-exact-online (borgels)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "borgels",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "npm install -g https://github.com/borgels/mcp-server-exact-online/releases/download/v0.4.0/mcp-server-exact-online-0.4.0.tgz",
+    "repo": "https://github.com/borgels/mcp-server-exact-online",
+    "docs": "https://github.com/borgels/mcp-server-exact-online",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": "FSL-1.1-ALv2",
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "An agent can answer questions about one Exact administration (relations, sales and purchase invoices, orders, quotations, journal entries, items) on the nl, be and other country sites; changes only run when switched on, and nothing pays anyone.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/borgels/mcp-server-exact-online",
+    "unverified": [
+      "Source-available under the Functional Source License, becoming Apache-2.0 after two years.",
+      "HTTP transport is inferred from the transports folder and Dockerfile.",
+      "Tool count is in docs/tools.md, not read."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/exact-online-borgels.json"
+  },
+  {
+    "slug": "exact-online-brainhive",
+    "name": "exact-mcp (Brainhive)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "brainhivenl",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/brainhivenl/exact-mcp",
+    "docs": "https://github.com/brainhivenl/exact-mcp",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "A local Rust server that lets an agent investigate one Exact administration (outstanding balances, ledger, bank postings), create and edit sales drafts, and approve bank-expense classification.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/brainhivenl/exact-mcp",
+    "unverified": [
+      "Built with Nix; no license file.",
+      "OAuth tokens are stored locally in plain text.",
+      "Last push 12 November 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/exact-online-brainhive.json"
+  },
+  {
+    "slug": "exact-online-foro",
+    "name": "Exact Online MCP (foro.sh)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "foro-sh",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/foro-sh/exact-online-mcp",
+    "docs": "https://docs.foro.sh/exact-online",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "An agent can read customers, suppliers, invoices, receivables, payables, ledger, bank transactions, P&L and VAT returns, and book purchase and sales invoices, journal entries and payment matches; each tool is marked read or write for foro's policy.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/foro-sh/exact-online-mcp",
+    "unverified": [
+      "Built to deploy on the foro.sh platform; transport and self-hosting outside foro were not confirmed.",
+      "No license file reported by GitHub.",
+      "Tool count not stated in one number."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/exact-online-foro.json"
+  },
+  {
+    "slug": "exact-online-forrict",
+    "name": "mcp-exactonline (Forrict)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "Forrict",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/Forrict/mcp-exactonline",
+    "docs": "https://github.com/Forrict/mcp-exactonline",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "An agent can read and, unless read-only mode is on, create and update Exact Online records across financial, CRM, sales and other modules, plus a generic OData query tool; runs locally or on AWS Lambda as a Claude custom connector.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Forrict/mcp-exactonline",
+    "unverified": [
+      "GitHub reports the license as NOASSERTION.",
+      "Defaults to the Dutch region; Belgian use needs the region setting.",
+      "Last push 23 December 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/exact-online-forrict.json"
+  },
+  {
+    "slug": "exact-online-hoolia",
+    "name": "exact-online-mcp (hoolia)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "hoolia",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/hoolia/exact-online-mcp",
+    "docs": "https://github.com/hoolia/exact-online-mcp",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "A self-hosted remote server that acts as its own OAuth 2.1 server in front of Exact, so Claude sees only what the Exact user can see; read-only unless write tools (draft entries, attach documents, matching) are enabled with Postgres for audit.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/hoolia/exact-online-mcp",
+    "unverified": [
+      "The README says nothing has run against a real Exact account yet.",
+      "No license file.",
+      "Tool list is in TOOLS.md, not counted."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/exact-online-hoolia.json"
+  },
+  {
+    "slug": "exact-online-lemon",
+    "name": "exact-mcp (lemon-official)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "lemon-official",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/lemon-official/exact-mcp",
+    "docs": "https://github.com/lemon-official/exact-mcp",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "A Python server for Exact order handling and accounting that keeps OAuth tokens encrypted server-side, resolves divisions and GUIDs, and constrains OData queries, with read-only tools for accounts, items, VAT codes and sales orders.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/lemon-official/exact-mcp",
+    "unverified": [
+      "Write scope not fully described in the README.",
+      "No license file; defaults to the Dutch host.",
+      "Last push 17 July 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/exact-online-lemon.json"
+  },
+  {
+    "slug": "exact-online-reallars927",
+    "name": "exact-online-mcp (reallars927)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "reallars927",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/reallars927/exact-online-mcp",
+    "docs": "https://github.com/reallars927/exact-online-mcp",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "A Cloudflare Worker that gives an agent read tools for sales and purchase invoices, GL, receivables, payables and trial balance, draft journal, purchase and sales entries for review, and a customer or supplier upsert.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/reallars927/exact-online-mcp",
+    "unverified": [
+      "Defaults to the Dutch Exact host; change EXACT_BASE_URL for Belgium.",
+      "Last push 21 August 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/exact-online-reallars927.json"
+  },
+  {
+    "slug": "exact-online-timpelgrim",
+    "name": "exactonline-mcp (Tim Pelgrim)",
+    "software": "Exact Online",
+    "vendor": "Exact",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "TimPelgrim",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/TimPelgrim/exactonline-mcp",
+    "docs": "https://github.com/TimPelgrim/exactonline-mcp",
+    "auth": "oauth",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+    "summary": "A read-only Python server with 18 tools for revenue, financial reports, account balances and endpoint discovery in Exact Online.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/TimPelgrim/exactonline-mcp",
+    "unverified": [
+      "Last push 24 December 2025, so no commit in the last 12 months; looks abandoned.",
+      "No license file."
+    ],
+    "tool_count": 18,
+    "status": "community",
+    "path": "directory/exact-online-timpelgrim.json"
+  },
+  {
+    "slug": "firmbase",
+    "name": "firmbase MCP server",
+    "software": "firmbase (Belgian company data from KBO/BCE, NBB annual accounts and the Belgian Official Gazette)",
+    "vendor": "firmbase",
+    "category": "Company information",
+    "kind": "official",
+    "maintainer": "firmbase-be",
+    "endpoint": "https://api.firmbase.be/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": "claude plugin marketplace add firmbase-be/firmbase-plugin",
+    "repo": "https://github.com/firmbase-be/firmbase-plugin",
+    "docs": "https://firmbase.be/en/api/mcp",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "It answers the counterparty questions Belgian companies ask most (status, figures, insolvency notices, 30bis/30ter withholding duty, sanctions) from KBO, NBB and the Staatsblad.",
+    "summary": "An agent can look up and screen Belgian companies, build prospect lists by sector and region, and manage a firmbase sales workspace, where every change waits for the user's confirmation on the Approvals page.",
+    "verified_on": "2026-12-24",
+    "source": "https://firmbase.be/en/api/mcp",
+    "unverified": [
+      "The tool count is inconsistent: the MCP page says 36 data and 35 workspace tools, the plugin README says 33 and 34.",
+      "The GitHub repository holds the plugin and skills only, not the server code; the MIT licence applies to those files.",
+      "The company behind firmbase is not named on the MCP page.",
+      "API keys (Bearer kbo_live_...) work for clients without OAuth.",
+      "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/firmbase.json"
+  },
+  {
+    "slug": "ibanfirst",
+    "name": "iBanFirst MCP connector",
+    "software": "iBanFirst",
+    "vendor": "iBanFirst",
+    "category": "Banking",
+    "kind": "official",
+    "maintainer": "iBanFirst",
+    "endpoint": "https://mcp.ibanfirst.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://docs.ibanfirst.com/guides/mcp-connector",
+    "auth": "oauth-dcr",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "iBanFirst is a Brussels-founded payment institution that Belgian SMEs use for foreign-currency accounts, FX and international payments.",
+    "summary": "An agent can read wallets and balances, financial movements, payments, FX rates and trades, fix-forwards and beneficiary accounts; it cannot start payments or trades.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.ibanfirst.com/guides/mcp-connector",
+    "unverified": [
+      "The docs list 15 tools plus a disconnect tool mentioned in the FAQ.",
+      "The docs do not name the transport; DCR is inferred from the OAuth metadata, while users sign in with a Token ID and Token Password.",
+      "iBanFirst's Brussels origin was not confirmed on a page fetched today."
+    ],
+    "tool_count": 16,
+    "status": "official",
+    "path": "directory/ibanfirst.json"
+  },
+  {
+    "slug": "intigriti-researcher-alpernae",
+    "name": "Intigriti researcher MCP server (alpernae)",
+    "software": "Intigriti",
+    "vendor": "Intigriti",
+    "category": "Security (bug bounty)",
+    "kind": "community",
+    "maintainer": "alpernae",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/alpernae/intigriti-mcp",
+    "docs": "https://github.com/alpernae/intigriti-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Intigriti is a bug bounty platform from Antwerp; this server is for the security researchers who hunt on it, not for the companies.",
+    "summary": "A researcher's agent can list programs and their scope, list and read own submissions and stats, create a submission and add comments, through the Intigriti Researcher API with INTIGRITI_API_TOKEN.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/alpernae/intigriti-mcp",
+    "unverified": [
+      "Install is a git clone and npm install.",
+      "Last push 19 March 2026."
+    ],
+    "tool_count": 8,
+    "status": "community",
+    "path": "directory/intigriti-researcher-alpernae.json"
+  },
+  {
+    "slug": "intigriti",
+    "name": "Intigriti MCP server",
+    "software": "Intigriti",
+    "vendor": "Intigriti",
+    "category": "Security (bug bounty)",
+    "kind": "official",
+    "maintainer": "Intigriti",
+    "endpoint": "https://api.intigriti.com/external/company/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://intigriti.readme.io/reference/mcp-introduction",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Intigriti is a bug bounty and vulnerability disclosure platform from Antwerp, used by companies to run security research programs.",
+    "summary": "An agent can list programs and submissions, filter by severity, post internal comments and update submissions, using the company External API scopes core_platform:read and core_platform:write.",
+    "verified_on": "2026-12-24",
+    "source": "https://intigriti.readme.io/reference/mcp-configuration",
+    "unverified": [
+      "Auth is OAuth authorization code with PKCE using an integration's client ID and secret created by an admin; it is not self-registering.",
+      "Reward System scopes are not available over MCP.",
+      "The transport is not named; the client setup page adds it as an HTTP server.",
+      "No tool count is published."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/intigriti.json"
+  },
+  {
+    "slug": "irail-cli-olli757",
+    "name": "iRail CLI and MCP server (olli757)",
+    "software": "iRail (NMBS/SNCB train data)",
+    "vendor": "iRail vzw (API); server by community",
+    "category": "Public transport",
+    "kind": "community",
+    "maintainer": "olli757",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "go install github.com/olli757/irail-cli/cmd/irail-mcp@latest",
+    "repo": "https://github.com/olli757/irail-cli",
+    "docs": "https://github.com/olli757/irail-cli",
+    "auth": "none",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "NMBS/SNCB is the national railway; this tool adds punctuality history and transfer risk on top of the keyless iRail API.",
+    "summary": "An agent can read live boards, plan journeys, filter disruptions to one route, check whether transfers still hold given today's delays, read station accessibility facilities and query locally recorded delay history.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/olli757/irail-cli",
+    "unverified": [
+      "The README says every user-facing command is an MCP tool but does not give a count.",
+      "Last push was 29 July 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/irail-cli-olli757.json"
+  },
+  {
+    "slug": "irail-hansf",
+    "name": "iRail MCP server (HansF)",
+    "software": "iRail (NMBS/SNCB train data)",
+    "vendor": "iRail vzw (API); server by community",
+    "category": "Public transport",
+    "kind": "community",
+    "maintainer": "HansF",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "uvx irail-mcp",
+    "repo": "https://github.com/HansF/irail-mcp",
+    "docs": "https://github.com/HansF/irail-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "NMBS/SNCB is the national railway, and iRail is the free, keyless API most Belgian rail tools are built on.",
+    "summary": "An agent can search stations, read live departure and arrival boards, plan connections with transfers, follow one train's stops and delays, and list network disturbances.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/HansF/irail-mcp",
+    "unverified": [
+      "The README says the project was vibe coded and is not affiliated with iRail vzw."
+    ],
+    "tool_count": 5,
+    "status": "community",
+    "path": "directory/irail-hansf.json"
+  },
+  {
+    "slug": "irm-kmi-mcp",
+    "name": "irm-kmi-mcp (Belgian weather)",
+    "software": "IRM/KMI (Royal Meteorological Institute of Belgium)",
+    "vendor": "Community",
+    "category": "Weather",
+    "kind": "community",
+    "maintainer": "kthys",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "uvx irm-kmi-mcp",
+    "repo": "https://github.com/kthys/irm-kmi-mcp",
+    "docs": "https://github.com/kthys/irm-kmi-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "The IRM/KMI is Belgium's official weather service and its warnings matter for logistics, construction and events.",
+    "summary": "An agent can read current conditions, daily and hourly forecasts with the official IRM text bulletin, a radar rain nowcast, pollen levels and official weather warnings by municipality or coordinates.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/kthys/irm-kmi-mcp",
+    "unverified": [
+      "The README says it calls the undocumented backend of the official IRM mobile app, which can break without notice, and asks for personal low-frequency use only."
+    ],
+    "tool_count": 6,
+    "status": "community",
+    "path": "directory/irm-kmi-mcp.json"
+  },
+  {
+    "slug": "lansweeper-local",
+    "name": "Lansweeper MCP server (experimental, local)",
+    "software": "Lansweeper",
+    "vendor": "Lansweeper",
+    "category": "IT asset management",
+    "kind": "official",
+    "maintainer": "Lansweeper-public",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y @lansweeper-public/mcp-server-lansweeper",
+    "repo": "https://github.com/Lansweeper-public/MCP-server-lansweeper",
+    "docs": "https://github.com/Lansweeper-public/MCP-server-lansweeper",
+    "auth": "api-key",
+    "access": "read",
+    "license": "SSPL-1.0",
+    "belgian_relevance": "Lansweeper was founded in Belgium in 2004 and IT teams use it to inventory hardware, software and vulnerabilities across their network.",
+    "summary": "An older experimental local server that lets an agent list authorized sites, list asset resources and get asset details with a Lansweeper personal access token.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Lansweeper-public/MCP-server-lansweeper",
+    "unverified": [
+      "Looks abandoned: last push 18 September 2025 and last npm publish 30 May 2025 (version 0.0.6); the hosted server at mcp.lansweeper.com replaces it.",
+      "npm lists the license as SSPL-1.0; GitHub shows no recognised license.",
+      "Read-only is inferred from its three tool names."
+    ],
+    "tool_count": 3,
+    "status": "official",
+    "path": "directory/lansweeper-local.json"
+  },
+  {
+    "slug": "lansweeper",
+    "name": "Lansweeper MCP server",
+    "software": "Lansweeper",
+    "vendor": "Lansweeper",
+    "category": "IT asset management",
+    "kind": "official",
+    "maintainer": "Lansweeper",
+    "endpoint": "https://mcp.lansweeper.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://docs.lansweeper.com/docs/connect-lansweeper-mcp-server",
+    "auth": "oauth-dcr",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "Lansweeper was founded in Belgium in 2004 and IT teams use it to inventory hardware, software and vulnerabilities across their network.",
+    "summary": "An agent can query assets, software, vulnerabilities, users and services across the Lansweeper sites the signed-in user can access; there are no write operations, scan triggers or configuration changes.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.lansweeper.com/docs/connect-lansweeper-mcp-server.md",
+    "unverified": [
+      "Available on Pro and Enterprise plans only.",
+      "The docs say to add an entry per region but list only one endpoint URL.",
+      "No tool count is published.",
+      "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/lansweeper.json"
+  },
+  {
+    "slug": "lawgiskill",
+    "name": "LawgiSkill MCP connector",
+    "software": "LawgiSkill (Belgian, French, Luxembourg and EU legal sources and company registers)",
+    "vendor": "Online Solution Attorney SRL",
+    "category": "Legal (case law)",
+    "kind": "official",
+    "maintainer": "Online Solution Attorney SRL (LawgiSkill)",
+    "endpoint": "https://connect.lawgi.tech/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/MaitreJV/lawgiskill-antigravity-plugin",
+    "docs": "https://lawgi.tech/en/connector/",
+    "auth": "oauth-dcr",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "It is built in Brussels and covers the sources Belgian lawyers use daily: Moniteur belge and Justel, Juportal, the Constitutional Court, Fisconet Plus, KBO/BCE and NBB annual accounts.",
+    "summary": "An agent can search Belgian legislation, case law, tax doctrine, DPA decisions and collective labour agreements, look up companies in KBO and their annual accounts, and run Belgian interest, severance and personal-injury calculators, each answer with a link to the official publication.",
+    "verified_on": "2026-12-24",
+    "source": "https://lawgi.tech/en/connector/",
+    "unverified": [
+      "The tool count is not stated on the connector page.",
+      "The linked GitHub repository holds only the Antigravity plugin files (Apache-2.0), not the server code; the server is closed source.",
+      "Free accounts get 100 points a month; paid plan prices were not read.",
+      "The OAuth server advertises both dynamic client registration and client ID metadata documents; recorded as oauth-dcr."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/lawgiskill.json"
+  },
+  {
+    "slug": "librejustice",
+    "name": "LibreJustice MCP server",
+    "software": "LibreJustice (case law and legal texts of France, Belgium, Switzerland, Luxembourg and others)",
+    "vendor": "LibreJustice",
+    "category": "Legal (case law)",
+    "kind": "official",
+    "maintainer": "librejustice",
+    "endpoint": "https://librejustice.fr/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/librejustice/librejustice",
+    "docs": "https://github.com/librejustice/librejustice",
+    "auth": "oauth-dcr",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "It is a free search engine that includes Belgian law next to French and EU law, which matters for French-speaking Belgian legal work.",
+    "summary": "An agent can search and fetch court decisions, legal norms and articles as they stood on a date, official journal notices and legal entities across the covered jurisdictions.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/librejustice/librejustice",
+    "unverified": [
+      "The README names Belgian law among the legal texts but does not say which Belgian courts' decisions are included.",
+      "The README says LibreJustice is listed in the claude.ai connector directory; that listing was not opened."
+    ],
+    "tool_count": 8,
+    "status": "official",
+    "path": "directory/librejustice.json"
+  },
+  {
+    "slug": "lightspeed-busybee",
+    "name": "Lightspeed MCP server (BusyBee3333)",
+    "software": "Lightspeed Retail (R-Series) and Restaurant (K-Series)",
+    "vendor": "Lightspeed",
+    "category": "Restaurant POS",
+    "kind": "community",
+    "maintainer": "BusyBee3333",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/BusyBee3333/lightspeed-mcp-2026-complete",
+    "docs": "https://github.com/BusyBee3333/lightspeed-mcp-2026-complete",
+    "auth": "other",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Lightspeed Restaurant (K-Series) is a POS widely used by Belgian restaurants and bars, and Lightspeed Retail by Belgian shops.",
+    "summary": "An agent can manage Lightspeed products, inventory, sales, purchase orders, customers, vendors, employees and reports through 77 tools, with an API type switch between retail and restaurant.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/BusyBee3333/lightspeed-mcp-2026-complete",
+    "unverified": [
+      "The npm package named in the README (@busybee3333/lightspeed-mcp-server) was not found on npm; install from source.",
+      "No license file; last push 13 February 2026.",
+      "Use of Lightspeed in Belgium was not confirmed on a page fetched today."
+    ],
+    "tool_count": 77,
+    "status": "community",
+    "path": "directory/lightspeed-busybee.json"
+  },
+  {
+    "slug": "luzmo",
+    "name": "Luzmo MCP server",
+    "software": "Luzmo (formerly Cumul.io)",
+    "vendor": "Luzmo NV",
+    "category": "Embedded analytics",
+    "kind": "official",
+    "maintainer": "Luzmo",
+    "endpoint": "https://api.luzmo.com/0.1.0/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://developer.cumul.io/guide/mcp--introduction",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Luzmo NV, formerly Cumul.io, is a Belgian embedded analytics company that SaaS products use to put dashboards inside their apps.",
+    "summary": "An agent can work with Luzmo datasets, dashboards and charts through 44 tools (16 read, 11 write, 17 destructive), limited with a permissions parameter of read-only, non-destructive or full.",
+    "verified_on": "2026-12-24",
+    "source": "https://developer.cumul.io/guide/mcp--introduction",
+    "unverified": [
+      "Auth is an API key-token pair or Embed key-token pair in headers; without credentials the server starts an OAuth login instead.",
+      "The US endpoint is https://api.us.luzmo.com/0.1.0/mcp; the docs show an HTTP client config but do not name the transport."
+    ],
+    "tool_count": 44,
+    "status": "official",
+    "path": "directory/luzmo.json"
+  },
+  {
+    "slug": "mcp-belgium",
+    "name": "mcp-belgium",
+    "software": "Belgian public APIs (iRail, STIB, Infrabel, KBO, BeST, Statbel, IRCELINE, KMI, data.gov.be, Brussels and Wallonia portals)",
+    "vendor": "Community (independent of the public bodies)",
+    "category": "Open data",
+    "kind": "community",
+    "maintainer": "lacausecrypto",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "npx -y mcp-belgium",
+    "repo": "https://github.com/lacausecrypto/mcp-belgium",
+    "docs": "https://github.com/lacausecrypto/mcp-belgium",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "It bundles the federal, regional and transport open data Belgian companies and citizens use most (trains, Brussels transit, company register, addresses, statistics, air quality and weather) behind one install.",
+    "summary": "An agent can plan trips across SNCB, STIB, De Lijn and TEC, read live train and STIB boards, look up companies by name or NACE code, resolve BeST addresses, pull Statbel figures, IRCELINE air quality, KMI observations and search the data.gov.be, Brussels and Wallonia catalogues.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/lacausecrypto/mcp-belgium",
+    "unverified": [
+      "Most domains are keyless, but the kbo_* tools need a free CBEAPI_KEY from the third-party reseller cbeapi.be and the stib_* tools need a free STIB_API_KEY; auth is recorded as none for the keyless domains.",
+      "The tool count of 64 comes from the repository description; it was not counted from code.",
+      "The flanders_* domain is marked deprecated in the README and returns a limitation error.",
+      "Streamable HTTP is self-run only (MCP_TRANSPORT=http); there is no hosted endpoint."
+    ],
+    "tool_count": 64,
+    "status": "community",
+    "path": "directory/mcp-belgium.json"
+  },
+  {
+    "slug": "mcp-eu-sparql",
+    "name": "mcp-eu-sparql (MateMatic)",
+    "software": "EU Publications Office SPARQL endpoint (EUR-Lex, CJEU) and GDPRhub",
+    "vendor": "Publications Office of the EU (data); server by MateMatic",
+    "category": "Legislation",
+    "kind": "community",
+    "maintainer": "matematicsolutions",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y @matematicsolutions/mcp-eu-sparql",
+    "repo": "https://github.com/matematicsolutions/mcp-eu-sparql",
+    "docs": "https://github.com/matematicsolutions/mcp-eu-sparql",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "It adds national data-protection authority decisions (including the Belgian DPA, via GDPRhub) to EU law and CJEU case law.",
+    "summary": "An agent can fetch EU acts or judgments by CELEX or ECLI, list acts in a date range, search CJEU judgments, orders and opinions, and search GDPRhub decisions and commentary.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/matematicsolutions/mcp-eu-sparql",
+    "unverified": [
+      "GDPRhub content is CC BY-NC-SA 4.0, which limits commercial reuse.",
+      "Whether GDPRhub covers Belgian DPA decisions was not checked on GDPRhub itself."
+    ],
+    "tool_count": 5,
+    "status": "community",
+    "path": "directory/mcp-eu-sparql.json"
+  },
+  {
+    "slug": "mcp-nbb",
+    "name": "mcp-nbb (National Bank of Belgium statistics)",
+    "software": "NBB.Stat SDMX statistical API",
+    "vendor": "National Bank of Belgium (data); server by community",
+    "category": "Statistics",
+    "kind": "community",
+    "maintainer": "lacausecrypto",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "uvx mcp-nbb",
+    "repo": "https://github.com/lacausecrypto/mcp-nbb",
+    "docs": "https://github.com/lacausecrypto/mcp-nbb",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "The National Bank of Belgium publishes the official Belgian macro and financial statistics (rates, inflation, GDP, OLO yields, confidence indicators) that finance teams and analysts quote.",
+    "summary": "An agent can search the 223 NBB dataflows, describe their dimensions, query series with filters, fetch headline series for 18 common topics such as exchange rates, mortgage rates and inflation, and compare series over time.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/lacausecrypto/mcp-nbb",
+    "unverified": [
+      "This server covers NBB statistics, not the Central Balance Sheet Office annual accounts, which the VANDAM nbb-cbso package covers."
+    ],
+    "tool_count": 6,
+    "status": "community",
+    "path": "directory/mcp-nbb.json"
+  },
+  {
+    "slug": "mollie-hreinberger",
+    "name": "mollie-mcp (proof of concept)",
+    "software": "Mollie",
+    "vendor": "Mollie B.V.",
+    "category": "Payments",
+    "kind": "community",
+    "maintainer": "hreinberger",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/hreinberger/mollie-mcp",
+    "docs": "https://github.com/hreinberger/mollie-mcp",
+    "auth": "api-key",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Mollie is a payment provider widely used by Belgian webshops and SaaS companies for Bancontact, cards and SEPA payments.",
+    "summary": "A proof-of-concept TypeScript server that lets an agent read Mollie payments with an API key over stdio, or over HTTP with Mollie OAuth.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/hreinberger/mollie-mcp",
+    "unverified": [
+      "The README points to Mollie's official MCP server.",
+      "Read-only access and tool count were not confirmed.",
+      "Last push 18 December 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/mollie-hreinberger.json"
+  },
+  {
+    "slug": "mollie",
+    "name": "Mollie MCP server",
+    "software": "Mollie",
+    "vendor": "Mollie B.V.",
+    "category": "Payments",
+    "kind": "official",
+    "maintainer": "Mollie",
+    "endpoint": "https://mcp.mollie.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": "npx mcp-remote https://mcp.mollie.com/mcp",
+    "repo": null,
+    "docs": "https://docs.mollie.com/docs/mollie-mcp-server",
+    "auth": "oauth-cimd",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Mollie is a payment provider widely used by Belgian webshops and SaaS companies for Bancontact, cards and SEPA payments.",
+    "summary": "An agent can look up and report on payments, payment links, customers, subscriptions, mandates, balances, settlements and invoices, and create payments, payment links, customers, subscriptions and sales invoices; refunds are not supported.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.mollie.com/docs/mollie-mcp-server",
+    "unverified": [
+      "The docs page does not state a tool count or the transport name.",
+      "The OAuth metadata at my.mollie.com also lists a registration endpoint, so DCR may work besides CIMD; the docs only mention CIMD.",
+      "The install line is the mcp-remote proxy for stdio-only clients, not a local server."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/mollie.json"
+  },
+  {
+    "slug": "nmbs-mcp-gillesvdspiegel",
+    "name": "NMBS MCP (GillesVdSpiegel)",
+    "software": "iRail (NMBS/SNCB train data)",
+    "vendor": "iRail vzw (API); server by community",
+    "category": "Public transport",
+    "kind": "community",
+    "maintainer": "GillesVdSpiegel",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/GillesVdSpiegel/nmbs-mcp",
+    "docs": "https://github.com/GillesVdSpiegel/nmbs-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "NMBS/SNCB is the national railway, and this server resolves station names in Dutch, French, English and German.",
+    "summary": "An agent can find stations, plan journeys with live delays, read station boards, track one train, list disruptions and read a train's carriage composition including bike and reduced-mobility spaces.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/GillesVdSpiegel/nmbs-mcp",
+    "unverified": [
+      "The repository has no licence file, so reuse rights are unclear.",
+      "No package is published; it runs from a clone with npm install."
+    ],
+    "tool_count": 6,
+    "status": "community",
+    "path": "directory/nmbs-mcp-gillesvdspiegel.json"
+  },
+  {
+    "slug": "odoo-alanogic",
+    "name": "odoo-mcp-19 (AlanOgic)",
+    "software": "Odoo",
+    "vendor": "Odoo S.A.",
+    "category": "ERP",
+    "kind": "community",
+    "maintainer": "AlanOgic",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "pip install git+https://github.com/AlanOgic/odoo-mcp-19.git",
+    "repo": "https://github.com/AlanOgic/odoo-mcp-19",
+    "docs": "https://github.com/AlanOgic/odoo-mcp-19",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+    "summary": "An agent can call any Odoo 19+ method over the JSON-2 API through execute_method and batch_execute, with 38 resources and 12 prompts, and risky writes need a single-use confirmation token.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/AlanOgic/odoo-mcp-19",
+    "unverified": [
+      "MCP_SAFETY_MODE=locked turns writes off and MCP_READ_ONLY blocks every non-read method.",
+      "Over HTTP it needs a static MCP_API_KEY bearer token or a per-user key database."
+    ],
+    "tool_count": 3,
+    "status": "community",
+    "path": "directory/odoo-alanogic.json"
+  },
+  {
+    "slug": "odoo-erpipe",
+    "name": "Odoo MCP (erpipe-org/mcp-odoo)",
+    "software": "Odoo",
+    "vendor": "Odoo S.A.",
+    "category": "ERP",
+    "kind": "community",
+    "maintainer": "erpipe-org",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "uvx odoo-mcp --setup",
+    "repo": "https://github.com/erpipe-org/mcp-odoo",
+    "docs": "https://github.com/erpipe-org/mcp-odoo",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+    "summary": "An agent can read and, with gated writes, change data in Odoo 16+ Community or Enterprise databases with the user's existing credentials, through 41 tools and 11 prompts, without installing an Odoo module.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/erpipe-org/mcp-odoo",
+    "unverified": [
+      "Formerly tuanle96/mcp-odoo.",
+      "A hosted edition from the same maintainer runs at https://mcp.erpipe.com/mcp (43 tools, workspace OAuth); not reviewed.",
+      "Last push 25 August 2026."
+    ],
+    "tool_count": 41,
+    "status": "community",
+    "path": "directory/odoo-erpipe.json"
+  },
+  {
+    "slug": "odoo-ivnvxd",
+    "name": "mcp-server-odoo (ivnvxd)",
+    "software": "Odoo",
+    "vendor": "Odoo S.A.",
+    "category": "ERP",
+    "kind": "community",
+    "maintainer": "ivnvxd",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "uvx mcp-server-odoo",
+    "repo": "https://github.com/ivnvxd/mcp-server-odoo",
+    "docs": "https://github.com/ivnvxd/mcp-server-odoo",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MPL-2.0",
+    "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+    "summary": "An agent can search, read, count and aggregate any Odoo model, inspect fields, and create, update or delete records, upload attachments and post in the chatter, with an Odoo API key or user and password.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/ivnvxd/mcp-server-odoo",
+    "unverified": [
+      "17 tools are documented; call_model_method only registers when two environment flags are set.",
+      "The HTTP transport has no client authentication of its own; the README advises a reverse proxy."
+    ],
+    "tool_count": 17,
+    "status": "community",
+    "path": "directory/odoo-ivnvxd.json"
+  },
+  {
+    "slug": "odoo-pantalytics",
+    "name": "odoo-mcp-pro (Pantalytics)",
+    "software": "Odoo",
+    "vendor": "Odoo S.A.",
+    "category": "ERP",
+    "kind": "community",
+    "maintainer": "pantalytics",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "pip install \"mcp-server-odoo @ git+https://github.com/pantalytics/odoo-mcp-pro.git\"",
+    "repo": "https://github.com/pantalytics/odoo-mcp-pro",
+    "docs": "https://github.com/pantalytics/odoo-mcp-pro",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "Elastic-2.0 AND MPL-2.0",
+    "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+    "summary": "An agent can search, read, aggregate, export, create, update, delete and import records in Odoo 14 to 20, patch HTML fields, move files in and out and print reports as PDF, with an Odoo API key.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/pantalytics/odoo-mcp-pro",
+    "unverified": [
+      "Dual-licensed: files from ivnvxd/mcp-server-odoo stay MPL-2.0, the rest is Elastic License 2.0.",
+      "Self-hosting is single-tenant; OAuth and multi-user live in Pantalytics' paid hosted version, not reviewed.",
+      "The README lists about 20 tool names without a total."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/odoo-pantalytics.json"
+  },
+  {
+    "slug": "odoo",
+    "name": "Odoo MCP server",
+    "software": "Odoo",
+    "vendor": "Odoo S.A.",
+    "category": "ERP",
+    "kind": "official",
+    "maintainer": "Odoo",
+    "endpoint": "https://<database>.odoo.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://www.odoo.com/documentation/master/applications/productivity/ai/mcp_server.html",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+    "summary": "An agent can get models and fields, search and group records and retrieve initial context in an Odoo database, plus any server action an admin marks 'Available in MCP', which can also write (for example create contacts).",
+    "verified_on": "2026-12-24",
+    "source": "https://www.odoo.com/documentation/master/applications/productivity/ai/mcp_server.html",
+    "unverified": [
+      "OAuth is for internal users only and clients must be approved (CIMD metadata URL) unless an admin enables DCR; portal users use an MCP-scoped API key through npx mcp-remote.",
+      "The docs do not state a minimum Odoo version or edition.",
+      "Odoo's head office location was not confirmed on a page fetched today.",
+      "The 'Readonly Tool' checkbox does not block writes; it only tells the client a tool is safe to run without approval."
+    ],
+    "tool_count": 5,
+    "status": "official",
+    "path": "directory/odoo.json"
+  },
+  {
+    "slug": "officient-bitterpanda63",
+    "name": "Officient MCP server (bitterpanda63)",
+    "software": "Officient (Exact Officient)",
+    "vendor": "Exact",
+    "category": "HR",
+    "kind": "community",
+    "maintainer": "bitterpanda63",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/bitterpanda63/officient-mcp-server",
+    "docs": "https://github.com/bitterpanda63/officient-mcp-server",
+    "auth": "other",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Officient (Exact Officient) is a Belgian HR tool for employee files, time off, wages and company cars, used by many Belgian SMEs.",
+    "summary": "An employee's agent can list people, see their own and coworkers' days off and vacation budgets, and fetch their salary slips, using the self-service bearer token copied from a logged-in browser session.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/bitterpanda63/officient-mcp-server",
+    "unverified": [
+      "The token comes from the Authselfservice header of a browser session, not an official API credential.",
+      "Install is a git clone and npm build."
+    ],
+    "tool_count": 9,
+    "status": "community",
+    "path": "directory/officient-bitterpanda63.json"
+  },
+  {
+    "slug": "officient-dhrpieterjan",
+    "name": "officient-mcp (dhrpieterjan)",
+    "software": "Officient (Exact Officient)",
+    "vendor": "Exact",
+    "category": "HR",
+    "kind": "community",
+    "maintainer": "dhrpieterjan",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/dhrpieterjan/officient-mcp",
+    "docs": "https://github.com/dhrpieterjan/officient-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Officient (Exact Officient) is a Belgian HR tool for employee files, time off, wages and company cars, used by many Belgian SMEs.",
+    "summary": "An agent can read people, calendars, contracts, expenses, documents, fleet and webhooks and book time off, through 21 typed tools, 2 spec discovery tools and one generic request tool that can call any of the 99 documented endpoints.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/dhrpieterjan/officient-mcp",
+    "unverified": [
+      "Install is a git clone and npm build; there is no npx package.",
+      "Auth is a long-lived admin access token (OFFICIENT_ACCESS_TOKEN); scopes are set on the client app.",
+      "Last push 27 July 2026."
+    ],
+    "tool_count": 24,
+    "status": "community",
+    "path": "directory/officient-dhrpieterjan.json"
+  },
+  {
+    "slug": "openregistry",
+    "name": "OpenRegistry MCP server",
+    "software": "OpenRegistry (live company registry data from 80+ countries, including Belgium KBO)",
+    "vendor": "Sophymarine",
+    "category": "Company register",
+    "kind": "official",
+    "maintainer": "sophymarine",
+    "endpoint": "https://openregistry.sophymarine.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/sophymarine/openregistry",
+    "docs": "https://github.com/sophymarine/openregistry",
+    "auth": "oauth-dcr",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "It lets an agent follow a Belgian company's ownership chain across borders, with Belgium KBO among the covered registries.",
+    "summary": "An agent can search companies and read profiles, officers, shareholders, charges, filings and financial-statement documents from official registries, including the Belgian KBO.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/sophymarine/openregistry",
+    "unverified": [
+      "The repository holds plugin files and skills, not the server code.",
+      "Which Belgian fields (officers, shareholders, filings) are available was not checked.",
+      "Free tier exists; paid keys raise quota."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/openregistry.json"
+  },
+  {
+    "slug": "peliqan-local",
+    "name": "Peliqan local MCP server",
+    "software": "Peliqan",
+    "vendor": "Peliqan",
+    "category": "Unified API",
+    "kind": "official",
+    "maintainer": "Peliqan-io",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "pip install mcp-server-peliqan",
+    "repo": "https://github.com/Peliqan-io/mcp-server-peliqan",
+    "docs": "https://github.com/Peliqan-io/mcp-server-peliqan",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Peliqan connects Belgian accounting and CRM tools such as Yuki, Exact Online and Teamleader to a data warehouse that this server exposes.",
+    "summary": "A local Python server that forwards an agent's tool calls to an API handler script in the user's Peliqan account, so the tools are whatever that script defines.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Peliqan-io/mcp-server-peliqan",
+    "unverified": [
+      "Tool set and read or write access depend on the user's own API handler script.",
+      "No license shown; 7 commits, last push 19 May 2026.",
+      "stdio is inferred from the Claude Desktop config."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/peliqan-local.json"
+  },
+  {
+    "slug": "peliqan",
+    "name": "Peliqan MCP",
+    "software": "Peliqan (connectors incl. Yuki, Exact Online, Silverfin, Billit, Teamleader)",
+    "vendor": "Peliqan",
+    "category": "Unified API",
+    "kind": "official",
+    "maintainer": "Peliqan",
+    "endpoint": "https://mcp.peliqan.io/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://peliqan.io/model-context-protocol/yuki-mcp/",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Peliqan is a Belgian data platform whose MCP covers Belgian accounting tools without their own server, such as Yuki, Silverfin and Exact Online.",
+    "summary": "An agent can query a user's connected apps, for example Yuki invoices, GL balances and VAT codes from a synced warehouse copy, and create sales invoices or contacts where the connector allows writeback.",
+    "verified_on": "2026-12-24",
+    "source": "https://peliqan.io/model-context-protocol/yuki-mcp/",
+    "unverified": [
+      "Paid: from 15 euro per connection per month, 7-day trial.",
+      "The transport name is not stated; DCR comes from the server's OAuth metadata.",
+      "Another Peliqan page says Claude calls each app's live API with no synced copy, which conflicts with the Yuki page.",
+      "Silverfin is read-only; Octopus, WinBooks, ClearFacts, Ponto and Twikey are not named.",
+      "That Peliqan is Belgian was not confirmed on a page fetched today."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/peliqan.json"
+  },
+  {
+    "slug": "peppol-einvoicing-be",
+    "name": "mcp-einvoicing-be",
+    "software": "Peppol (Belgian e-invoicing, UBL 2.1, PINT-BE, Mercurius)",
+    "vendor": "OpenPeppol / Belgian federal government",
+    "category": "E-invoicing",
+    "kind": "community",
+    "maintainer": "cmendezs",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "pip install mcp-einvoicing-be",
+    "repo": "https://github.com/cmendezs/mcp-einvoicing-be",
+    "docs": "https://github.com/cmendezs/mcp-einvoicing-be",
+    "auth": "none",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices.",
+    "summary": "An agent can validate, generate and transform Belgian UBL 2.1 e-invoices (Peppol BIS 3.0, PINT-BE, Mercurius) locally and look up KBO enterprises and Peppol participants, without tying to one access point.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/cmendezs/mcp-einvoicing-be",
+    "unverified": [
+      "A KBO key is optional for enterprise lookups.",
+      "Tool count not confirmed.",
+      "Last push 8 December 2026, 0 stars."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/peppol-einvoicing-be.json"
+  },
+  {
+    "slug": "peppol-phoss",
+    "name": "phoss Peppol MCP server",
+    "software": "Peppol network",
+    "vendor": "OpenPeppol",
+    "category": "E-invoicing",
+    "kind": "community",
+    "maintainer": "Helger-IT",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/Helger-IT/phoss-peppol-mcp",
+    "docs": "https://github.com/Helger-IT/phoss-peppol-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices.",
+    "summary": "A Java server from the author of the phoss Peppol stack that lets an agent do SMP lookups and other Peppol network checks for participants and document types.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Helger-IT/phoss-peppol-mcp",
+    "unverified": [
+      "Run as a Java jar built with Maven (0.1.0-SNAPSHOT); no published package.",
+      "Tool count not confirmed.",
+      "Last push 17 December 2026, 13 stars."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/peppol-phoss.json"
+  },
+  {
+    "slug": "peppol-pipeworx",
+    "name": "Pipeworx Peppol MCP",
+    "software": "Peppol network",
+    "vendor": "OpenPeppol",
+    "category": "E-invoicing",
+    "kind": "community",
+    "maintainer": "pipeworx-io",
+    "endpoint": "https://gateway.pipeworx.io/mcp",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/pipeworx-io/mcp-peppol",
+    "docs": "https://github.com/pipeworx-io/mcp-peppol",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices.",
+    "summary": "An agent can check whether a company is registered on Peppol, list the document types it accepts and get its AS4 endpoint, walked live through the SML and SMP.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/pipeworx-io/mcp-peppol",
+    "unverified": [
+      "The endpoint is Pipeworx's shared gateway for many data sources; auth on the gateway was not checked.",
+      "Tool count from tools.json in the repo."
+    ],
+    "tool_count": 3,
+    "status": "community",
+    "path": "directory/peppol-pipeworx.json"
+  },
+  {
+    "slug": "planday",
+    "name": "Planday MCP server",
+    "software": "Planday",
+    "vendor": "Planday (Xero)",
+    "category": "Staff planning and time registration",
+    "kind": "official",
+    "maintainer": "Planday",
+    "endpoint": "https://public-mcp-server.prod-westeurope.planday.cloud/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://help.planday.com/en/articles/776982-connect-planday-to-claude",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Planday is a staff scheduling tool for shift-based businesses such as hospitality and retail, one of the planning tools Belgian employers use next to their social secretariat.",
+    "summary": "An agent can list employees, departments, shifts, absence accounts and policies and working-time rules, and create draft shifts, assign shifts, approve shift swaps and publish drafts, limited to what the signed-in Planday user may see.",
+    "verified_on": "2026-12-24",
+    "source": "https://claude.com/connectors/planday",
+    "unverified": [
+      "The Claude directory labels it early access; Planday's help page does not mention early access.",
+      "Use by Belgian companies is not stated on Planday's pages.",
+      "Transport is not stated; streamable HTTP is assumed from the remote URL."
+    ],
+    "tool_count": 12,
+    "status": "official",
+    "path": "directory/planday.json"
+  },
+  {
+    "slug": "prezly",
+    "name": "Prezly MCP server",
+    "software": "Prezly",
+    "vendor": "Prezly",
+    "category": "PR and newsroom",
+    "kind": "official",
+    "maintainer": "Prezly",
+    "endpoint": "https://mcp.prezly.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://www.prezly.com/developers/mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Prezly is PR and newsroom software whose co-founders are listed as from Belgium, used by communication teams to run press releases, media contacts and online newsrooms.",
+    "summary": "An agent can search and read stories, campaigns, pitches, coverage, contacts and newsrooms, and with write scopes draft, publish and send stories, campaigns and pitches or change newsroom settings, using a personal API token with scopes.",
+    "verified_on": "2026-12-24",
+    "source": "https://www.prezly.com/developers/mcp/tools",
+    "unverified": [
+      "The tools page lists 101 tools, of which 30 are advertised but not usable with a personal token (71 usable).",
+      "The company's registered seat in Belgium was not confirmed on a page fetched today."
+    ],
+    "tool_count": 101,
+    "status": "official",
+    "path": "directory/prezly.json"
+  },
+  {
+    "slug": "proclogic",
+    "name": "ProcLogic MCP server",
+    "software": "ProcLogic (Belgian public tenders and awards)",
+    "vendor": "KoseLogic",
+    "category": "Public procurement",
+    "kind": "official",
+    "maintainer": "eludum (KoseLogic)",
+    "endpoint": "https://api.proclogic.be/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/eludum/proclogic_api",
+    "docs": "https://www.proclogic.be/agents",
+    "auth": "oauth",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "It covers Belgian public tenders and awards, which it collects from the BOSA e-Procurement API, for companies that bid on Belgian public contracts.",
+    "summary": "An agent can search Belgian tender publications and awards, get award market statistics, find similar awards, read an organisation's procurement profile and list publications with upcoming deadlines.",
+    "verified_on": "2026-12-24",
+    "source": "https://www.proclogic.be/agents",
+    "unverified": [
+      "The agents page does not name BOSA as the source; the repository README says the worker polls the BOSA e-Procurement API.",
+      "API keys (plk_...) are an alternative to OAuth.",
+      "Free tier: 250 MCP tool calls a month, then pay per use; self-hosting is free under MIT but needs BOSA API credentials."
+    ],
+    "tool_count": 6,
+    "status": "official",
+    "path": "directory/proclogic.json"
+  },
+  {
+    "slug": "qonto-local",
+    "name": "Qonto MCP server (local, legacy)",
+    "software": "Qonto",
+    "vendor": "Qonto",
+    "category": "Banking",
+    "kind": "official",
+    "maintainer": "qonto",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/qonto/qonto-mcp-server",
+    "docs": "https://github.com/qonto/qonto-mcp-server",
+    "auth": "api-key",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Qonto is a business account for SMEs and freelancers that operates in Belgium among other EU countries.",
+    "summary": "A local Python server, run with uv or Docker and a Qonto organization ID and API key, that lets an agent read Qonto account data.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/qonto/qonto-mcp-server",
+    "unverified": [
+      "The README says the hosted server at mcp.qonto.com should be preferred and this local one is no longer actively maintained; last push 22 June 2026.",
+      "Read-only access is inferred from the README and was not checked in the code.",
+      "No install command is given beyond cloning or the Docker image."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/qonto-local.json"
+  },
+  {
+    "slug": "qonto-qontoctl",
+    "name": "QontoCtl",
+    "software": "Qonto",
+    "vendor": "Qonto",
+    "category": "Banking",
+    "kind": "community",
+    "maintainer": "alexey-pelykh",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx qontoctl mcp",
+    "repo": "https://github.com/alexey-pelykh/qontoctl",
+    "docs": "https://qontoctl.org",
+    "auth": "other",
+    "access": "read-write",
+    "license": "AGPL-3.0",
+    "belgian_relevance": "Qonto is a business account for SMEs and freelancers that operates in Belgium among other EU countries.",
+    "summary": "A CLI that doubles as a local MCP server for the Qonto Business API, run with your own credentials.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/alexey-pelykh/qontoctl",
+    "unverified": [
+      "Auth is an API key or OAuth access token; exact tool count and write scope not confirmed.",
+      "Independent, not affiliated with Qonto; last push 24 September 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/qonto-qontoctl.json"
+  },
+  {
+    "slug": "qonto",
+    "name": "Qonto MCP server",
+    "software": "Qonto",
+    "vendor": "Qonto",
+    "category": "Banking",
+    "kind": "official",
+    "maintainer": "Qonto",
+    "endpoint": "https://mcp.qonto.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://docs.qonto.com/mcp/overview",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Qonto is a business account for SMEs and freelancers that operates in Belgium among other EU countries.",
+    "summary": "An agent can read transactions, statements, attachments, invoices, quotes, clients and cards, and do vetted writes such as creating cards, drafting and sending invoices, quotes and credit notes, and creating card or transfer requests; it cannot send SEPA or international transfers.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.qonto.com/mcp/overview",
+    "unverified": [
+      "The docs page does not name the transport or a tool count.",
+      "DCR and PKCE S256 come from the server's OAuth metadata, not the docs page.",
+      "Company registration tools only work for French companies."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/qonto.json"
+  },
+  {
+    "slug": "recycleapp-afvalkalender",
+    "name": "RecycleApp Afvalkalender MCP",
+    "software": "RecycleApp.be (Belgian waste collection calendar)",
+    "vendor": "Fost Plus (app); server by Factnetize",
+    "category": "Reference",
+    "kind": "community",
+    "maintainer": "Factnetize",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/Factnetize/recycleapp-afvalkalender-mcp",
+    "docs": "https://github.com/Factnetize/recycleapp-afvalkalender-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "RecycleApp.be publishes the municipal waste collection calendars used across Belgium.",
+    "summary": "An agent can get the next waste pickup and upcoming collections (PMD, GFT, restafval, paper) for the address in a local config file.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Factnetize/recycleapp-afvalkalender-mcp",
+    "unverified": [
+      "The README says it uses the unofficial public RecycleApp.be web API, which can change without notice."
+    ],
+    "tool_count": 3,
+    "status": "community",
+    "path": "directory/recycleapp-afvalkalender.json"
+  },
+  {
+    "slug": "revolut-fingentic",
+    "name": "Revolut MCP (fingentic)",
+    "software": "Revolut Business",
+    "vendor": "Revolut Ltd",
+    "category": "Banking",
+    "kind": "community",
+    "maintainer": "fingentic",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/fingentic/revolut-mcp",
+    "docs": "https://fingentic.github.io/revolut-mcp/",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+    "summary": "An agent can list accounts and balances, browse transactions, manage counterparties, get exchange rates and move money across 21 tools in eight scopes; defaults to the sandbox.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/fingentic/revolut-mcp",
+    "unverified": [
+      "Revolut Business API uses a client certificate and JWT; auth type simplified to api-key.",
+      "Transport not confirmed.",
+      "Last push 11 November 2026, 41 stars."
+    ],
+    "tool_count": 21,
+    "status": "community",
+    "path": "directory/revolut-fingentic.json"
+  },
+  {
+    "slug": "revolut-firasmosbehi",
+    "name": "revolut-mcp (firasmosbehi)",
+    "software": "Revolut Business",
+    "vendor": "Revolut Ltd",
+    "category": "Banking",
+    "kind": "community",
+    "maintainer": "firasmosbehi",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/firasmosbehi/revolut-mcp",
+    "docs": "https://github.com/firasmosbehi/revolut-mcp",
+    "auth": "api-key",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+    "summary": "A local Go server that lets an agent read balances and transactions and analyse spending; it can optionally create payment drafts that a person sends in the Revolut app, and cannot move money.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/firasmosbehi/revolut-mcp",
+    "unverified": [
+      "Tested only against the Revolut sandbox per the README.",
+      "Tool count not stated.",
+      "Last push 28 November 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/revolut-firasmosbehi.json"
+  },
+  {
+    "slug": "revolut-samaxbytez",
+    "name": "revolut-mcp (samaxbytez)",
+    "software": "Revolut Business",
+    "vendor": "Revolut Ltd",
+    "category": "Banking",
+    "kind": "community",
+    "maintainer": "samaxbytez",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/samaxbytez/revolut-mcp",
+    "docs": "https://github.com/samaxbytez/revolut-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+    "summary": "An agent can use 56 tools for Revolut Business accounts, transactions, counterparties, payments and transfers; 17 sensitive tools appear only with REVOLUT_ENABLE_SENSITIVE_TOOLS.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/samaxbytez/revolut-mcp",
+    "unverified": [
+      "Install via npx per the README config; package name not checked.",
+      "Last push 12 December 2026."
+    ],
+    "tool_count": 56,
+    "status": "community",
+    "path": "directory/revolut-samaxbytez.json"
+  },
+  {
+    "slug": "revolut-trozz",
+    "name": "mcp-revolut-business (Trozz)",
+    "software": "Revolut Business",
+    "vendor": "Revolut Ltd",
+    "category": "Banking",
+    "kind": "community",
+    "maintainer": "Trozz",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/Trozz/mcp-revolut-business",
+    "docs": "https://trozz.github.io/mcp-revolut-business/",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+    "summary": "A self-hosted Rust server with OAuth 2.1 sign-in, TLS, read-only mode and audit log that gives an agent 48 Revolut Business tools; the three that move money at once need extra opt-in.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Trozz/mcp-revolut-business",
+    "unverified": [
+      "Runs as a Docker container; last push 9 November 2026."
+    ],
+    "tool_count": 48,
+    "status": "community",
+    "path": "directory/revolut-trozz.json"
+  },
+  {
+    "slug": "robaws",
+    "name": "Robaws MCP server",
+    "software": "Robaws",
+    "vendor": "Robaws",
+    "category": "Contractor ERP",
+    "kind": "official",
+    "maintainer": "Robaws",
+    "endpoint": "https://mcp.robaws.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://support.robaws.com/nl/article/mcp-robaws-koppelen-aan-je-eigen-ai-assistent-125empw/",
+    "auth": "oauth-cimd",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Robaws is cloud ERP for Belgian contractors and installers: quotes, projects, work orders, planning, stock and invoicing.",
+    "summary": "An agent can query, describe and aggregate customers, quotes, projects, work orders and invoices, and create, update, archive or delete records, run actions and build documents; every write first returns a preview and a confirmToken.",
+    "verified_on": "2026-12-24",
+    "source": "https://mcp.robaws.com",
+    "unverified": [
+      "OAuth sign-in is used in Claude and ChatGPT; Microsoft Copilot Studio connects with an access key sent as HTTP Basic credentials.",
+      "The user's role needs the right 'AI-assistent en MCP gebruiken'.",
+      "The OAuth server (app.robaws.com) advertises client ID metadata documents and no registration endpoint; Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+    ],
+    "tool_count": 22,
+    "status": "official",
+    "path": "directory/robaws.json"
+  },
+  {
+    "slug": "salesflare",
+    "name": "Salesflare MCP server",
+    "software": "Salesflare",
+    "vendor": "Salesflare",
+    "category": "CRM",
+    "kind": "official",
+    "maintainer": "Salesflare",
+    "endpoint": "https://mcp.salesflare.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://claude.com/connectors/salesflare",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Salesflare is a CRM for small B2B sales teams that the December 2026 survey of this repo lists among Belgian vendors with an official MCP server.",
+    "summary": "An agent can list and read accounts, contacts, opportunities, pipelines, tags, tasks, users and the account feed, and create or update accounts, contacts, opportunities and tasks, with the permissions of the signed-in Salesflare user.",
+    "verified_on": "2026-12-24",
+    "source": "https://claude.com/connectors/salesflare",
+    "unverified": [
+      "Salesflare's Belgian origin (Antwerp) was not confirmed on a page fetched today.",
+      "Transport is not stated on the directory page; streamable HTTP is assumed from the remote URL.",
+      "No Salesflare help article about the MCP server was found; the docs link is the Anthropic-verified Claude directory listing.",
+      "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+    ],
+    "tool_count": 16,
+    "status": "official",
+    "path": "directory/salesflare.json"
+  },
+  {
+    "slug": "sbc-belgian-company-data",
+    "name": "SBC International Belgian company data MCP",
+    "software": "SBC International Belgian company lookup (KBO Open Data and Peppol Directory)",
+    "vendor": "SBC International",
+    "category": "Company register",
+    "kind": "official",
+    "maintainer": "SBC International",
+    "endpoint": "https://mcp.sbc-international.eu/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://www.sbc-international.eu/en/mcp-server.html",
+    "auth": "none",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "It is a free, keyless way to check a Belgian legal entity in KBO and whether it is reachable on Peppol.",
+    "summary": "An agent can look up a Belgian legal entity by enterprise number, search active entities by name and postcode, validate enterprise or VAT number check digits and check Peppol participation.",
+    "verified_on": "2026-12-24",
+    "source": "https://www.sbc-international.eu/en/mcp-server.html",
+    "unverified": [
+      "SBC International is a Belgian company running an independent service over the FPS Economy KBO Open Data file; it is not the FPS Economy.",
+      "Licence and source code are not published.",
+      "Limits per the page: 30 calls a minute and 1,000 a day per IP."
+    ],
+    "tool_count": 4,
+    "status": "official",
+    "path": "directory/sbc-belgian-company-data.json"
+  },
+  {
+    "slug": "sendcloud",
+    "name": "Sendcloud MCP server",
+    "software": "Sendcloud",
+    "vendor": "Sendcloud",
+    "category": "Shipping",
+    "kind": "official",
+    "maintainer": "Sendcloud",
+    "endpoint": "https://mcp.sendcloud.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://sendcloud.dev/docs/getting-started/mcp-server",
+    "auth": "oauth-cimd",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Sendcloud is the shipping layer between many Belgian webshops and carriers such as bpost, PostNL and DPD.",
+    "summary": "An agent can call every Sendcloud Public API v3 operation, grouped in 24 toolsets (orders, shipments, returns and more) that can be narrowed with ?toolsets=; read tools auto-confirm and create, cancel or delete tools prompt first.",
+    "verified_on": "2026-12-24",
+    "source": "https://sendcloud.dev/docs/getting-started/mcp-server.md",
+    "unverified": [
+      "The docs give 24 toolsets but no tool count.",
+      "The client must support OAuth Client ID Metadata Documents; Cursor is named as unsupported."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/sendcloud.json"
+  },
+  {
+    "slug": "showpad",
+    "name": "Showpad MCP server",
+    "software": "Showpad",
+    "vendor": "Showpad",
+    "category": "Sales enablement",
+    "kind": "official",
+    "maintainer": "Showpad",
+    "endpoint": "https://mcp.showpad.com/mcp/v1",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://developer.showpad.com/docs/integrations/platform-independent/mcp",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Showpad was founded in Ghent in 2011 and still has an office there, and Belgian sales teams use it to manage and share sales content.",
+    "summary": "An agent can search and fetch Showpad content, filter with ShowQL, ask questions over the library, read shared spaces and their engagement, and create tracked share links (the only write), with each user's own Showpad role.",
+    "verified_on": "2026-12-24",
+    "source": "https://developer.showpad.com/docs/integrations/platform-independent/mcp",
+    "unverified": [
+      "Transport is not stated on the docs page.",
+      "The page calls the feature an open beta but its prerequisites say to contact your account manager for the private beta.",
+      "A subdomain endpoint https://<company>.showpad.biz/mcp/v1 also exists; an admin must register the MCP client manually (no dynamic client registration is mentioned).",
+      "The tool count of 13 is 10 text tools plus 3 MCP App tools."
+    ],
+    "tool_count": 13,
+    "status": "official",
+    "path": "directory/showpad.json"
+  },
+  {
+    "slug": "smartschool-maurodruwel",
+    "name": "Smartschool MCP server (Mauro Druwel)",
+    "software": "Smartschool",
+    "vendor": "Smartbit",
+    "category": "Education",
+    "kind": "community",
+    "maintainer": "MauroDruwel",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": "uvx smartschool-mcp",
+    "repo": "https://github.com/MauroDruwel/Smartschool-MCP",
+    "docs": "https://github.com/MauroDruwel/Smartschool-MCP",
+    "auth": "other",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Smartschool is the school platform most Flemish schools use for courses, planning, grades and messages between school, pupils and parents.",
+    "summary": "A read-only server that lets an agent read a pupil's or parent's Smartschool courses, grades, planner, tasks, messages, documents, learning paths and absences.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/MauroDruwel/Smartschool-MCP",
+    "unverified": [
+      "Auth uses the user's own Smartschool login in environment variables; self-hosted HTTP mode adds an optional bearer token or an OAuth 2.1 login form, so auth is recorded as other.",
+      "The tool count of 21 is counted from the README tool table.",
+      "Smartschool's vendor name (Smartbit) and its market share in Flanders were not confirmed on a page fetched today."
+    ],
+    "tool_count": 21,
+    "status": "community",
+    "path": "directory/smartschool-maurodruwel.json"
+  },
+  {
+    "slug": "smartschool-yvanvds",
+    "name": "smartschool-mcp (Yvan Vander Sanden)",
+    "software": "Smartschool",
+    "vendor": "Smartbit",
+    "category": "Education",
+    "kind": "community",
+    "maintainer": "yvanvds",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/yvanvds/smartschool-mcp",
+    "docs": "https://github.com/yvanvds/smartschool-mcp",
+    "auth": "other",
+    "access": "read-write",
+    "license": "GPL-3.0",
+    "belgian_relevance": "Smartschool is the school platform most Flemish schools use for courses, planning, grades and messages between school, pupils and parents.",
+    "summary": "A local server for teachers that lets an agent read and send Smartschool messages, manage Intradesk files, plan lessons and tests in the planner, edit lesfiches and read or enter Skore gradebook data, with approval on every write.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/yvanvds/smartschool-mcp",
+    "unverified": [
+      "It signs in with the teacher's own Smartschool account (with a 2FA key when the account has 2FA), so auth is recorded as other.",
+      "It ships as a Claude Desktop extension (.mcpb) and standalone Windows and Linux executables (latest release v0.12.0, 16 December 2026), so there is no one-line install command.",
+      "The README lists tool counts per area, with some areas behind opt-in switches; no single total is stated.",
+      "The maintainer's full name is not stated in the README."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/smartschool-yvanvds.json"
+  },
+  {
+    "slug": "stackone",
+    "name": "StackOne MCP server",
+    "software": "SD Worx (and other HR systems via StackOne)",
+    "vendor": "StackOne",
+    "category": "Payroll",
+    "kind": "community",
+    "maintainer": "StackOne",
+    "endpoint": "https://api.stackone.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://www.stackone.com/connectors/sdworx/mcp/",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "SD Worx is one of the large Belgian social secretariats that run payroll for Belgian employers, and StackOne is one of the few MCP routes to its data.",
+    "summary": "An agent can read and write SD Worx persons, contracts, leaves, salaries, payslips, departments, time schedules, lease cars and cost centre allocations through StackOne, with each employer's SD Worx account linked in a StackOne Connect Session.",
+    "verified_on": "2026-12-24",
+    "source": "https://www.stackone.com/connectors/sdworx/mcp/",
+    "unverified": [
+      "The page lists 76 actions but its breakdown (16 create, 40 read, 6 update, 11 delete) sums to 73.",
+      "The endpoint takes ?x-account-id=<account_id> and a Basic auth header; the transport is not named.",
+      "The employer must still get API credentials from SD Worx.",
+      "StackOne is a commercial aggregator, not affiliated with SD Worx."
+    ],
+    "tool_count": 76,
+    "status": "community",
+    "path": "directory/stackone.json"
+  },
+  {
+    "slug": "stadiq",
+    "name": "Stadiq MCP server",
+    "software": "Stadiq (road works, De Lijn disruptions, air quality and briefings for Flanders)",
+    "vendor": "Okapi Works",
+    "category": "Public transport",
+    "kind": "official",
+    "maintainer": "snenenenenenene (Okapi Works)",
+    "endpoint": "https://stadiq.app/api/mcp",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": "npx -y stadiq-mcp@0.1.4",
+    "repo": "https://github.com/snenenenenenene/stadiq-mcp-server",
+    "docs": "https://stadiq.app/developers/mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "It combines Flemish public sources (GIPOD road works, Digitaal Vlaanderen addresses, De Lijn, IRCELINE, KMI, Antwerp parking and low-emission zone) for any point in Flanders.",
+    "summary": "An agent can check road works and De Lijn disruptions near a point, the Antwerp low-emission zone, parking, detours, the nearest IRCELINE air reading and a 24-hour briefing with KMI weather warnings.",
+    "verified_on": "2026-12-24",
+    "source": "https://stadiq.app/developers/mcp",
+    "unverified": [
+      "The hosted endpoint needs no key, but the stdio npm package needs a STADIQ_API_KEY.",
+      "The GitHub repository is described as a mirror of older source; npm lists the source as snenenenenenene/stadiq, which was not opened."
+    ],
+    "tool_count": 8,
+    "status": "official",
+    "path": "directory/stadiq.json"
+  },
+  {
+    "slug": "stripe",
+    "name": "Stripe MCP server",
+    "software": "Stripe",
+    "vendor": "Stripe, Inc.",
+    "category": "Payments",
+    "kind": "official",
+    "maintainer": "Stripe",
+    "endpoint": "https://mcp.stripe.com",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/stripe/ai",
+    "docs": "https://docs.stripe.com/mcp",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Stripe processes card and Bancontact payments for many Belgian online businesses and SaaS companies.",
+    "summary": "An agent can search and call most of the Stripe API through generic read and write tools, read account info, run analytics queries and search Stripe docs; refunds and Treasury money movements need human confirmation in the Dashboard.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.stripe.com/mcp",
+    "unverified": [
+      "The tool count is the number of tools in the docs table, including preview tools.",
+      "DCR comes from the OAuth metadata at access.stripe.com, not the docs page; agent API keys are the alternative to OAuth.",
+      "From 11 January 2027 full secret keys and non-agent restricted keys are rejected.",
+      "The repo holds Stripe's agent plugins and skills; the old local package @stripe/mcp is deprecated."
+    ],
+    "tool_count": 16,
+    "status": "official",
+    "path": "directory/stripe.json"
+  },
+  {
+    "slug": "teamleader-boostu",
+    "name": "BoostU Teamleader MCP server",
+    "software": "Teamleader Focus",
+    "vendor": "Teamleader",
+    "category": "CRM",
+    "kind": "community",
+    "maintainer": "boostuagency",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y boostu-teamleader-mcp",
+    "repo": "https://github.com/boostuagency/boostu-teamleader-mcp",
+    "docs": "https://github.com/boostuagency/boostu-teamleader-mcp",
+    "auth": "other",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+    "summary": "An agent can list and read contacts, companies, deals, invoices, quotations, projects and more in 21 tool groups, and create, update, send, book or register payments, with your own Teamleader integration credentials.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/boostuagency/boostu-teamleader-mcp",
+    "unverified": [
+      "The README claims over 100 tools; its tool tables list about 93.",
+      "Several write endpoints have not been tested against a live account, per the README.",
+      "Needs TEAMLEADER_CLIENT_ID, TEAMLEADER_CLIENT_SECRET and a rotating TEAMLEADER_REFRESH_TOKEN.",
+      "A hosted multi-tenant edition runs at https://teamleader-mcp.boostu.be (free preview, paid later); not reviewed.",
+      "Teamleader is not affiliated with this server."
+    ],
+    "tool_count": 100,
+    "status": "community",
+    "path": "directory/teamleader-boostu.json"
+  },
+  {
+    "slug": "teamleader-globodai",
+    "name": "Globodai Teamleader MCP server",
+    "software": "Teamleader Focus",
+    "vendor": "Teamleader",
+    "category": "CRM",
+    "kind": "community",
+    "maintainer": "artik0din",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/artik0din/mcp-teamleader",
+    "docs": "https://github.com/artik0din/mcp-teamleader",
+    "auth": "other",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+    "summary": "An agent can manage Teamleader contacts, companies, deals, tasks, events and invoices with OAuth2 client credentials and a refresh token set in the environment.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/artik0din/mcp-teamleader",
+    "unverified": [
+      "Last push 5 February 2026; the Tailormade server says it was rewritten from this one.",
+      "The repository moved from globodai-group/mcp-teamleader to artik0din/mcp-teamleader (GitHub redirects the old URL).",
+      "The README says to run npx globodai-mcp-teamleader, but that package is not on the npm registry (checked 24 December 2026), so install is null; build from source.",
+      "The tool count of 18 is counted from the README tool tables."
+    ],
+    "tool_count": 18,
+    "status": "community",
+    "path": "directory/teamleader-globodai.json"
+  },
+  {
+    "slug": "teamleader-tailormade",
+    "name": "Tailormade Teamleader Focus MCP server",
+    "software": "Teamleader Focus",
+    "vendor": "Teamleader",
+    "category": "CRM",
+    "kind": "community",
+    "maintainer": "tailormade-eu",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y @tailormade/teamleader-focus-mcp",
+    "repo": "https://github.com/tailormade-eu/Tailormade.TeamleaderFocusMcp",
+    "docs": "https://github.com/tailormade-eu/Tailormade.TeamleaderFocusMcp",
+    "auth": "other",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+    "summary": "An agent can manage Teamleader contacts, companies, deals, tasks, events, invoices, projects, files and time tracking (including timers and a cache-first task lookup for logging time), including deletes.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/tailormade-eu/Tailormade.TeamleaderFocusMcp",
+    "unverified": [
+      "The README says 112 tools; the repo description says 107.",
+      "Needs TEAMLEADER_CLIENT_ID, TEAMLEADER_CLIENT_SECRET and TEAMLEADER_REFRESH_TOKEN from the Teamleader developer portal."
+    ],
+    "tool_count": 112,
+    "status": "community",
+    "path": "directory/teamleader-tailormade.json"
+  },
+  {
+    "slug": "teamleader-weichie",
+    "name": "Weichie Teamleader MCP server",
+    "software": "Teamleader Focus",
+    "vendor": "Teamleader",
+    "category": "CRM",
+    "kind": "community",
+    "maintainer": "Weichie-com",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx teamleader-mcp",
+    "repo": "https://github.com/Weichie-com/teamleader-mcp",
+    "docs": "https://github.com/Weichie-com/teamleader-mcp",
+    "auth": "other",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+    "summary": "An agent can list and retrieve Teamleader records and create, update, delete, send, book or register payments on invoices, quotations, deals and meetings; a one-time 'npx teamleader-mcp auth' step does the OAuth setup.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Weichie-com/teamleader-mcp",
+    "unverified": [
+      "The README says 136 tools but its badge says 42.",
+      "The transport is not named; it runs as a local command, which implies stdio."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/teamleader-weichie.json"
+  },
+  {
+    "slug": "ted-mcp-elxandre",
+    "name": "ted-mcp (EU public tenders)",
+    "software": "TED (Tenders Electronic Daily)",
+    "vendor": "Publications Office of the EU (data); server by community",
+    "category": "Public procurement",
+    "kind": "community",
+    "maintainer": "elxandre",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/elxandre/ted-mcp",
+    "docs": "https://github.com/elxandre/ted-mcp",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "Belgian contracting authorities publish their above-threshold tenders on TED, so Belgian bidders search it daily.",
+    "summary": "An agent can search and count EU tenders by keyword, country, CPV code, date and notice type, run raw TED expert queries and validate query syntax.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/elxandre/ted-mcp",
+    "unverified": [
+      "It installs from a clone; HTTP mode requires a token you set yourself."
+    ],
+    "tool_count": 4,
+    "status": "community",
+    "path": "directory/ted-mcp-elxandre.json"
+  },
+  {
+    "slug": "trengo",
+    "name": "Trengo MCP server",
+    "software": "Trengo",
+    "vendor": "Trengo",
+    "category": "Customer service",
+    "kind": "official",
+    "maintainer": "Trengo",
+    "endpoint": "https://mcp.trengo.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://developers.trengo.com/docs/mcp-server",
+    "auth": "oauth-dcr",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Trengo is a European-owned shared inbox for WhatsApp, e-mail and chat from Utrecht that Benelux service teams use for customer conversations.",
+    "summary": "An agent can search and read conversations, contacts and reports, and reply, assign, create, update, merge and delete, acting as the signed-in Trengo user; tools that send, cost money, delete, merge or change access show a preview and run only after approval.",
+    "verified_on": "2026-12-24",
+    "source": "https://developers.trengo.com/docs/mcp-server",
+    "unverified": [
+      "Use by Belgian companies is not stated on Trengo's pages.",
+      "The docs configure it as an HTTP server; the exact transport name is not stated.",
+      "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+    ],
+    "tool_count": 88,
+    "status": "official",
+    "path": "directory/trengo.json"
+  },
+  {
+    "slug": "vdab-mcp-studio",
+    "name": "VDAB MCP Studio",
+    "software": "VDAB public vacancies",
+    "vendor": "Community",
+    "category": "Labour market (Flanders)",
+    "kind": "community",
+    "maintainer": "AliberkYilmaz",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/AliberkYilmaz/vdab-mcp-studio",
+    "docs": "https://github.com/AliberkYilmaz/vdab-mcp-studio",
+    "auth": "none",
+    "access": "read",
+    "license": "MIT",
+    "belgian_relevance": "VDAB is the Flemish public employment service and holds the largest set of job vacancies in Flanders.",
+    "summary": "An agent can search public VDAB vacancies by keyword and fetch one vacancy's details.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/AliberkYilmaz/vdab-mcp-studio",
+    "unverified": [
+      "It is browser-backed (Playwright Chromium) rather than an official API, and only macOS 15.6 on Apple Silicon is verified.",
+      "It requires Python 3.12.13 exactly and installs from a clone."
+    ],
+    "tool_count": 2,
+    "status": "community",
+    "path": "directory/vdab-mcp-studio.json"
+  },
+  {
+    "slug": "wise-szotasz",
+    "name": "Wise MCP (Szotasz)",
+    "software": "Wise",
+    "vendor": "Wise",
+    "category": "Banking",
+    "kind": "community",
+    "maintainer": "Szotasz",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/Szotasz/wise-mcp",
+    "docs": "https://github.com/Szotasz/wise-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Belgian SMEs and freelancers use Wise Business for multi-currency balances and cheap international transfers.",
+    "summary": "A TypeScript server that lets an agent query Wise balances, exchange rates, transfers and recipients with a Wise API token, also offered through Smithery.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Szotasz/wise-mcp",
+    "unverified": [
+      "README in Hungarian; write tools and count not confirmed.",
+      "No license file; last push 8 March 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/wise-szotasz.json"
+  },
+  {
+    "slug": "wise",
+    "name": "Wise MCP server (Wise for AI)",
+    "software": "Wise",
+    "vendor": "Wise",
+    "category": "Banking",
+    "kind": "official",
+    "maintainer": "Wise",
+    "endpoint": "https://mcp.wise.com/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": null,
+    "docs": "https://docs.wise.com/mcp/wise-mcp",
+    "auth": "oauth-cimd",
+    "access": "read",
+    "license": null,
+    "belgian_relevance": "Belgian SMEs and freelancers use Wise Business for multi-currency balances and cheap international transfers.",
+    "summary": "An agent can read Wise profiles, multi-currency balances, recipients, activities and transfer details, and get exchange rates and quotes; it cannot create or fund transfers.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.wise.com/mcp/wise-mcp",
+    "unverified": [
+      "wise_create_quote creates a quote, which does not move money; all other tools are read-only.",
+      "The docs list ChatGPT desktop, Codex CLI and Claude Code as supported clients."
+    ],
+    "tool_count": 15,
+    "status": "official",
+    "path": "directory/wise.json"
+  },
+  {
+    "slug": "worldline",
+    "name": "Worldline Connect MCP servers (Commerce and Operations)",
+    "software": "Worldline Connect (Global Collect)",
+    "vendor": "Worldline",
+    "category": "Payments",
+    "kind": "official",
+    "maintainer": "Worldline",
+    "endpoint": null,
+    "transport": [
+      "streamable-http"
+    ],
+    "install": "pip install mcp-proxy",
+    "repo": null,
+    "docs": "https://docs.connect.worldline-solutions.com/documentation/ConnectAI/globalcollect-model-context-protocol-mcp-server",
+    "auth": "oauth",
+    "access": "read-write",
+    "license": null,
+    "belgian_relevance": "Worldline processes card and Bancontact payments for a large share of Belgian merchants and runs much of the payment terminal base in Belgium.",
+    "summary": "An agent can create and read hosted checkouts and payments through the Commerce server, and create and read refunds and disputes through the Operations server, on a Worldline Connect merchant account.",
+    "verified_on": "2026-12-24",
+    "source": "https://docs.connect.worldline-solutions.com/documentation/ConnectAI/globalcollect-model-context-protocol-mcp-server",
+    "unverified": [
+      "The docs page says the servers are in beta and lists only pre-production URLs (https://mcp.preprod.connect.worldline-solutions.com/consumer and /merchant); no production endpoint is published, so endpoint is null.",
+      "Auth is OAuth 2.0 client credentials (client ID and secret from the account manager) through a local mcp-proxy, not user OAuth sign-in.",
+      "The Commerce server lists four tools (CreateHostedCheckout, GetHostedCheckout, GetPaymentProduct, GetPayment); the Operations tool list was not fully read, so no total count is given.",
+      "Worldline's role in the Belgian market (Bancontact acquiring, terminals) was not confirmed on a page fetched today.",
+      "Worldline is headquartered in France; the entry is here for its Belgian merchant base."
+    ],
+    "tool_count": null,
+    "status": "official",
+    "path": "directory/worldline.json"
+  },
+  {
+    "slug": "yuki-codemill",
+    "name": "yuki-mcp (CodeMill Solutions)",
+    "software": "Yuki (Nmbrs Accounting)",
+    "vendor": "Visma / Nmbrs",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "CodeMill-Solutions",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": "npx -y @codemill-solutions/yuki-mcp",
+    "repo": "https://github.com/CodeMill-Solutions/yuki-mcp",
+    "docs": "https://github.com/CodeMill-Solutions/yuki-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use.",
+    "summary": "An agent can read Yuki administrations, contacts, ledgers and documents over the SOAP API and, with six write tools, post sales and purchase invoices and journals, upsert contacts and upload documents; YUKI_REGION=be targets Belgian Yuki.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/CodeMill-Solutions/yuki-mcp",
+    "unverified": [
+      "Last push 21 December 2026, 13 stars."
+    ],
+    "tool_count": 31,
+    "status": "community",
+    "path": "directory/yuki-codemill.json"
+  },
+  {
+    "slug": "yuki-dytto",
+    "name": "yuki-mcp (Dytto)",
+    "software": "Yuki (Nmbrs Accounting)",
+    "vendor": "Visma / Nmbrs",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "Dytto-ai",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/Dytto-ai/yuki-mcp",
+    "docs": "https://github.com/Dytto-ai/yuki-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use.",
+    "summary": "An agent can call 102 Yuki SOAP operations across accounting, archive, contacts and more against api.yukiworks.be; YUKI_READ_ONLY=1 hides the 16 tools that change data.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/Dytto-ai/yuki-mcp",
+    "unverified": [
+      "Installed by cloning the repo; no published package found.",
+      "Last push 1 June 2026, 0 stars."
+    ],
+    "tool_count": 102,
+    "status": "community",
+    "path": "directory/yuki-dytto.json"
+  },
+  {
+    "slug": "yuki-fiscai",
+    "name": "FISCAi Yuki API Connector",
+    "software": "Yuki (Nmbrs Accounting)",
+    "vendor": "Visma / Nmbrs",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "MnrAlci",
+    "endpoint": null,
+    "transport": [
+      "stdio"
+    ],
+    "install": null,
+    "repo": "https://github.com/MnrAlci/fiscai-yuki-api-connector",
+    "docs": "https://github.com/MnrAlci/fiscai-yuki-api-connector",
+    "auth": "api-key",
+    "access": "read",
+    "license": "Apache-2.0",
+    "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use. This connector is written for Belgian accountants and Belgian VAT and accounting rules.",
+    "summary": "An agent can read a Yuki administration with 70 read-only tools (ledger, VAT, KPIs for a dashboard), with an optional booking workflow that needs YUKI_WRITE_ENABLED=ja and confirmation tokens.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/MnrAlci/fiscai-yuki-api-connector",
+    "unverified": [
+      "Installed by cloning and pip install -r requirements.txt; also listed in the official MCP registry with an .mcpb bundle.",
+      "Last push 18 December 2026, 0 stars."
+    ],
+    "tool_count": 70,
+    "status": "community",
+    "path": "directory/yuki-fiscai.json"
+  },
+  {
+    "slug": "yuki-wyre",
+    "name": "yuki-mcp (WYRE AI)",
+    "software": "Yuki (Nmbrs Accounting)",
+    "vendor": "Visma / Nmbrs",
+    "category": "Accounting",
+    "kind": "community",
+    "maintainer": "WYRE-AI",
+    "endpoint": null,
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": null,
+    "repo": "https://github.com/WYRE-AI/yuki-mcp",
+    "docs": "https://github.com/WYRE-AI/yuki-mcp",
+    "auth": "api-key",
+    "access": "read-write",
+    "license": "MIT",
+    "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use.",
+    "summary": "An agent can read Yuki administrations, contacts, ledger, archive, VAT and projects for NL and BE hosts, with tiered write tools (contacts, documents, projects) and admin ledger-posting tools that need an explicit confirm flag.",
+    "verified_on": "2026-12-24",
+    "source": "https://github.com/WYRE-AI/yuki-mcp",
+    "unverified": [
+      "Built for WYRE's Conduit gateway; HTTP mode needs a Conduit shared secret.",
+      "Tool count not stated in total.",
+      "Docker image ghcr.io/wyre-ai/yuki-mcp; last push 17 December 2026."
+    ],
+    "tool_count": null,
+    "status": "community",
+    "path": "directory/yuki-wyre.json"
   },
   {
     "slug": "accountable",

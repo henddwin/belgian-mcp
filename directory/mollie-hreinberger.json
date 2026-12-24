@@ -1,0 +1,30 @@
+{
+  "slug": "mollie-hreinberger",
+  "name": "mollie-mcp (proof of concept)",
+  "software": "Mollie",
+  "vendor": "Mollie B.V.",
+  "category": "Payments",
+  "kind": "community",
+  "maintainer": "hreinberger",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/hreinberger/mollie-mcp",
+  "docs": "https://github.com/hreinberger/mollie-mcp",
+  "auth": "api-key",
+  "access": "read",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Mollie is a payment provider widely used by Belgian webshops and SaaS companies for Bancontact, cards and SEPA payments.",
+  "summary": "A proof-of-concept TypeScript server that lets an agent read Mollie payments with an API key over stdio, or over HTTP with Mollie OAuth.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/hreinberger/mollie-mcp",
+  "unverified": [
+    "The README points to Mollie's official MCP server.",
+    "Read-only access and tool count were not confirmed.",
+    "Last push 18 December 2026."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "sendcloud",
+  "name": "Sendcloud MCP server",
+  "software": "Sendcloud",
+  "vendor": "Sendcloud",
+  "category": "Shipping",
+  "kind": "official",
+  "maintainer": "Sendcloud",
+  "endpoint": "https://mcp.sendcloud.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://sendcloud.dev/docs/getting-started/mcp-server",
+  "auth": "oauth-cimd",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Sendcloud is the shipping layer between many Belgian webshops and carriers such as bpost, PostNL and DPD.",
+  "summary": "An agent can call every Sendcloud Public API v3 operation, grouped in 24 toolsets (orders, shipments, returns and more) that can be narrowed with ?toolsets=; read tools auto-confirm and create, cancel or delete tools prompt first.",
+  "verified_on": "2026-12-24",
+  "source": "https://sendcloud.dev/docs/getting-started/mcp-server.md",
+  "unverified": [
+    "The docs give 24 toolsets but no tool count.",
+    "The client must support OAuth Client ID Metadata Documents; Cursor is named as unsupported."
+  ]
+}

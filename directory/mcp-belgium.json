@@ -1,0 +1,31 @@
+{
+  "slug": "mcp-belgium",
+  "name": "mcp-belgium",
+  "software": "Belgian public APIs (iRail, STIB, Infrabel, KBO, BeST, Statbel, IRCELINE, KMI, data.gov.be, Brussels and Wallonia portals)",
+  "vendor": "Community (independent of the public bodies)",
+  "category": "Open data",
+  "kind": "community",
+  "maintainer": "lacausecrypto",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npx -y mcp-belgium",
+  "repo": "https://github.com/lacausecrypto/mcp-belgium",
+  "docs": "https://github.com/lacausecrypto/mcp-belgium",
+  "auth": "none",
+  "access": "read",
+  "tools": 64,
+  "license": "MIT",
+  "belgian_relevance": "It bundles the federal, regional and transport open data Belgian companies and citizens use most (trains, Brussels transit, company register, addresses, statistics, air quality and weather) behind one install.",
+  "summary": "An agent can plan trips across SNCB, STIB, De Lijn and TEC, read live train and STIB boards, look up companies by name or NACE code, resolve BeST addresses, pull Statbel figures, IRCELINE air quality, KMI observations and search the data.gov.be, Brussels and Wallonia catalogues.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/lacausecrypto/mcp-belgium",
+  "unverified": [
+    "Most domains are keyless, but the kbo_* tools need a free CBEAPI_KEY from the third-party reseller cbeapi.be and the stib_* tools need a free STIB_API_KEY; auth is recorded as none for the keyless domains.",
+    "The tool count of 64 comes from the repository description; it was not counted from code.",
+    "The flanders_* domain is marked deprecated in the README and returns a limitation error.",
+    "Streamable HTTP is self-run only (MCP_TRANSPORT=http); there is no hosted endpoint."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "exact-online-brainhive",
+  "name": "exact-mcp (Brainhive)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "brainhivenl",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/brainhivenl/exact-mcp",
+  "docs": "https://github.com/brainhivenl/exact-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "A local Rust server that lets an agent investigate one Exact administration (outstanding balances, ledger, bank postings), create and edit sales drafts, and approve bank-expense classification.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/brainhivenl/exact-mcp",
+  "unverified": [
+    "Built with Nix; no license file.",
+    "OAuth tokens are stored locally in plain text.",
+    "Last push 12 November 2026."
+  ]
+}

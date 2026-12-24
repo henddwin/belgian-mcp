@@ -1,0 +1,30 @@
+{
+  "slug": "odoo",
+  "name": "Odoo MCP server",
+  "software": "Odoo",
+  "vendor": "Odoo S.A.",
+  "category": "ERP",
+  "kind": "official",
+  "maintainer": "Odoo",
+  "endpoint": "https://<database>.odoo.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.odoo.com/documentation/master/applications/productivity/ai/mcp_server.html",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 5,
+  "license": null,
+  "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+  "summary": "An agent can get models and fields, search and group records and retrieve initial context in an Odoo database, plus any server action an admin marks 'Available in MCP', which can also write (for example create contacts).",
+  "verified_on": "2026-12-24",
+  "source": "https://www.odoo.com/documentation/master/applications/productivity/ai/mcp_server.html",
+  "unverified": [
+    "OAuth is for internal users only and clients must be approved (CIMD metadata URL) unless an admin enables DCR; portal users use an MCP-scoped API key through npx mcp-remote.",
+    "The docs do not state a minimum Odoo version or edition.",
+    "Odoo's head office location was not confirmed on a page fetched today.",
+    "The 'Readonly Tool' checkbox does not block writes; it only tells the client a tool is safe to run without approval."
+  ]
+}

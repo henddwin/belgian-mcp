@@ -1,0 +1,28 @@
+{
+  "slug": "intigriti-researcher-alpernae",
+  "name": "Intigriti researcher MCP server (alpernae)",
+  "software": "Intigriti",
+  "vendor": "Intigriti",
+  "category": "Security (bug bounty)",
+  "kind": "community",
+  "maintainer": "alpernae",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/alpernae/intigriti-mcp",
+  "docs": "https://github.com/alpernae/intigriti-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 8,
+  "license": "MIT",
+  "belgian_relevance": "Intigriti is a bug bounty platform from Antwerp; this server is for the security researchers who hunt on it, not for the companies.",
+  "summary": "A researcher's agent can list programs and their scope, list and read own submissions and stats, create a submission and add comments, through the Intigriti Researcher API with INTIGRITI_API_TOKEN.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/alpernae/intigriti-mcp",
+  "unverified": [
+    "Install is a git clone and npm install.",
+    "Last push 19 March 2026."
+  ]
+}

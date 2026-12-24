@@ -1,0 +1,30 @@
+{
+  "slug": "teamleader-globodai",
+  "name": "Globodai Teamleader MCP server",
+  "software": "Teamleader Focus",
+  "vendor": "Teamleader",
+  "category": "CRM",
+  "kind": "community",
+  "maintainer": "artik0din",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/artik0din/mcp-teamleader",
+  "docs": "https://github.com/artik0din/mcp-teamleader",
+  "auth": "other",
+  "access": "read-write",
+  "tools": 18,
+  "license": "MIT",
+  "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+  "summary": "An agent can manage Teamleader contacts, companies, deals, tasks, events and invoices with OAuth2 client credentials and a refresh token set in the environment.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/artik0din/mcp-teamleader",
+  "unverified": [
+    "Last push 5 February 2026; the Tailormade server says it was rewritten from this one.",
+    "The repository moved from globodai-group/mcp-teamleader to artik0din/mcp-teamleader (GitHub redirects the old URL).",
+    "The README says to run npx globodai-mcp-teamleader, but that package is not on the npm registry (checked 24 December 2026), so install is null; build from source.",
+    "The tool count of 18 is counted from the README tool tables."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "exact-online-hoolia",
+  "name": "exact-online-mcp (hoolia)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "hoolia",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/hoolia/exact-online-mcp",
+  "docs": "https://github.com/hoolia/exact-online-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "A self-hosted remote server that acts as its own OAuth 2.1 server in front of Exact, so Claude sees only what the Exact user can see; read-only unless write tools (draft entries, attach documents, matching) are enabled with Postgres for audit.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/hoolia/exact-online-mcp",
+  "unverified": [
+    "The README says nothing has run against a real Exact account yet.",
+    "No license file.",
+    "Tool list is in TOOLS.md, not counted."
+  ]
+}

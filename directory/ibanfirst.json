@@ -1,0 +1,29 @@
+{
+  "slug": "ibanfirst",
+  "name": "iBanFirst MCP connector",
+  "software": "iBanFirst",
+  "vendor": "iBanFirst",
+  "category": "Banking",
+  "kind": "official",
+  "maintainer": "iBanFirst",
+  "endpoint": "https://mcp.ibanfirst.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.ibanfirst.com/guides/mcp-connector",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": 16,
+  "license": null,
+  "belgian_relevance": "iBanFirst is a Brussels-founded payment institution that Belgian SMEs use for foreign-currency accounts, FX and international payments.",
+  "summary": "An agent can read wallets and balances, financial movements, payments, FX rates and trades, fix-forwards and beneficiary accounts; it cannot start payments or trades.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.ibanfirst.com/guides/mcp-connector",
+  "unverified": [
+    "The docs list 15 tools plus a disconnect tool mentioned in the FAQ.",
+    "The docs do not name the transport; DCR is inferred from the OAuth metadata, while users sign in with a Token ID and Token Password.",
+    "iBanFirst's Brussels origin was not confirmed on a page fetched today."
+  ]
+}

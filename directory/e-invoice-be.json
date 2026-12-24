@@ -1,0 +1,31 @@
+{
+  "slug": "e-invoice-be",
+  "name": "e-invoice.be Peppol MCP server",
+  "software": "e-invoice.be",
+  "vendor": "e-invoice.be",
+  "category": "E-invoicing",
+  "kind": "official",
+  "maintainer": "e-invoice-be",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npx -y e-invoice-api-mcp@latest",
+  "repo": "https://github.com/e-invoice-be/e-invoice-ts",
+  "docs": "https://github.com/e-invoice-be/e-invoice-ts/tree/main/packages/mcp-server",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 2,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices. e-invoice.be is a Belgian Peppol API provider.",
+  "summary": "An agent can search the e-invoice.be API docs and run TypeScript against the e-invoice.be SDK in a sandbox, so it can do anything the API key allows, such as sending and reading Peppol invoices.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/e-invoice-be/e-invoice-ts/tree/main/packages/mcp-server",
+  "unverified": [
+    "Write access depends on the API key and the method allow and block flags; the code tool itself cannot write files.",
+    "Generated with Stainless; npm lists version 2.1.5 published 1 December 2026.",
+    "No hosted endpoint is published; HTTP mode is for self-hosting.",
+    "That e-invoice.be is a Belgian company was not confirmed on a page fetched today."
+  ]
+}

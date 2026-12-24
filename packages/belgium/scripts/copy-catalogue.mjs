@@ -18,7 +18,15 @@ if (!Array.isArray(entries) || entries.length === 0) {
   console.error(`[belgium] ${src} is not a non-empty array.`);
   process.exit(1);
 }
-const snapshot = { generatedAt: new Date().toISOString(), entries };
+// Recipes (worked multi-server flows) travel with the snapshot, so an agent on the keyless endpoint can read them.
+const recipeDir = path.resolve(here, "../../../recipes");
+const recipes = fs.existsSync(path.join(recipeDir, "index.json"))
+  ? JSON.parse(fs.readFileSync(path.join(recipeDir, "index.json"), "utf8")).map((r) => ({
+      ...r,
+      text: fs.readFileSync(path.join(recipeDir, `${r.slug}.md`), "utf8"),
+    }))
+  : [];
+const snapshot = { generatedAt: new Date().toISOString(), entries, recipes };
 fs.writeFileSync(dest, JSON.stringify(snapshot, null, 1) + "\n");
 // The same snapshot as a module for the hosted adapter (src/hosted.ts), which must not read the disk.
 fs.writeFileSync(

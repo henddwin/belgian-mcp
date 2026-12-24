@@ -1,0 +1,30 @@
+{
+  "slug": "salesflare",
+  "name": "Salesflare MCP server",
+  "software": "Salesflare",
+  "vendor": "Salesflare",
+  "category": "CRM",
+  "kind": "official",
+  "maintainer": "Salesflare",
+  "endpoint": "https://mcp.salesflare.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://claude.com/connectors/salesflare",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 16,
+  "license": null,
+  "belgian_relevance": "Salesflare is a CRM for small B2B sales teams that the December 2026 survey of this repo lists among Belgian vendors with an official MCP server.",
+  "summary": "An agent can list and read accounts, contacts, opportunities, pipelines, tags, tasks, users and the account feed, and create or update accounts, contacts, opportunities and tasks, with the permissions of the signed-in Salesflare user.",
+  "verified_on": "2026-12-24",
+  "source": "https://claude.com/connectors/salesflare",
+  "unverified": [
+    "Salesflare's Belgian origin (Antwerp) was not confirmed on a page fetched today.",
+    "Transport is not stated on the directory page; streamable HTTP is assumed from the remote URL.",
+    "No Salesflare help article about the MCP server was found; the docs link is the Anthropic-verified Claude directory listing.",
+    "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+  ]
+}

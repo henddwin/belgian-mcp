@@ -1,0 +1,28 @@
+{
+  "slug": "belgium-data-desk",
+  "name": "Belgium Data Desk MCP server",
+  "software": "Belgium Data Desk (catalogue of about 23,000 Belgian open-data records)",
+  "vendor": "Vecture",
+  "category": "Open data",
+  "kind": "community",
+  "maintainer": "vecture-be",
+  "endpoint": "https://data.vecture.be/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/vecture-be/belgium-data-desk",
+  "docs": "https://data.vecture.be",
+  "auth": "none",
+  "access": "read",
+  "tools": 24,
+  "license": "MIT",
+  "belgian_relevance": "It answers common Belgian public-data questions from the authoritative publisher (Statbel, IRCEL-CELINE, VMM, KMI, Infrabel, Elia, Onroerend Erfgoed, Departement Omgeving, DOV) without an account.",
+  "summary": "An agent can search and preview Belgian open datasets, and get Statbel statistics, real-estate prices, bankruptcies, air quality, Flemish flood risk, heritage and zoning at an address, river levels, KMI weather, Infrabel train punctuality and Elia grid data.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/vecture-be/belgium-data-desk",
+  "unverified": [
+    "The tool count of 24 was read from a live tools/list call on 24 December 2026; the README table lists 23 because it omits contact_publisher, which only drafts a message and sends nothing.",
+    "The repository has 0 stars; the project is run by an independent party, not by a Belgian public body."
+  ]
+}

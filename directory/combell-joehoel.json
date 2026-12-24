@@ -1,0 +1,29 @@
+{
+  "slug": "combell-joehoel",
+  "name": "combell-mcp (Joehoel)",
+  "software": "Combell",
+  "vendor": "Combell",
+  "category": "Hosting, domains and e-mail",
+  "kind": "community",
+  "maintainer": "Joehoel",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/Joehoel/combell-mcp",
+  "docs": "https://github.com/Joehoel/combell-mcp",
+  "auth": "other",
+  "access": "read",
+  "tools": 5,
+  "license": "MIT",
+  "belgian_relevance": "Combell is a large Belgian hosting provider that many Belgian SMEs use for domains, websites, mailboxes and databases.",
+  "summary": "A self-hosted Laravel app that lets an agent look up a Combell account, its Linux hosting, databases, hosting overview and domain health.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Joehoel/combell-mcp",
+  "unverified": [
+    "Auth combines OAuth (Laravel Passport, scope mcp:use) for the MCP connection with the Combell API token and secret sent as headers, so it is recorded as other.",
+    "The tool count of 5 and read-only access are inferred from the files in app/Mcp/Tools; the README does not list tools.",
+    "Last push 22 June 2026."
+  ]
+}

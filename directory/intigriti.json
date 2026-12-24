@@ -1,0 +1,30 @@
+{
+  "slug": "intigriti",
+  "name": "Intigriti MCP server",
+  "software": "Intigriti",
+  "vendor": "Intigriti",
+  "category": "Security (bug bounty)",
+  "kind": "official",
+  "maintainer": "Intigriti",
+  "endpoint": "https://api.intigriti.com/external/company/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://intigriti.readme.io/reference/mcp-introduction",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Intigriti is a bug bounty and vulnerability disclosure platform from Antwerp, used by companies to run security research programs.",
+  "summary": "An agent can list programs and submissions, filter by severity, post internal comments and update submissions, using the company External API scopes core_platform:read and core_platform:write.",
+  "verified_on": "2026-12-24",
+  "source": "https://intigriti.readme.io/reference/mcp-configuration",
+  "unverified": [
+    "Auth is OAuth authorization code with PKCE using an integration's client ID and secret created by an admin; it is not self-registering.",
+    "Reward System scopes are not available over MCP.",
+    "The transport is not named; the client setup page adds it as an HTTP server.",
+    "No tool count is published."
+  ]
+}

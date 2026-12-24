@@ -1,0 +1,28 @@
+{
+  "slug": "irail-cli-olli757",
+  "name": "iRail CLI and MCP server (olli757)",
+  "software": "iRail (NMBS/SNCB train data)",
+  "vendor": "iRail vzw (API); server by community",
+  "category": "Public transport",
+  "kind": "community",
+  "maintainer": "olli757",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "go install github.com/olli757/irail-cli/cmd/irail-mcp@latest",
+  "repo": "https://github.com/olli757/irail-cli",
+  "docs": "https://github.com/olli757/irail-cli",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "NMBS/SNCB is the national railway; this tool adds punctuality history and transfer risk on top of the keyless iRail API.",
+  "summary": "An agent can read live boards, plan journeys, filter disruptions to one route, check whether transfers still hold given today's delays, read station accessibility facilities and query locally recorded delay history.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/olli757/irail-cli",
+  "unverified": [
+    "The README says every user-facing command is an MCP tool but does not give a count.",
+    "Last push was 29 July 2026."
+  ]
+}

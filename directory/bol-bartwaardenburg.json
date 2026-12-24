@@ -1,0 +1,27 @@
+{
+  "slug": "bol-bartwaardenburg",
+  "name": "bol-mcp",
+  "software": "bol (Retailer API)",
+  "vendor": "bol",
+  "category": "Marketplace / e-commerce",
+  "kind": "community",
+  "maintainer": "BartWaardenburg",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y bol-mcp",
+  "repo": "https://github.com/BartWaardenburg/bol-mcp",
+  "docs": "https://github.com/BartWaardenburg/bol-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 76,
+  "license": "MIT",
+  "belgian_relevance": "bol is the largest marketplace in Belgium and the Netherlands, and many Belgian webshops sell through it.",
+  "summary": "An agent can manage bol.com orders, offers, shipments, returns, invoices and commissions through 76 tools over Retailer API v10, with BOL_CLIENT_ID and BOL_CLIENT_SECRET.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/BartWaardenburg/bol-mcp",
+  "unverified": [
+    "bol's market position in Belgium was not confirmed on a page fetched today."
+  ]
+}

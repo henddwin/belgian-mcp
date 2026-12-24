@@ -1,0 +1,29 @@
+{
+  "slug": "planday",
+  "name": "Planday MCP server",
+  "software": "Planday",
+  "vendor": "Planday (Xero)",
+  "category": "Staff planning and time registration",
+  "kind": "official",
+  "maintainer": "Planday",
+  "endpoint": "https://public-mcp-server.prod-westeurope.planday.cloud/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://help.planday.com/en/articles/776982-connect-planday-to-claude",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 12,
+  "license": null,
+  "belgian_relevance": "Planday is a staff scheduling tool for shift-based businesses such as hospitality and retail, one of the planning tools Belgian employers use next to their social secretariat.",
+  "summary": "An agent can list employees, departments, shifts, absence accounts and policies and working-time rules, and create draft shifts, assign shifts, approve shift swaps and publish drafts, limited to what the signed-in Planday user may see.",
+  "verified_on": "2026-12-24",
+  "source": "https://claude.com/connectors/planday",
+  "unverified": [
+    "The Claude directory labels it early access; Planday's help page does not mention early access.",
+    "Use by Belgian companies is not stated on Planday's pages.",
+    "Transport is not stated; streamable HTTP is assumed from the remote URL."
+  ]
+}

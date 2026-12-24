@@ -1,0 +1,28 @@
+{
+  "slug": "combell-boostu",
+  "name": "Combell MCP server (BoostU)",
+  "software": "Combell",
+  "vendor": "Combell",
+  "category": "Hosting, domains and e-mail",
+  "kind": "community",
+  "maintainer": "boostuagency",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y combell-mcp-boostu",
+  "repo": "https://github.com/boostuagency/combell-mcp-boostu",
+  "docs": "https://github.com/boostuagency/combell-mcp-boostu",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 74,
+  "license": "MIT",
+  "belgian_relevance": "Combell is a large Belgian hosting provider that many Belgian SMEs use for domains, websites, mailboxes and databases.",
+  "summary": "An agent can manage a Combell account through the Combell API v2: domains and DNS records, Linux and Windows hosting, mailboxes, MySQL databases and users, SSH keys, scheduled tasks and SSL certificates.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/boostuagency/combell-mcp-boostu",
+  "unverified": [
+    "BoostU also runs a managed hosted edition at combell-mcp.boostu.be (free preview, then paid); its MCP URL was not read, so endpoint is null.",
+    "Some tools purchase services or cannot be undone; the README says these are marked SIDE EFFECT and carry the destructiveHint annotation."
+  ]
+}

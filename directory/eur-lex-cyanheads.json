@@ -1,0 +1,28 @@
+{
+  "slug": "eur-lex-cyanheads",
+  "name": "EUR-Lex MCP server (cyanheads)",
+  "software": "EUR-Lex and CELLAR (EU legislation and CJEU case law)",
+  "vendor": "Publications Office of the EU (data); server by community",
+  "category": "Legislation",
+  "kind": "community",
+  "maintainer": "cyanheads",
+  "endpoint": "https://eur-lex.caseyjhand.com/mcp",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npx -y @cyanheads/eur-lex-mcp-server",
+  "repo": "https://github.com/cyanheads/eur-lex-mcp-server",
+  "docs": "https://github.com/cyanheads/eur-lex-mcp-server",
+  "auth": "none",
+  "access": "read",
+  "tools": 7,
+  "license": "Apache-2.0",
+  "belgian_relevance": "EU regulations apply directly in Belgium and CELLAR records Belgian national implementing measures for directives.",
+  "summary": "An agent can search EU legislation and CJEU case law, fetch documents with ELI and Official Journal references, resolve citations, traverse amendments, repeals and transpositions, browse EuroVoc and run read-only SPARQL.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/cyanheads/eur-lex-mcp-server",
+  "unverified": [
+    "The public hosted endpoint is run by the maintainer; no service terms were read."
+  ]
+}

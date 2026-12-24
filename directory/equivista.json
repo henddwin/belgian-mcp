@@ -1,0 +1,29 @@
+{
+  "slug": "equivista",
+  "name": "Equivista MCP server",
+  "software": "Equivista (Belgian company data from KBO and the National Bank of Belgium)",
+  "vendor": "Equivista",
+  "category": "Company information",
+  "kind": "official",
+  "maintainer": "peterloomans",
+  "endpoint": "https://equivista.be/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/peterloomans/equivista-mcp",
+  "docs": "https://equivista.be/api/docs",
+  "auth": "api-key",
+  "access": "read",
+  "tools": 8,
+  "license": null,
+  "belgian_relevance": "It gives KBO profiles, financials, employees, mandates and shareholders of Belgian companies.",
+  "summary": "An agent can search Belgian companies and read their KBO profile, annual financial summary, employment figures, current mandates, shareholders and participations.",
+  "verified_on": "2026-12-24",
+  "source": "https://equivista.be/api/docs",
+  "unverified": [
+    "Anonymous use is allowed for one request per IP per day; registered accounts get five a day.",
+    "The GitHub repository holds integration files only (MIT); the hosted service is closed source.",
+    "No legal entity is named on the docs page."
+  ]
+}

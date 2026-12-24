@@ -1,0 +1,29 @@
+{
+  "slug": "qonto",
+  "name": "Qonto MCP server",
+  "software": "Qonto",
+  "vendor": "Qonto",
+  "category": "Banking",
+  "kind": "official",
+  "maintainer": "Qonto",
+  "endpoint": "https://mcp.qonto.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.qonto.com/mcp/overview",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Qonto is a business account for SMEs and freelancers that operates in Belgium among other EU countries.",
+  "summary": "An agent can read transactions, statements, attachments, invoices, quotes, clients and cards, and do vetted writes such as creating cards, drafting and sending invoices, quotes and credit notes, and creating card or transfer requests; it cannot send SEPA or international transfers.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.qonto.com/mcp/overview",
+  "unverified": [
+    "The docs page does not name the transport or a tool count.",
+    "DCR and PKCE S256 come from the server's OAuth metadata, not the docs page.",
+    "Company registration tools only work for French companies."
+  ]
+}

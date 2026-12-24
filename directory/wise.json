@@ -1,0 +1,28 @@
+{
+  "slug": "wise",
+  "name": "Wise MCP server (Wise for AI)",
+  "software": "Wise",
+  "vendor": "Wise",
+  "category": "Banking",
+  "kind": "official",
+  "maintainer": "Wise",
+  "endpoint": "https://mcp.wise.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.wise.com/mcp/wise-mcp",
+  "auth": "oauth-cimd",
+  "access": "read",
+  "tools": 15,
+  "license": null,
+  "belgian_relevance": "Belgian SMEs and freelancers use Wise Business for multi-currency balances and cheap international transfers.",
+  "summary": "An agent can read Wise profiles, multi-currency balances, recipients, activities and transfer details, and get exchange rates and quotes; it cannot create or fund transfers.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.wise.com/mcp/wise-mcp",
+  "unverified": [
+    "wise_create_quote creates a quote, which does not move money; all other tools are read-only.",
+    "The docs list ChatGPT desktop, Codex CLI and Claude Code as supported clients."
+  ]
+}

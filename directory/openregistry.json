@@ -1,0 +1,29 @@
+{
+  "slug": "openregistry",
+  "name": "OpenRegistry MCP server",
+  "software": "OpenRegistry (live company registry data from 80+ countries, including Belgium KBO)",
+  "vendor": "Sophymarine",
+  "category": "Company register",
+  "kind": "official",
+  "maintainer": "sophymarine",
+  "endpoint": "https://openregistry.sophymarine.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/sophymarine/openregistry",
+  "docs": "https://github.com/sophymarine/openregistry",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "It lets an agent follow a Belgian company's ownership chain across borders, with Belgium KBO among the covered registries.",
+  "summary": "An agent can search companies and read profiles, officers, shareholders, charges, filings and financial-statement documents from official registries, including the Belgian KBO.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/sophymarine/openregistry",
+  "unverified": [
+    "The repository holds plugin files and skills, not the server code.",
+    "Which Belgian fields (officers, shareholders, filings) are available was not checked.",
+    "Free tier exists; paid keys raise quota."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "revolut-fingentic",
+  "name": "Revolut MCP (fingentic)",
+  "software": "Revolut Business",
+  "vendor": "Revolut Ltd",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "fingentic",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/fingentic/revolut-mcp",
+  "docs": "https://fingentic.github.io/revolut-mcp/",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 21,
+  "license": "MIT",
+  "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+  "summary": "An agent can list accounts and balances, browse transactions, manage counterparties, get exchange rates and move money across 21 tools in eight scopes; defaults to the sandbox.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/fingentic/revolut-mcp",
+  "unverified": [
+    "Revolut Business API uses a client certificate and JWT; auth type simplified to api-key.",
+    "Transport not confirmed.",
+    "Last push 11 November 2026, 41 stars."
+  ]
+}

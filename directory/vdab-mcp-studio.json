@@ -1,0 +1,28 @@
+{
+  "slug": "vdab-mcp-studio",
+  "name": "VDAB MCP Studio",
+  "software": "VDAB public vacancies",
+  "vendor": "Community",
+  "category": "Labour market (Flanders)",
+  "kind": "community",
+  "maintainer": "AliberkYilmaz",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/AliberkYilmaz/vdab-mcp-studio",
+  "docs": "https://github.com/AliberkYilmaz/vdab-mcp-studio",
+  "auth": "none",
+  "access": "read",
+  "tools": 2,
+  "license": "MIT",
+  "belgian_relevance": "VDAB is the Flemish public employment service and holds the largest set of job vacancies in Flanders.",
+  "summary": "An agent can search public VDAB vacancies by keyword and fetch one vacancy's details.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/AliberkYilmaz/vdab-mcp-studio",
+  "unverified": [
+    "It is browser-backed (Playwright Chromium) rather than an official API, and only macOS 15.6 on Apple Silicon is verified.",
+    "It requires Python 3.12.13 exactly and installs from a clone."
+  ]
+}

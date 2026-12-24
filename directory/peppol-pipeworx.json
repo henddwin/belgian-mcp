@@ -1,0 +1,29 @@
+{
+  "slug": "peppol-pipeworx",
+  "name": "Pipeworx Peppol MCP",
+  "software": "Peppol network",
+  "vendor": "OpenPeppol",
+  "category": "E-invoicing",
+  "kind": "community",
+  "maintainer": "pipeworx-io",
+  "endpoint": "https://gateway.pipeworx.io/mcp",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/pipeworx-io/mcp-peppol",
+  "docs": "https://github.com/pipeworx-io/mcp-peppol",
+  "auth": "none",
+  "access": "read",
+  "tools": 3,
+  "license": "MIT",
+  "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices.",
+  "summary": "An agent can check whether a company is registered on Peppol, list the document types it accepts and get its AS4 endpoint, walked live through the SML and SMP.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/pipeworx-io/mcp-peppol",
+  "unverified": [
+    "The endpoint is Pipeworx's shared gateway for many data sources; auth on the gateway was not checked.",
+    "Tool count from tools.json in the repo."
+  ]
+}

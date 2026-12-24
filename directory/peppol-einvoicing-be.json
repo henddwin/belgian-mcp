@@ -1,0 +1,29 @@
+{
+  "slug": "peppol-einvoicing-be",
+  "name": "mcp-einvoicing-be",
+  "software": "Peppol (Belgian e-invoicing, UBL 2.1, PINT-BE, Mercurius)",
+  "vendor": "OpenPeppol / Belgian federal government",
+  "category": "E-invoicing",
+  "kind": "community",
+  "maintainer": "cmendezs",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "pip install mcp-einvoicing-be",
+  "repo": "https://github.com/cmendezs/mcp-einvoicing-be",
+  "docs": "https://github.com/cmendezs/mcp-einvoicing-be",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices.",
+  "summary": "An agent can validate, generate and transform Belgian UBL 2.1 e-invoices (Peppol BIS 3.0, PINT-BE, Mercurius) locally and look up KBO enterprises and Peppol participants, without tying to one access point.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/cmendezs/mcp-einvoicing-be",
+  "unverified": [
+    "A KBO key is optional for enterprise lookups.",
+    "Tool count not confirmed.",
+    "Last push 8 December 2026, 0 stars."
+  ]
+}

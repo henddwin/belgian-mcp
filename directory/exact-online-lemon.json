@@ -1,0 +1,30 @@
+{
+  "slug": "exact-online-lemon",
+  "name": "exact-mcp (lemon-official)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "lemon-official",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/lemon-official/exact-mcp",
+  "docs": "https://github.com/lemon-official/exact-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "A Python server for Exact order handling and accounting that keeps OAuth tokens encrypted server-side, resolves divisions and GUIDs, and constrains OData queries, with read-only tools for accounts, items, VAT codes and sales orders.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/lemon-official/exact-mcp",
+  "unverified": [
+    "Write scope not fully described in the README.",
+    "No license file; defaults to the Dutch host.",
+    "Last push 17 July 2026."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "yuki-dytto",
+  "name": "yuki-mcp (Dytto)",
+  "software": "Yuki (Nmbrs Accounting)",
+  "vendor": "Visma / Nmbrs",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "Dytto-ai",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/Dytto-ai/yuki-mcp",
+  "docs": "https://github.com/Dytto-ai/yuki-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 102,
+  "license": "MIT",
+  "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use.",
+  "summary": "An agent can call 102 Yuki SOAP operations across accounting, archive, contacts and more against api.yukiworks.be; YUKI_READ_ONLY=1 hides the 16 tools that change data.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Dytto-ai/yuki-mcp",
+  "unverified": [
+    "Installed by cloning the repo; no published package found.",
+    "Last push 1 June 2026, 0 stars."
+  ]
+}

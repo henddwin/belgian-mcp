@@ -1,0 +1,28 @@
+{
+  "slug": "nmbs-mcp-gillesvdspiegel",
+  "name": "NMBS MCP (GillesVdSpiegel)",
+  "software": "iRail (NMBS/SNCB train data)",
+  "vendor": "iRail vzw (API); server by community",
+  "category": "Public transport",
+  "kind": "community",
+  "maintainer": "GillesVdSpiegel",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/GillesVdSpiegel/nmbs-mcp",
+  "docs": "https://github.com/GillesVdSpiegel/nmbs-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 6,
+  "license": null,
+  "belgian_relevance": "NMBS/SNCB is the national railway, and this server resolves station names in Dutch, French, English and German.",
+  "summary": "An agent can find stations, plan journeys with live delays, read station boards, track one train, list disruptions and read a train's carriage composition including bike and reduced-mobility spaces.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/GillesVdSpiegel/nmbs-mcp",
+  "unverified": [
+    "The repository has no licence file, so reuse rights are unclear.",
+    "No package is published; it runs from a clone with npm install."
+  ]
+}

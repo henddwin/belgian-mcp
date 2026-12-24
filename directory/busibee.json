@@ -1,0 +1,30 @@
+{
+  "slug": "busibee",
+  "name": "Busibee MCP server",
+  "software": "Busibee (Belgian company data: KBO, NBB annual accounts, Gazette, Peppol status)",
+  "vendor": "Busibee",
+  "category": "Company information",
+  "kind": "official",
+  "maintainer": "Busibee",
+  "endpoint": "https://api.busibee.be/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://busibee.be/en/mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 5,
+  "license": null,
+  "belgian_relevance": "It brings public Belgian company data into an assistant for free with a Busibee account.",
+  "summary": "An agent can search and fetch public Belgian company data and follow, unfollow and list followed companies on the user's Busibee account.",
+  "verified_on": "2026-12-24",
+  "source": "https://busibee.be/en/mcp",
+  "unverified": [
+    "The MCP page names the tools but not the exact data sources; the KBO, NBB, Gazette and Peppol scope comes from the 15 December survey.",
+    "A Busibee API key works for clients without OAuth.",
+    "The page says the Claude directory listing is pending approval.",
+    "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+  ]
+}

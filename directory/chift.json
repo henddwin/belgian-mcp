@@ -1,0 +1,30 @@
+{
+  "slug": "chift",
+  "name": "Chift MCP server",
+  "software": "Chift unified API (accounting, invoicing, POS, e-commerce, payment, banking)",
+  "vendor": "Chift",
+  "category": "Unified API",
+  "kind": "official",
+  "maintainer": "Chift",
+  "endpoint": "https://mcp.chift.eu/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "uvx chift-mcp-server@latest",
+  "repo": "https://github.com/chift-oneapi/chift-mcp",
+  "docs": "https://docs.chift.eu/ai/mcp/remote",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Chift is a Belgian unified API that connects software to accounting, invoicing and POS tools used in Belgium.",
+  "summary": "An agent can call Chift's unified API across accounting, invoicing, POS, e-commerce, PMS, payment and banking for one consumer, limited to the verticals and read or write scopes the builder and user grant.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.chift.eu/ai/mcp/remote",
+  "unverified": [
+    "The docs do not give a tool count or name the Belgian accounting packages it covers.",
+    "CIMD support comes from the OAuth metadata at backend.chift.app, not from the docs page.",
+    "The local stdio server in chift-oneapi/chift-mcp has no license file and was last pushed 1 June 2026."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "revolut-samaxbytez",
+  "name": "revolut-mcp (samaxbytez)",
+  "software": "Revolut Business",
+  "vendor": "Revolut Ltd",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "samaxbytez",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/samaxbytez/revolut-mcp",
+  "docs": "https://github.com/samaxbytez/revolut-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 56,
+  "license": "MIT",
+  "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+  "summary": "An agent can use 56 tools for Revolut Business accounts, transactions, counterparties, payments and transfers; 17 sensitive tools appear only with REVOLUT_ENABLE_SENSITIVE_TOOLS.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/samaxbytez/revolut-mcp",
+  "unverified": [
+    "Install via npx per the README config; package name not checked.",
+    "Last push 12 December 2026."
+  ]
+}

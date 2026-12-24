@@ -1,0 +1,28 @@
+{
+  "slug": "teamleader-tailormade",
+  "name": "Tailormade Teamleader Focus MCP server",
+  "software": "Teamleader Focus",
+  "vendor": "Teamleader",
+  "category": "CRM",
+  "kind": "community",
+  "maintainer": "tailormade-eu",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @tailormade/teamleader-focus-mcp",
+  "repo": "https://github.com/tailormade-eu/Tailormade.TeamleaderFocusMcp",
+  "docs": "https://github.com/tailormade-eu/Tailormade.TeamleaderFocusMcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": 112,
+  "license": "MIT",
+  "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+  "summary": "An agent can manage Teamleader contacts, companies, deals, tasks, events, invoices, projects, files and time tracking (including timers and a cache-first task lookup for logging time), including deletes.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/tailormade-eu/Tailormade.TeamleaderFocusMcp",
+  "unverified": [
+    "The README says 112 tools; the repo description says 107.",
+    "Needs TEAMLEADER_CLIENT_ID, TEAMLEADER_CLIENT_SECRET and TEAMLEADER_REFRESH_TOKEN from the Teamleader developer portal."
+  ]
+}

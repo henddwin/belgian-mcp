@@ -1,0 +1,30 @@
+{
+  "slug": "odoo-pantalytics",
+  "name": "odoo-mcp-pro (Pantalytics)",
+  "software": "Odoo",
+  "vendor": "Odoo S.A.",
+  "category": "ERP",
+  "kind": "community",
+  "maintainer": "pantalytics",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "pip install \"mcp-server-odoo @ git+https://github.com/pantalytics/odoo-mcp-pro.git\"",
+  "repo": "https://github.com/pantalytics/odoo-mcp-pro",
+  "docs": "https://github.com/pantalytics/odoo-mcp-pro",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "Elastic-2.0 AND MPL-2.0",
+  "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+  "summary": "An agent can search, read, aggregate, export, create, update, delete and import records in Odoo 14 to 20, patch HTML fields, move files in and out and print reports as PDF, with an Odoo API key.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/pantalytics/odoo-mcp-pro",
+  "unverified": [
+    "Dual-licensed: files from ivnvxd/mcp-server-odoo stay MPL-2.0, the rest is Elastic License 2.0.",
+    "Self-hosting is single-tenant; OAuth and multi-user live in Pantalytics' paid hosted version, not reviewed.",
+    "The README lists about 20 tool names without a total."
+  ]
+}

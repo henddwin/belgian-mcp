@@ -1,0 +1,28 @@
+{
+  "slug": "delijn-jbrems",
+  "name": "De Lijn MCP (jbrems)",
+  "software": "De Lijn Open Data Core API",
+  "vendor": "De Lijn (API); server by community",
+  "category": "Public transport",
+  "kind": "community",
+  "maintainer": "jbrems",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/jbrems/de-lijn-mcp",
+  "docs": "https://github.com/jbrems/de-lijn-mcp",
+  "auth": "api-key",
+  "access": "read",
+  "tools": 7,
+  "license": null,
+  "belgian_relevance": "De Lijn runs bus and tram transport across Flanders.",
+  "summary": "An agent can list municipalities and their stops, read the lines serving a stop, the next passages with real-time overrides, the full day timetable, real-time data and stop alerts, detours and disruptions.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/jbrems/de-lijn-mcp",
+  "unverified": [
+    "The repository description calls it an example; it has no licence file.",
+    "You run it yourself (locally or on your own Vercel project) with your own De Lijn subscription key; the de-lijn-mcp.vercel.app homepage was not checked as a public endpoint."
+  ]
+}

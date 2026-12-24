@@ -1,14 +1,23 @@
 # Start here (for AI agents)
 
-This repo helps an AI agent work with the software Belgian SMEs run on. It has two kinds of things:
+This repo is an open collection that helps AI agents work with the software Belgian companies run on. It is browsable
+at https://mcp.vandam.ai and readable as https://mcp.vandam.ai/llms.txt. It has five kinds of things:
 
-- **Servers** in `packages/<slug>/`: working MCP servers (TypeScript). Each has a `README.md` (setup) and an
-  `AGENTS.md` (how to use the data well).
-- **Guides** in `guides/<slug>.md`: for software we have not wrapped yet. What it is, the official API, auth, existing
-  MCP servers (official or community), the data model, Belgian specifics, rate limits, gotchas and good first questions.
+- **Directory** in `directory/<slug>.json`: official MCP servers (published by the vendor) and community servers
+  (someone else's open-source code) for Belgian business software, each with endpoint or install command, auth,
+  access and the date it was checked.
+- **Servers** in `packages/<slug>/`: VANDAM's own MCP servers (TypeScript) for software without an official server.
+  Each has a `README.md` (setup) and an `AGENTS.md` (how to use the data well). All run hosted and read-only at
+  `https://mcp.vandam.ai/<slug>/mcp` too.
+- **Guides** in `guides/<slug>.md`: software with no server we trust. The official API, auth, data model, Belgian
+  specifics, rate limits, gotchas and good first questions.
+- **Recipes** in `recipes/<slug>.md`: questions that cross systems, worked out as tool calls in order.
+- **Build kit**: `templates/server/` and `skills/add-belgian-tool/SKILL.md`, to add a missing tool in the same shape.
 
-Every folder has an `mcp.json` (servers) or `guides/<slug>.json` (guides) with the same catalogue shape; see
-[CONVENTIONS.md](CONVENTIONS.md).
+`catalogue.json` holds all of it as data; see [CONVENTIONS.md](CONVENTIONS.md) for every format.
+
+The fastest route from inside an agent: connect `https://mcp.vandam.ai/mcp` (keyless). Its `belgium_search_software`
+searches this whole directory and `belgium_list_recipes` lists the recipes.
 
 ## Read first
 
@@ -18,12 +27,15 @@ Belgian data come from skipping this.
 
 ## How to pick
 
-1. Find the software the user actually uses in the index below.
-2. If it is a **server**, use it: read `packages/<slug>/AGENTS.md`, then call its tools.
-3. If it is a **guide**, read `guides/<slug>.md`. It tells you whether an official MCP server already exists (use that
-   first), which community servers exist, and how to call the API directly if needed.
-4. Questions that cross systems usually need KBO (who is this company) plus one bookkeeping system plus bank data.
-   Example: "which customers paid but are still open in accounting" = accounting server + [Ponto](guides/ponto.md).
+1. Find the software the user actually uses: search `catalogue.json` or call `belgium_search_software`.
+2. If the vendor publishes an **official** server, use that one first.
+3. Otherwise use the **VANDAM server**: read `packages/<slug>/AGENTS.md`, then call its tools, locally or hosted.
+4. A **community** server is third-party code: tell the user, and read its code before handing it credentials.
+5. If there is only a **guide**, read `guides/<slug>.md` for how to reach the software.
+6. Questions that cross systems usually need KBO (who is this company) plus one bookkeeping system plus bank data.
+   Look for a recipe first; "which customers paid but are still open in accounting" is
+   [recipes/paid-but-still-open.md](recipes/paid-but-still-open.md).
+7. Nothing fits? Follow [skills/add-belgian-tool/SKILL.md](skills/add-belgian-tool/SKILL.md) to build it.
 
 ## Read-only by default
 

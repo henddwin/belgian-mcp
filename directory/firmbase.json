@@ -1,0 +1,31 @@
+{
+  "slug": "firmbase",
+  "name": "firmbase MCP server",
+  "software": "firmbase (Belgian company data from KBO/BCE, NBB annual accounts and the Belgian Official Gazette)",
+  "vendor": "firmbase",
+  "category": "Company information",
+  "kind": "official",
+  "maintainer": "firmbase-be",
+  "endpoint": "https://api.firmbase.be/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "claude plugin marketplace add firmbase-be/firmbase-plugin",
+  "repo": "https://github.com/firmbase-be/firmbase-plugin",
+  "docs": "https://firmbase.be/en/api/mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "It answers the counterparty questions Belgian companies ask most (status, figures, insolvency notices, 30bis/30ter withholding duty, sanctions) from KBO, NBB and the Staatsblad.",
+  "summary": "An agent can look up and screen Belgian companies, build prospect lists by sector and region, and manage a firmbase sales workspace, where every change waits for the user's confirmation on the Approvals page.",
+  "verified_on": "2026-12-24",
+  "source": "https://firmbase.be/en/api/mcp",
+  "unverified": [
+    "The tool count is inconsistent: the MCP page says 36 data and 35 workspace tools, the plugin README says 33 and 34.",
+    "The GitHub repository holds the plugin and skills only, not the server code; the MIT licence applies to those files.",
+    "The company behind firmbase is not named on the MCP page.",
+    "API keys (Bearer kbo_live_...) work for clients without OAuth.",
+    "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+  ]
+}

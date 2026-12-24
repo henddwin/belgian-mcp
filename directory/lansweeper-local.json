@@ -1,0 +1,29 @@
+{
+  "slug": "lansweeper-local",
+  "name": "Lansweeper MCP server (experimental, local)",
+  "software": "Lansweeper",
+  "vendor": "Lansweeper",
+  "category": "IT asset management",
+  "kind": "official",
+  "maintainer": "Lansweeper-public",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @lansweeper-public/mcp-server-lansweeper",
+  "repo": "https://github.com/Lansweeper-public/MCP-server-lansweeper",
+  "docs": "https://github.com/Lansweeper-public/MCP-server-lansweeper",
+  "auth": "api-key",
+  "access": "read",
+  "tools": 3,
+  "license": "SSPL-1.0",
+  "belgian_relevance": "Lansweeper was founded in Belgium in 2004 and IT teams use it to inventory hardware, software and vulnerabilities across their network.",
+  "summary": "An older experimental local server that lets an agent list authorized sites, list asset resources and get asset details with a Lansweeper personal access token.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Lansweeper-public/MCP-server-lansweeper",
+  "unverified": [
+    "Looks abandoned: last push 18 September 2025 and last npm publish 30 May 2025 (version 0.0.6); the hosted server at mcp.lansweeper.com replaces it.",
+    "npm lists the license as SSPL-1.0; GitHub shows no recognised license.",
+    "Read-only is inferred from its three tool names."
+  ]
+}

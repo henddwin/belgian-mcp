@@ -1,0 +1,27 @@
+{
+  "slug": "mcp-nbb",
+  "name": "mcp-nbb (National Bank of Belgium statistics)",
+  "software": "NBB.Stat SDMX statistical API",
+  "vendor": "National Bank of Belgium (data); server by community",
+  "category": "Statistics",
+  "kind": "community",
+  "maintainer": "lacausecrypto",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "uvx mcp-nbb",
+  "repo": "https://github.com/lacausecrypto/mcp-nbb",
+  "docs": "https://github.com/lacausecrypto/mcp-nbb",
+  "auth": "none",
+  "access": "read",
+  "tools": 6,
+  "license": "MIT",
+  "belgian_relevance": "The National Bank of Belgium publishes the official Belgian macro and financial statistics (rates, inflation, GDP, OLO yields, confidence indicators) that finance teams and analysts quote.",
+  "summary": "An agent can search the 223 NBB dataflows, describe their dimensions, query series with filters, fetch headline series for 18 common topics such as exchange rates, mortgage rates and inflation, and compare series over time.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/lacausecrypto/mcp-nbb",
+  "unverified": [
+    "This server covers NBB statistics, not the Central Balance Sheet Office annual accounts, which the VANDAM nbb-cbso package covers."
+  ]
+}

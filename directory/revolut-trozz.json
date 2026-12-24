@@ -1,0 +1,27 @@
+{
+  "slug": "revolut-trozz",
+  "name": "mcp-revolut-business (Trozz)",
+  "software": "Revolut Business",
+  "vendor": "Revolut Ltd",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "Trozz",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/Trozz/mcp-revolut-business",
+  "docs": "https://trozz.github.io/mcp-revolut-business/",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 48,
+  "license": "MIT",
+  "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+  "summary": "A self-hosted Rust server with OAuth 2.1 sign-in, TLS, read-only mode and audit log that gives an agent 48 Revolut Business tools; the three that move money at once need extra opt-in.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Trozz/mcp-revolut-business",
+  "unverified": [
+    "Runs as a Docker container; last push 9 November 2026."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "yuki-codemill",
+  "name": "yuki-mcp (CodeMill Solutions)",
+  "software": "Yuki (Nmbrs Accounting)",
+  "vendor": "Visma / Nmbrs",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "CodeMill-Solutions",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @codemill-solutions/yuki-mcp",
+  "repo": "https://github.com/CodeMill-Solutions/yuki-mcp",
+  "docs": "https://github.com/CodeMill-Solutions/yuki-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 31,
+  "license": "MIT",
+  "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use.",
+  "summary": "An agent can read Yuki administrations, contacts, ledgers and documents over the SOAP API and, with six write tools, post sales and purchase invoices and journals, upsert contacts and upload documents; YUKI_REGION=be targets Belgian Yuki.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/CodeMill-Solutions/yuki-mcp",
+  "unverified": [
+    "Last push 21 December 2026, 13 stars."
+  ]
+}

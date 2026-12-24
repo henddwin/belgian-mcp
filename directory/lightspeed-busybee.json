@@ -1,0 +1,29 @@
+{
+  "slug": "lightspeed-busybee",
+  "name": "Lightspeed MCP server (BusyBee3333)",
+  "software": "Lightspeed Retail (R-Series) and Restaurant (K-Series)",
+  "vendor": "Lightspeed",
+  "category": "Restaurant POS",
+  "kind": "community",
+  "maintainer": "BusyBee3333",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/BusyBee3333/lightspeed-mcp-2026-complete",
+  "docs": "https://github.com/BusyBee3333/lightspeed-mcp-2026-complete",
+  "auth": "other",
+  "access": "read-write",
+  "tools": 77,
+  "license": null,
+  "belgian_relevance": "Lightspeed Restaurant (K-Series) is a POS widely used by Belgian restaurants and bars, and Lightspeed Retail by Belgian shops.",
+  "summary": "An agent can manage Lightspeed products, inventory, sales, purchase orders, customers, vendors, employees and reports through 77 tools, with an API type switch between retail and restaurant.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/BusyBee3333/lightspeed-mcp-2026-complete",
+  "unverified": [
+    "The npm package named in the README (@busybee3333/lightspeed-mcp-server) was not found on npm; install from source.",
+    "No license file; last push 13 February 2026.",
+    "Use of Lightspeed in Belgium was not confirmed on a page fetched today."
+  ]
+}

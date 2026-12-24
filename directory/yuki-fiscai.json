@@ -1,0 +1,28 @@
+{
+  "slug": "yuki-fiscai",
+  "name": "FISCAi Yuki API Connector",
+  "software": "Yuki (Nmbrs Accounting)",
+  "vendor": "Visma / Nmbrs",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "MnrAlci",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/MnrAlci/fiscai-yuki-api-connector",
+  "docs": "https://github.com/MnrAlci/fiscai-yuki-api-connector",
+  "auth": "api-key",
+  "access": "read",
+  "tools": 70,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use. This connector is written for Belgian accountants and Belgian VAT and accounting rules.",
+  "summary": "An agent can read a Yuki administration with 70 read-only tools (ledger, VAT, KPIs for a dashboard), with an optional booking workflow that needs YUKI_WRITE_ENABLED=ja and confirmation tokens.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/MnrAlci/fiscai-yuki-api-connector",
+  "unverified": [
+    "Installed by cloning and pip install -r requirements.txt; also listed in the official MCP registry with an .mcpb bundle.",
+    "Last push 18 December 2026, 0 stars."
+  ]
+}

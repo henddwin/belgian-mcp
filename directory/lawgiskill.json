@@ -1,0 +1,30 @@
+{
+  "slug": "lawgiskill",
+  "name": "LawgiSkill MCP connector",
+  "software": "LawgiSkill (Belgian, French, Luxembourg and EU legal sources and company registers)",
+  "vendor": "Online Solution Attorney SRL",
+  "category": "Legal (case law)",
+  "kind": "official",
+  "maintainer": "Online Solution Attorney SRL (LawgiSkill)",
+  "endpoint": "https://connect.lawgi.tech/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/MaitreJV/lawgiskill-antigravity-plugin",
+  "docs": "https://lawgi.tech/en/connector/",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "It is built in Brussels and covers the sources Belgian lawyers use daily: Moniteur belge and Justel, Juportal, the Constitutional Court, Fisconet Plus, KBO/BCE and NBB annual accounts.",
+  "summary": "An agent can search Belgian legislation, case law, tax doctrine, DPA decisions and collective labour agreements, look up companies in KBO and their annual accounts, and run Belgian interest, severance and personal-injury calculators, each answer with a link to the official publication.",
+  "verified_on": "2026-12-24",
+  "source": "https://lawgi.tech/en/connector/",
+  "unverified": [
+    "The tool count is not stated on the connector page.",
+    "The linked GitHub repository holds only the Antigravity plugin files (Apache-2.0), not the server code; the server is closed source.",
+    "Free accounts get 100 points a month; paid plan prices were not read.",
+    "The OAuth server advertises both dynamic client registration and client ID metadata documents; recorded as oauth-dcr."
+  ]
+}

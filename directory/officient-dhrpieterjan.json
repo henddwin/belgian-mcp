@@ -1,0 +1,29 @@
+{
+  "slug": "officient-dhrpieterjan",
+  "name": "officient-mcp (dhrpieterjan)",
+  "software": "Officient (Exact Officient)",
+  "vendor": "Exact",
+  "category": "HR",
+  "kind": "community",
+  "maintainer": "dhrpieterjan",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/dhrpieterjan/officient-mcp",
+  "docs": "https://github.com/dhrpieterjan/officient-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 24,
+  "license": "MIT",
+  "belgian_relevance": "Officient (Exact Officient) is a Belgian HR tool for employee files, time off, wages and company cars, used by many Belgian SMEs.",
+  "summary": "An agent can read people, calendars, contracts, expenses, documents, fleet and webhooks and book time off, through 21 typed tools, 2 spec discovery tools and one generic request tool that can call any of the 99 documented endpoints.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/dhrpieterjan/officient-mcp",
+  "unverified": [
+    "Install is a git clone and npm build; there is no npx package.",
+    "Auth is a long-lived admin access token (OFFICIENT_ACCESS_TOKEN); scopes are set on the client app.",
+    "Last push 27 July 2026."
+  ]
+}

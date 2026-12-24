@@ -1,0 +1,30 @@
+{
+  "slug": "bpost-emasspost-markminnoye",
+  "name": "BPost e-MassPost MCP server",
+  "software": "bpost e-MassPost",
+  "vendor": "bpost",
+  "category": "Shipping",
+  "kind": "community",
+  "maintainer": "markminnoye",
+  "endpoint": "https://bpost.sonicrocket.app/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/markminnoye/bpost-mcp",
+  "docs": "https://github.com/markminnoye/bpost-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 15,
+  "license": null,
+  "belgian_relevance": "bpost is the Belgian postal operator, and e-MassPost is how companies announce and deposit mass mailings with it.",
+  "summary": "An agent can upload a mailing CSV, map columns, fix rows, pre-validate addresses with OptiAddress and submit or announce e-MassPost deposits and mailings, through 15 tools on a hosted endpoint.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/markminnoye/bpost-mcp",
+  "unverified": [
+    "The README license section says 'Private, all rights reserved' although the repo is public.",
+    "The hosted endpoint is run by the maintainer (sign-in with Google, then OAuth); it is not a bpost service.",
+    "Last push 21 October 2026.",
+    "The hosted endpoint returned HTTP 503 on 24 December 2026."
+  ]
+}

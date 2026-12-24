@@ -1,0 +1,29 @@
+{
+  "slug": "peliqan-local",
+  "name": "Peliqan local MCP server",
+  "software": "Peliqan",
+  "vendor": "Peliqan",
+  "category": "Unified API",
+  "kind": "official",
+  "maintainer": "Peliqan-io",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "pip install mcp-server-peliqan",
+  "repo": "https://github.com/Peliqan-io/mcp-server-peliqan",
+  "docs": "https://github.com/Peliqan-io/mcp-server-peliqan",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Peliqan connects Belgian accounting and CRM tools such as Yuki, Exact Online and Teamleader to a data warehouse that this server exposes.",
+  "summary": "A local Python server that forwards an agent's tool calls to an API handler script in the user's Peliqan account, so the tools are whatever that script defines.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Peliqan-io/mcp-server-peliqan",
+  "unverified": [
+    "Tool set and read or write access depend on the user's own API handler script.",
+    "No license shown; 7 commits, last push 19 May 2026.",
+    "stdio is inferred from the Claude Desktop config."
+  ]
+}

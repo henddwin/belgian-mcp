@@ -1,0 +1,30 @@
+{
+  "slug": "billit",
+  "name": "Billit MCP server",
+  "software": "Billit",
+  "vendor": "Billit",
+  "category": "Invoicing / Peppol access point",
+  "kind": "official",
+  "maintainer": "Billit",
+  "endpoint": "https://mcp.my.billit.eu",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.billit.be/docs/mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 18,
+  "license": null,
+  "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+  "summary": "An agent can read invoices, credit notes, offers, parties, supplier invoices to review, bank balances and transactions, check Peppol participants and KBO companies, and create sales drafts or send payment reminders after confirmation.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.billit.be/docs/mcp",
+  "unverified": [
+    "The docs page does not name the transport; streamable HTTP is inferred from the remote endpoint.",
+    "Dynamic client registration and PKCE S256 come from the server's OAuth metadata (mcp.my.billit.eu/.well-known/oauth-authorization-server), not from the docs page; custom clients still need Billit developer onboarding and a whitelisted callback.",
+    "A sandbox endpoint exists at https://mcp.my.sandbox.billit.eu.",
+    "Beta or general availability is not stated."
+  ]
+}

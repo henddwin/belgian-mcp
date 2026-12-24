@@ -1,0 +1,28 @@
+{
+  "slug": "prezly",
+  "name": "Prezly MCP server",
+  "software": "Prezly",
+  "vendor": "Prezly",
+  "category": "PR and newsroom",
+  "kind": "official",
+  "maintainer": "Prezly",
+  "endpoint": "https://mcp.prezly.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.prezly.com/developers/mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 101,
+  "license": null,
+  "belgian_relevance": "Prezly is PR and newsroom software whose co-founders are listed as from Belgium, used by communication teams to run press releases, media contacts and online newsrooms.",
+  "summary": "An agent can search and read stories, campaigns, pitches, coverage, contacts and newsrooms, and with write scopes draft, publish and send stories, campaigns and pitches or change newsroom settings, using a personal API token with scopes.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.prezly.com/developers/mcp/tools",
+  "unverified": [
+    "The tools page lists 101 tools, of which 30 are advertised but not usable with a personal token (71 usable).",
+    "The company's registered seat in Belgium was not confirmed on a page fetched today."
+  ]
+}

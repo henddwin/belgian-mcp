@@ -1,0 +1,30 @@
+{
+  "slug": "argus-belgian-tenders",
+  "name": "Argus Belgian tenders MCP",
+  "software": "Argus (Belgian public tender insights)",
+  "vendor": "Argus",
+  "category": "Public procurement",
+  "kind": "official",
+  "maintainer": "Argus",
+  "endpoint": "https://argus.ing/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://argus.ing/connect",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "It analyses Belgian public tenders: who bids, who wins and at what price.",
+  "summary": "An agent can look up bidder and winner patterns, competitor counts and published award notices, and score a user's own award reports.",
+  "verified_on": "2026-12-24",
+  "source": "https://argus.ing/connect",
+  "unverified": [
+    "The connect page does not list tools or name its data sources (BOSA or TED).",
+    "Access is recorded as read-write because users can upload award reports; whether MCP tools themselves write is not stated.",
+    "No legal entity or pricing is given on the page; transport is from the MCP registry entry.",
+    "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+  ]
+}

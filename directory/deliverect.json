@@ -1,0 +1,29 @@
+{
+  "slug": "deliverect",
+  "name": "Deliverect MCP server",
+  "software": "Deliverect",
+  "vendor": "Deliverect",
+  "category": "Restaurant ordering and delivery",
+  "kind": "official",
+  "maintainer": "Deliverect",
+  "endpoint": "https://mcp.deliverect.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/Deliverect/mcp-server-guide",
+  "docs": "https://github.com/Deliverect/mcp-server-guide",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Deliverect was founded in Ghent in 2018 and connects restaurant POS systems to delivery platforms and own ordering channels.",
+  "summary": "An agent can read orders and order status, billing and product sales reports, stores and opening hours, menus, schedules and operational health such as paused channels and failed orders; it cannot change menus, prices, orders or hours.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Deliverect/mcp-server-guide",
+  "unverified": [
+    "The guide says the server supports both dynamic client registration and client ID metadata documents.",
+    "No tool count or tool names are published.",
+    "The guide repository is MIT-licensed, but the server itself is not open source."
+  ]
+}

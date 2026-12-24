@@ -1,0 +1,28 @@
+{
+  "slug": "teamleader-weichie",
+  "name": "Weichie Teamleader MCP server",
+  "software": "Teamleader Focus",
+  "vendor": "Teamleader",
+  "category": "CRM",
+  "kind": "community",
+  "maintainer": "Weichie-com",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx teamleader-mcp",
+  "repo": "https://github.com/Weichie-com/teamleader-mcp",
+  "docs": "https://github.com/Weichie-com/teamleader-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Teamleader Focus is the CRM, quoting, invoicing and project tool that many Belgian SMEs and agencies run on.",
+  "summary": "An agent can list and retrieve Teamleader records and create, update, delete, send, book or register payments on invoices, quotations, deals and meetings; a one-time 'npx teamleader-mcp auth' step does the OAuth setup.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Weichie-com/teamleader-mcp",
+  "unverified": [
+    "The README says 136 tools but its badge says 42.",
+    "The transport is not named; it runs as a local command, which implies stdio."
+  ]
+}

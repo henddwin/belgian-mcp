@@ -1,0 +1,30 @@
+{
+  "slug": "smartschool-yvanvds",
+  "name": "smartschool-mcp (Yvan Vander Sanden)",
+  "software": "Smartschool",
+  "vendor": "Smartbit",
+  "category": "Education",
+  "kind": "community",
+  "maintainer": "yvanvds",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/yvanvds/smartschool-mcp",
+  "docs": "https://github.com/yvanvds/smartschool-mcp",
+  "auth": "other",
+  "access": "read-write",
+  "tools": null,
+  "license": "GPL-3.0",
+  "belgian_relevance": "Smartschool is the school platform most Flemish schools use for courses, planning, grades and messages between school, pupils and parents.",
+  "summary": "A local server for teachers that lets an agent read and send Smartschool messages, manage Intradesk files, plan lessons and tests in the planner, edit lesfiches and read or enter Skore gradebook data, with approval on every write.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/yvanvds/smartschool-mcp",
+  "unverified": [
+    "It signs in with the teacher's own Smartschool account (with a 2FA key when the account has 2FA), so auth is recorded as other.",
+    "It ships as a Claude Desktop extension (.mcpb) and standalone Windows and Linux executables (latest release v0.12.0, 16 December 2026), so there is no one-line install command.",
+    "The README lists tool counts per area, with some areas behind opt-in switches; no single total is stated.",
+    "The maintainer's full name is not stated in the README."
+  ]
+}

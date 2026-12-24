@@ -1,0 +1,30 @@
+{
+  "slug": "odoo-erpipe",
+  "name": "Odoo MCP (erpipe-org/mcp-odoo)",
+  "software": "Odoo",
+  "vendor": "Odoo S.A.",
+  "category": "ERP",
+  "kind": "community",
+  "maintainer": "erpipe-org",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "uvx odoo-mcp --setup",
+  "repo": "https://github.com/erpipe-org/mcp-odoo",
+  "docs": "https://github.com/erpipe-org/mcp-odoo",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 41,
+  "license": "MIT",
+  "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+  "summary": "An agent can read and, with gated writes, change data in Odoo 16+ Community or Enterprise databases with the user's existing credentials, through 41 tools and 11 prompts, without installing an Odoo module.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/erpipe-org/mcp-odoo",
+  "unverified": [
+    "Formerly tuanle96/mcp-odoo.",
+    "A hosted edition from the same maintainer runs at https://mcp.erpipe.com/mcp (43 tools, workspace OAuth); not reviewed.",
+    "Last push 25 August 2026."
+  ]
+}

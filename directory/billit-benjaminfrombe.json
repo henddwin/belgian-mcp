@@ -1,0 +1,28 @@
+{
+  "slug": "billit-benjaminfrombe",
+  "name": "Billit MCP (benjaminfrombe)",
+  "software": "Billit",
+  "vendor": "Billit",
+  "category": "Invoicing / Peppol access point",
+  "kind": "community",
+  "maintainer": "benjaminfrombe",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "pip install billit-mcp",
+  "repo": "https://github.com/benjaminfrombe/Billit-mcp",
+  "docs": "https://github.com/benjaminfrombe/Billit-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 44,
+  "license": "MIT",
+  "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+  "summary": "A Python stdio server with 44 tools for Billit parties, products, orders, payments, files, webhooks, Peppol, reports and lookups.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/benjaminfrombe/Billit-mcp",
+  "unverified": [
+    "The PyPI package name was not opened on PyPI.",
+    "Last push 27 November 2026."
+  ]
+}

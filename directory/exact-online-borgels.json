@@ -1,0 +1,30 @@
+{
+  "slug": "exact-online-borgels",
+  "name": "mcp-server-exact-online (borgels)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "borgels",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npm install -g https://github.com/borgels/mcp-server-exact-online/releases/download/v0.4.0/mcp-server-exact-online-0.4.0.tgz",
+  "repo": "https://github.com/borgels/mcp-server-exact-online",
+  "docs": "https://github.com/borgels/mcp-server-exact-online",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": "FSL-1.1-ALv2",
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "An agent can answer questions about one Exact administration (relations, sales and purchase invoices, orders, quotations, journal entries, items) on the nl, be and other country sites; changes only run when switched on, and nothing pays anyone.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/borgels/mcp-server-exact-online",
+  "unverified": [
+    "Source-available under the Functional Source License, becoming Apache-2.0 after two years.",
+    "HTTP transport is inferred from the transports folder and Dockerfile.",
+    "Tool count is in docs/tools.md, not read."
+  ]
+}

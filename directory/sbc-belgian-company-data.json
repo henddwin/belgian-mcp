@@ -1,0 +1,29 @@
+{
+  "slug": "sbc-belgian-company-data",
+  "name": "SBC International Belgian company data MCP",
+  "software": "SBC International Belgian company lookup (KBO Open Data and Peppol Directory)",
+  "vendor": "SBC International",
+  "category": "Company register",
+  "kind": "official",
+  "maintainer": "SBC International",
+  "endpoint": "https://mcp.sbc-international.eu/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.sbc-international.eu/en/mcp-server.html",
+  "auth": "none",
+  "access": "read",
+  "tools": 4,
+  "license": null,
+  "belgian_relevance": "It is a free, keyless way to check a Belgian legal entity in KBO and whether it is reachable on Peppol.",
+  "summary": "An agent can look up a Belgian legal entity by enterprise number, search active entities by name and postcode, validate enterprise or VAT number check digits and check Peppol participation.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.sbc-international.eu/en/mcp-server.html",
+  "unverified": [
+    "SBC International is a Belgian company running an independent service over the FPS Economy KBO Open Data file; it is not the FPS Economy.",
+    "Licence and source code are not published.",
+    "Limits per the page: 30 calls a minute and 1,000 a day per IP."
+  ]
+}

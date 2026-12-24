@@ -37,6 +37,21 @@ and whether an official MCP server exists. Every fact links to its source.
 }
 ```
 
+## A directory entry: `directory/<slug>.json`
+
+Someone else's MCP server: `kind` is `official` (published by the software's vendor) or `community` (anyone else, with
+a public repo that has code). Fields: slug, name, software, vendor, category, kind, maintainer, endpoint, transport,
+install, repo, docs, auth (`oauth`, `oauth-dcr`, `oauth-cimd`, `api-key`, `none`, `other`), access (`read` or
+`read-write`), tools (a count), license, belgian_relevance, summary, verified_on (YYYY-MM-DD), source (the page that
+proves it) and unverified (facts not confirmed on a primary source). Community slugs are `<software>-<maintainer>`.
+Every fact comes from a page opened on `verified_on`; a server only seen in a list does not get an entry.
+
+## A recipe: `recipes/<slug>.md` and `recipes/index.json`
+
+The question in plain words, which servers and why, the tool calls in order with the arguments that matter, how to
+join the data (enterprise number, OGM, IBAN, invoice number), Belgian gotchas, what to show the user, and what never to
+do without asking. Only tool names that exist in `catalogue.json`.
+
 ## Never
 
 - Customer names, customer data, real IDs or keys. Fixtures are synthetic or the vendor's documented samples.

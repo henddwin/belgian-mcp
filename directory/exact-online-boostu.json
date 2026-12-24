@@ -1,0 +1,29 @@
+{
+  "slug": "exact-online-boostu",
+  "name": "boostU Exact Online MCP",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "boostuagency",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx boostu-exactonline-mcp",
+  "repo": "https://github.com/boostuagency/boostu-exactonline-mcp",
+  "docs": "https://github.com/boostuagency/boostu-exactonline-mcp",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": 147,
+  "license": "MIT",
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition. boostU is a Belgian agency.",
+  "summary": "An agent can work with 147 tools over ten groups (relations, sales, financial, banking, VAT, reports and more) against one's own registered Exact app; EXACT_READ_ONLY=true registers no write tools.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/boostuagency/boostu-exactonline-mcp",
+  "unverified": [
+    "A hosted paid edition is advertised at exact-mcp.boostu.be.",
+    "That boostU is Belgian was not confirmed on a page fetched today.",
+    "Last push 7 December 2026."
+  ]
+}

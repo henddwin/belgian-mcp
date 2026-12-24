@@ -1,55 +1,277 @@
 # Belgian software library
 
-> Open-source MCP servers and agent guides for Belgian business software. Start with AGENTS.md.
+> An open collection for AI agents working with the software Belgian companies run on: a checked directory of official, community and VANDAM MCP servers (88 tools), a kit to build missing servers, and recipes that combine them. Open source (MIT) at https://github.com/henddwin/belgian-mcp. Everything in the library is read-only by default.
 
-- [AGENTS.md](https://github.com/henddwin/belgian-mcp/blob/main/AGENTS.md): start here
-- [catalogue.json](https://mcp.vandam.ai/catalogue.json): every server and guide, with tools
-- [Conventions](https://github.com/henddwin/belgian-mcp/blob/main/CONVENTIONS.md)
+Start with [AGENTS.md](https://mcp.vandam.ai/AGENTS.md). Connect [https://mcp.vandam.ai/mcp](https://mcp.vandam.ai/mcp) (keyless, streamable HTTP) to search this directory, read recipes and check Belgian enterprise, VAT, IBAN and OGM numbers from inside your agent.
 
-## Servers
-- [Bancontact Payconiq (Bancontact Pro)](https://github.com/henddwin/belgian-mcp/tree/main/packages/bancontact-payconiq): Check whether a customer paid by Bancontact QR code, total what came in per day, reconcile payouts with the bank statement and build invoice QR links; optionally create, cancel and refund payments. (16 tools)
-- [Banqup (formerly Billtobox)](https://github.com/henddwin/belgian-mcp/tree/main/packages/banqup): Read sales and purchase invoices, open receivables and payables with ageing, Peppol delivery status, business partners, products and matched payments in Banqup; optionally approve, refuse, dispute, resolve or send documents, mark invoices paid and create business partners. (25 tools)
-- [Basisregisters Vlaanderen and Geopunt](https://github.com/henddwin/belgian-mcp/tree/main/packages/basisregisters): Check and clean Flemish addresses against the official register, geocode and reverse geocode them, and go from an address to its cadastral parcel (CaPaKey), building and building units. (20 tools)
-- [Belgium core](https://github.com/henddwin/belgian-mcp/tree/main/packages/belgium): Check Belgian enterprise, VAT, IBAN, OGM and national numbers, read CODA bank statements, list public holidays, place a postcode in its province and region, and find the right server or guide in this library. (13 tools)
-- [bol (Retailer API)](https://github.com/henddwin/belgian-mcp/tree/main/packages/bol): Read a bol seller account: open orders, shipments, returns, offers with price and stock, stock in bol's warehouse, bol's invoices, performance scores and competing offers; with writes on, update stock and price, confirm shipments, cancel items and handle returns. (28 tools)
-- [bpost](https://github.com/henddwin/belgian-mcp/tree/main/packages/bpost): Look up bpost Shipping Manager orders, track parcels, find pick-up points and parcel lockers, validate Belgian addresses, and (when writes are on) create orders and print labels. (13 tools)
-- [ClearFacts](https://github.com/henddwin/belgian-mcp/tree/main/packages/clearfacts): List the administrations an accountant's ClearFacts platform gives you access to, read their journals, customers, archive categories and monthly document statistics, check an uploaded document, and optionally upload invoices and archive files. (15 tools)
-- [Combell](https://github.com/henddwin/belgian-mcp/tree/main/packages/combell): Look up a Combell reseller account's domain names and their expiry, DNS records, Linux and Windows hostings, mailboxes, MySQL databases and SSL certificates; optionally change DNS records, mail aliases, auto-replies, forwards and domain renewal. (26 tools)
-- [Companyweb](https://github.com/henddwin/belgian-mcp/tree/main/packages/companyweb): Check Belgian customers and suppliers through a Companyweb subscription: identity, health score, credit limit, warnings, annual account figures, directors, group structure, publications, Peppol IDs and changes on the alert list. Operations and fields are checked against the public WSDL; the login hash formula, the date format and the alert confirm behaviour are unverified. (13 tools)
-- [De Lijn](https://github.com/henddwin/belgian-mcp/tree/main/packages/delijn): Read De Lijn open data for Flemish buses and trams: find stops and lines, real-time departures, timetables, trips, detours, disruptions and traveller messages. (20 tools)
-- [Belgian public procurement (TED)](https://github.com/henddwin/belgian-mcp/tree/main/packages/e-procurement): Find Belgian calls for tenders and contract awards published on TED: open tenders by CPV, region and keyword, recent notices, who won which contract and for how much, and full notice detail with the publicprocurement.be document links. (6 tools)
-- [Exact Online (Belgium)](https://github.com/henddwin/belgian-mcp/tree/main/packages/exact-online): Read divisions, relations, open receivables and payables with ageing, sales invoices, sales and purchase entries, ledger lines, trial balance per PCMN class, bank entries, items, VAT codes and journals in Exact Online; optionally create a relation or an open sales invoice. (25 tools)
-- [Flexmail](https://github.com/henddwin/belgian-mcp/tree/main/packages/flexmail): Look up contacts in a Flexmail email marketing account with their interests and sources, and read segments, custom fields, opt-in forms and webhooks; optionally create, update, import and unsubscribe contacts and start double opt-ins. (26 tools)
-- [Fluvius open data](https://github.com/henddwin/belgian-mcp/tree/main/packages/fluvius): Read the public open data of Fluvius, the Flemish electricity and gas grid operator: grid operator per postcode, energy use per sector and per street, solar and other local production, EV charge points, batteries, energy sharing and digital meter counts, plus any other dataset on the portal through ODSQL queries. (14 tools)
-- [KBO / BCE Open Data (Crossroads Bank for Enterprises)](https://github.com/henddwin/belgian-mcp/tree/main/packages/kbo): Look up active Belgian enterprises in a local copy of the official KBO Open Data file: by enterprise or VAT number or by name, with legal form, juridical situation, addresses, establishment units, NACE activities with descriptions and contact data. (11 tools)
-- [Lightspeed Restaurant (K-Series)](https://github.com/henddwin/belgian-mcp/tree/main/packages/lightspeed): Read daily and period turnover with VAT per rate, accounting groups and payment methods, receipts, best sellers, card fees, items and staff shifts from a Lightspeed Restaurant K-Series POS; optionally create or update items. (18 tools)
-- [Belgian mobility and calendar data](https://github.com/henddwin/belgian-mcp/tree/main/packages/mobility-be): Belgian legal and school holidays per community, working-day counts, live shared bikes, scooters and cars from the operators' GBFS feeds, and live Ghent car park and bike parking occupancy. (10 tools)
-- [NBB Central Balance Sheet Office (CBSO)](https://github.com/henddwin/belgian-mcp/tree/main/packages/nbb-cbso): Read the annual accounts any Belgian company or association filed with the National Bank: filings per enterprise number, headline figures and trends, raw rubrics, directors, shareholders, participations, the PDF, and the daily list of new filings. (13 tools)
-- [Octopus](https://github.com/henddwin/belgian-mcp/tree/main/packages/octopus): Read an Octopus bookkeeping dossier: bookyears, journals, chart of accounts, customers and suppliers, open receivables and payables with aging, account history, bookings and reminders; optionally create relations and book purchase and sales documents. (21 tools)
-- [Officient (Exact Officient)](https://github.com/henddwin/belgian-mcp/tree/main/packages/officient): Look up employees, see who is off and how much leave is left, read wages, contracts, assets, company cars, expenses and Dimona declarations in Officient; optionally add people, calendar events and signature requests. (26 tools)
-- [Ponto (Isabel Group)](https://github.com/henddwin/belgian-mcp/tree/main/packages/ponto): Read the balances and transactions of a Belgian organisation's bank accounts through Ponto, find payments by structured communication, counterpart or amount, summarise cash flow, and check bank authorizations; optionally prepare payments that a person then signs in Ponto. (23 tools)
-- [Silverfin](https://github.com/henddwin/belgian-mcp/tree/main/packages/silverfin): Read an accounting firm's client companies, periods, trial balances, adjustments, workflow status, reconciliations with review status, remarks and documents in Silverfin; optionally post remarks and book adjustments. (25 tools)
-- [Strobbo](https://github.com/henddwin/belgian-mcp/tree/main/packages/strobbo): Read a company's Strobbo staff planning: employees, planned and open shifts, clockings, absences, payroll export lines, labour cost and the reporting module; optionally create open shifts and import daily revenue. (19 tools)
-- [Twikey](https://github.com/henddwin/belgian-mcp/tree/main/packages/twikey): Look up SEPA direct debit mandates, transactions, invoices, payment links, customers, subscriptions and collection batches in Twikey; with writes on, invite customers to sign a mandate, create debits, invoices and payment links. (22 tools)
-- [VDAB open data](https://github.com/henddwin/belgian-mcp/tree/main/packages/vdab): Look up the Flemish Competent standard (occupational profiles, competences, skills, knowledge, soft skills, release changes) and upcoming VDAB events; vacancies and trainings need a VDAB partner agreement and are not included. (9 tools)
-- [Vlaamse Codex](https://github.com/henddwin/belgian-mcp/tree/main/packages/vlaamse-codex): Search Flemish legislation in the Vlaamse Codex, read any article as it was valid on a given date, and follow which acts changed it. (18 tools)
-- [WinBooks on Web](https://github.com/henddwin/belgian-mcp/tree/main/packages/winbooks): Find customers and suppliers, read the chart of accounts, journals, periods, journal entries, account and party transactions, open items (unverified filter) and invoicing documents in a WinBooks on Web folder; optionally create customers. (21 tools)
-- [Yuki](https://github.com/henddwin/belgian-mcp/tree/main/packages/yuki): Read a company's Yuki bookkeeping: open receivables and payables with aging, ledger balances and transactions, bank movements, contacts, archive documents and the accountant's open questions. (14 tools)
-- [Teamleader Focus](https://github.com/henddwin/belgian-mcp/tree/main/packages/teamleader): Search companies and contacts, read deals, pipeline per phase, open and overdue invoices, quotations, projects and tracked time in Teamleader Focus; optionally create contacts, companies, deals, notes and calls. (27 tools)
-- [Douano](https://github.com/henddwin/belgian-mcp/tree/main/packages/douano): Look up customers, products, stock lots, sales orders, invoices and purchase orders in Douano, the ERP for breweries, distilleries and food producers; optionally create and confirm sales orders. (18 tools)
+## Start
+- [AGENTS.md](https://mcp.vandam.ai/AGENTS.md): how to pick a server, the read-only rule
+- [Belgian business basics](https://mcp.vandam.ai/guides/belgium.md): enterprise and VAT numbers, OGM, PCMN, VAT, Peppol, CODA, legal forms
+- [catalogue.json](https://mcp.vandam.ai/catalogue.json): every entry as data (status, endpoint, install, auth, access, tools, checked date)
+- [llms-full.txt](https://mcp.vandam.ai/llms-full.txt): this whole collection in one file
 
-## Guides
-- [Accountable](https://github.com/henddwin/belgian-mcp/blob/main/guides/accountable.md): How to reach a Belgian sole trader's invoices, expenses, bank transactions and tax deadlines in Accountable through its official MCP server, and why there is no public API to wrap.
-- [Billit](https://github.com/henddwin/belgian-mcp/blob/main/guides/billit.md): Read sales and purchase invoices, parties and Peppol status; send invoices over Peppol.
-- [CodaBox](https://github.com/henddwin/belgian-mcp/blob/main/guides/codabox.md): How CODA bank statements, SODA payroll files and invoices are delivered to accounting software, and why access is limited to approved software vendors.
-- [Dexxter](https://github.com/henddwin/belgian-mcp/blob/main/guides/dexxter.md): What Dexxter holds for a Belgian sole trader, why there is no public API to wrap, and how an agent can still work with the data through exports, the accountant portal, Peppol and bank data.
-- [Doccle](https://github.com/henddwin/belgian-mcp/blob/main/guides/doccle.md): What Doccle is, how billers and recipients use it, and why there is no server: Doccle publishes no API documentation and sender access is arranged through its sales team.
-- [Intigriti](https://github.com/henddwin/belgian-mcp/blob/main/guides/intigriti.md): Read bug bounty programs and vulnerability submissions, and update them with write scope, through Intigriti's official MCP server; the Reward System is not available over MCP and is called through the REST API.
-- [Juportal (Belgian case law)](https://github.com/henddwin/belgian-mcp/blob/main/guides/juportal.md): Understand Belgian ECLI identifiers and link to published court decisions on Juportal; there is no API and the site forbids crawlers, so decisions are opened by the user.
-- [Mollie](https://github.com/henddwin/belgian-mcp/blob/main/guides/mollie.md): Read payments, refunds, subscriptions and settlements, including Bancontact.
-- [Odoo](https://github.com/henddwin/belgian-mcp/blob/main/guides/odoo.md): Read and search any Odoo model: partners, invoices, sales, stock, projects.
-- [Peppol (Belgian B2B e-invoicing)](https://github.com/henddwin/belgian-mcp/blob/main/guides/peppol.md): Check whether a Belgian company can receive e-invoices and follow invoices sent under the 2026 Peppol mandate.
-- [Robaws](https://github.com/henddwin/belgian-mcp/blob/main/guides/robaws.md): Read clients, quotes, projects, work orders, planning and invoices of a Belgian contractor; Robaws runs an official MCP server that can also write.
-- [Sendcloud](https://github.com/henddwin/belgian-mcp/blob/main/guides/sendcloud.md): Track parcels, orders and returns across carriers such as bpost.
-- [Belgian social secretariats (SD Worx, Liantis, Acerta, Partena Professional, Securex)](https://github.com/henddwin/belgian-mcp/blob/main/guides/social-secretariats.md): Which payroll API each of the five large social secretariats has, how an employer gets credentials, what data is reachable, and which aggregators cover it.
-- [Belgisch Staatsblad / Moniteur belge and Justel](https://github.com/henddwin/belgian-mcp/blob/main/guides/staatsblad.md): Build stable ELI links to Belgian laws (NUMAC copied exactly) and links to a company's publications in the annex by enterprise number; there is no API and robots.txt keeps crawlers out of every content path, so the user opens the pages.
+## Build
+- [Skill: add a Belgian tool](https://mcp.vandam.ai/skills/add-belgian-tool/SKILL.md): check the directory, read the vendor docs, build, verify, open a pull request
+- [Template server](https://github.com/henddwin/belgian-mcp/tree/main/templates/server): working package with every change point marked
+- [Conventions](https://mcp.vandam.ai/CONVENTIONS.md)
+
+## Recipes
+- [Customer paid, but the invoice is still open in the books](https://mcp.vandam.ai/recipes/paid-but-still-open.md): Match open sales invoices from the ledger against incoming bank transactions in Ponto, first on the OGM structured communication, then on amount and customer, then on IBAN. Servers: ponto, yuki, exact-online, octopus, belgium.
+- [Vet a new customer or supplier](https://mcp.vandam.ai/recipes/vet-new-customer-or-supplier.md): Check the enterprise number, read KBO status and juridical situation, five years of NBB annual accounts, Companyweb score and credit limit, and Peppol reachability. Servers: belgium, kbo, nbb-cbso, companyweb, banqup.
+- [Can this customer receive Peppol e-invoices?](https://mcp.vandam.ai/recipes/peppol-ready-customer.md): Look up the 0208 (or 9925) Peppol participant via Banqup, Companyweb or Billit's official MCP, and compare it with the Peppol address on file in the CRM or ledger. Servers: belgium, kbo, banqup, companyweb, teamleader, exact-online.
+- [Month-end cash position](https://mcp.vandam.ai/recipes/month-end-cash-position.md): Bank balances, pending items and cash flow from Ponto next to the booked class 55 balance and open receivables and payables by due date. Servers: ponto, yuki, exact-online, octopus, mobility-be.
+- [Overdue invoices with a reminder draft](https://mcp.vandam.ai/recipes/overdue-invoices-reminder-draft.md): Overdue list from Teamleader confirmed in the ledger and against the bank by OGM, then one reminder draft per customer in their own language, never sent. Servers: teamleader, yuki, exact-online, octopus, ponto.
+- [Daily turnover vs what reached the bank](https://mcp.vandam.ai/recipes/daily-turnover-vs-bank.md): Lightspeed day totals per payment method against Bancontact Pro payouts and the provider lump sums on the bank, with business-day, tips and cash-rounding caveats. Servers: lightspeed, bancontact-payconiq, ponto, mobility-be.
+- [Staff cost vs revenue](https://mcp.vandam.ai/recipes/staff-cost-vs-revenue.md): Strobbo labour cost and hours per workspace against Lightspeed turnover excluding VAT per business day, with hourly staffing for the worst days. Servers: strobbo, lightspeed, officient.
+- [Public tenders that match our activity](https://mcp.vandam.ai/recipes/public-tenders-for-our-activity.md): Take the company's NACE codes from KBO, map them to CPV prefixes and keywords in Dutch and French, and search open TED tenders and past awards per NUTS region. Servers: kbo, e-procurement, belgium.
+- [Where should we open a new site?](https://mcp.vandam.ai/recipes/where-to-open-a-site.md): Validate and geocode each address, then compare De Lijn stops and departures, shared mobility, and Fluvius grid data per postcode and street. Servers: basisregisters, delijn, mobility-be, fluvius, belgium.
+- [Check a supplier's annual accounts trend](https://mcp.vandam.ai/recipes/supplier-annual-accounts-trend.md): Five years of NBB CBSO figures and rubrics with solvency, liquidity and result trends, model changes and PDF fallback, plus your own purchase exposure. Servers: nbb-cbso, kbo, companyweb, yuki, exact-online, octopus.
+- [Belgian working days and holidays for planning](https://mcp.vandam.ai/recipes/working-days-and-holidays.md): Working-day counts minus the ten legal holidays, weekend holidays that need a replacement day, school holidays per community, and leave already booked. Servers: mobility-be, belgium, officient, strobbo.
+- [SEPA direct debit failures](https://mcp.vandam.ai/recipes/direct-debit-failures.md): Failed Twikey debits with their bank reason code, dunning state and mandate state, joined to the ledger by invoice reference and to the bank for reversals. Servers: twikey, yuki, exact-online, octopus, ponto.
+
+## Directory
+Official servers are listed first; community servers are third-party code.
+- Accountable (Accounting (sole traders))
+  - official (Accountable): https://app.accountable.eu/mcp, auth oauth-cimd, read-write
+  - guide: https://mcp.vandam.ai/guides/accountable.md
+- Aikido Security (Security (code scanning))
+  - official (Aikido Security): npx -y @aikidosec/mcp, auth oauth, read-write
+- Apideck Unified API (Unified API)
+  - official (Apideck (apideck-libraries)): https://mcp.apideck.dev/mcp, auth api-key, read-write
+- Argus (Public procurement)
+  - official (Argus): https://argus.ing/mcp, auth oauth-dcr, read-write
+- Bancontact Payconiq (Payments)
+  - VANDAM server, 16 tools, hosted read-only at https://mcp.vandam.ai/bancontact-payconiq/mcp (send X-Bancontact-Payconiq-Api-Key): https://mcp.vandam.ai/packages/bancontact-payconiq/AGENTS.md
+- Banqup (Invoicing / Peppol access point)
+  - VANDAM server, 25 tools, hosted read-only at https://mcp.vandam.ai/banqup/mcp (send X-Banqup-Client-Id, X-Banqup-Client-Secret): https://mcp.vandam.ai/packages/banqup/AGENTS.md
+- Basisregisters Vlaanderen and Geopunt (Addresses and geodata)
+  - VANDAM server, 20 tools, hosted read-only at https://mcp.vandam.ai/basisregisters/mcp: https://mcp.vandam.ai/packages/basisregisters/AGENTS.md
+- Belgian legal lexicon, Dutch-French (Legislation)
+  - community (philippelognoul): uvx --from git+https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr#subdirectory=mcp belgian-legal-lexicon-mcp, auth none, read
+- Belgian legislation, official gazette and case law (Legal (case law))
+  - community (jurisatlas): uvx --from https://github.com/jurisatlas/be-legal-mcp/archive/refs/heads/main.zip be-legal-mcp, auth none, read
+- Belgian mobility and calendar data (Reference)
+  - VANDAM server, 10 tools, hosted read-only at https://mcp.vandam.ai/mobility-be/mcp: https://mcp.vandam.ai/packages/mobility-be/AGENTS.md
+- Belgian public APIs (Open data)
+  - community (lacausecrypto): npx -y mcp-belgium, auth none, read
+- Belgian public procurement (Public procurement)
+  - VANDAM server, 6 tools, hosted read-only at https://mcp.vandam.ai/e-procurement/mcp: https://mcp.vandam.ai/packages/e-procurement/AGENTS.md
+  - community (elxandre): https://github.com/elxandre/ted-mcp, auth none, read
+- Belgian social secretariats (Payroll)
+  - guide: https://mcp.vandam.ai/guides/social-secretariats.md
+- Belgisch Staatsblad / Moniteur belge and Justel (Legal (official gazette, legislation, company publications))
+  - community (matematicsolutions): pip install be-eli-mcp, auth none, read
+  - community (Ansvar-Systems): https://gateway.ansvar.eu/mcp, auth oauth-dcr, read
+  - guide: https://mcp.vandam.ai/guides/staatsblad.md
+- Belgium core (Reference)
+  - VANDAM server, 15 tools, hosted read-only at https://mcp.vandam.ai/mcp: https://mcp.vandam.ai/packages/belgium/AGENTS.md
+- Belgium Data Desk (Open data)
+  - community (vecture-be): https://data.vecture.be/mcp, auth none, read
+- Billit (Invoicing / Peppol access point)
+  - official (Billit): https://mcp.my.billit.eu, auth oauth-dcr, read-write
+  - community (B-Deforce): https://github.com/B-Deforce/mcp-server-billit, auth api-key, read-write
+  - community (benjaminfrombe): pip install billit-mcp, auth api-key, read-write
+  - community (eltyBelgium): https://github.com/eltyBelgium/billit-mcp, auth api-key, read-write
+  - community (tailormade-eu): https://github.com/tailormade-eu/Tailormade.BillitMcp, auth api-key, read-write
+  - guide: https://mcp.vandam.ai/guides/billit.md
+- bol (Marketplace / e-commerce)
+  - VANDAM server, 28 tools, hosted read-only at https://mcp.vandam.ai/bol/mcp (send X-Bol-Client-Id, X-Bol-Client-Secret): https://mcp.vandam.ai/packages/bol/AGENTS.md
+  - community (BartWaardenburg): npx -y bol-mcp, auth api-key, read-write
+- bpost (Shipping)
+  - VANDAM server, 13 tools, hosted read-only at https://mcp.vandam.ai/bpost/mcp (send X-Bpost-Account-Id, X-Bpost-Passphrase): https://mcp.vandam.ai/packages/bpost/AGENTS.md
+  - community (markminnoye): https://bpost.sonicrocket.app/mcp, auth oauth, read-write
+- Busibee (Company information)
+  - official (Busibee): https://api.busibee.be/mcp, auth oauth-dcr, read-write
+- Chift unified API (Unified API)
+  - official (Chift): https://mcp.chift.eu/mcp, auth oauth-dcr, read-write
+- ClearFacts (Accounting)
+  - VANDAM server, 15 tools, hosted read-only at https://mcp.vandam.ai/clearfacts/mcp (send X-Clearfacts-Access-Token): https://mcp.vandam.ai/packages/clearfacts/AGENTS.md
+- CodaBox (Bank statements and payroll files (CODA, SODA))
+  - guide: https://mcp.vandam.ai/guides/codabox.md
+- Collibra Data Intelligence Platform (Data governance)
+  - official (collibra): https://github.com/collibra/chip, auth other, read-write
+  - official (Collibra): https://<instance>.collibra.com/rest/mcp, auth oauth, read-write
+- Combell (Hosting, domains and e-mail)
+  - VANDAM server, 26 tools, hosted read-only at https://mcp.vandam.ai/combell/mcp (send X-Combell-Api-Key, X-Combell-Api-Secret): https://mcp.vandam.ai/packages/combell/AGENTS.md
+  - community (boostuagency): npx -y combell-mcp-boostu, auth api-key, read-write
+  - community (Joehoel): https://github.com/Joehoel/combell-mcp, auth other, read
+- Companyweb (Company information)
+  - VANDAM server, 13 tools, hosted read-only at https://mcp.vandam.ai/companyweb/mcp (send X-Companyweb-Login, X-Companyweb-Password, X-Companyweb-Service-Integrator, X-Companyweb-Integrator-Secret): https://mcp.vandam.ai/packages/companyweb/AGENTS.md
+- De Lijn (Public transport)
+  - VANDAM server, 20 tools, hosted read-only at https://mcp.vandam.ai/delijn/mcp: https://mcp.vandam.ai/packages/delijn/AGENTS.md
+  - community (jbrems): https://github.com/jbrems/de-lijn-mcp, auth api-key, read
+- Deliverect (Restaurant ordering and delivery)
+  - official (Deliverect): https://developers.deliverect.com/mcp?branch=1.1-restaurants, auth none, read
+  - official (Deliverect): https://mcp.deliverect.com/mcp, auth oauth-dcr, read
+  - community (NoBanks): https://github.com/NoBanks/deliverect-mcp, auth api-key, read-write
+- Dexxter (Accounting (sole traders))
+  - guide: https://mcp.vandam.ai/guides/dexxter.md
+- Doccle (Document box (invoices, payslips, registered mail))
+  - guide: https://mcp.vandam.ai/guides/doccle.md
+- Douano (ERP (food & beverage))
+  - VANDAM server, 18 tools, hosted read-only at https://mcp.vandam.ai/douano/mcp (send X-Douano-Base-Url, X-Douano-Access-Token): https://mcp.vandam.ai/packages/douano/AGENTS.md
+- e-invoice.be (E-invoicing)
+  - official (e-invoice-be): npx -y e-invoice-api-mcp@latest, auth api-key, read-write
+- Elia Open Data (Energy / grid data)
+  - community (Junaid-Bashir): https://energy-mcp-belgium.junaidbashir392.workers.dev/mcp, auth none, read
+- Equivista (Company information)
+  - official (peterloomans): https://equivista.be/mcp, auth api-key, read
+- EU Publications Office SPARQL endpoint (EUR-Lex, CJEU) and GDPRhub (Legislation)
+  - community (matematicsolutions): npx -y @matematicsolutions/mcp-eu-sparql, auth none, read
+- EUR-Lex and CELLAR (Legislation)
+  - community (cyanheads): https://eur-lex.caseyjhand.com/mcp, auth none, read
+  - community (scimorph): https://github.com/scimorph/eur-lex-mcp, auth other, read
+  - community (Honeyfield-Org): npx -y eurlex-mcp-server, auth none, read
+- Exact Online (Accounting)
+  - VANDAM server, 25 tools, hosted read-only at https://mcp.vandam.ai/exact-online/mcp (send X-Exact-Online-Access-Token): https://mcp.vandam.ai/packages/exact-online/AGENTS.md
+  - community (boostuagency): npx boostu-exactonline-mcp, auth oauth, read-write
+  - community (borgels): npm install -g https://github.com/borgels/mcp-server-exact-online/releases/download/v0.4.0/mcp-server-exact-online-0.4.0.tgz, auth oauth, read-write
+  - community (brainhivenl): https://github.com/brainhivenl/exact-mcp, auth oauth, read-write
+  - community (foro-sh): https://github.com/foro-sh/exact-online-mcp, auth oauth, read-write
+  - community (Forrict): https://github.com/Forrict/mcp-exactonline, auth oauth, read-write
+  - community (hoolia): https://github.com/hoolia/exact-online-mcp, auth oauth, read-write
+  - community (lemon-official): https://github.com/lemon-official/exact-mcp, auth oauth, read-write
+  - community (reallars927): https://github.com/reallars927/exact-online-mcp, auth oauth-dcr, read-write
+  - community (TimPelgrim): https://github.com/TimPelgrim/exactonline-mcp, auth oauth, read
+- firmbase (Company information)
+  - official (firmbase-be): https://api.firmbase.be/mcp, auth oauth-dcr, read-write
+- Flexmail (Email marketing)
+  - VANDAM server, 26 tools, hosted read-only at https://mcp.vandam.ai/flexmail/mcp (send X-Flexmail-Account-Id, X-Flexmail-Personal-Access-Token): https://mcp.vandam.ai/packages/flexmail/AGENTS.md
+- Fluvius open data (Energy / grid data)
+  - VANDAM server, 14 tools, hosted read-only at https://mcp.vandam.ai/fluvius/mcp: https://mcp.vandam.ai/packages/fluvius/AGENTS.md
+- iBanFirst (Banking)
+  - official (iBanFirst): https://mcp.ibanfirst.com/mcp, auth oauth-dcr, read
+- Intigriti (Security (bug bounty))
+  - official (Intigriti): https://api.intigriti.com/external/company/mcp, auth oauth, read-write
+  - community (alpernae): https://github.com/alpernae/intigriti-mcp, auth api-key, read-write
+  - guide: https://mcp.vandam.ai/guides/intigriti.md
+- iRail (Public transport)
+  - community (olli757): go install github.com/olli757/irail-cli/cmd/irail-mcp@latest, auth none, read
+  - community (HansF): uvx irail-mcp, auth none, read
+  - community (GillesVdSpiegel): https://github.com/GillesVdSpiegel/nmbs-mcp, auth none, read
+- IRM/KMI (Weather)
+  - community (kthys): uvx irm-kmi-mcp, auth none, read
+- Juportal (Legal (case law))
+  - guide: https://mcp.vandam.ai/guides/juportal.md
+- KBO / BCE Open Data (Company register)
+  - VANDAM server, 11 tools, run it yourself: https://mcp.vandam.ai/packages/kbo/AGENTS.md
+- Lansweeper (IT asset management)
+  - official (Lansweeper-public): npx -y @lansweeper-public/mcp-server-lansweeper, auth api-key, read
+  - official (Lansweeper): https://mcp.lansweeper.com/mcp, auth oauth-dcr, read
+- LawgiSkill (Legal (case law))
+  - official (Online Solution Attorney SRL (LawgiSkill)): https://connect.lawgi.tech/mcp, auth oauth-dcr, read
+- LibreJustice (Legal (case law))
+  - official (librejustice): https://librejustice.fr/mcp, auth oauth-dcr, read
+- Lightspeed Restaurant (Restaurant POS)
+  - VANDAM server, 18 tools, hosted read-only at https://mcp.vandam.ai/lightspeed/mcp (send X-Lightspeed-Access-Token): https://mcp.vandam.ai/packages/lightspeed/AGENTS.md
+  - community (BusyBee3333): https://github.com/BusyBee3333/lightspeed-mcp-2026-complete, auth other, read-write
+- Luzmo (Embedded analytics)
+  - official (Luzmo): https://api.luzmo.com/0.1.0/mcp, auth api-key, read-write
+- Mollie (Payments)
+  - official (Mollie): https://mcp.mollie.com/mcp, auth oauth-cimd, read-write
+  - community (hreinberger): https://github.com/hreinberger/mollie-mcp, auth api-key, read
+  - guide: https://mcp.vandam.ai/guides/mollie.md
+- NBB Central Balance Sheet Office (Company data)
+  - VANDAM server, 13 tools, hosted read-only at https://mcp.vandam.ai/nbb-cbso/mcp: https://mcp.vandam.ai/packages/nbb-cbso/AGENTS.md
+- NBB.Stat SDMX statistical API (Statistics)
+  - community (lacausecrypto): uvx mcp-nbb, auth none, read
+- Octopus (Accounting)
+  - VANDAM server, 21 tools, hosted read-only at https://mcp.vandam.ai/octopus/mcp (send X-Octopus-Software-House-Uuid, X-Octopus-User, X-Octopus-Password): https://mcp.vandam.ai/packages/octopus/AGENTS.md
+- Odoo (ERP)
+  - official (Odoo): https://<database>.odoo.com/mcp, auth oauth, read-write
+  - community (AlanOgic): pip install git+https://github.com/AlanOgic/odoo-mcp-19.git, auth api-key, read-write
+  - community (erpipe-org): uvx odoo-mcp --setup, auth api-key, read-write
+  - community (ivnvxd): uvx mcp-server-odoo, auth api-key, read-write
+  - community (pantalytics): pip install "mcp-server-odoo @ git+https://github.com/pantalytics/odoo-mcp-pro.git", auth api-key, read-write
+  - guide: https://mcp.vandam.ai/guides/odoo.md
+- Officient (HR)
+  - VANDAM server, 26 tools, hosted read-only at https://mcp.vandam.ai/officient/mcp (send X-Officient-Access-Token): https://mcp.vandam.ai/packages/officient/AGENTS.md
+  - community (bitterpanda63): https://github.com/bitterpanda63/officient-mcp-server, auth other, read
+  - community (dhrpieterjan): https://github.com/dhrpieterjan/officient-mcp, auth api-key, read-write
+- OpenRegistry (Company register)
+  - official (sophymarine): https://openregistry.sophymarine.com/mcp, auth oauth-dcr, read
+- Peliqan (Unified API)
+  - official (Peliqan-io): pip install mcp-server-peliqan, auth api-key, read-write
+  - official (Peliqan): https://mcp.peliqan.io/mcp, auth oauth-dcr, read-write
+- Peppol (E-invoicing)
+  - community (cmendezs): pip install mcp-einvoicing-be, auth none, read
+  - community (Helger-IT): https://github.com/Helger-IT/phoss-peppol-mcp, auth none, read
+  - community (pipeworx-io): https://gateway.pipeworx.io/mcp, auth none, read
+  - guide: https://mcp.vandam.ai/guides/peppol.md
+- Planday (Staff planning and time registration)
+  - official (Planday): https://public-mcp-server.prod-westeurope.planday.cloud/mcp, auth oauth, read-write
+- Ponto (Bank data (PSD2))
+  - VANDAM server, 23 tools, hosted read-only at https://mcp.vandam.ai/ponto/mcp (send X-Ponto-Client-Id, X-Ponto-Client-Secret): https://mcp.vandam.ai/packages/ponto/AGENTS.md
+- Prezly (PR and newsroom)
+  - official (Prezly): https://mcp.prezly.com/mcp, auth api-key, read-write
+- ProcLogic (Public procurement)
+  - official (eludum (KoseLogic)): https://api.proclogic.be/mcp, auth oauth, read
+- Qonto (Banking)
+  - official (qonto): https://github.com/qonto/qonto-mcp-server, auth api-key, read
+  - official (Qonto): https://mcp.qonto.com/mcp, auth oauth-dcr, read-write
+  - community (alexey-pelykh): npx qontoctl mcp, auth other, read-write
+- RecycleApp.be (Reference)
+  - community (Factnetize): https://github.com/Factnetize/recycleapp-afvalkalender-mcp, auth none, read
+- Revolut Business (Banking)
+  - community (fingentic): https://github.com/fingentic/revolut-mcp, auth api-key, read-write
+  - community (firasmosbehi): https://github.com/firasmosbehi/revolut-mcp, auth api-key, read
+  - community (samaxbytez): https://github.com/samaxbytez/revolut-mcp, auth api-key, read-write
+  - community (Trozz): https://github.com/Trozz/mcp-revolut-business, auth oauth, read-write
+- Robaws (Contractor ERP)
+  - official (Robaws): https://mcp.robaws.com/mcp, auth oauth-cimd, read-write
+  - guide: https://mcp.vandam.ai/guides/robaws.md
+- Salesflare (CRM)
+  - official (Salesflare): https://mcp.salesflare.com/mcp, auth oauth-dcr, read-write
+- SBC International Belgian company lookup (Company register)
+  - official (SBC International): https://mcp.sbc-international.eu/mcp, auth none, read
+- SD Worx (Payroll)
+  - community (StackOne): https://api.stackone.com/mcp, auth api-key, read-write
+- Sendcloud (Shipping)
+  - official (Sendcloud): https://mcp.sendcloud.com/mcp, auth oauth-cimd, read-write
+  - guide: https://mcp.vandam.ai/guides/sendcloud.md
+- Showpad (Sales enablement)
+  - official (Showpad): https://mcp.showpad.com/mcp/v1, auth oauth, read-write
+- Silverfin (Accounting firm platform)
+  - VANDAM server, 25 tools, hosted read-only at https://mcp.vandam.ai/silverfin/mcp (send X-Silverfin-Access-Token, X-Silverfin-Firm-Id): https://mcp.vandam.ai/packages/silverfin/AGENTS.md
+- Smartschool (Education)
+  - community (MauroDruwel): uvx smartschool-mcp, auth other, read
+  - community (yvanvds): https://github.com/yvanvds/smartschool-mcp, auth other, read-write
+- SNCB/NMBS (via iRail), STIB/MIVB and De Lijn (Public transport)
+  - community (sebasvermeir-sys): https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP, auth other, read
+- Stadiq (Public transport)
+  - official (snenenenenenene (Okapi Works)): https://stadiq.app/api/mcp, auth none, read
+- Stripe (Payments)
+  - official (Stripe): https://mcp.stripe.com, auth oauth-dcr, read-write
+- Strobbo (Staff planning and time registration)
+  - VANDAM server, 19 tools, hosted read-only at https://mcp.vandam.ai/strobbo/mcp (send X-Strobbo-Api-Key): https://mcp.vandam.ai/packages/strobbo/AGENTS.md
+- Teamleader Focus (CRM)
+  - VANDAM server, 27 tools, hosted read-only at https://mcp.vandam.ai/teamleader/mcp (send X-Teamleader-Access-Token): https://mcp.vandam.ai/packages/teamleader/AGENTS.md
+  - community (boostuagency): npx -y boostu-teamleader-mcp, auth other, read-write
+  - community (artik0din): https://github.com/artik0din/mcp-teamleader, auth other, read-write
+  - community (tailormade-eu): npx -y @tailormade/teamleader-focus-mcp, auth other, read-write
+  - community (Weichie-com): npx teamleader-mcp, auth other, read-write
+- Trengo (Customer service)
+  - official (Trengo): https://mcp.trengo.com/mcp, auth oauth-dcr, read-write
+- Twikey (Payments (SEPA direct debit))
+  - VANDAM server, 22 tools, hosted read-only at https://mcp.vandam.ai/twikey/mcp (send X-Twikey-Api-Key): https://mcp.vandam.ai/packages/twikey/AGENTS.md
+- VDAB open data (Labour market (Flanders))
+  - VANDAM server, 9 tools, hosted read-only at https://mcp.vandam.ai/vdab/mcp: https://mcp.vandam.ai/packages/vdab/AGENTS.md
+  - community (AliberkYilmaz): https://github.com/AliberkYilmaz/vdab-mcp-studio, auth none, read
+- Vlaamse Codex (Legislation)
+  - VANDAM server, 18 tools, hosted read-only at https://mcp.vandam.ai/vlaamse-codex/mcp: https://mcp.vandam.ai/packages/vlaamse-codex/AGENTS.md
+- WinBooks on Web (Accounting)
+  - VANDAM server, 21 tools, hosted read-only at https://mcp.vandam.ai/winbooks/mcp (send X-Winbooks-Api-Host, X-Winbooks-Email, X-Winbooks-Exchange-Token): https://mcp.vandam.ai/packages/winbooks/AGENTS.md
+- Wise (Banking)
+  - official (Wise): https://mcp.wise.com/mcp, auth oauth-cimd, read
+  - community (Szotasz): https://github.com/Szotasz/wise-mcp, auth api-key, read-write
+- Worldline Connect (Payments)
+  - official (Worldline): pip install mcp-proxy, auth oauth, read-write
+- Yuki (Accounting)
+  - VANDAM server, 14 tools, hosted read-only at https://mcp.vandam.ai/yuki/mcp (send X-Yuki-Access-Key, X-Yuki-Administration-Id): https://mcp.vandam.ai/packages/yuki/AGENTS.md
+  - community (CodeMill-Solutions): npx -y @codemill-solutions/yuki-mcp, auth api-key, read-write
+  - community (Dytto-ai): https://github.com/Dytto-ai/yuki-mcp, auth api-key, read-write
+  - community (MnrAlci): https://github.com/MnrAlci/fiscai-yuki-api-connector, auth api-key, read
+  - community (WYRE-AI): https://github.com/WYRE-AI/yuki-mcp, auth api-key, read-write
+
+## Optional
+- [Hosting on mcp.vandam.ai](https://github.com/henddwin/belgian-mcp/tree/main/hosted): public data open at /<slug>/mcp, own credentials as X-<VAR> headers, nothing stored

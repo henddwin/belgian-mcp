@@ -1,0 +1,28 @@
+{
+  "slug": "wise-szotasz",
+  "name": "Wise MCP (Szotasz)",
+  "software": "Wise",
+  "vendor": "Wise",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "Szotasz",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/Szotasz/wise-mcp",
+  "docs": "https://github.com/Szotasz/wise-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Belgian SMEs and freelancers use Wise Business for multi-currency balances and cheap international transfers.",
+  "summary": "A TypeScript server that lets an agent query Wise balances, exchange rates, transfers and recipients with a Wise API token, also offered through Smithery.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Szotasz/wise-mcp",
+  "unverified": [
+    "README in Hungarian; write tools and count not confirmed.",
+    "No license file; last push 8 March 2026."
+  ]
+}

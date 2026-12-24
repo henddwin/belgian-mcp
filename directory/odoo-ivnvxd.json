@@ -1,0 +1,29 @@
+{
+  "slug": "odoo-ivnvxd",
+  "name": "mcp-server-odoo (ivnvxd)",
+  "software": "Odoo",
+  "vendor": "Odoo S.A.",
+  "category": "ERP",
+  "kind": "community",
+  "maintainer": "ivnvxd",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "uvx mcp-server-odoo",
+  "repo": "https://github.com/ivnvxd/mcp-server-odoo",
+  "docs": "https://github.com/ivnvxd/mcp-server-odoo",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 17,
+  "license": "MPL-2.0",
+  "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+  "summary": "An agent can search, read, count and aggregate any Odoo model, inspect fields, and create, update or delete records, upload attachments and post in the chatter, with an Odoo API key or user and password.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/ivnvxd/mcp-server-odoo",
+  "unverified": [
+    "17 tools are documented; call_model_method only registers when two environment flags are set.",
+    "The HTTP transport has no client authentication of its own; the README advises a reverse proxy."
+  ]
+}

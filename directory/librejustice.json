@@ -1,0 +1,28 @@
+{
+  "slug": "librejustice",
+  "name": "LibreJustice MCP server",
+  "software": "LibreJustice (case law and legal texts of France, Belgium, Switzerland, Luxembourg and others)",
+  "vendor": "LibreJustice",
+  "category": "Legal (case law)",
+  "kind": "official",
+  "maintainer": "librejustice",
+  "endpoint": "https://librejustice.fr/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/librejustice/librejustice",
+  "docs": "https://github.com/librejustice/librejustice",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": 8,
+  "license": "Apache-2.0",
+  "belgian_relevance": "It is a free search engine that includes Belgian law next to French and EU law, which matters for French-speaking Belgian legal work.",
+  "summary": "An agent can search and fetch court decisions, legal norms and articles as they stood on a date, official journal notices and legal entities across the covered jurisdictions.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/librejustice/librejustice",
+  "unverified": [
+    "The README names Belgian law among the legal texts but does not say which Belgian courts' decisions are included.",
+    "The README says LibreJustice is listed in the claude.ai connector directory; that listing was not opened."
+  ]
+}

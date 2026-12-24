@@ -1,0 +1,28 @@
+{
+  "slug": "be-eli-mcp",
+  "name": "be-eli-mcp (Belgian legislation by ELI)",
+  "software": "Belgisch Staatsblad / Moniteur belge and Justel (ejustice.just.fgov.be)",
+  "vendor": "FPS Justice (data); server by MateMatic",
+  "category": "Legislation",
+  "kind": "community",
+  "maintainer": "matematicsolutions",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "pip install be-eli-mcp",
+  "repo": "https://github.com/matematicsolutions/be-eli-mcp",
+  "docs": "https://github.com/matematicsolutions/be-eli-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 4,
+  "license": "Apache-2.0",
+  "belgian_relevance": "The Belgisch Staatsblad / Moniteur belge is the official source of every Belgian federal act, and companies and advisers cite it by ELI and NUMAC.",
+  "summary": "An agent can fetch the metadata and the verbatim consolidated text of a Belgian act in French, Dutch or German by its ELI coordinates, and browse a year's acts per type to find NUMAC numbers.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/matematicsolutions/be-eli-mcp",
+  "unverified": [
+    "There is no free-text search, because ejustice.just.fgov.be offers no keyword search API, according to the README.",
+    "The licence status of the source data is described by the README itself as not independently verified."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "collibra-chip",
+  "name": "Collibra MCP server (CHIP, local)",
+  "software": "Collibra Data Intelligence Platform",
+  "vendor": "Collibra",
+  "category": "Data governance",
+  "kind": "official",
+  "maintainer": "collibra",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/collibra/chip",
+  "docs": "https://github.com/collibra/chip",
+  "auth": "other",
+  "access": "read-write",
+  "tools": 49,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Collibra is a data governance platform with Belgian customers such as Colruyt Group, Telenet and BNP Paribas Fortis shown on its site.",
+  "summary": "A self-run Go binary that lets an agent discover data assets, query the business glossary, read asset details and lineage, and with write tools change assets, against a Collibra instance with Basic Auth credentials.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/collibra/chip",
+  "unverified": [
+    "49 tools are listed; 18 data quality tools register only with --data-quality, so 31 are on by default.",
+    "Install is a prebuilt binary from the GitHub releases page or a Go build; there is no npx or uvx command.",
+    "HTTP mode binds to localhost only."
+  ]
+}

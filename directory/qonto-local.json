@@ -1,0 +1,30 @@
+{
+  "slug": "qonto-local",
+  "name": "Qonto MCP server (local, legacy)",
+  "software": "Qonto",
+  "vendor": "Qonto",
+  "category": "Banking",
+  "kind": "official",
+  "maintainer": "qonto",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/qonto/qonto-mcp-server",
+  "docs": "https://github.com/qonto/qonto-mcp-server",
+  "auth": "api-key",
+  "access": "read",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Qonto is a business account for SMEs and freelancers that operates in Belgium among other EU countries.",
+  "summary": "A local Python server, run with uv or Docker and a Qonto organization ID and API key, that lets an agent read Qonto account data.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/qonto/qonto-mcp-server",
+  "unverified": [
+    "The README says the hosted server at mcp.qonto.com should be preferred and this local one is no longer actively maintained; last push 22 June 2026.",
+    "Read-only access is inferred from the README and was not checked in the code.",
+    "No install command is given beyond cloning or the Docker image."
+  ]
+}

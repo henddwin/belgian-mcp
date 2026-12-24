@@ -1,0 +1,31 @@
+{
+  "slug": "worldline",
+  "name": "Worldline Connect MCP servers (Commerce and Operations)",
+  "software": "Worldline Connect (Global Collect)",
+  "vendor": "Worldline",
+  "category": "Payments",
+  "kind": "official",
+  "maintainer": "Worldline",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "pip install mcp-proxy",
+  "repo": null,
+  "docs": "https://docs.connect.worldline-solutions.com/documentation/ConnectAI/globalcollect-model-context-protocol-mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Worldline processes card and Bancontact payments for a large share of Belgian merchants and runs much of the payment terminal base in Belgium.",
+  "summary": "An agent can create and read hosted checkouts and payments through the Commerce server, and create and read refunds and disputes through the Operations server, on a Worldline Connect merchant account.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.connect.worldline-solutions.com/documentation/ConnectAI/globalcollect-model-context-protocol-mcp-server",
+  "unverified": [
+    "The docs page says the servers are in beta and lists only pre-production URLs (https://mcp.preprod.connect.worldline-solutions.com/consumer and /merchant); no production endpoint is published, so endpoint is null.",
+    "Auth is OAuth 2.0 client credentials (client ID and secret from the account manager) through a local mcp-proxy, not user OAuth sign-in.",
+    "The Commerce server lists four tools (CreateHostedCheckout, GetHostedCheckout, GetPaymentProduct, GetPayment); the Operations tool list was not fully read, so no total count is given.",
+    "Worldline's role in the Belgian market (Bancontact acquiring, terminals) was not confirmed on a page fetched today.",
+    "Worldline is headquartered in France; the entry is here for its Belgian merchant base."
+  ]
+}

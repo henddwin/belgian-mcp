@@ -1,0 +1,28 @@
+{
+  "slug": "energy-mcp-belgium",
+  "name": "Energy MCP Belgium",
+  "software": "Elia Open Data",
+  "vendor": "Elia (data); server by community",
+  "category": "Energy / grid data",
+  "kind": "community",
+  "maintainer": "Junaid-Bashir",
+  "endpoint": "https://energy-mcp-belgium.junaidbashir392.workers.dev/mcp",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "pip install energy-mcp-belgium",
+  "repo": "https://github.com/Junaid-Bashir/energy-mcp-belgium",
+  "docs": "https://github.com/Junaid-Bashir/energy-mcp-belgium",
+  "auth": "none",
+  "access": "read",
+  "tools": 8,
+  "license": "MIT",
+  "belgian_relevance": "Elia is Belgium's electricity transmission operator, and its open data on load, generation and imbalance prices matters for energy-intensive companies.",
+  "summary": "An agent can retrieve Belgian generation, load, imbalance and price data from six Elia datasets and run deterministic energy calculations.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Junaid-Bashir/energy-mcp-belgium",
+  "unverified": [
+    "The hosted endpoint is described as a demo with service limits."
+  ]
+}

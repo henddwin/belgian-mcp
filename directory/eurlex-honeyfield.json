@@ -1,0 +1,26 @@
+{
+  "slug": "eurlex-honeyfield",
+  "name": "eurlex-mcp-server (Honeyfield)",
+  "software": "EUR-Lex Cellar API",
+  "vendor": "Publications Office of the EU (data); server by community",
+  "category": "Legislation",
+  "kind": "community",
+  "maintainer": "Honeyfield-Org",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "npx -y eurlex-mcp-server",
+  "repo": "https://github.com/Honeyfield-Org/eurlex-mcp-server",
+  "docs": "https://github.com/Honeyfield-Org/eurlex-mcp-server",
+  "auth": "none",
+  "access": "read",
+  "tools": 12,
+  "license": "MIT",
+  "belgian_relevance": "It lists how member states, Belgium included, transposed a given EU directive, next to the EU text itself.",
+  "summary": "An agent can search EU acts, fetch full and consolidated texts and outlines, read LEGISSUM summaries, search EuroVoc, find CJEU case law, list national transposition measures, explore citations and run read-only SPARQL.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Honeyfield-Org/eurlex-mcp-server",
+  "unverified": []
+}

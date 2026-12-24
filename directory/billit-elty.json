@@ -1,0 +1,29 @@
+{
+  "slug": "billit-elty",
+  "name": "billit-mcp (elty Belgium)",
+  "software": "Billit",
+  "vendor": "Billit",
+  "category": "Invoicing / Peppol access point",
+  "kind": "community",
+  "maintainer": "eltyBelgium",
+  "endpoint": null,
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/eltyBelgium/billit-mcp",
+  "docs": "https://github.com/eltyBelgium/billit-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 34,
+  "license": "MIT",
+  "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+  "summary": "An agent can use 34 tools across the Billit API (orders, parties, Peppol and more), deployed on Cloudflare Workers or run locally, with read tools annotated read-only and deletes destructive.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/eltyBelgium/billit-mcp",
+  "unverified": [
+    "Uses a Billit API key and party ID; the Worker is protected by a bearer token you generate.",
+    "Last push 28 August 2026."
+  ]
+}

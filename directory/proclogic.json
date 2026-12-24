@@ -1,0 +1,29 @@
+{
+  "slug": "proclogic",
+  "name": "ProcLogic MCP server",
+  "software": "ProcLogic (Belgian public tenders and awards)",
+  "vendor": "KoseLogic",
+  "category": "Public procurement",
+  "kind": "official",
+  "maintainer": "eludum (KoseLogic)",
+  "endpoint": "https://api.proclogic.be/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/eludum/proclogic_api",
+  "docs": "https://www.proclogic.be/agents",
+  "auth": "oauth",
+  "access": "read",
+  "tools": 6,
+  "license": "MIT",
+  "belgian_relevance": "It covers Belgian public tenders and awards, which it collects from the BOSA e-Procurement API, for companies that bid on Belgian public contracts.",
+  "summary": "An agent can search Belgian tender publications and awards, get award market statistics, find similar awards, read an organisation's procurement profile and list publications with upcoming deadlines.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.proclogic.be/agents",
+  "unverified": [
+    "The agents page does not name BOSA as the source; the repository README says the worker polls the BOSA e-Procurement API.",
+    "API keys (plk_...) are an alternative to OAuth.",
+    "Free tier: 250 MCP tool calls a month, then pay per use; self-hosting is free under MIT but needs BOSA API credentials."
+  ]
+}

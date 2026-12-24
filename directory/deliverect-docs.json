@@ -1,0 +1,28 @@
+{
+  "slug": "deliverect-docs",
+  "name": "Deliverect developer docs MCP server",
+  "software": "Deliverect",
+  "vendor": "Deliverect",
+  "category": "Restaurant ordering and delivery",
+  "kind": "official",
+  "maintainer": "Deliverect",
+  "endpoint": "https://developers.deliverect.com/mcp?branch=1.1-restaurants",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.deliverect.com/docs/deliverect-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Deliverect was founded in Ghent in 2018 and is the integration layer many restaurant and retail POS builders must connect to.",
+  "summary": "An agent building a Deliverect integration can search the Deliverect API documentation and generate integration code, with one endpoint per product branch (restaurants, retail with ?branch=2.0-retail, ordering with ?branch=3.0-ordering-experience).",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.deliverect.com/docs/deliverect-mcp",
+  "unverified": [
+    "The docs say headers can be passed when an API needs authentication but name no auth scheme.",
+    "Tool names and count are not published, and the transport is not named."
+  ]
+}

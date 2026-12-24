@@ -1,0 +1,30 @@
+{
+  "slug": "eur-lex-scimorph",
+  "name": "EUR-LEX MCP Server (scimorph)",
+  "software": "EUR-Lex SOAP webservice",
+  "vendor": "Publications Office of the EU (data); server by community",
+  "category": "Legislation",
+  "kind": "community",
+  "maintainer": "scimorph",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/scimorph/eur-lex-mcp",
+  "docs": "https://github.com/scimorph/eur-lex-mcp",
+  "auth": "other",
+  "access": "read",
+  "tools": 1,
+  "license": "MIT",
+  "belgian_relevance": "EU law applies directly in Belgium, and EUR-Lex expert search is the official way to query it.",
+  "summary": "An agent can run EUR-Lex expert search queries and fetch a document by CELEX number as a resource.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/scimorph/eur-lex-mcp",
+  "unverified": [
+    "Looks abandoned: last push 13 June 2025, more than 12 months ago.",
+    "Needs EUR-Lex webservice credentials (username and password), so auth is recorded as other.",
+    "The tool count of 1 (expert_search, plus one resource template) is read from the README."
+  ]
+}

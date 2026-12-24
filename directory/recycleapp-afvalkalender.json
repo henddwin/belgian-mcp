@@ -1,0 +1,27 @@
+{
+  "slug": "recycleapp-afvalkalender",
+  "name": "RecycleApp Afvalkalender MCP",
+  "software": "RecycleApp.be (Belgian waste collection calendar)",
+  "vendor": "Fost Plus (app); server by Factnetize",
+  "category": "Reference",
+  "kind": "community",
+  "maintainer": "Factnetize",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/Factnetize/recycleapp-afvalkalender-mcp",
+  "docs": "https://github.com/Factnetize/recycleapp-afvalkalender-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 3,
+  "license": "MIT",
+  "belgian_relevance": "RecycleApp.be publishes the municipal waste collection calendars used across Belgium.",
+  "summary": "An agent can get the next waste pickup and upcoming collections (PMD, GFT, restafval, paper) for the address in a local config file.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Factnetize/recycleapp-afvalkalender-mcp",
+  "unverified": [
+    "The README says it uses the unofficial public RecycleApp.be web API, which can change without notice."
+  ]
+}

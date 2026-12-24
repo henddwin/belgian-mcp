@@ -1,0 +1,30 @@
+{
+  "slug": "exact-online-forrict",
+  "name": "mcp-exactonline (Forrict)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "Forrict",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/Forrict/mcp-exactonline",
+  "docs": "https://github.com/Forrict/mcp-exactonline",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "An agent can read and, unless read-only mode is on, create and update Exact Online records across financial, CRM, sales and other modules, plus a generic OData query tool; runs locally or on AWS Lambda as a Claude custom connector.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Forrict/mcp-exactonline",
+  "unverified": [
+    "GitHub reports the license as NOASSERTION.",
+    "Defaults to the Dutch region; Belgian use needs the region setting.",
+    "Last push 23 December 2026."
+  ]
+}

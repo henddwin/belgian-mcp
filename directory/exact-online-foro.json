@@ -1,0 +1,29 @@
+{
+  "slug": "exact-online-foro",
+  "name": "Exact Online MCP (foro.sh)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "foro-sh",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/foro-sh/exact-online-mcp",
+  "docs": "https://docs.foro.sh/exact-online",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "An agent can read customers, suppliers, invoices, receivables, payables, ledger, bank transactions, P&L and VAT returns, and book purchase and sales invoices, journal entries and payment matches; each tool is marked read or write for foro's policy.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/foro-sh/exact-online-mcp",
+  "unverified": [
+    "Built to deploy on the foro.sh platform; transport and self-hosting outside foro were not confirmed.",
+    "No license file reported by GitHub.",
+    "Tool count not stated in one number."
+  ]
+}

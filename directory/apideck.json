@@ -1,0 +1,31 @@
+{
+  "slug": "apideck",
+  "name": "Apideck MCP server",
+  "software": "Apideck Unified API (covers Exact Online, Yuki, Banqup, SD Worx, Acerta, Liantis, Officient, Flexmail and others)",
+  "vendor": "Apideck",
+  "category": "Unified API",
+  "kind": "official",
+  "maintainer": "Apideck (apideck-libraries)",
+  "endpoint": "https://mcp.apideck.dev/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "npx -y @apideck/mcp start",
+  "repo": "https://github.com/apideck-libraries/mcp",
+  "docs": "https://developers.apideck.com/mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Apideck has connectors for Belgian accounting, invoicing and HR software such as Exact Online, Yuki, Banqup, SD Worx, Acerta and Liantis, most of which have no MCP server of their own.",
+  "summary": "An agent can reach 200+ connectors across accounting, HRIS, CRM and file storage through one server, by default in a dynamic mode of four meta-tools (list_tools, describe_tool_input, execute_tool, list_scopes); delete tools are hidden by default.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/apideck-libraries/mcp",
+  "unverified": [
+    "The README says 380+ tools in full mode; the default dynamic mode exposes 4.",
+    "The SD Worx connector page lists only Employees and Companies as live HRIS tools.",
+    "Apideck publishes this server for its own Unified API, so it is official for Apideck but not for the Belgian vendors it wraps.",
+    "The Exact Online connector page (apideck.com/mcp-server/exact-online) lists 14 live and 7 beta accounting resources; the Banqup page lists only Invoices and Customers as live."
+  ]
+}

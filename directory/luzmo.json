@@ -1,0 +1,28 @@
+{
+  "slug": "luzmo",
+  "name": "Luzmo MCP server",
+  "software": "Luzmo (formerly Cumul.io)",
+  "vendor": "Luzmo NV",
+  "category": "Embedded analytics",
+  "kind": "official",
+  "maintainer": "Luzmo",
+  "endpoint": "https://api.luzmo.com/0.1.0/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developer.cumul.io/guide/mcp--introduction",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 44,
+  "license": null,
+  "belgian_relevance": "Luzmo NV, formerly Cumul.io, is a Belgian embedded analytics company that SaaS products use to put dashboards inside their apps.",
+  "summary": "An agent can work with Luzmo datasets, dashboards and charts through 44 tools (16 read, 11 write, 17 destructive), limited with a permissions parameter of read-only, non-destructive or full.",
+  "verified_on": "2026-12-24",
+  "source": "https://developer.cumul.io/guide/mcp--introduction",
+  "unverified": [
+    "Auth is an API key-token pair or Embed key-token pair in headers; without credentials the server starts an OAuth login instead.",
+    "The US endpoint is https://api.us.luzmo.com/0.1.0/mcp; the docs show an HTTP client config but do not name the transport."
+  ]
+}

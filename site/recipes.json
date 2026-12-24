@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "paid-but-still-open",
+    "title": "Customer paid, but the invoice is still open in the books",
+    "question": "Which customers have already paid us, while their invoice still shows as open in accounting?",
+    "servers": [
+      "ponto",
+      "yuki",
+      "exact-online",
+      "octopus",
+      "belgium"
+    ],
+    "summary": "Match open sales invoices from the ledger against incoming bank transactions in Ponto, first on the OGM structured communication, then on amount and customer, then on IBAN."
+  },
+  {
+    "slug": "vet-new-customer-or-supplier",
+    "title": "Vet a new customer or supplier",
+    "question": "Is this company real, active and safe to give credit, and can we invoice it over Peppol?",
+    "servers": [
+      "belgium",
+      "kbo",
+      "nbb-cbso",
+      "companyweb",
+      "banqup"
+    ],
+    "summary": "Check the enterprise number, read KBO status and juridical situation, five years of NBB annual accounts, Companyweb score and credit limit, and Peppol reachability."
+  },
+  {
+    "slug": "peppol-ready-customer",
+    "title": "Can this customer receive Peppol e-invoices?",
+    "question": "Can we send our invoices to this customer over Peppol, and which of our customers cannot receive them yet?",
+    "servers": [
+      "belgium",
+      "kbo",
+      "banqup",
+      "companyweb",
+      "teamleader",
+      "exact-online"
+    ],
+    "summary": "Look up the 0208 (or 9925) Peppol participant via Banqup, Companyweb or Billit's official MCP, and compare it with the Peppol address on file in the CRM or ledger."
+  },
+  {
+    "slug": "month-end-cash-position",
+    "title": "Month-end cash position",
+    "question": "How much cash do we have at month end, what comes in and goes out next, and do the bank balances agree with the books?",
+    "servers": [
+      "ponto",
+      "yuki",
+      "exact-online",
+      "octopus",
+      "mobility-be"
+    ],
+    "summary": "Bank balances, pending items and cash flow from Ponto next to the booked class 55 balance and open receivables and payables by due date."
+  },
+  {
+    "slug": "overdue-invoices-reminder-draft",
+    "title": "Overdue invoices with a reminder draft",
+    "question": "Which invoices are more than 30 days overdue, are they really unpaid, and can you draft a reminder for each customer?",
+    "servers": [
+      "teamleader",
+      "yuki",
+      "exact-online",
+      "octopus",
+      "ponto"
+    ],
+    "summary": "Overdue list from Teamleader confirmed in the ledger and against the bank by OGM, then one reminder draft per customer in their own language, never sent."
+  },
+  {
+    "slug": "daily-turnover-vs-bank",
+    "title": "Daily turnover vs what reached the bank",
+    "question": "The till says we sold X yesterday. Did all card, Bancontact and cash money reach the bank?",
+    "servers": [
+      "lightspeed",
+      "bancontact-payconiq",
+      "ponto",
+      "mobility-be"
+    ],
+    "summary": "Lightspeed day totals per payment method against Bancontact Pro payouts and the provider lump sums on the bank, with business-day, tips and cash-rounding caveats."
+  },
+  {
+    "slug": "staff-cost-vs-revenue",
+    "title": "Staff cost vs revenue",
+    "question": "What was our staff cost as a share of turnover last month, per location and per day?",
+    "servers": [
+      "strobbo",
+      "lightspeed",
+      "officient"
+    ],
+    "summary": "Strobbo labour cost and hours per workspace against Lightspeed turnover excluding VAT per business day, with hourly staffing for the worst days."
+  },
+  {
+    "slug": "public-tenders-for-our-activity",
+    "title": "Public tenders that match our activity",
+    "question": "Which open public tenders in our region fit what we do, and who usually wins this kind of contract?",
+    "servers": [
+      "kbo",
+      "e-procurement",
+      "belgium"
+    ],
+    "summary": "Take the company's NACE codes from KBO, map them to CPV prefixes and keywords in Dutch and French, and search open TED tenders and past awards per NUTS region."
+  },
+  {
+    "slug": "where-to-open-a-site",
+    "title": "Where should we open a new site?",
+    "question": "Which of these addresses is best reachable and what grid connection can we expect there?",
+    "servers": [
+      "basisregisters",
+      "delijn",
+      "mobility-be",
+      "fluvius",
+      "belgium"
+    ],
+    "summary": "Validate and geocode each address, then compare De Lijn stops and departures, shared mobility, and Fluvius grid data per postcode and street."
+  },
+  {
+    "slug": "supplier-annual-accounts-trend",
+    "title": "Check a supplier's annual accounts trend",
+    "question": "Is our main supplier getting weaker? Show me five years of its annual accounts.",
+    "servers": [
+      "nbb-cbso",
+      "kbo",
+      "companyweb",
+      "yuki",
+      "exact-online",
+      "octopus"
+    ],
+    "summary": "Five years of NBB CBSO figures and rubrics with solvency, liquidity and result trends, model changes and PDF fallback, plus your own purchase exposure."
+  },
+  {
+    "slug": "working-days-and-holidays",
+    "title": "Belgian working days and holidays for planning",
+    "question": "How many working days do we have in this period, which holidays fall on a weekend, and when are the school holidays?",
+    "servers": [
+      "mobility-be",
+      "belgium",
+      "officient",
+      "strobbo"
+    ],
+    "summary": "Working-day counts minus the ten legal holidays, weekend holidays that need a replacement day, school holidays per community, and leave already booked."
+  },
+  {
+    "slug": "direct-debit-failures",
+    "title": "SEPA direct debit failures",
+    "question": "Which direct debits failed this month, why, and which of those invoices are now overdue in the books?",
+    "servers": [
+      "twikey",
+      "yuki",
+      "exact-online",
+      "octopus",
+      "ponto"
+    ],
+    "summary": "Failed Twikey debits with their bank reason code, dunning state and mandate state, joined to the ledger by invoice reference and to the bank for reversals."
+  }
+]

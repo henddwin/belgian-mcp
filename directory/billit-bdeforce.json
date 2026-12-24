@@ -1,0 +1,29 @@
+{
+  "slug": "billit-bdeforce",
+  "name": "mcp-server-billit (B-Deforce)",
+  "software": "Billit",
+  "vendor": "Billit",
+  "category": "Invoicing / Peppol access point",
+  "kind": "community",
+  "maintainer": "B-Deforce",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/B-Deforce/mcp-server-billit",
+  "docs": "https://github.com/B-Deforce/mcp-server-billit",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+  "summary": "A small local Python server for invoice work in one's own Billit account, with read-only supplier tools and sales invoice sending over Peppol or e-mail without silent fallback.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/B-Deforce/mcp-server-billit",
+  "unverified": [
+    "Installed from source with pip install -e .",
+    "Tool count not stated.",
+    "Last push 23 December 2026."
+  ]
+}

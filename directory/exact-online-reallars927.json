@@ -1,0 +1,28 @@
+{
+  "slug": "exact-online-reallars927",
+  "name": "exact-online-mcp (reallars927)",
+  "software": "Exact Online",
+  "vendor": "Exact",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "reallars927",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/reallars927/exact-online-mcp",
+  "docs": "https://github.com/reallars927/exact-online-mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Exact Online is one of the most used cloud accounting packages among Belgian SMEs and accounting firms, with its own Belgian edition.",
+  "summary": "A Cloudflare Worker that gives an agent read tools for sales and purchase invoices, GL, receivables, payables and trial balance, draft journal, purchase and sales entries for review, and a customer or supplier upsert.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/reallars927/exact-online-mcp",
+  "unverified": [
+    "Defaults to the Dutch Exact host; change EXACT_BASE_URL for Belgium.",
+    "Last push 21 August 2026."
+  ]
+}

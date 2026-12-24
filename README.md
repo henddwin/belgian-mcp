@@ -1,50 +1,167 @@
 # Belgian software library
 
-Open-source MCP servers and agent guides for the software Belgian companies run on.
-Point your AI agent at [AGENTS.md](AGENTS.md) and it knows how to work with it. Browse it at **[mcp.vandam.ai](https://mcp.vandam.ai)**.
+An open collection for AI agents working with the software Belgian companies run on. Browse it at **[mcp.vandam.ai](https://mcp.vandam.ai)**, or point your agent at [AGENTS.md](AGENTS.md) or [llms.txt](https://mcp.vandam.ai/llms.txt).
 
 MCP (Model Context Protocol) is the standard way AI agents such as Claude, ChatGPT and Cursor connect to software.
 
-## Servers
+- **Directory:** 109 official and community MCP servers for 88 tools, each checked by date, in [directory/](directory). Official servers come first.
+- **Servers:** 30 open-source servers in [packages/](packages) (557 tools) for software without an official server, also hosted read-only at mcp.vandam.ai.
+- **Build kit:** a [template server](templates/server) and the [add-a-Belgian-tool skill](skills/add-belgian-tool/SKILL.md).
+- **Recipes:** 12 worked flows across servers in [recipes/](recipes).
+- **Guides:** 14 for software with no server we trust, plus [Belgian business basics](guides/belgium.md).
+
+## Servers in this library
 
 Every server is read-only by default. Tools that change data only exist when you set `<SLUG>_ALLOW_WRITE=1`.
 
-| Software | Category | Tools | Access |
+| Software | Category | Tools | Hosted | Access |
+| --- | --- | --- | --- | --- |
+| [Bancontact Payconiq (Bancontact Pro)](packages/bancontact-payconiq) | Payments | 16 | `mcp.vandam.ai/bancontact-payconiq/mcp` | API key per product (Bearer); payouts and refunds need signed requests (JWS, ES256) |
+| [Banqup (formerly Billtobox)](packages/banqup) | Invoicing / Peppol access point | 25 | `mcp.vandam.ai/banqup/mcp` | OAuth2 client credentials (own app on the Banqup Developer Portal, whitelisted by a space administrator) |
+| [Basisregisters Vlaanderen and Geopunt](packages/basisregisters) | Addresses and geodata | 20 | `mcp.vandam.ai/basisregisters/mcp` | None for reads (optional API key in x-api-key for a higher rate limit) |
+| [Belgium core](packages/belgium) | Reference | 15 | `mcp.vandam.ai/mcp` | None (keyless, offline; HTTP mode needs no access key) |
+| [bol (Retailer API)](packages/bol) | Marketplace / e-commerce | 28 | `mcp.vandam.ai/bol/mcp` | OAuth2 client credentials (client ID + secret from the seller dashboard) |
+| [bpost](packages/bpost) | Shipping | 13 | `mcp.vandam.ai/bpost/mcp` | Account ID + passphrase (HTTP Basic) for Shipping Manager; separate tracking password and x-api-keys for the other services |
+| [ClearFacts](packages/clearfacts) | Accounting | 15 | `mcp.vandam.ai/clearfacts/mcp` | Personal access token (created under profile > Integrations), or OpenID Connect authorization code with rotating refresh tokens |
+| [Combell](packages/combell) | Hosting, domains and e-mail | 26 | `mcp.vandam.ai/combell/mcp` | API key and secret (HMAC-SHA256 signed requests, IP whitelist) |
+| [Companyweb](packages/companyweb) | Company information | 13 | `mcp.vandam.ai/companyweb/mcp` | Companyweb login and password plus an integrator name and secret issued by Companyweb (daily SHA-1 login hash) |
+| [De Lijn](packages/delijn) | Public transport | 20 | `mcp.vandam.ai/delijn/mcp` | API key (Ocp-Apim-Subscription-Key, free self-service subscription) |
+| [Belgian public procurement (TED)](packages/e-procurement) | Public procurement | 6 | `mcp.vandam.ai/e-procurement/mcp` | None (public TED Search API v3) |
+| [Exact Online (Belgium)](packages/exact-online) | Accounting | 25 | `mcp.vandam.ai/exact-online/mcp` | OAuth2 authorization code (own app registration in Exact Online, public https redirect URI; rotating refresh tokens) |
+| [Flexmail](packages/flexmail) | Email marketing | 26 | `mcp.vandam.ai/flexmail/mcp` | HTTP Basic (account ID + personal access token) |
+| [Fluvius open data](packages/fluvius) | Energy / grid data | 14 | `mcp.vandam.ai/fluvius/mcp` | None for public datasets (optional Opendatasoft API key) |
+| [KBO / BCE Open Data (Crossroads Bank for Enterprises)](packages/kbo) | Company register | 11 | no | None at runtime: reads the official Open Data CSV files that the operator downloads after free registration |
+| [Lightspeed Restaurant (K-Series)](packages/lightspeed) | Restaurant POS | 18 | `mcp.vandam.ai/lightspeed/mcp` | OAuth2 authorization code (API client issued by Lightspeed on request as a paid add-on; single-use refresh tokens) |
+| [Belgian mobility and calendar data](packages/mobility-be) | Reference | 10 | `mcp.vandam.ai/mobility-be/mcp` | None (public keyless sources: OpenHolidays API, operators' GBFS feeds, Stad Gent open data) |
+| [NBB Central Balance Sheet Office (CBSO)](packages/nbb-cbso) | Company data | 13 | `mcp.vandam.ai/nbb-cbso/mcp` | API key (free NBB-CBSO-Subscription-Key per product, after a signed subscription form and NBB approval) |
+| [Octopus](packages/octopus) | Accounting | 21 | `mcp.vandam.ai/octopus/mcp` | Software house ID (from Octopus support) + Octopus user name and password; 10-minute tokens |
+| [Officient (Exact Officient)](packages/officient) | HR | 26 | `mcp.vandam.ai/officient/mcp` | Bearer token: temporary access token from the Officient developer page, or OAuth2 authorization code with your own client app |
+| [Ponto (Isabel Group)](packages/ponto) | Bank data (PSD2) | 23 | `mcp.vandam.ai/ponto/mcp` | OAuth2 client credentials of a Ponto custom integration (client id and secret from the Ponto dashboard; 30-minute access tokens) |
+| [Silverfin](packages/silverfin) | Accounting firm platform | 25 | `mcp.vandam.ai/silverfin/mcp` | OAuth2 authorization code (API application requested from Silverfin; firm-scoped token endpoint; single-use refresh tokens) |
+| [Strobbo](packages/strobbo) | Staff planning and time registration | 19 | `mcp.vandam.ai/strobbo/mcp` | API key (ApiKey header), requested from Strobbo |
+| [Twikey](packages/twikey) | Payments (SEPA direct debit) | 22 | `mcp.vandam.ai/twikey/mcp` | API key (exchanged for a 24-hour session token) |
+| [VDAB open data](packages/vdab) | Labour market (Flanders) | 9 | `mcp.vandam.ai/vdab/mcp` | API key (X-IBM-Client-Id) from a free self-service application on VDAB's open data developer portal |
+| [Vlaamse Codex](packages/vlaamse-codex) | Legislation | 18 | `mcp.vandam.ai/vlaamse-codex/mcp` | None (public open data API) |
+| [WinBooks on Web](packages/winbooks) | Accounting | 21 | `mcp.vandam.ai/winbooks/mcp` | Exchange token (OAuth2-style): a licence admin grants access under Control Panel > Company > External applications; the token is traded for a bearer access token |
+| [Yuki](packages/yuki) | Accounting | 14 | `mcp.vandam.ai/yuki/mcp` | API key (webservice access key) |
+| [Teamleader Focus](packages/teamleader) | CRM | 27 | `mcp.vandam.ai/teamleader/mcp` | OAuth2 authorization code (own integration on the Teamleader Marketplace; rotating refresh tokens) |
+| [Douano](packages/douano) | ERP (food & beverage) | 18 | `mcp.vandam.ai/douano/mcp` | OAuth2 authorization code (client id + secret from Douano, per-company subdomain) |
+
+## Official and community servers
+
+| Software | Kind | Maintainer | Connect |
 | --- | --- | --- | --- |
-| [Bancontact Payconiq (Bancontact Pro)](packages/bancontact-payconiq) | Payments | 16 | API key per product (Bearer); payouts and refunds need signed requests (JWS, ES256) |
-| [Banqup (formerly Billtobox)](packages/banqup) | Invoicing / Peppol access point | 25 | OAuth2 client credentials (own app on the Banqup Developer Portal, whitelisted by a space administrator) |
-| [Basisregisters Vlaanderen and Geopunt](packages/basisregisters) | Addresses and geodata | 20 | None for reads (optional API key in x-api-key for a higher rate limit) |
-| [Belgium core](packages/belgium) | Reference | 13 | None (keyless, offline; HTTP mode needs no access key) |
-| [bol (Retailer API)](packages/bol) | Marketplace / e-commerce | 28 | OAuth2 client credentials (client ID + secret from the seller dashboard) |
-| [bpost](packages/bpost) | Shipping | 13 | Account ID + passphrase (HTTP Basic) for Shipping Manager; separate tracking password and x-api-keys for the other services |
-| [ClearFacts](packages/clearfacts) | Accounting | 15 | Personal access token (created under profile > Integrations), or OpenID Connect authorization code with rotating refresh tokens |
-| [Combell](packages/combell) | Hosting, domains and e-mail | 26 | API key and secret (HMAC-SHA256 signed requests, IP whitelist) |
-| [Companyweb](packages/companyweb) | Company information | 13 | Companyweb login and password plus an integrator name and secret issued by Companyweb (daily SHA-1 login hash) |
-| [De Lijn](packages/delijn) | Public transport | 20 | API key (Ocp-Apim-Subscription-Key, free self-service subscription) |
-| [Belgian public procurement (TED)](packages/e-procurement) | Public procurement | 6 | None (public TED Search API v3) |
-| [Exact Online (Belgium)](packages/exact-online) | Accounting | 25 | OAuth2 authorization code (own app registration in Exact Online, public https redirect URI; rotating refresh tokens) |
-| [Flexmail](packages/flexmail) | Email marketing | 26 | HTTP Basic (account ID + personal access token) |
-| [Fluvius open data](packages/fluvius) | Energy / grid data | 14 | None for public datasets (optional Opendatasoft API key) |
-| [KBO / BCE Open Data (Crossroads Bank for Enterprises)](packages/kbo) | Company register | 11 | None at runtime: reads the official Open Data CSV files that the operator downloads after free registration |
-| [Lightspeed Restaurant (K-Series)](packages/lightspeed) | Restaurant POS | 18 | OAuth2 authorization code (API client issued by Lightspeed on request as a paid add-on; single-use refresh tokens) |
-| [Belgian mobility and calendar data](packages/mobility-be) | Reference | 10 | None (public keyless sources: OpenHolidays API, operators' GBFS feeds, Stad Gent open data) |
-| [NBB Central Balance Sheet Office (CBSO)](packages/nbb-cbso) | Company data | 13 | API key (free NBB-CBSO-Subscription-Key per product, after a signed subscription form and NBB approval) |
-| [Octopus](packages/octopus) | Accounting | 21 | Software house ID (from Octopus support) + Octopus user name and password; 10-minute tokens |
-| [Officient (Exact Officient)](packages/officient) | HR | 26 | Bearer token: temporary access token from the Officient developer page, or OAuth2 authorization code with your own client app |
-| [Ponto (Isabel Group)](packages/ponto) | Bank data (PSD2) | 23 | OAuth2 client credentials of a Ponto custom integration (client id and secret from the Ponto dashboard; 30-minute access tokens) |
-| [Silverfin](packages/silverfin) | Accounting firm platform | 25 | OAuth2 authorization code (API application requested from Silverfin; firm-scoped token endpoint; single-use refresh tokens) |
-| [Strobbo](packages/strobbo) | Staff planning and time registration | 19 | API key (ApiKey header), requested from Strobbo |
-| [Twikey](packages/twikey) | Payments (SEPA direct debit) | 22 | API key (exchanged for a 24-hour session token) |
-| [VDAB open data](packages/vdab) | Labour market (Flanders) | 9 | API key (X-IBM-Client-Id) from a free self-service application on VDAB's open data developer portal |
-| [Vlaamse Codex](packages/vlaamse-codex) | Legislation | 18 | None (public open data API) |
-| [WinBooks on Web](packages/winbooks) | Accounting | 21 | Exchange token (OAuth2-style): a licence admin grants access under Control Panel > Company > External applications; the token is traded for a bearer access token |
-| [Yuki](packages/yuki) | Accounting | 14 | API key (webservice access key) |
-| [Teamleader Focus](packages/teamleader) | CRM | 27 | OAuth2 authorization code (own integration on the Teamleader Marketplace; rotating refresh tokens) |
-| [Douano](packages/douano) | ERP (food & beverage) | 18 | OAuth2 authorization code (client id + secret from Douano, per-company subdomain) |
+| Accountable | official | Accountable | `https://app.accountable.eu/mcp` |
+| Aikido Security | official | Aikido Security | `npx -y @aikidosec/mcp` |
+| Apideck Unified API (covers Exact Online, Yuki, Banqup, SD Worx, Acerta, Liantis, Officient, Flexmail and others) | official | Apideck (apideck-libraries) | `https://mcp.apideck.dev/mcp` |
+| Argus (Belgian public tender insights) | official | Argus | `https://argus.ing/mcp` |
+| Billit | official | Billit | `https://mcp.my.billit.eu` |
+| Busibee (Belgian company data: KBO, NBB annual accounts, Gazette, Peppol status) | official | Busibee | `https://api.busibee.be/mcp` |
+| Chift unified API (accounting, invoicing, POS, e-commerce, payment, banking) | official | Chift | `https://mcp.chift.eu/mcp` |
+| Collibra Data Intelligence Platform | official | collibra | [docs](https://github.com/collibra/chip) |
+| Collibra Data Intelligence Platform | official | Collibra | `https://<instance>.collibra.com/rest/mcp` |
+| Deliverect | official | Deliverect | `https://developers.deliverect.com/mcp?branch=1.1-restaurants` |
+| Deliverect | official | Deliverect | `https://mcp.deliverect.com/mcp` |
+| e-invoice.be | official | e-invoice-be | `npx -y e-invoice-api-mcp@latest` |
+| Equivista (Belgian company data from KBO and the National Bank of Belgium) | official | peterloomans | `https://equivista.be/mcp` |
+| firmbase (Belgian company data from KBO/BCE, NBB annual accounts and the Belgian Official Gazette) | official | firmbase-be | `https://api.firmbase.be/mcp` |
+| iBanFirst | official | iBanFirst | `https://mcp.ibanfirst.com/mcp` |
+| Intigriti | official | Intigriti | `https://api.intigriti.com/external/company/mcp` |
+| Lansweeper | official | Lansweeper-public | `npx -y @lansweeper-public/mcp-server-lansweeper` |
+| Lansweeper | official | Lansweeper | `https://mcp.lansweeper.com/mcp` |
+| LawgiSkill (Belgian, French, Luxembourg and EU legal sources and company registers) | official | Online Solution Attorney SRL (LawgiSkill) | `https://connect.lawgi.tech/mcp` |
+| LibreJustice (case law and legal texts of France, Belgium, Switzerland, Luxembourg and others) | official | librejustice | `https://librejustice.fr/mcp` |
+| Luzmo (formerly Cumul.io) | official | Luzmo | `https://api.luzmo.com/0.1.0/mcp` |
+| Mollie | official | Mollie | `https://mcp.mollie.com/mcp` |
+| Odoo | official | Odoo | `https://<database>.odoo.com/mcp` |
+| OpenRegistry (live company registry data from 80+ countries, including Belgium KBO) | official | sophymarine | `https://openregistry.sophymarine.com/mcp` |
+| Peliqan | official | Peliqan-io | `pip install mcp-server-peliqan` |
+| Peliqan (connectors incl. Yuki, Exact Online, Silverfin, Billit, Teamleader) | official | Peliqan | `https://mcp.peliqan.io/mcp` |
+| Planday | official | Planday | `https://public-mcp-server.prod-westeurope.planday.cloud/mcp` |
+| Prezly | official | Prezly | `https://mcp.prezly.com/mcp` |
+| ProcLogic (Belgian public tenders and awards) | official | eludum (KoseLogic) | `https://api.proclogic.be/mcp` |
+| Qonto | official | qonto | [docs](https://github.com/qonto/qonto-mcp-server) |
+| Qonto | official | Qonto | `https://mcp.qonto.com/mcp` |
+| Robaws | official | Robaws | `https://mcp.robaws.com/mcp` |
+| Salesflare | official | Salesflare | `https://mcp.salesflare.com/mcp` |
+| SBC International Belgian company lookup (KBO Open Data and Peppol Directory) | official | SBC International | `https://mcp.sbc-international.eu/mcp` |
+| Sendcloud | official | Sendcloud | `https://mcp.sendcloud.com/mcp` |
+| Showpad | official | Showpad | `https://mcp.showpad.com/mcp/v1` |
+| Stadiq (road works, De Lijn disruptions, air quality and briefings for Flanders) | official | snenenenenenene (Okapi Works) | `https://stadiq.app/api/mcp` |
+| Stripe | official | Stripe | `https://mcp.stripe.com` |
+| Trengo | official | Trengo | `https://mcp.trengo.com/mcp` |
+| Wise | official | Wise | `https://mcp.wise.com/mcp` |
+| Worldline Connect (Global Collect) | official | Worldline | `pip install mcp-proxy` |
+| Belgian federal legislation from Justel | community | Ansvar-Systems | `https://gateway.ansvar.eu/mcp` |
+| Belgian legal lexicon, Dutch-French (Philippe Lognoul) | community | philippelognoul | `uvx --from git+https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr#subdirectory=mcp belgian-legal-lexicon-mcp` |
+| Belgian legislation, official gazette and case law (Justel, Juportal, Constitutional Court, Council of State) | community | jurisatlas | `uvx --from https://github.com/jurisatlas/be-legal-mcp/archive/refs/heads/main.zip be-legal-mcp` |
+| Belgian public APIs (iRail, STIB, Infrabel, KBO, BeST, Statbel, IRCELINE, KMI, data.gov.be, Brussels and Wallonia portals) | community | lacausecrypto | `npx -y mcp-belgium` |
+| Belgisch Staatsblad / Moniteur belge and Justel (ejustice.just.fgov.be) | community | matematicsolutions | `pip install be-eli-mcp` |
+| Belgium Data Desk (catalogue of about 23,000 Belgian open-data records) | community | vecture-be | `https://data.vecture.be/mcp` |
+| Billit | community | B-Deforce | [docs](https://github.com/B-Deforce/mcp-server-billit) |
+| Billit | community | benjaminfrombe | `pip install billit-mcp` |
+| Billit | community | eltyBelgium | [docs](https://github.com/eltyBelgium/billit-mcp) |
+| Billit | community | tailormade-eu | [docs](https://github.com/tailormade-eu/Tailormade.BillitMcp) |
+| bol (Retailer API) | community | BartWaardenburg | `npx -y bol-mcp` |
+| bpost e-MassPost | community | markminnoye | `https://bpost.sonicrocket.app/mcp` |
+| Combell | community | boostuagency | `npx -y combell-mcp-boostu` |
+| Combell | community | Joehoel | [docs](https://github.com/Joehoel/combell-mcp) |
+| De Lijn Open Data Core API | community | jbrems | [docs](https://github.com/jbrems/de-lijn-mcp) |
+| Deliverect | community | NoBanks | [docs](https://github.com/NoBanks/deliverect-mcp) |
+| Elia Open Data | community | Junaid-Bashir | `https://energy-mcp-belgium.junaidbashir392.workers.dev/mcp` |
+| EU Publications Office SPARQL endpoint (EUR-Lex, CJEU) and GDPRhub | community | matematicsolutions | `npx -y @matematicsolutions/mcp-eu-sparql` |
+| EUR-Lex and CELLAR (EU legislation and CJEU case law) | community | cyanheads | `https://eur-lex.caseyjhand.com/mcp` |
+| EUR-Lex Cellar API | community | Honeyfield-Org | `npx -y eurlex-mcp-server` |
+| EUR-Lex SOAP webservice | community | scimorph | [docs](https://github.com/scimorph/eur-lex-mcp) |
+| Exact Online | community | boostuagency | `npx boostu-exactonline-mcp` |
+| Exact Online | community | borgels | `npm install -g https://github.com/borgels/mcp-server-exact-online/releases/download/v0.4.0/mcp-server-exact-online-0.4.0.tgz` |
+| Exact Online | community | brainhivenl | [docs](https://github.com/brainhivenl/exact-mcp) |
+| Exact Online | community | foro-sh | [docs](https://docs.foro.sh/exact-online) |
+| Exact Online | community | Forrict | [docs](https://github.com/Forrict/mcp-exactonline) |
+| Exact Online | community | hoolia | [docs](https://github.com/hoolia/exact-online-mcp) |
+| Exact Online | community | lemon-official | [docs](https://github.com/lemon-official/exact-mcp) |
+| Exact Online | community | reallars927 | [docs](https://github.com/reallars927/exact-online-mcp) |
+| Exact Online | community | TimPelgrim | [docs](https://github.com/TimPelgrim/exactonline-mcp) |
+| Intigriti | community | alpernae | [docs](https://github.com/alpernae/intigriti-mcp) |
+| iRail (NMBS/SNCB train data) | community | olli757 | `go install github.com/olli757/irail-cli/cmd/irail-mcp@latest` |
+| iRail (NMBS/SNCB train data) | community | HansF | `uvx irail-mcp` |
+| iRail (NMBS/SNCB train data) | community | GillesVdSpiegel | [docs](https://github.com/GillesVdSpiegel/nmbs-mcp) |
+| IRM/KMI (Royal Meteorological Institute of Belgium) | community | kthys | `uvx irm-kmi-mcp` |
+| Lightspeed Retail (R-Series) and Restaurant (K-Series) | community | BusyBee3333 | [docs](https://github.com/BusyBee3333/lightspeed-mcp-2026-complete) |
+| Mollie | community | hreinberger | [docs](https://github.com/hreinberger/mollie-mcp) |
+| NBB.Stat SDMX statistical API | community | lacausecrypto | `uvx mcp-nbb` |
+| Odoo | community | AlanOgic | `pip install git+https://github.com/AlanOgic/odoo-mcp-19.git` |
+| Odoo | community | erpipe-org | `uvx odoo-mcp --setup` |
+| Odoo | community | ivnvxd | `uvx mcp-server-odoo` |
+| Odoo | community | pantalytics | `pip install "mcp-server-odoo @ git+https://github.com/pantalytics/odoo-mcp-pro.git"` |
+| Officient (Exact Officient) | community | bitterpanda63 | [docs](https://github.com/bitterpanda63/officient-mcp-server) |
+| Officient (Exact Officient) | community | dhrpieterjan | [docs](https://github.com/dhrpieterjan/officient-mcp) |
+| Peppol (Belgian e-invoicing, UBL 2.1, PINT-BE, Mercurius) | community | cmendezs | `pip install mcp-einvoicing-be` |
+| Peppol network | community | Helger-IT | [docs](https://github.com/Helger-IT/phoss-peppol-mcp) |
+| Peppol network | community | pipeworx-io | `https://gateway.pipeworx.io/mcp` |
+| Qonto | community | alexey-pelykh | `npx qontoctl mcp` |
+| RecycleApp.be (Belgian waste collection calendar) | community | Factnetize | [docs](https://github.com/Factnetize/recycleapp-afvalkalender-mcp) |
+| Revolut Business | community | fingentic | [docs](https://fingentic.github.io/revolut-mcp/) |
+| Revolut Business | community | firasmosbehi | [docs](https://github.com/firasmosbehi/revolut-mcp) |
+| Revolut Business | community | samaxbytez | [docs](https://github.com/samaxbytez/revolut-mcp) |
+| Revolut Business | community | Trozz | [docs](https://trozz.github.io/mcp-revolut-business/) |
+| SD Worx (and other HR systems via StackOne) | community | StackOne | `https://api.stackone.com/mcp` |
+| Smartschool | community | MauroDruwel | `uvx smartschool-mcp` |
+| Smartschool | community | yvanvds | [docs](https://github.com/yvanvds/smartschool-mcp) |
+| SNCB/NMBS (via iRail), STIB/MIVB and De Lijn | community | sebasvermeir-sys | [docs](https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP) |
+| Teamleader Focus | community | boostuagency | `npx -y boostu-teamleader-mcp` |
+| Teamleader Focus | community | artik0din | [docs](https://github.com/artik0din/mcp-teamleader) |
+| Teamleader Focus | community | tailormade-eu | `npx -y @tailormade/teamleader-focus-mcp` |
+| Teamleader Focus | community | Weichie-com | `npx teamleader-mcp` |
+| TED (Tenders Electronic Daily) | community | elxandre | [docs](https://github.com/elxandre/ted-mcp) |
+| VDAB public vacancies | community | AliberkYilmaz | [docs](https://github.com/AliberkYilmaz/vdab-mcp-studio) |
+| Wise | community | Szotasz | [docs](https://github.com/Szotasz/wise-mcp) |
+| Yuki (Nmbrs Accounting) | community | CodeMill-Solutions | `npx -y @codemill-solutions/yuki-mcp` |
+| Yuki (Nmbrs Accounting) | community | Dytto-ai | [docs](https://github.com/Dytto-ai/yuki-mcp) |
+| Yuki (Nmbrs Accounting) | community | MnrAlci | [docs](https://github.com/MnrAlci/fiscai-yuki-api-connector) |
+| Yuki (Nmbrs Accounting) | community | WYRE-AI | [docs](https://github.com/WYRE-AI/yuki-mcp) |
 
 ## Guides
-
-Software we have not wrapped yet: how its API works, Belgian specifics, gotchas and where the docs are.
 
 | Software | Category | What an agent can do |
 | --- | --- | --- |
@@ -63,9 +180,22 @@ Software we have not wrapped yet: how its API works, Belgian specifics, gotchas 
 | [Belgian social secretariats (SD Worx, Liantis, Acerta, Partena Professional, Securex)](guides/social-secretariats.md) | Payroll | Which payroll API each of the five large social secretariats has, how an employer gets credentials, what data is reachable, and which aggregators cover it. |
 | [Belgisch Staatsblad / Moniteur belge and Justel](guides/staatsblad.md) | Legal (official gazette, legislation, company publications) | Build stable ELI links to Belgian laws (NUMAC copied exactly) and links to a company's publications in the annex by enterprise number; there is no API and robots.txt keeps crawlers out of every content path, so the user opens the pages. |
 
-Plus [guides/belgium.md](guides/belgium.md): Belgian business basics every agent needs (enterprise and VAT numbers, PCMN, VAT rates, Peppol, legal forms).
+## Recipes
 
-## Run a server
+- [Customer paid, but the invoice is still open in the books](recipes/paid-but-still-open.md): Match open sales invoices from the ledger against incoming bank transactions in Ponto, first on the OGM structured communication, then on amount and customer, then on IBAN.
+- [Vet a new customer or supplier](recipes/vet-new-customer-or-supplier.md): Check the enterprise number, read KBO status and juridical situation, five years of NBB annual accounts, Companyweb score and credit limit, and Peppol reachability.
+- [Can this customer receive Peppol e-invoices?](recipes/peppol-ready-customer.md): Look up the 0208 (or 9925) Peppol participant via Banqup, Companyweb or Billit's official MCP, and compare it with the Peppol address on file in the CRM or ledger.
+- [Month-end cash position](recipes/month-end-cash-position.md): Bank balances, pending items and cash flow from Ponto next to the booked class 55 balance and open receivables and payables by due date.
+- [Overdue invoices with a reminder draft](recipes/overdue-invoices-reminder-draft.md): Overdue list from Teamleader confirmed in the ledger and against the bank by OGM, then one reminder draft per customer in their own language, never sent.
+- [Daily turnover vs what reached the bank](recipes/daily-turnover-vs-bank.md): Lightspeed day totals per payment method against Bancontact Pro payouts and the provider lump sums on the bank, with business-day, tips and cash-rounding caveats.
+- [Staff cost vs revenue](recipes/staff-cost-vs-revenue.md): Strobbo labour cost and hours per workspace against Lightspeed turnover excluding VAT per business day, with hourly staffing for the worst days.
+- [Public tenders that match our activity](recipes/public-tenders-for-our-activity.md): Take the company's NACE codes from KBO, map them to CPV prefixes and keywords in Dutch and French, and search open TED tenders and past awards per NUTS region.
+- [Where should we open a new site?](recipes/where-to-open-a-site.md): Validate and geocode each address, then compare De Lijn stops and departures, shared mobility, and Fluvius grid data per postcode and street.
+- [Check a supplier's annual accounts trend](recipes/supplier-annual-accounts-trend.md): Five years of NBB CBSO figures and rubrics with solvency, liquidity and result trends, model changes and PDF fallback, plus your own purchase exposure.
+- [Belgian working days and holidays for planning](recipes/working-days-and-holidays.md): Working-day counts minus the ten legal holidays, weekend holidays that need a replacement day, school holidays per community, and leave already booked.
+- [SEPA direct debit failures](recipes/direct-debit-failures.md): Failed Twikey debits with their bank reason code, dunning state and mandate state, joined to the ledger by invoice reference and to the bank for reversals.
+
+## Run a server yourself
 
 ```bash
 git clone https://github.com/henddwin/belgian-mcp
@@ -73,10 +203,8 @@ cd belgian-mcp && npm install && npm run build
 claude mcp add yuki -e YUKI_ACCESS_KEY=… -e YUKI_ADMINISTRATION_ID=… -- node packages/yuki/dist/stdio.js
 ```
 
-Each server's README covers how to get API access, local use (Claude Desktop, Claude Code, Cursor) and remote use (streamable HTTP, protected by `MCP_ACCESS_KEY`).
-
 ## Contribute
 
-Every server and guide follows [CONVENTIONS.md](CONVENTIONS.md). `npm run catalogue` rebuilds this README, [catalogue.json](catalogue.json) and the site from each `mcp.json`.
+Every server, guide and directory entry follows [CONVENTIONS.md](CONVENTIONS.md). `npm run catalogue` rebuilds this README, [catalogue.json](catalogue.json) and the site. Agents can follow [the skill](skills/add-belgian-tool/SKILL.md) end to end.
 
-MIT licence. Made by [VANDAM](https://vandam.ai).
+MIT licence. Made by [VANDAM](https://vandam.ai). Not affiliated with the vendors listed.

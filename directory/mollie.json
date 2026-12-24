@@ -1,0 +1,29 @@
+{
+  "slug": "mollie",
+  "name": "Mollie MCP server",
+  "software": "Mollie",
+  "vendor": "Mollie B.V.",
+  "category": "Payments",
+  "kind": "official",
+  "maintainer": "Mollie",
+  "endpoint": "https://mcp.mollie.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "npx mcp-remote https://mcp.mollie.com/mcp",
+  "repo": null,
+  "docs": "https://docs.mollie.com/docs/mollie-mcp-server",
+  "auth": "oauth-cimd",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Mollie is a payment provider widely used by Belgian webshops and SaaS companies for Bancontact, cards and SEPA payments.",
+  "summary": "An agent can look up and report on payments, payment links, customers, subscriptions, mandates, balances, settlements and invoices, and create payments, payment links, customers, subscriptions and sales invoices; refunds are not supported.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.mollie.com/docs/mollie-mcp-server",
+  "unverified": [
+    "The docs page does not state a tool count or the transport name.",
+    "The OAuth metadata at my.mollie.com also lists a registration endpoint, so DCR may work besides CIMD; the docs only mention CIMD.",
+    "The install line is the mcp-remote proxy for stdio-only clients, not a local server."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "deliverect-nobanks",
+  "name": "deliverect-mcp (NoBanks)",
+  "software": "Deliverect",
+  "vendor": "Deliverect",
+  "category": "Restaurant ordering and delivery",
+  "kind": "community",
+  "maintainer": "NoBanks",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/NoBanks/deliverect-mcp",
+  "docs": "https://github.com/NoBanks/deliverect-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 8,
+  "license": "MIT",
+  "belgian_relevance": "Deliverect was founded in Ghent in 2018 and connects restaurant POS systems to delivery platforms.",
+  "summary": "A small Python server that lets an agent read and manage Deliverect orders, menus, locations, channels, busy mode and snooze status over the Public API, with writes gated by a setting.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/NoBanks/deliverect-mcp",
+  "unverified": [
+    "Needs DELIVERECT_CLIENT_ID and DELIVERECT_CLIENT_SECRET, which Deliverect issues to integration partners.",
+    "The README badge points to a PyPI package deliverect-mcp that does not exist on PyPI.",
+    "Last push 31 May 2026; the official read-only server at mcp.deliverect.com covers most read needs."
+  ]
+}

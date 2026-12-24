@@ -1,0 +1,30 @@
+{
+  "slug": "yuki-wyre",
+  "name": "yuki-mcp (WYRE AI)",
+  "software": "Yuki (Nmbrs Accounting)",
+  "vendor": "Visma / Nmbrs",
+  "category": "Accounting",
+  "kind": "community",
+  "maintainer": "WYRE-AI",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/WYRE-AI/yuki-mcp",
+  "docs": "https://github.com/WYRE-AI/yuki-mcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Yuki (now Nmbrs Accounting) is cloud bookkeeping software that many Belgian accounting firms and their SME clients use.",
+  "summary": "An agent can read Yuki administrations, contacts, ledger, archive, VAT and projects for NL and BE hosts, with tiered write tools (contacts, documents, projects) and admin ledger-posting tools that need an explicit confirm flag.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/WYRE-AI/yuki-mcp",
+  "unverified": [
+    "Built for WYRE's Conduit gateway; HTTP mode needs a Conduit shared secret.",
+    "Tool count not stated in total.",
+    "Docker image ghcr.io/wyre-ai/yuki-mcp; last push 17 December 2026."
+  ]
+}

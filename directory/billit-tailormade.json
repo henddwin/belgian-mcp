@@ -1,0 +1,28 @@
+{
+  "slug": "billit-tailormade",
+  "name": "Tailormade Billit MCP",
+  "software": "Billit",
+  "vendor": "Billit",
+  "category": "Invoicing / Peppol access point",
+  "kind": "community",
+  "maintainer": "tailormade-eu",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/tailormade-eu/Tailormade.BillitMcp",
+  "docs": "https://github.com/tailormade-eu/Tailormade.BillitMcp",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 39,
+  "license": "MIT",
+  "belgian_relevance": "Billit is a Belgian invoicing tool and Peppol access point used by SMEs for the Belgian B2B e-invoicing mandate.",
+  "summary": "An agent can use 39 tools for Billit orders, parties, products, Peppol e-invoicing, documents and financial operations from Claude Desktop or Claude Code.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/tailormade-eu/Tailormade.BillitMcp",
+  "unverified": [
+    "Transport and auth are inferred; the short README does not state them.",
+    "Last push 22 December 2026."
+  ]
+}

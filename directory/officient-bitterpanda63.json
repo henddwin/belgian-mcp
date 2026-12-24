@@ -1,0 +1,28 @@
+{
+  "slug": "officient-bitterpanda63",
+  "name": "Officient MCP server (bitterpanda63)",
+  "software": "Officient (Exact Officient)",
+  "vendor": "Exact",
+  "category": "HR",
+  "kind": "community",
+  "maintainer": "bitterpanda63",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/bitterpanda63/officient-mcp-server",
+  "docs": "https://github.com/bitterpanda63/officient-mcp-server",
+  "auth": "other",
+  "access": "read",
+  "tools": 9,
+  "license": "MIT",
+  "belgian_relevance": "Officient (Exact Officient) is a Belgian HR tool for employee files, time off, wages and company cars, used by many Belgian SMEs.",
+  "summary": "An employee's agent can list people, see their own and coworkers' days off and vacation budgets, and fetch their salary slips, using the self-service bearer token copied from a logged-in browser session.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/bitterpanda63/officient-mcp-server",
+  "unverified": [
+    "The token comes from the Authselfservice header of a browser session, not an official API credential.",
+    "Install is a git clone and npm build."
+  ]
+}

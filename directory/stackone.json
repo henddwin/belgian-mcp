@@ -1,0 +1,30 @@
+{
+  "slug": "stackone",
+  "name": "StackOne MCP server",
+  "software": "SD Worx (and other HR systems via StackOne)",
+  "vendor": "StackOne",
+  "category": "Payroll",
+  "kind": "community",
+  "maintainer": "StackOne",
+  "endpoint": "https://api.stackone.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.stackone.com/connectors/sdworx/mcp/",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 76,
+  "license": null,
+  "belgian_relevance": "SD Worx is one of the large Belgian social secretariats that run payroll for Belgian employers, and StackOne is one of the few MCP routes to its data.",
+  "summary": "An agent can read and write SD Worx persons, contracts, leaves, salaries, payslips, departments, time schedules, lease cars and cost centre allocations through StackOne, with each employer's SD Worx account linked in a StackOne Connect Session.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.stackone.com/connectors/sdworx/mcp/",
+  "unverified": [
+    "The page lists 76 actions but its breakdown (16 create, 40 read, 6 update, 11 delete) sums to 73.",
+    "The endpoint takes ?x-account-id=<account_id> and a Basic auth header; the transport is not named.",
+    "The employer must still get API credentials from SD Worx.",
+    "StackOne is a commercial aggregator, not affiliated with SD Worx."
+  ]
+}

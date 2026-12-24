@@ -1,0 +1,30 @@
+{
+  "slug": "smartschool-maurodruwel",
+  "name": "Smartschool MCP server (Mauro Druwel)",
+  "software": "Smartschool",
+  "vendor": "Smartbit",
+  "category": "Education",
+  "kind": "community",
+  "maintainer": "MauroDruwel",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "uvx smartschool-mcp",
+  "repo": "https://github.com/MauroDruwel/Smartschool-MCP",
+  "docs": "https://github.com/MauroDruwel/Smartschool-MCP",
+  "auth": "other",
+  "access": "read",
+  "tools": 21,
+  "license": "MIT",
+  "belgian_relevance": "Smartschool is the school platform most Flemish schools use for courses, planning, grades and messages between school, pupils and parents.",
+  "summary": "A read-only server that lets an agent read a pupil's or parent's Smartschool courses, grades, planner, tasks, messages, documents, learning paths and absences.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/MauroDruwel/Smartschool-MCP",
+  "unverified": [
+    "Auth uses the user's own Smartschool login in environment variables; self-hosted HTTP mode adds an optional bearer token or an OAuth 2.1 login form, so auth is recorded as other.",
+    "The tool count of 21 is counted from the README tool table.",
+    "Smartschool's vendor name (Smartbit) and its market share in Flanders were not confirmed on a page fetched today."
+  ]
+}

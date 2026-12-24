@@ -1,0 +1,30 @@
+{
+  "slug": "stripe",
+  "name": "Stripe MCP server",
+  "software": "Stripe",
+  "vendor": "Stripe, Inc.",
+  "category": "Payments",
+  "kind": "official",
+  "maintainer": "Stripe",
+  "endpoint": "https://mcp.stripe.com",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/stripe/ai",
+  "docs": "https://docs.stripe.com/mcp",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 16,
+  "license": "MIT",
+  "belgian_relevance": "Stripe processes card and Bancontact payments for many Belgian online businesses and SaaS companies.",
+  "summary": "An agent can search and call most of the Stripe API through generic read and write tools, read account info, run analytics queries and search Stripe docs; refunds and Treasury money movements need human confirmation in the Dashboard.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.stripe.com/mcp",
+  "unverified": [
+    "The tool count is the number of tools in the docs table, including preview tools.",
+    "DCR comes from the OAuth metadata at access.stripe.com, not the docs page; agent API keys are the alternative to OAuth.",
+    "From 11 January 2027 full secret keys and non-agent restricted keys are rejected.",
+    "The repo holds Stripe's agent plugins and skills; the old local package @stripe/mcp is deprecated."
+  ]
+}

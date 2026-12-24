@@ -1,0 +1,28 @@
+{
+  "slug": "irail-hansf",
+  "name": "iRail MCP server (HansF)",
+  "software": "iRail (NMBS/SNCB train data)",
+  "vendor": "iRail vzw (API); server by community",
+  "category": "Public transport",
+  "kind": "community",
+  "maintainer": "HansF",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "uvx irail-mcp",
+  "repo": "https://github.com/HansF/irail-mcp",
+  "docs": "https://github.com/HansF/irail-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 5,
+  "license": "MIT",
+  "belgian_relevance": "NMBS/SNCB is the national railway, and iRail is the free, keyless API most Belgian rail tools are built on.",
+  "summary": "An agent can search stations, read live departure and arrival boards, plan connections with transfers, follow one train's stops and delays, and list network disturbances.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/HansF/irail-mcp",
+  "unverified": [
+    "The README says the project was vibe coded and is not affiliated with iRail vzw."
+  ]
+}

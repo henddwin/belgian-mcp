@@ -1,0 +1,29 @@
+{
+  "slug": "revolut-firasmosbehi",
+  "name": "revolut-mcp (firasmosbehi)",
+  "software": "Revolut Business",
+  "vendor": "Revolut Ltd",
+  "category": "Banking",
+  "kind": "community",
+  "maintainer": "firasmosbehi",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/firasmosbehi/revolut-mcp",
+  "docs": "https://github.com/firasmosbehi/revolut-mcp",
+  "auth": "api-key",
+  "access": "read",
+  "tools": null,
+  "license": "MIT",
+  "belgian_relevance": "Revolut Business is a common business account for Belgian start-ups and SMEs that work in several currencies.",
+  "summary": "A local Go server that lets an agent read balances and transactions and analyse spending; it can optionally create payment drafts that a person sends in the Revolut app, and cannot move money.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/firasmosbehi/revolut-mcp",
+  "unverified": [
+    "Tested only against the Revolut sandbox per the README.",
+    "Tool count not stated.",
+    "Last push 28 November 2026."
+  ]
+}

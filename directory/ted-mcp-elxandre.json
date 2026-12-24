@@ -1,0 +1,28 @@
+{
+  "slug": "ted-mcp-elxandre",
+  "name": "ted-mcp (EU public tenders)",
+  "software": "TED (Tenders Electronic Daily)",
+  "vendor": "Publications Office of the EU (data); server by community",
+  "category": "Public procurement",
+  "kind": "community",
+  "maintainer": "elxandre",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/elxandre/ted-mcp",
+  "docs": "https://github.com/elxandre/ted-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 4,
+  "license": "MIT",
+  "belgian_relevance": "Belgian contracting authorities publish their above-threshold tenders on TED, so Belgian bidders search it daily.",
+  "summary": "An agent can search and count EU tenders by keyword, country, CPV code, date and notice type, run raw TED expert queries and validate query syntax.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/elxandre/ted-mcp",
+  "unverified": [
+    "It installs from a clone; HTTP mode requires a token you set yourself."
+  ]
+}

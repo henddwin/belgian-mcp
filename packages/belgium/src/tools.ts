@@ -268,13 +268,14 @@ export function registerTools(server: McpServer, getCatalogue: () => Catalogue) 
     {
       title: "Search the Belgian MCP library",
       description:
-        "Searches the Belgian MCP library (servers and guides for software Belgian businesses use) by software name, " +
-        "category or task, e.g. 'accounting', 'Peppol', 'Yuki'. Returns matching entries with status (server or guide), " +
-        "auth method, API docs link, where to find it and how to install it. Use it to decide which server to connect " +
-        "for a question about a company's own data. The list is a snapshot taken when this server was built.",
+        "Searches the directory of MCP servers for software Belgian businesses use, by software name, category or task, " +
+        "e.g. 'accounting', 'Peppol', 'Yuki'. Covers official vendor servers, community servers, the servers in this " +
+        "library (with their hosted URL on mcp.vandam.ai) and guides for software without a server. Returns status " +
+        "(official, server, community or guide), endpoint or install command, auth method and docs; official servers rank " +
+        "first. Use it to decide which server to connect. The list is a snapshot taken when this server was built.",
       inputSchema: {
         query: z.string().min(1).max(120).describe("Software name, category or task"),
-        status: z.enum(["server", "guide"]).optional().describe("Only servers or only guides"),
+        status: z.enum(["official", "server", "community", "guide"]).optional().describe("Only one kind of entry"),
         limit: z.number().int().min(1).max(50).default(10),
       },
       annotations: LOCAL,
@@ -308,11 +309,59 @@ export function registerTools(server: McpServer, getCatalogue: () => Catalogue) 
     async ({ slug }) => {
       try {
         const cat = getCatalogue();
-        const e = cat.entries.find((x) => x.slug === slug);
-        if (!e) {
+        const all = cat.entries.filter((x) => x.slug === slug);
+        if (!all.length) {
           return fail(new Error(`No entry "${slug}" in the catalogue snapshot (${cat.entries.length} entries). Use belgium_search_software.`));
         }
-        return ok({ ...describeEntry(e, true), catalogueSnapshot: cat.generatedAt });
+        // the same software can have an official server, our server and a guide; show the best first, the rest as alternatives
+        const order = ["official", "server", "community", "guide"];
+        all.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status));
+        const [e, ...others] = all;
+        return ok({ ...describeEntry(e, true), alternatives: others.map((o) => describeEntry(o)), catalogueSnapshot: cat.generatedAt });
+      } catch (e) {
+        return fail(e);
+      }
+    },
+  );
+
+  server.registerTool(
+    "belgium_list_recipes",
+    {
+      title: "List agent recipes",
+      description:
+        "Lists worked recipes that combine several servers to answer a real Belgian business question, such as " +
+        "'customer paid but still open in the books' or 'vet a new supplier'. Returns slug, title, question, the servers " +
+        "each recipe needs and a summary. Use it when a question spans more than one system, then read one with belgium_get_recipe.",
+      inputSchema: { server: z.string().regex(/^[a-z0-9-]+$/).optional().describe("Only recipes that use this server slug") },
+      annotations: LOCAL,
+    },
+    async ({ server: only }) => {
+      try {
+        const cat = getCatalogue();
+        const list = (cat.recipes ?? []).filter((r) => !only || r.servers.includes(only));
+        return ok({ recipes: list.map(({ text: _t, ...r }) => r), total: list.length, catalogueSnapshot: cat.generatedAt });
+      } catch (e) {
+        return fail(e);
+      }
+    },
+  );
+
+  server.registerTool(
+    "belgium_get_recipe",
+    {
+      title: "Read one agent recipe",
+      description:
+        "The full text of one recipe by slug: which servers and why, the tool calls in order with the arguments that " +
+        "matter, how to join the data (enterprise number, OGM, IBAN, invoice number), Belgian gotchas and what never to do without asking.",
+      inputSchema: { slug: z.string().regex(/^[a-z0-9-]+$/, "Lower-case slug").describe("Recipe slug") },
+      annotations: LOCAL,
+    },
+    async ({ slug }) => {
+      try {
+        const cat = getCatalogue();
+        const r = (cat.recipes ?? []).find((x) => x.slug === slug);
+        if (!r) return fail(new Error(`No recipe "${slug}". Use belgium_list_recipes.`));
+        return ok({ ...r, catalogueSnapshot: cat.generatedAt });
       } catch (e) {
         return fail(e);
       }
@@ -334,4 +383,6 @@ export const TOOL_NAMES = [
   "belgium_search_postcodes",
   "belgium_search_software",
   "belgium_get_software",
+  "belgium_list_recipes",
+  "belgium_get_recipe",
 ] as const;

@@ -1,0 +1,29 @@
+{
+  "slug": "odoo-alanogic",
+  "name": "odoo-mcp-19 (AlanOgic)",
+  "software": "Odoo",
+  "vendor": "Odoo S.A.",
+  "category": "ERP",
+  "kind": "community",
+  "maintainer": "AlanOgic",
+  "endpoint": null,
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "install": "pip install git+https://github.com/AlanOgic/odoo-mcp-19.git",
+  "repo": "https://github.com/AlanOgic/odoo-mcp-19",
+  "docs": "https://github.com/AlanOgic/odoo-mcp-19",
+  "auth": "api-key",
+  "access": "read-write",
+  "tools": 3,
+  "license": "MIT",
+  "belgian_relevance": "Odoo is an ERP that many Belgian SMEs run for CRM, sales, invoicing and stock, often through local Odoo partners.",
+  "summary": "An agent can call any Odoo 19+ method over the JSON-2 API through execute_method and batch_execute, with 38 resources and 12 prompts, and risky writes need a single-use confirmation token.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/AlanOgic/odoo-mcp-19",
+  "unverified": [
+    "MCP_SAFETY_MODE=locked turns writes off and MCP_READ_ONLY blocks every non-read method.",
+    "Over HTTP it needs a static MCP_API_KEY bearer token or a per-user key database."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "belgian-law-ansvar",
+  "name": "Belgian Law MCP (Ansvar)",
+  "software": "Belgian federal legislation from Justel",
+  "vendor": "Ansvar Systems AB",
+  "category": "Legislation",
+  "kind": "community",
+  "maintainer": "Ansvar-Systems",
+  "endpoint": "https://gateway.ansvar.eu/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": "npx @ansvar/belgian-law-mcp",
+  "repo": "https://github.com/Ansvar-Systems/Belgian-law-mcp",
+  "docs": "https://ansvar.eu/coverage/belgium",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Belgian statute law (Code civil, Code pénal, Code des sociétés et des associations, the 2018 data protection law) is what compliance and legal teams in Belgium need to cite exactly.",
+  "summary": "An agent can full-text search Belgian federal statutes and retrieve provisions verbatim with citations; the Ansvar gateway adds EU regulations and other jurisdictions behind one OAuth sign-in.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Ansvar-Systems/Belgian-law-mcp",
+  "unverified": [
+    "The GitHub repository is archived; the README says the corpus is now served only through the commercial Ansvar gateway, and the pre-built database is not redistributed.",
+    "The README states 5,775 statutes and 142,743 provisions, but the Ansvar coverage page for Belgium gives no count.",
+    "Ansvar's quickstart says national law requires the paid Solo tier; which tier unlocks Belgian law was not confirmed on the Belgium page.",
+    "The npm package @ansvar/belgian-law-mcp (1.0.0) exists, but whether it still works without the hosted database was not tested.",
+    "Ansvar Systems is not the publisher of Belgian law, so the entry is recorded as community."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "accountable",
+  "name": "Accountable MCP server",
+  "software": "Accountable",
+  "vendor": "Accountable",
+  "category": "Accounting (sole traders)",
+  "kind": "official",
+  "maintainer": "Accountable",
+  "endpoint": "https://app.accountable.eu/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://www.accountable.eu/en-be/help-center/how-to-connect-accountable-to-claude-or-chatgpt-accountable-mcp/",
+  "auth": "oauth-cimd",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Accountable is bookkeeping and tax software built for Belgian freelancers and sole traders, including VAT returns.",
+  "summary": "An agent can read and, if the user allows it per area, change expenses, invoices, credit notes, quotes, clients, bank transactions, tax deadlines, assets and vehicles; it cannot submit tax returns or move money.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.accountable.eu/en-be/help-center/how-to-connect-accountable-to-claude-or-chatgpt-accountable-mcp/",
+  "unverified": [
+    "In beta according to the help article (updated 10 December 2026).",
+    "Only Claude, ChatGPT web, Claude Code and Codex are supported; DCR does not work.",
+    "The article does not name the transport or a tool count."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "irm-kmi-mcp",
+  "name": "irm-kmi-mcp (Belgian weather)",
+  "software": "IRM/KMI (Royal Meteorological Institute of Belgium)",
+  "vendor": "Community",
+  "category": "Weather",
+  "kind": "community",
+  "maintainer": "kthys",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "uvx irm-kmi-mcp",
+  "repo": "https://github.com/kthys/irm-kmi-mcp",
+  "docs": "https://github.com/kthys/irm-kmi-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 6,
+  "license": "MIT",
+  "belgian_relevance": "The IRM/KMI is Belgium's official weather service and its warnings matter for logistics, construction and events.",
+  "summary": "An agent can read current conditions, daily and hourly forecasts with the official IRM text bulletin, a radar rain nowcast, pollen levels and official weather warnings by municipality or coordinates.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/kthys/irm-kmi-mcp",
+  "unverified": [
+    "The README says it calls the undocumented backend of the official IRM mobile app, which can break without notice, and asks for personal low-frequency use only."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "trengo",
+  "name": "Trengo MCP server",
+  "software": "Trengo",
+  "vendor": "Trengo",
+  "category": "Customer service",
+  "kind": "official",
+  "maintainer": "Trengo",
+  "endpoint": "https://mcp.trengo.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://developers.trengo.com/docs/mcp-server",
+  "auth": "oauth-dcr",
+  "access": "read-write",
+  "tools": 88,
+  "license": null,
+  "belgian_relevance": "Trengo is a European-owned shared inbox for WhatsApp, e-mail and chat from Utrecht that Benelux service teams use for customer conversations.",
+  "summary": "An agent can search and read conversations, contacts and reports, and reply, assign, create, update, merge and delete, acting as the signed-in Trengo user; tools that send, cost money, delete, merge or change access show a preview and run only after approval.",
+  "verified_on": "2026-12-24",
+  "source": "https://developers.trengo.com/docs/mcp-server",
+  "unverified": [
+    "Use by Belgian companies is not stated on Trengo's pages.",
+    "The docs configure it as an HTTP server; the exact transport name is not stated.",
+    "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+  ]
+}

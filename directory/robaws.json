@@ -1,0 +1,29 @@
+{
+  "slug": "robaws",
+  "name": "Robaws MCP server",
+  "software": "Robaws",
+  "vendor": "Robaws",
+  "category": "Contractor ERP",
+  "kind": "official",
+  "maintainer": "Robaws",
+  "endpoint": "https://mcp.robaws.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://support.robaws.com/nl/article/mcp-robaws-koppelen-aan-je-eigen-ai-assistent-125empw/",
+  "auth": "oauth-cimd",
+  "access": "read-write",
+  "tools": 22,
+  "license": null,
+  "belgian_relevance": "Robaws is cloud ERP for Belgian contractors and installers: quotes, projects, work orders, planning, stock and invoicing.",
+  "summary": "An agent can query, describe and aggregate customers, quotes, projects, work orders and invoices, and create, update, archive or delete records, run actions and build documents; every write first returns a preview and a confirmToken.",
+  "verified_on": "2026-12-24",
+  "source": "https://mcp.robaws.com",
+  "unverified": [
+    "OAuth sign-in is used in Claude and ChatGPT; Microsoft Copilot Studio connects with an access key sent as HTTP Basic credentials.",
+    "The user's role needs the right 'AI-assistent en MCP gebruiken'.",
+    "The OAuth server (app.robaws.com) advertises client ID metadata documents and no registration endpoint; Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+  ]
+}

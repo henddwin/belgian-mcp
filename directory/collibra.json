@@ -1,0 +1,30 @@
+{
+  "slug": "collibra",
+  "name": "Collibra MCP server (hosted)",
+  "software": "Collibra Data Intelligence Platform",
+  "vendor": "Collibra",
+  "category": "Data governance",
+  "kind": "official",
+  "maintainer": "Collibra",
+  "endpoint": "https://<instance>.collibra.com/rest/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/collibra/chip",
+  "docs": "https://www.collibra.com/products/mcp-server",
+  "auth": "oauth",
+  "access": "read-write",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Collibra is a data governance platform with Belgian customers such as Colruyt Group, Telenet and BNP Paribas Fortis shown on its site.",
+  "summary": "An agent can search assets and glossary terms, follow lineage, read data contracts and classifications, and create or edit assets, propose glossary terms and manage classification matches within Collibra permissions.",
+  "verified_on": "2026-12-24",
+  "source": "https://www.collibra.com/products/mcp-server",
+  "unverified": [
+    "The product page says 25+ governance tools without an exact count.",
+    "Transport is not stated on the product page.",
+    "Collibra's Brussels origin was not confirmed on a page fetched today.",
+    "OAuth needs an admin-created OAuth 2.0 application in Collibra."
+  ]
+}

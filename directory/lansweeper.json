@@ -1,0 +1,30 @@
+{
+  "slug": "lansweeper",
+  "name": "Lansweeper MCP server",
+  "software": "Lansweeper",
+  "vendor": "Lansweeper",
+  "category": "IT asset management",
+  "kind": "official",
+  "maintainer": "Lansweeper",
+  "endpoint": "https://mcp.lansweeper.com/mcp",
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": null,
+  "docs": "https://docs.lansweeper.com/docs/connect-lansweeper-mcp-server",
+  "auth": "oauth-dcr",
+  "access": "read",
+  "tools": null,
+  "license": null,
+  "belgian_relevance": "Lansweeper was founded in Belgium in 2004 and IT teams use it to inventory hardware, software and vulnerabilities across their network.",
+  "summary": "An agent can query assets, software, vulnerabilities, users and services across the Lansweeper sites the signed-in user can access; there are no write operations, scan triggers or configuration changes.",
+  "verified_on": "2026-12-24",
+  "source": "https://docs.lansweeper.com/docs/connect-lansweeper-mcp-server.md",
+  "unverified": [
+    "Available on Pro and Enterprise plans only.",
+    "The docs say to add an entry per region but list only one endpoint URL.",
+    "No tool count is published.",
+    "Auth type read today from the server's OAuth authorization server metadata (/.well-known/oauth-authorization-server), not from the docs page."
+  ]
+}

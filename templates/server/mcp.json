@@ -1,0 +1,14 @@
+{
+  "slug": "example",
+  "name": "Example",
+  "category": "Template",
+  "site": "https://www.example.com",
+  "status": "server",
+  "auth": "API key (Bearer header)",
+  "summary": "Template only: check the connection and list items in an imaginary Example account; with writes on, create an item.",
+  "tools": [
+    { "name": "example_get_status", "summary": "Account name, API host and whether write tools are on. Use first to test the setup.", "write": false },
+    { "name": "example_list_items", "summary": "Items by state or creation date, with id, title, state, amount and date.", "write": false },
+    { "name": "example_create_item", "summary": "Writes: creates an open item with a title and an amount.", "write": true }
+  ]
+}

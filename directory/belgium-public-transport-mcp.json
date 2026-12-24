@@ -1,0 +1,28 @@
+{
+  "slug": "belgium-public-transport-mcp",
+  "name": "Public Transport Belgium MCP",
+  "software": "SNCB/NMBS (via iRail), STIB/MIVB and De Lijn",
+  "vendor": "Community",
+  "category": "Public transport",
+  "kind": "community",
+  "maintainer": "sebasvermeir-sys",
+  "endpoint": null,
+  "transport": [
+    "streamable-http"
+  ],
+  "install": null,
+  "repo": "https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP",
+  "docs": "https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP",
+  "auth": "other",
+  "access": "read",
+  "tools": 8,
+  "license": "MIT",
+  "belgian_relevance": "It covers the three operators most Belgian commuters combine: SNCB trains, Brussels STIB and Flemish De Lijn.",
+  "summary": "An agent can find stops, read live departures and arrivals, plan train journeys, follow a train, list SNCB, STIB or De Lijn disruptions, read train composition and run a door-to-door Brussels to Gent commute check.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/sebasvermeir-sys/Belgium-Public-Transport-MCP",
+  "unverified": [
+    "There is no shared hosted endpoint: you deploy your own Cloudflare Worker and protect it with a bearer token you choose (auth recorded as other).",
+    "STIB needs a free Belgian Mobility open data key and De Lijn a free De Lijn open data key; TEC is not supported."
+  ]
+}

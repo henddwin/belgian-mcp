@@ -1,0 +1,28 @@
+{
+  "slug": "mcp-eu-sparql",
+  "name": "mcp-eu-sparql (MateMatic)",
+  "software": "EU Publications Office SPARQL endpoint (EUR-Lex, CJEU) and GDPRhub",
+  "vendor": "Publications Office of the EU (data); server by MateMatic",
+  "category": "Legislation",
+  "kind": "community",
+  "maintainer": "matematicsolutions",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": "npx -y @matematicsolutions/mcp-eu-sparql",
+  "repo": "https://github.com/matematicsolutions/mcp-eu-sparql",
+  "docs": "https://github.com/matematicsolutions/mcp-eu-sparql",
+  "auth": "none",
+  "access": "read",
+  "tools": 5,
+  "license": "MIT",
+  "belgian_relevance": "It adds national data-protection authority decisions (including the Belgian DPA, via GDPRhub) to EU law and CJEU case law.",
+  "summary": "An agent can fetch EU acts or judgments by CELEX or ECLI, list acts in a date range, search CJEU judgments, orders and opinions, and search GDPRhub decisions and commentary.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/matematicsolutions/mcp-eu-sparql",
+  "unverified": [
+    "GDPRhub content is CC BY-NC-SA 4.0, which limits commercial reuse.",
+    "Whether GDPRhub covers Belgian DPA decisions was not checked on GDPRhub itself."
+  ]
+}

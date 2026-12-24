@@ -1,0 +1,29 @@
+{
+  "slug": "stadiq",
+  "name": "Stadiq MCP server",
+  "software": "Stadiq (road works, De Lijn disruptions, air quality and briefings for Flanders)",
+  "vendor": "Okapi Works",
+  "category": "Public transport",
+  "kind": "official",
+  "maintainer": "snenenenenenene (Okapi Works)",
+  "endpoint": "https://stadiq.app/api/mcp",
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "install": "npx -y stadiq-mcp@0.1.4",
+  "repo": "https://github.com/snenenenenenene/stadiq-mcp-server",
+  "docs": "https://stadiq.app/developers/mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": 8,
+  "license": "MIT",
+  "belgian_relevance": "It combines Flemish public sources (GIPOD road works, Digitaal Vlaanderen addresses, De Lijn, IRCELINE, KMI, Antwerp parking and low-emission zone) for any point in Flanders.",
+  "summary": "An agent can check road works and De Lijn disruptions near a point, the Antwerp low-emission zone, parking, detours, the nearest IRCELINE air reading and a 24-hour briefing with KMI weather warnings.",
+  "verified_on": "2026-12-24",
+  "source": "https://stadiq.app/developers/mcp",
+  "unverified": [
+    "The hosted endpoint needs no key, but the stdio npm package needs a STADIQ_API_KEY.",
+    "The GitHub repository is described as a mirror of older source; npm lists the source as snenenenenenene/stadiq, which was not opened."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "peppol-phoss",
+  "name": "phoss Peppol MCP server",
+  "software": "Peppol network",
+  "vendor": "OpenPeppol",
+  "category": "E-invoicing",
+  "kind": "community",
+  "maintainer": "Helger-IT",
+  "endpoint": null,
+  "transport": [
+    "stdio"
+  ],
+  "install": null,
+  "repo": "https://github.com/Helger-IT/phoss-peppol-mcp",
+  "docs": "https://github.com/Helger-IT/phoss-peppol-mcp",
+  "auth": "none",
+  "access": "read",
+  "tools": null,
+  "license": "Apache-2.0",
+  "belgian_relevance": "Belgium requires structured B2B e-invoices over Peppol since 1 January 2026, so every Belgian company sends or receives Peppol invoices.",
+  "summary": "A Java server from the author of the phoss Peppol stack that lets an agent do SMP lookups and other Peppol network checks for participants and document types.",
+  "verified_on": "2026-12-24",
+  "source": "https://github.com/Helger-IT/phoss-peppol-mcp",
+  "unverified": [
+    "Run as a Java jar built with Maven (0.1.0-SNAPSHOT); no published package.",
+    "Tool count not confirmed.",
+    "Last push 17 December 2026, 13 stars."
+  ]
+}
